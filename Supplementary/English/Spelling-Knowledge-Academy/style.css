@@ -234,3 +234,11 @@ input[type="checkbox"] {
     padding: 14px;
   }
 }
+article span.current {
+  background: #ffdf76;
+  color: #182b4d;
+}
+#elapsed {
+  font-variant-numeric: tabular-nums;
+  font-weight: bold;
+}

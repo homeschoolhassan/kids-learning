@@ -6,7 +6,7 @@ with sync_playwright() as pw:
     page=browser.new_page()
     errors=[]
     page.on("pageerror",lambda e:errors.append(str(e)))
-    page.set_default_timeout(3000)
+    page.set_default_timeout(8000)
     page.route("https://**",lambda r:r.abort())
     page.goto("http://127.0.0.1:8031")
     page.get_by_text("Supplementary",exact=True).first.click()
@@ -14,6 +14,13 @@ with sync_playwright() as pw:
     page.locator("a.card",has_text="Spelling & Knowledge").click()
     page.wait_for_selector(".tile")
     print("English route, native voice count",page.evaluate("speechSynthesis.getVoices().length"))
+    page.add_init_script("""
+      window.mediaEvents=[]
+      const NativeAudio=window.Audio
+      window.Audio=class extends NativeAudio {
+        constructor(){super(); window.player=this; for(const type of ['playing','pause','ended']) this.addEventListener(type,()=>mediaEvents.push(type))}
+      }
+    """)
     page.add_init_script("""window.spoken=[]
     Object.defineProperty(window,'speechSynthesis',{value:{
     getVoices:()=>[],addEventListener(){},cancel(){},pause(){},resume(){},
@@ -27,6 +34,22 @@ with sync_playwright() as pw:
         return page.evaluate("JSON.parse(localStorage['academy-v1']).profiles[0]")
     def home():
         click("‹ Home")
+    tile(1)
+    click("Start dictation")
+    page.wait_for_function("mediaEvents.includes('playing')")
+    click("Pause")
+    assert page.locator("#advance").is_disabled()
+    click("Resume")
+    page.wait_for_function("mediaEvents.includes('ended')")
+    click("First word")
+    page.wait_for_function("mediaEvents.filter(e=>e==='ended').length===2")
+    assert page.evaluate("spoken.length") == 0
+    click("Next word")
+    home()
+    page.evaluate("localStorage.clear()")
+    page.route("**/voice/*.mp3",lambda r:r.abort())
+    page.reload()
+    print("Native teacher MP3 playback, pause and resume")
     for width in [375,768,1280]:
         page.set_viewport_size({"width":width,"height":900})
         for i in range(10):
@@ -37,7 +60,25 @@ with sync_playwright() as pw:
     tile(0)
     click("▶ Read aloud")
     page.wait_for_timeout(1700)
-    assert state()['topics']['seed']['seconds']>=1
+    assert any(d['time'].get('0',0)>=1 for d in state()['days'].values())
+    page.wait_for_function("player.duration>898 && !player.paused")
+    page.wait_for_selector("article span.current")
+    page.evaluate("player.currentTime=32")
+    page.wait_for_function("document.querySelector('progress').value===2")
+    assert not page.evaluate("player.paused")
+    click("Pause")
+    assert page.evaluate("player.paused")
+    click("Resume")
+    page.wait_for_function("!player.paused")
+    page.reload()
+    tile(0)
+    click("▶ Read aloud")
+    page.wait_for_function("player.currentTime>10 && !player.paused")
+    page.evaluate("player.currentTime=player.duration-0.8")
+    page.wait_for_selector("aside:has-text('reached the end')")
+    assert 'Section 40 of 40' in page.inner_text("main")
+    assert not state()['topics']['seed']['passed']
+    click("Read independently")
     click("Next paragraph →")
     page.reload()
     tile(0)
@@ -53,23 +94,27 @@ with sync_playwright() as pw:
     home()
     tile(1)
     click('Start dictation')
-    page.wait_for_timeout(100)
-    assert page.evaluate("spoken.at(-1)")=="A bean is a seed."
-    click("First word")
-    click("Next word")
-    click("Previous word")
-    click("Repeat word")
-    assert page.evaluate('spoken.slice(-2)')==['Capital A, A']*2
+    page.wait_for_timeout(250)
+    assert page.evaluate("spoken.at(-1)")=="We plant a tiny seed."
+    def cue(label):
+        before=page.evaluate("spoken.length")
+        click(label)
+        page.wait_for_function("n=>spoken.length>n",arg=before)
+    cue("First word")
+    cue("Next word")
+    cue("Previous word")
+    cue("Repeat word")
+    assert page.evaluate('spoken.slice(-2)')==['Capital W, We']*2
     for _ in range(6):
-        assert 'bean' not in page.inner_text("main")
-        click("Next word")
-    page.wait_for_timeout(100)
-    assert page.evaluate('spoken.slice(-2)')==['Full stop','A bean is a seed.']
+        assert 'plant' not in page.inner_text("main")
+        cue("Next word")
+    page.wait_for_timeout(250)
+    assert page.evaluate('spoken.slice(-2)')==['Full stop','We plant a tiny seed.']
     click("Finish session")
-    click("bean · Skipped")
-    click("bean · Correct")
+    click("plant · Skipped")
+    click("plant · Correct")
     click("Save review")
-    assert state()['bank']['bean']['wrong']==1
+    assert state()['bank']['plant']['wrong']==1
     print("Dictation sequence and manual review")
     home()
     tile(2)
@@ -120,7 +165,7 @@ with sync_playwright() as pw:
     assert page.locator("#advance").is_disabled()
     page.evaluate("()=>{speechSynthesis.speak=u=>u.onerror()}")
     click('Start dictation')
-    assert 'Could not play audio' in page.inner_text("aside")
+    page.wait_for_selector('aside:has-text("Could not play audio")')
     assert page.locator("#advance").is_disabled()
     assert not errors,errors
     print("Vocabulary, scramble, starter check, sequencing and audio errors")
