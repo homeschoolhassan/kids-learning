@@ -200,8 +200,10 @@ function resume() {
     return;
   }
   audio?.resume();
-  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.finished)
-    playDict();
+  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.review) {
+    if (t.dict.heard || t.dict.pos < 0) move(1);
+    else playDict();
+  }
 }
 function allowed() {
   return !db.pin || prompt("Parent PIN") === db.pin;
@@ -551,43 +553,56 @@ Section ${t.para + 1} of ${text.length} · ${t.long ? "Full lesson" : "Short ind
   );
 }
 function playDict(rate = 1) {
-  let r = t.dict,
-    s = l.dictation[r.index],
-    a = tokens(s),
-    full = r.pos < 0 || r.pos === a.length;
+  const r = t.dict;
+  const words = tokens(l.dictation[r.index]);
+  const last = r.pos === words.length - 1;
   dictate(
-    full ? s : sayToken(a[r.pos]),
+    sayToken(words[r.pos]),
     () => {
-      if (r.pos === -1) {
-        r.heard = true;
-        save();
-        if ($("#advance")) {
-          $("#advance").disabled = false;
-          if (!r.auto) $("main h2").textContent = "Ready? Tap First word.";
-        }
+      r.heard = true;
+      r.finished = last;
+      r.completed = Math.max(r.completed, r.index + Number(last));
+      save();
+      $("#advance").disabled = last && r.index === l.dictation.length - 1;
+      $("#finish").disabled = !r.completed;
+      if (last && r.index === l.dictation.length - 1) {
+        $("main h2").textContent = "You did it! Check your notebook.";
+      } else if (r.auto && !paused) {
+        // Reserve about a second for each remaining recording.
+        const remaining =
+          words.length -
+          1 -
+          r.pos +
+          l.dictation
+            .slice(r.index + 1)
+            .reduce((sum, line) => sum + tokens(line).length, 0);
+        const delay =
+          p.wordDelay ||
+          Math.max(2, (p.minutes * 60 - (d.time[1] || 0)) / remaining - 1);
+        autoTimer = setTimeout(() => move(1), delay * 1000);
       }
-      if (r.pos === a.length) {
-        r.finished = true;
-        show(1);
-      } else if (r.auto && !paused)
-        autoTimer = setTimeout(() => move(1), p.delay * 1000);
     },
-    full ? 1 : rate,
+    rate,
   );
 }
 function move(step) {
-  let r = t.dict;
+  const r = t.dict;
+  if (step < 0 && r.pos === 0) {
+    if (!r.index) return;
+    r.index--;
+    r.pos = tokens(l.dictation[r.index]).length - 1;
+  } else if (step > 0 && r.pos === tokens(l.dictation[r.index]).length - 1) {
+    if (r.index === l.dictation.length - 1) return;
+    r.index++;
+    r.pos = 0;
+  } else r.pos += step;
+  r.heard = r.finished = false;
   if (!r.index) r.oldOpening = false;
-  r.finished = false;
-  r.pos = Math.min(
-    tokens(l.dictation[r.index]).length,
-    Math.max(-1, r.pos + step),
-  );
   show(1);
   playDict();
 }
 function dictation() {
-  let r = (t.dict ??= {
+  const r = (t.dict ??= {
     index: 0,
     pos: -1,
     auto: false,
@@ -596,40 +611,28 @@ function dictation() {
     finished: false,
   });
   if (r.review) return review();
-  let s = l.dictation[r.index],
-    a = tokens(s),
-    word = r.pos >= 0 && r.pos < a.length;
+  const words = tokens(l.dictation[r.index]);
+  r.completed ??= r.index + Number(r.finished);
+  // Older sessions used an extra step for replaying the sentence.
+  r.pos = Math.min(r.pos, words.length - 1);
+  const started = r.pos >= 0;
+  const end = r.index === l.dictation.length - 1 && r.pos === words.length - 1;
   return panel(
-    `<h1>Notebook time</h1><p>${p.deviceDictation ? "Device voice" : "Warm teacher voice"} · Listen to one sentence. Tap First word to write at your own pace.</p><p id="goal">Goal · ${p.minutes} minutes. You can finish after the timer.</p>
-Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max="${l.dictation.length}"></progress>
-<h2>${r.finished ? "Check your writing" : r.pos < 0 ? "Listen first." : word ? "Step " + (r.pos + 1) + " of " + a.length : "Listen again."}</h2>` +
+    `<h1>Notebook time</h1><p>Start each sentence with a capital letter. Write what you hear, then tap Next word.</p>
+ <p id="goal">Goal · ${p.minutes} minutes. Finish at your own pace.</p>
+ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.completed}" max="${l.dictation.length}"></progress>
+ <h2>${started ? "Step " + (r.pos + 1) + " of " + words.length : "Ready to write?"}</h2>` +
       bar(
-        button("Play complete sentence", () =>
-          r.pos === -1 ? playDict() : dictate(s),
-        ),
+        button("Previous word", () => move(-1), "", !r.index && r.pos <= 0),
         button(
-          "Start dictation",
-          () => {
-            if (!r.index) r.oldOpening = false;
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "primary",
-        ),
-        button("Slow sentence", () => dictate(s, undefined, 0.84)),
-        button("Previous word", () => move(-1), "", r.pos <= 0),
-        button("Repeat word", () => playDict(), "", !word),
-        button("Say word slowly", () => playDict(0.78), "", !word),
-        button(
-          r.pos < 0 ? "First word" : "Next word",
+          started ? "Next word" : "Play word",
           () => move(1),
           "primary",
-          r.pos >= a.length || (r.pos < 0 && !r.heard),
+          started && (!r.heard || end),
           "advance",
         ),
+        button("Repeat word", () => playDict(), "", !started),
+        button("Say word slowly", () => playDict(0.78), "", !started),
       ) +
       bar(
         button("Pause", pause),
@@ -637,33 +640,36 @@ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max
         button("Automatic · " + (r.auto ? "on" : "off"), () => {
           r.auto = !r.auto;
           show(1);
-          if (r.auto) playDict();
+          if (r.auto) {
+            if (started) playDict();
+            else move(1);
+          }
         }),
-        setting("Delay (s)", "delay", [1, 2, 3, 5, 8, 10]),
+        select(
+          "Writing time",
+          [
+            [0, "Match " + p.minutes + " min goal"],
+            ...[2, 3, 5, 8, 10, 15].map((n) => [n, n + " seconds"]),
+          ],
+          p.wordDelay || 0,
+          (v) => {
+            p.wordDelay = +v;
+            show(1);
+            if (r.auto && started) playDict();
+          },
+        ),
       ) +
       bar(
-        button(
-          "Next sentence",
-          () => {
-            r.index++;
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "",
-          !r.finished || r.index === l.dictation.length - 1,
-        ),
         button(
           "Finish session",
           () => {
             r.review = true;
-            r.count = r.index + Number(r.finished);
+            r.count = r.completed;
             show(1);
           },
           "",
-          !r.finished && !r.index,
+          !r.completed,
+          "finish",
         ),
       ),
   );

@@ -21,10 +21,10 @@ test("Canadian variants", () => {
 });
 test("punctuation and capitals", () =>
   assert.deepEqual(tokens("Can we, Sam?").map(sayToken), [
-    "Capital C, Can",
+    "Can",
     "we",
     "Comma",
-    "Capital S, Sam",
+    "Sam",
     "Question mark",
   ]));
 test("every scramble changes order and keeps all letters", () => {

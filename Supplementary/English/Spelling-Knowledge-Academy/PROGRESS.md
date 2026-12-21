@@ -16,7 +16,7 @@ Review branch `dictation-voice` • Static Cloudflare Pages application • Star
 
 Read aloud plays one continuous 15-minute lesson at normal speed. Each extends the independent reading passage with original follow-up explanations, experiments and questions. Pausing keeps the exact position. Returning to the reader and choosing Read aloud resumes at the start of the saved paragraph. Read independently returns to the shorter passage. The daily goal is separate from recording length. Listening alone earns no quiz credit.
 
-The 36 dictation sentences use 154 distinct MP3 prompts including writing cues. Start dictation plays one complete sentence. First word begins guided writing and Slow sentence replays at a gentler pace. The parent dashboard can preview dictation and select device voices separately for reading and dictation. The recordings use synthetic US English with Canadian spelling in the text. Browser speech prefers Canadian English and remains available for other activities and when a file cannot play.
+The 36 dictation sentences use 154 distinct MP3 prompts including writing cues. Play word starts with the first word. Next word crosses sentence boundaries. Automatic mode spaces the remaining prompts to approximate the daily target or uses a chosen fixed delay. Capitalization guidance is visual. Punctuation is spoken. The parent dashboard can preview dictation and select device voices separately for reading and dictation. The recordings use synthetic US English with Canadian spelling in the text. Browser speech prefers Canadian English and remains available for other activities and when a file cannot play.
 
 Audio was generated locally with [Kokoro ONNX](https://github.com/thewh1teagle/kokoro-onnx) 0.6.1 and Kokoro v1.0 int8. Dictation uses af_sarah and reading uses af_heart. No voice subscription, upload of learner data or client model is required. The three full MP3s each transfer about 7.2 MB on demand. If a host lacks byte ranges, the player fetches a seekable copy in memory.
 
@@ -25,7 +25,7 @@ When editing content, keep `data/lessons.mjs` and `data/extended.mjs` in sync wi
 ## Ten working dashboard views
 
 1. Reading with section recovery, speech highlighting, glossary, timer, pace estimate, type size and contrast.
-2. Dictation with hidden text, full sentence before and after tokens, manual or delayed advance and manual notebook scoring. A PIN can gate review.
+2. Dictation with hidden text, single-word cues without introductory phrases, manual or delayed advance and manual notebook scoring. A PIN can gate review.
 3. Spelling Bee with spoken prompts, hints, typed answers and variant support.
 4. Vocabulary Builder with definition choices, examples and spoken feedback.
 5. Word Scramble with tap or type input and extra practice for missed words.
