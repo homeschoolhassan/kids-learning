@@ -3,6 +3,10 @@
 export default [
   {
     id: "seed",
+    listenPrompt: [
+      "Why did Maya draw an arrow on the pot?",
+      "She could check that the pot stayed still while the stem bent towards the light.",
+    ],
     grade: 1,
     subject: "Science",
     strand: "B • Life systems",
@@ -52,7 +56,7 @@ export default [
       ],
     ],
     dictation: [
-      "A bean is a seed.",
+      "We plant a tiny seed.",
       "It has a coat.",
       "Is it alive?",
       "The paper is damp.",
@@ -109,6 +113,10 @@ export default [
   },
   {
     id: "steps",
+    listenPrompt: [
+      "Why keep the paper strip if Sam can use his feet again?",
+      "His feet can grow. The strip keeps the original length for next time.",
+    ],
     grade: 1,
     subject: "Mathematics",
     strand: "E • Spatial sense",
@@ -221,6 +229,10 @@ export default [
   },
   {
     id: "water",
+    listenPrompt: [
+      "How could fixing a bin lid help a lake?",
+      "The lid keeps litter from blowing out and washing into storm drains that lead to the lake.",
+    ],
     grade: 2,
     subject: "Science",
     strand: "E • Earth and space systems",
