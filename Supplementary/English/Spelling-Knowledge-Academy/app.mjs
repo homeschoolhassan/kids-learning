@@ -1,3 +1,4 @@
+import { validateProfile } from "./backup.mjs";
 import lessons from "./data/lessons.mjs";
 import {
   day,
@@ -73,7 +74,6 @@ let p,
   speechId = 0,
   autoTimer,
   paused = false,
-  reading = false,
   lastTime = Date.now();
 const esc = (s) =>
   String(s)
@@ -89,8 +89,8 @@ function save() {
     tell("Storage full or unavailable. Export a backup before leaving.");
   }
 }
-function button(label, fn, cls = "", disabled = false) {
-  return `<button type="button" class="${cls}" data-action="${actions.push(fn) - 1}" ${disabled ? "disabled" : ""}>${label}</button>`;
+function button(label, fn, cls = "", disabled = false, id = "") {
+  return `<button ${id ? `id="${id}"` : ""} type="button" class="${cls}" data-action="${actions.push(fn) - 1}" ${disabled ? "disabled" : ""}>${label}</button>`;
 }
 function select(label, items, value, fn) {
   return `<label>${label} <select data-change="${actions.push(fn) - 1}">${items.map(([v, n]) => `<option value="${esc(v)}" ${v === value ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>`;
@@ -113,7 +113,7 @@ function stop() {
   clearTimeout(autoTimer);
   audio?.cancel();
   audio?.resume();
-  paused = reading = false;
+  paused = false;
 }
 function speak(text, done, rate = 1) {
   stop();
@@ -151,7 +151,8 @@ function pause() {
 function resume() {
   paused = false;
   audio?.resume();
-  if (mode === 1 && !audio?.speaking && t.dict?.auto) playDict();
+  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.finished)
+    playDict();
 }
 function allowed() {
   return !db.pin || prompt("Parent PIN") === db.pin;
@@ -166,11 +167,23 @@ function choose() {
   l =
     pool.find((x) => x.id === p.assigned) ||
     pool.find((x) => x.id === d.lesson) ||
+    pool.find((x) => p.topics[x.id]?.dict) ||
     pool.find((x) => !p.topics[x.id]?.passed) ||
     pool[0];
   if (l) {
     d.lesson = l.id;
     t = p.topics[l.id] ??= { para: 0, read: false, passed: false, seconds: 0 };
+    if (
+      t.completedOn &&
+      t.completedOn !== day() &&
+      t.quiz?.index === l.questions.length
+    ) {
+      t.para = 0;
+      t.read = false;
+      t.seconds = 0;
+      delete t.quiz;
+      delete t.completedOn;
+    }
   } else t = null;
 }
 function finish(i, score, total) {
@@ -192,6 +205,9 @@ setInterval(() => {
   d.time[mode] = (d.time[mode] || 0) + elapsed;
   if (mode === 0) t.seconds += elapsed;
   if ($("#time")) $("#time").textContent = clock(d.time[mode]);
+  if (mode === 0 && d.time[0] >= p.goal * 60 && $("#readingGoal"))
+    $("#readingGoal").textContent =
+      "Time goal met. Finish your reading and lesson check.";
   if (mode === 1 && d.time[1] >= p.minutes * 60 && $("#goal"))
     $("#goal").textContent = "Goal reached! Finish at your own pace.";
   save();
@@ -278,7 +294,6 @@ const sentences = () => l.text[t.para].match(/[^.!?]+[.!?]+/g);
 function read(i = 0) {
   let parts = sentences();
   if (i >= parts.length) {
-    reading = false;
     return;
   }
   document
@@ -288,7 +303,6 @@ function read(i = 0) {
     .querySelectorAll("article span")
     .forEach((el, j) => (el.style.color = j === i ? "#182b4d" : ""));
   speak(parts[i], () => read(i + 1));
-  reading = true;
 }
 function reader() {
   let end = t.para === l.text.length - 1;
@@ -306,7 +320,7 @@ function reader() {
     .join("");
   return panel(
     `<b>${l.subject} · ${l.unit}</b><h1>${l.title}</h1>
-Section ${t.para + 1} of ${l.text.length} · About ${Math.ceil(l.text.join(" ").split(/\s+/).length / (p.wpm || [0, 25, 35][l.grade]))} min at your pace
+<div id="readingGoal">Today’s reading goal · ${p.goal} minutes</div>Section ${t.para + 1} of ${l.text.length} · About ${Math.ceil(l.text.join(" ").split(/\s+/).length / (p.wpm || [0, 25, 35][l.grade]))} min at your pace
 <progress value="${t.para + 1}" max="${l.text.length}"></progress>` +
       bar(
         button("▶ Read aloud", () => read(), "primary"),
@@ -333,7 +347,8 @@ Section ${t.para + 1} of ${l.text.length} · About ${Math.ceil(l.text.join(" ").
           end ? "Finish reading →" : "Next paragraph →",
           () => {
             if (end) {
-              if (!t.read) delete t.quiz;
+              if (!t.read || t.quiz?.index === l.questions.length)
+                delete t.quiz;
               t.read = true;
               save();
               show(5);
@@ -369,6 +384,11 @@ function playDict(rate = 1) {
   speak(
     full ? s : sayToken(a[r.pos]),
     () => {
+      if (r.pos === -1) {
+        r.heard = true;
+        save();
+        if ($("#advance")) $("#advance").disabled = false;
+      }
       if (r.pos === a.length) {
         r.finished = true;
         show(1);
@@ -380,6 +400,7 @@ function playDict(rate = 1) {
 }
 function move(step) {
   let r = t.dict;
+  r.finished = false;
   r.pos = Math.min(
     tokens(l.dictation[r.index]).length,
     Math.max(-1, r.pos + step),
@@ -404,11 +425,15 @@ function dictation() {
 Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max="${l.dictation.length}"></progress>
 <h2>${r.finished ? "Check your writing" : r.pos < 0 ? "Listen first, then write." : word ? "Step " + (r.pos + 1) + " of " + a.length : "Listen again."}</h2>` +
       bar(
-        button("Play complete sentence", () => speak(s)),
+        button("Play complete sentence", () =>
+          r.pos === -1 ? playDict() : speak(s),
+        ),
         button(
           "Start dictation",
           () => {
             r.pos = -1;
+            r.heard = false;
+            r.finished = false;
             show(1);
             playDict();
           },
@@ -421,7 +446,8 @@ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max
           r.pos < 0 ? "First word" : "Next word",
           () => move(1),
           "primary",
-          r.pos >= a.length,
+          r.pos >= a.length || (r.pos < 0 && !r.heard),
+          "advance",
         ),
       ) +
       bar(
@@ -440,6 +466,7 @@ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max
           () => {
             r.index++;
             r.pos = -1;
+            r.heard = false;
             r.finished = false;
             show(1);
             playDict();
@@ -461,7 +488,6 @@ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max
   );
 }
 function review() {
-  const r = t.dict;
   if (db.pin && p.lock) {
     return panel(
       button("Parent review", () => {
@@ -475,6 +501,7 @@ function review() {
 }
 
 function renderReview() {
+  actions = [];
   main.innerHTML = bar(go(-1, "‹ Home"), names[1]) + reviewBody();
 }
 function reviewBody() {
@@ -559,6 +586,7 @@ function quiz() {
                 finish(5, q.score, q.index);
                 if (t.read && q.score * 100 >= q.index * p.threshold) {
                   t.passed = true;
+                  t.completedOn = day();
                   finish(0, q.score, q.index);
                   if (t.seconds >= 60)
                     p.wpm = Math.round(
@@ -795,7 +823,14 @@ function assign(grade, subject, id = "") {
   p.subject = subject;
   p.assigned = id;
   d.lesson = "";
-  d.done = [];
+  choose();
+  d.done = [
+    ...new Set(
+      p.results
+        .filter((r) => r.day === day() && r.lesson === l?.id)
+        .map((r) => r.mode),
+    ),
+  ];
   show(9);
 }
 function backup() {
@@ -822,6 +857,7 @@ function restore(file) {
       )
         throw Error();
       for (let c of next.profiles) {
+        validateProfile(c);
         if (
           !grades.includes(c.grade) ||
           Object.keys(child("")).some(
