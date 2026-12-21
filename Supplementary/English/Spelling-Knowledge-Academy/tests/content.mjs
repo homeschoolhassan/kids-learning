@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict'
+import lessons from '../data/lessons.mjs'
+let ids=new Set(),titles=new Set()
+for(const l of lessons){
+const strings=(a,n)=>assert(Array.isArray(a)&&a.length>=n&&a.every(x=>typeof x==='string'&&x.trim()))
+strings([l.id,l.subject,l.strand,l.unit,l.title,l.reference],6)
+assert(!ids.has(l.id)&&!titles.has(l.title))
+ids.add(l.id);titles.add(l.title)
+assert(Number.isInteger(l.grade)&&l.grade>=1&&l.grade<=8)
+assert(new URL(l.reference).hostname==='www.dcp.edu.gov.on.ca'&&l.reference.includes('grade-'+l.grade+'/'))
+strings(l.text,3);strings(l.dictation,10);strings(l.reflect,2)
+let count=l.text.join(' ').split(/\s+/).length
+assert(count>=[0,300,450,600,900,1200,1400,1500,1600][l.grade])
+assert(l.words.length>=5&&l.questions.length>=5)
+for(let [w,d,e,n,p] of l.words){
+strings([w,d,e,p],4);assert(Number.isInteger(n)&&n>0&&l.text.join(' ').toLowerCase().includes(w))}
+for(let q of l.questions){strings(q,5);assert(q.length===5&&new Set(q.slice(1,4)).size===3)}
+console.log(l.id,count,l.words.length,l.questions.length,l.dictation.length)
+}
