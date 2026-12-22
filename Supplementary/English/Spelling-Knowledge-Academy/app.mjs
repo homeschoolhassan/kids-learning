@@ -1,3 +1,6 @@
+import extended from "./data/extended.mjs";
+import timing from "./data/timing.mjs";
+import clips from "./clips.mjs";
 import { validateProfile } from "./backup.mjs";
 import lessons from "./data/lessons.mjs";
 import {
@@ -25,8 +28,8 @@ const names = [
   "Parent Dashboard",
 ];
 const descriptions = [
-  "Explore a new idea",
-  "Grab your notebook",
+  "Listen to a 15-minute lesson or read on your own",
+  "Write one sentence at a time",
   "Spell by ear",
   "Discover meanings",
   "Put letters in order",
@@ -108,7 +111,22 @@ const go = (i, label = names[i], cls = "") => button(label, () => show(i), cls);
 const opts = (a) => a.map((v) => [v, v]);
 const voices = () =>
   audio?.getVoices().filter((v) => /^en/i.test(v.lang)) || [];
+// Reuse the media element so a tap can unlock subsequent automatic playback.
+const teacher = new Audio();
+let playingClip = false;
+let localRecording;
 function stop() {
+  playingClip = false;
+  teacher.pause();
+  if (localRecording) {
+    URL.revokeObjectURL(localRecording);
+    localRecording = null;
+  }
+  teacher.onloadedmetadata =
+    teacher.ontimeupdate =
+    teacher.onerror =
+    teacher.onended =
+      null;
   speechId++;
   clearTimeout(autoTimer);
   audio?.cancel();
@@ -143,16 +161,49 @@ function speak(text, done, rate = 1) {
   };
   audio.speak(u);
 }
+function dictate(text, done, speed = 1) {
+  const file = clips[text];
+  if (p.deviceDictation || !file) return speak(text, done, speed);
+  stop();
+  const id = speechId;
+  playingClip = true;
+  teacher.src = new URL("./voice/" + file, import.meta.url).href;
+  teacher.volume = p.volume;
+  teacher.playbackRate = Math.max(0.65, p.rate * speed);
+  teacher.preservesPitch = true;
+  teacher.onended = () => {
+    if (id !== speechId) return;
+    playingClip = false;
+    done?.();
+  };
+  function fallback() {
+    if (id !== speechId || paused) return;
+    tell("Teacher audio unavailable. Using your device voice.");
+    speak(text, done, speed);
+  }
+  teacher.onerror = fallback;
+  teacher.play().catch(fallback);
+}
 function pause() {
+  if (playingClip) teacher.pause();
   paused = true;
   audio?.pause();
   clearTimeout(autoTimer);
 }
 function resume() {
   paused = false;
+  if (playingClip) {
+    const id = speechId;
+    teacher.play().catch(() => {
+      if (id === speechId) tell("Choose Read aloud or Repeat to start again.");
+    });
+    return;
+  }
   audio?.resume();
-  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.finished)
-    playDict();
+  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.review) {
+    if (t.dict.heard || t.dict.pos < 0) move(1);
+    else playDict();
+  }
 }
 function allowed() {
   return !db.pin || prompt("Parent PIN") === db.pin;
@@ -173,12 +224,23 @@ function choose() {
   if (l) {
     d.lesson = l.id;
     t = p.topics[l.id] ??= { para: 0, read: false, passed: false, seconds: 0 };
+    // Keep old notebook marks paired with the sentence the learner actually wrote.
+    if (l.id === "seed" && t.dict && !t.dict.version) {
+      const r = t.dict;
+      if (r.index > 0 || r.review || r.finished) r.oldOpening = true;
+      else {
+        r.pos = -1;
+        r.heard = false;
+      }
+      r.version = 2;
+    }
     if (
       t.completedOn &&
       t.completedOn !== day() &&
       t.quiz?.index === l.questions.length
     ) {
       t.para = 0;
+      t.long = false;
       t.read = false;
       t.seconds = 0;
       delete t.quiz;
@@ -203,7 +265,7 @@ setInterval(() => {
     return;
   }
   d.time[mode] = (d.time[mode] || 0) + elapsed;
-  if (mode === 0) t.seconds += elapsed;
+  if (mode === 0 && !t.long) t.seconds += elapsed;
   if ($("#time")) $("#time").textContent = clock(d.time[mode]);
   if (mode === 0 && d.time[0] >= p.goal * 60 && $("#readingGoal"))
     $("#readingGoal").textContent =
@@ -212,14 +274,16 @@ setInterval(() => {
     $("#goal").textContent = "Goal reached! Finish at your own pace.";
   save();
 }, 500);
-function show(i = -1) {
+function show(i = -1, keepPlaying = false) {
   if (i === 9 && mode !== 9 && !allowed()) return;
-  stop();
+  if (!keepPlaying) stop();
   tell("");
   mode = i;
   actions = [];
-  choose();
-  lastTime = Date.now();
+  if (!keepPlaying) {
+    choose();
+    lastTime = Date.now();
+  }
   $("#profile").textContent = p.name + " · Grade " + p.grade;
   main.className = i === 0 && p.dark ? "dark" : "";
   let body =
@@ -290,22 +354,119 @@ function definition(w) {
   $("#gloss").textContent = entry.slice(0, 3).join(" · ");
   speak(w + ". " + entry[1] + ". " + entry[2]);
 }
-const sentences = () => l.text[t.para].match(/[^.!?]+[.!?]+/g);
-function read(i = 0) {
+const passage = () => (t.long ? l.text.concat(extended[l.id] || []) : l.text);
+const sentences = () => passage()[t.para].match(/[^.!?]+[.!?]+/g);
+function highlight(i) {
+  const spans = document.querySelectorAll("article span");
+  spans.forEach((el, j) => el.classList.toggle("current", j === i));
+  const active = spans[i];
+  if (active) {
+    const box = active.getBoundingClientRect();
+    if (box.bottom > innerHeight || box.top < 0)
+      active.scrollIntoView({ block: "center" });
+  }
+}
+// On devices where media cannot load, continue through every paragraph using the selected system voice.
+function readDevice(i = 0) {
   let parts = sentences();
   if (i >= parts.length) {
+    if (t.para === passage().length - 1) {
+      readingFinished();
+      return;
+    }
+    t.para++;
+    show(0);
+    readDevice();
     return;
   }
-  document
-    .querySelectorAll("article span")
-    .forEach((el, j) => (el.style.background = j === i ? "#ffdf76" : ""));
-  document
-    .querySelectorAll("article span")
-    .forEach((el, j) => (el.style.color = j === i ? "#182b4d" : ""));
-  speak(parts[i], () => read(i + 1));
+  highlight(i);
+  speak(parts[i].trim(), () => readDevice(i + 1));
+}
+function readingFinished() {
+  highlight(-1);
+  tell("You reached the end! Choose Finish reading to try the questions.");
+  $("#finishReading")?.scrollIntoView({ block: "center" });
+}
+function read() {
+  t.long = Boolean(extended[l.id]);
+  show(0);
+  const sections = timing[l.id];
+  if (!sections || p.deviceReading) return readDevice();
+  const id = speechId;
+  playingClip = true;
+  teacher.src = new URL("./audio/" + l.id + ".mp3", import.meta.url).href;
+  teacher.volume = p.volume;
+  teacher.playbackRate = p.rate;
+  teacher.preservesPitch = true;
+  let last = -1;
+  const start = sections[t.para][0];
+  let seeking = true;
+  teacher.onloadedmetadata = async () => {
+    if (id !== speechId) return;
+    // Some static hosts ignore Range requests. A blob gives those browsers
+    // a seekable recording instead of silently restarting at zero.
+    if (
+      !localRecording &&
+      (!teacher.seekable.length || !teacher.seekable.end(0))
+    ) {
+      teacher.pause();
+      try {
+        const response = await fetch(teacher.src, { cache: "no-store" });
+        if (!response.ok) throw Error();
+        const blob = await response.blob();
+        if (id !== speechId) return;
+        localRecording = URL.createObjectURL(blob);
+        teacher.src = localRecording;
+        teacher.playbackRate = p.rate;
+        if (!paused) teacher.play().catch(failed);
+      } catch {
+        failed();
+      }
+      return;
+    }
+    teacher.currentTime = start;
+    seeking = false;
+  };
+  teacher.ontimeupdate = () => {
+    if (id !== speechId || seeking || teacher.seeking) return;
+    const now = teacher.currentTime;
+    const section = sections.findLastIndex((a) => a[0] <= now + 0.01);
+    if (section < 0) return;
+    if (section !== t.para) {
+      t.para = section;
+      last = -1;
+      show(0, true);
+    }
+    const i = sections[section].findLastIndex((n) => n <= now + 0.01);
+    if (last !== i) {
+      highlight(i);
+      last = i;
+    }
+    if ($("#elapsed"))
+      $("#elapsed").textContent =
+        clock(Math.floor(now / p.rate)) +
+        " / " +
+        clock(Math.round(900 / p.rate));
+  };
+  teacher.onended = () => {
+    if (id !== speechId) return;
+    playingClip = false;
+    readingFinished();
+  };
+  function failed() {
+    if (id !== speechId || paused) return;
+    if (teacher.error?.code === 1) return;
+    tell("Recording unavailable. Trying your device voice.");
+    readDevice();
+  }
+  teacher.onerror = failed;
+  teacher.play().catch((e) => {
+    if (e.name !== "AbortError") failed();
+  });
 }
 function reader() {
-  let end = t.para === l.text.length - 1;
+  const text = passage();
+  let end = t.para === text.length - 1;
   let content = sentences()
     .map(
       (s) =>
@@ -320,16 +481,23 @@ function reader() {
     .join("");
   return panel(
     `<b>${l.subject} · ${l.unit}</b><h1>${l.title}</h1>
-<div id="readingGoal">Today’s reading goal · ${p.goal} minutes</div>Section ${t.para + 1} of ${l.text.length} · About ${Math.ceil(l.text.join(" ").split(/\s+/).length / (p.wpm || [0, 25, 35][l.grade]))} min at your pace
-<progress value="${t.para + 1}" max="${l.text.length}"></progress>` +
+<div id="readingGoal">Today’s reading goal · ${p.goal} minutes</div>
+Section ${t.para + 1} of ${text.length} · ${t.long ? "Full lesson" : "Short independent reading"}
+<progress value="${t.para + 1}" max="${text.length}"></progress>
+<div id="elapsed">${p.deviceReading ? "Device voice · time varies" : timing[l.id] ? "Full recording · " + clock(Math.round(900 / p.rate)) + " at this speed" : "Device voice"}</div>` +
       bar(
-        button("▶ Read aloud", () => read(), "primary"),
+        button("▶ Read aloud", read, "primary"),
         button("Pause", pause),
         button("Resume", resume),
-        button("Read independently", stop),
+        button("Read independently", () => {
+          if (t.para >= l.text.length) t.para = 0;
+          t.long = false;
+          show(0);
+        }),
         button("Restart", () => {
           t.para = 0;
-          show(0);
+          if (t.long) read();
+          else show(0);
         }),
       ) +
       `<article style="font-size:${p.size}px">${content}</article><div id="gloss" aria-live="polite">Tap an underlined word to explore it.</div>` +
@@ -358,11 +526,19 @@ function reader() {
             }
           },
           "primary",
+          false,
+          "finishReading",
         ),
       ) +
       bar(
         setting("Font", "size", [18, 21, 23, 26, 30, 36]),
-        setting("Speed", "rate", [0.6, 0.8, 1, 1.2, 1.5]),
+        select("Speed", opts([0.6, 0.8, 1, 1.2, 1.5]), p.rate, (v) => {
+          p.rate = +v;
+          if (playingClip) {
+            teacher.playbackRate = p.rate;
+            save();
+          } else show(0);
+        }),
         button("Contrast", () => {
           p.dark = !p.dark;
           show(0);
@@ -377,78 +553,86 @@ function reader() {
   );
 }
 function playDict(rate = 1) {
-  let r = t.dict,
-    s = l.dictation[r.index],
-    a = tokens(s),
-    full = r.pos < 0 || r.pos === a.length;
-  speak(
-    full ? s : sayToken(a[r.pos]),
+  const r = t.dict;
+  const words = tokens(l.dictation[r.index]);
+  const last = r.pos === words.length - 1;
+  dictate(
+    sayToken(words[r.pos]),
     () => {
-      if (r.pos === -1) {
-        r.heard = true;
-        save();
-        if ($("#advance")) $("#advance").disabled = false;
+      r.heard = true;
+      r.finished = last;
+      r.completed = Math.max(r.completed, r.index + Number(last));
+      save();
+      $("#advance").disabled = last && r.index === l.dictation.length - 1;
+      $("#finish").disabled = !r.completed;
+      if (last && r.index === l.dictation.length - 1) {
+        $("main h2").textContent = "You did it! Check your notebook.";
+      } else if (r.auto && !paused) {
+        // Reserve about a second for each remaining recording.
+        const remaining =
+          words.length -
+          1 -
+          r.pos +
+          l.dictation
+            .slice(r.index + 1)
+            .reduce((sum, line) => sum + tokens(line).length, 0);
+        const delay =
+          p.wordDelay ||
+          Math.max(2, (p.minutes * 60 - (d.time[1] || 0)) / remaining - 1);
+        autoTimer = setTimeout(() => move(1), delay * 1000);
       }
-      if (r.pos === a.length) {
-        r.finished = true;
-        show(1);
-      } else if (r.auto && !paused)
-        autoTimer = setTimeout(() => move(1), p.delay * 1000);
     },
-    full ? 1 : rate * 0.8,
+    rate,
   );
 }
 function move(step) {
-  let r = t.dict;
-  r.finished = false;
-  r.pos = Math.min(
-    tokens(l.dictation[r.index]).length,
-    Math.max(-1, r.pos + step),
-  );
+  const r = t.dict;
+  if (step < 0 && r.pos === 0) {
+    if (!r.index) return;
+    r.index--;
+    r.pos = tokens(l.dictation[r.index]).length - 1;
+  } else if (step > 0 && r.pos === tokens(l.dictation[r.index]).length - 1) {
+    if (r.index === l.dictation.length - 1) return;
+    r.index++;
+    r.pos = 0;
+  } else r.pos += step;
+  r.heard = r.finished = false;
+  if (!r.index) r.oldOpening = false;
   show(1);
   playDict();
 }
 function dictation() {
-  let r = (t.dict ??= {
+  const r = (t.dict ??= {
     index: 0,
     pos: -1,
     auto: false,
     marks: [],
+    version: 2,
     finished: false,
   });
   if (r.review) return review();
-  let s = l.dictation[r.index],
-    a = tokens(s),
-    word = r.pos >= 0 && r.pos < a.length;
+  const words = tokens(l.dictation[r.index]);
+  r.completed ??= r.index + Number(r.finished);
+  // Older sessions used an extra step for replaying the sentence.
+  r.pos = Math.min(r.pos, words.length - 1);
+  const started = r.pos >= 0;
+  const end = r.index === l.dictation.length - 1 && r.pos === words.length - 1;
   return panel(
-    `<h1>Notebook time</h1><p id="goal">Goal · ${p.minutes} minutes. You can finish after the timer.</p>
-Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max="${l.dictation.length}"></progress>
-<h2>${r.finished ? "Check your writing" : r.pos < 0 ? "Listen first, then write." : word ? "Step " + (r.pos + 1) + " of " + a.length : "Listen again."}</h2>` +
+    `<h1>Notebook time</h1><p>Start each sentence with a capital letter. Write what you hear, then tap Next word.</p>
+ <p id="goal">Goal · ${p.minutes} minutes. Finish at your own pace.</p>
+ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.completed}" max="${l.dictation.length}"></progress>
+ <h2>${started ? "Step " + (r.pos + 1) + " of " + words.length : "Ready to write?"}</h2>` +
       bar(
-        button("Play complete sentence", () =>
-          r.pos === -1 ? playDict() : speak(s),
-        ),
+        button("Previous word", () => move(-1), "", !r.index && r.pos <= 0),
         button(
-          "Start dictation",
-          () => {
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "primary",
-        ),
-        button("Previous word", () => move(-1), "", r.pos <= 0),
-        button("Repeat word", () => playDict(), "", !word),
-        button("Say word slowly", () => playDict(0.65), "", !word),
-        button(
-          r.pos < 0 ? "First word" : "Next word",
+          started ? "Next word" : "Play word",
           () => move(1),
           "primary",
-          r.pos >= a.length || (r.pos < 0 && !r.heard),
+          started && (!r.heard || end),
           "advance",
         ),
+        button("Repeat word", () => playDict(), "", !started),
+        button("Say word slowly", () => playDict(0.78), "", !started),
       ) +
       bar(
         button("Pause", pause),
@@ -456,33 +640,36 @@ Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max
         button("Automatic · " + (r.auto ? "on" : "off"), () => {
           r.auto = !r.auto;
           show(1);
-          if (r.auto) playDict();
+          if (r.auto) {
+            if (started) playDict();
+            else move(1);
+          }
         }),
-        setting("Delay (s)", "delay", [1, 2, 3, 5, 8, 10]),
+        select(
+          "Writing time",
+          [
+            [0, "Match " + p.minutes + " min goal"],
+            ...[2, 3, 5, 8, 10, 15].map((n) => [n, n + " seconds"]),
+          ],
+          p.wordDelay || 0,
+          (v) => {
+            p.wordDelay = +v;
+            show(1);
+            if (r.auto && started) playDict();
+          },
+        ),
       ) +
       bar(
-        button(
-          "Next sentence",
-          () => {
-            r.index++;
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "",
-          !r.finished || r.index === l.dictation.length - 1,
-        ),
         button(
           "Finish session",
           () => {
             r.review = true;
-            r.count = r.index + Number(r.finished);
+            r.count = r.completed;
             show(1);
           },
           "",
-          !r.finished && !r.index,
+          !r.completed,
+          "finish",
         ),
       ),
   );
@@ -510,6 +697,9 @@ function reviewBody() {
     labels = ["Skipped", "Correct", "Incorrect"];
   let body = l.dictation
     .slice(0, r.count)
+    .map((s, i) =>
+      i === 0 && r.oldOpening && l.id === "seed" ? "A bean is a seed." : s,
+    )
     .map(
       (s) =>
         "<p>" +
@@ -557,7 +747,7 @@ function quiz() {
     let pass = q.score * 100 >= l.questions.length * p.threshold;
     return panel(
       `<h1>${q.score} / ${l.questions.length}</h1>${!t.read ? "Finish reading before taking the lesson check for credit." : pass ? "Lesson passed!" : "Read again and retry."}
-<h2>Discuss with a grown-up</h2>${l.reflect[0]}<details><summary>Sample answer</summary>${l.reflect[1]}</details>` +
+<h2>Discuss with a grown-up</h2>${l.reflect[0]}<details><summary>Sample answer</summary>${l.reflect[1]}</details>${t.long && l.listenPrompt ? `<p>${l.listenPrompt[0]}</p><details><summary>Think it through</summary>${l.listenPrompt[1]}</details>` : ""}` +
         bar(
           button("Try again", () => {
             delete t.quiz;
@@ -588,7 +778,7 @@ function quiz() {
                   t.passed = true;
                   t.completedOn = day();
                   finish(0, q.score, q.index);
-                  if (t.seconds >= 60)
+                  if (!t.long && t.seconds >= 60)
                     p.wpm = Math.round(
                       (l.text.join(" ").split(/\s+/).length * 60) / t.seconds,
                     );
@@ -964,7 +1154,35 @@ function parent() {
             }),
           ),
         ) +
-        "<h3>English audio</h3>" +
+        "<h3>Teacher audio</h3>" +
+        bar(
+          select(
+            "Dictation",
+            [
+              ["teacher", "Warm teacher · US English (AI)"],
+              ["device", "Device voice"],
+            ],
+            p.deviceDictation ? "device" : "teacher",
+            (v) => {
+              p.deviceDictation = v === "device";
+              show(9);
+            },
+          ),
+          select(
+            "Reading",
+            [
+              ["teacher", "Warm teacher · US English (AI)"],
+              ["device", "Device voice"],
+            ],
+            p.deviceReading ? "device" : "teacher",
+            (v) => {
+              p.deviceReading = v === "device";
+              show(9);
+            },
+          ),
+          button("Preview dictation", () => dictate("We plant a tiny seed.")),
+        ) +
+        "<h3>Device voice for reading, spelling and fallback</h3>" +
         bar(
           select(
             "Voice",
@@ -1013,6 +1231,6 @@ document.addEventListener("change", (e) => {
   if (e.target.id === "file") restore(e.target.files[0]);
 });
 audio?.addEventListener("voiceschanged", () => {
-  if (mode === 9) show(9);
+  if (mode === 9 && !playingClip) show(9);
 });
 show();

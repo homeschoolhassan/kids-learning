@@ -46,7 +46,7 @@ export function sayToken(t) {
       ",": "Comma",
       "?": "Question mark",
       "!": "Exclamation mark",
-    }[t] || (/^[A-Z]/.test(t) ? "Capital " + t[0] + ", " : "") + t
+    }[t] || t
   );
 }
 export function scramble(word) {

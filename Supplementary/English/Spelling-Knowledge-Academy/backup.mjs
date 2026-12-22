@@ -1,3 +1,4 @@
+import extended from "./data/extended.mjs";
 import lessons from "./data/lessons.mjs";
 import { tokens } from "./logic.mjs";
 
@@ -35,7 +36,10 @@ export function validateProfile(c) {
   for (const [id, t] of entries(c.topics)) {
     const lesson = lessons.find((x) => x.id === id);
     check(lesson);
-    number(t.para, lesson.text.length - 1);
+    number(
+      t.para,
+      lesson.text.length + (t.long ? extended[id]?.length || 0 : 0) - 1,
+    );
     number(t.seconds);
     question(t.quiz, lesson.questions.length);
     if (t.dict) {
