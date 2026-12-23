@@ -125,7 +125,10 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .pagefoot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:14px;color:var(--ink-3)}
 .t-w,.t-s,.t-l{color:#A59D8F}.t-m2{color:#3D6FE0}.t-mp{color:#2E45D6}.t-mo,.t-mn{color:#0B1C9E}.t-q{color:#C8102E}.t-ik{color:#8E1BA8}.t-iks{color:#C21AA8}.t-ig{color:#14876A}.t-iw{color:#1E8A12}.t-is{color:#4E9E0A}.t-iql{color:#1A9ED6}.t-g{color:#E06A12}.t-ij,.t-iq{color:#8E8E8E}
 .notaj [class^="t-"]{color:inherit}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-radius:22px 22px 0 0;border-top:1px solid var(--line);padding:14px 16px calc(18px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(60,40,10,.12);animation:up .25s ease-out}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-radius:22px 22px 0 0;border-top:1px solid var(--line);padding:14px 16px calc(18px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(60,40,10,.12);animation:up .25s ease-out;
+  max-height:calc(100dvh - var(--site-bar) - 12px);overflow-y:auto;overscroll-behavior:contain}
+.slide{margin:0 auto}.slide .wordcard{width:100%}
+.sheet .navrow{position:sticky;top:-14px;margin-top:-14px;padding-top:14px;background:var(--card);z-index:1}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .scrim{position:fixed;inset:0;background:rgba(40,30,10,.25);z-index:39}
 /* path cards */
