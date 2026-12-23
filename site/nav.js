@@ -97,6 +97,53 @@ const all = SUBJECTS.flatMap(s => s.courses.map(c => Object.assign(c, { subject:
 const here = plain(location.pathname);
 const course = all.find(c => plain(new URL(c.url).pathname) === here) || null;
 
+/* ---------- each child's own saved progress ----------
+   Courses keep using localStorage as they always have. The first child owns what was already
+   saved (main: true). For every other child, this gives the page a localStorage of their own,
+   where each key really starts with kl~<child id>~. It has to run before the course's scripts.
+   The rest of the family (timetable, class time, the clock) is in site/family.js.            */
+const FAMILY = 'kl-family-v1', ACTIVE = 'kl-active-v1', SHARED = ['portal-theme', FAMILY, ACTIVE, 'kl-seen-v1', 'kl-parent-v1'];
+let raw = null;
+try { raw = window.localStorage; raw.getItem(FAMILY); } catch (e) { raw = null; }
+function family() {
+  try { const f = JSON.parse(raw.getItem(FAMILY)); return f && Array.isArray(f.children) && f.children.length ? f : null; } catch (e) { return null; }
+}
+function activeChild() { const f = family(); return f && (f.children.find(c => c.id === raw.getItem(ACTIVE)) || f.children[0]); }
+const child = activeChild();
+const openIdb = window.indexedDB && indexedDB.open.bind(indexedDB);
+/* One child's saved keys: get, set, remove and list. */
+function storeOf(c) {
+  const pre = c && !c.main ? `kl~${c.id}~` : '', name = k => SHARED.includes(String(k)) ? String(k) : pre + k;
+  return {
+    getItem: k => raw ? raw.getItem(name(k)) : null,
+    setItem: (k, v) => { if (raw) raw.setItem(name(k), v); },
+    removeItem: k => { if (raw) raw.removeItem(name(k)); },
+    keys: () => !raw ? [] : Object.keys(raw).filter(k => !SHARED.includes(k) && (pre ? k.startsWith(pre) : !k.startsWith('kl~'))).map(k => k.slice(pre.length)),
+  };
+}
+if (child && !child.main) {
+  const own = storeOf(child);
+  const methods = { getItem: own.getItem, setItem: own.setItem, removeItem: own.removeItem, key: i => own.keys()[i] ?? null, clear: () => own.keys().forEach(own.removeItem) };
+  const mine = new Proxy({}, {
+    get: (t, k) => k === 'length' ? own.keys().length : methods[k] || (typeof k === 'string' ? own.getItem(k) ?? undefined : undefined),
+    set: (t, k, v) => { own.setItem(k, v); return true; },
+    has: (t, k) => k in methods || (typeof k === 'string' && own.getItem(k) !== null),
+    deleteProperty: (t, k) => { own.removeItem(k); return true; },
+    ownKeys: () => own.keys(),
+    getOwnPropertyDescriptor: (t, k) => { const v = typeof k === 'string' ? own.getItem(k) : null; return v === null ? undefined : { value: v, writable: true, enumerable: true, configurable: true }; },
+  });
+  Object.defineProperty(window, 'localStorage', { configurable: true, get: () => mine });
+  /* Noor Path also keeps the child's own recitations in a database. */
+  if (openIdb) IDBFactory.prototype.open = (name, ...rest) => openIdb(name === 'noorpath' ? `noorpath~${child.id}` : name, ...rest);
+}
+/* A page kept in memory by the browser may belong to the child who was here before. */
+addEventListener('pageshow', e => { if (e.persisted && activeChild()?.id !== child?.id) location.reload(); });
+
+/* Iqra Path asks for a name first. The child has already said who they are. */
+if (child && course && course.id === 'iqra' && !localStorage.getItem('iqra-path-v1')) {
+  try { localStorage.setItem('iqra-path-v1', JSON.stringify({ kids: [{ id: child.id, name: child.name, created: Date.now(), lessons: {}, items: {}, days: {}, stars: 0, readLog: [] }], active: child.id, settings: {}, updatedAt: Date.now() })); } catch (e) {}
+}
+
 /* Remembers the last pages opened, for "Carry on" on the home page. */
 const RECENT = 'kl-recent-v1';
 const recent = () => { try { const r = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(r) ? r.filter(x => x && all.some(c => c.id === x.id)) : []; } catch (e) { return []; } };
@@ -109,7 +156,7 @@ const icon = c => `<span class="ic" style="--c:${c.color || c.subject.color}" ar
 const ICON_CSS = `.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:600 22px/1 Fredoka,Nunito,"Segoe UI",sans-serif}
 .ic svg{width:26px;height:26px}.ic b{font-weight:600}.ic b[data-n="3"]{font-size:17px}`;
 
-window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc };
+window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc, raw, family, child, storeOf, openIdb, FAMILY, ACTIVE };
 
 /* ---------- set up the page ---------- */
 const head = document.head;
@@ -132,7 +179,11 @@ nav a:hover,nav button:hover{background:#ffffff1f}nav svg{width:22px;height:22px
 .sep{opacity:.5}.now{opacity:.85;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 8px;min-width:0}
 .menu{margin-left:auto;background:#ffd24a;color:#16325c;font-weight:700}nav .menu:hover{background:#ffe07d}
 nav .short{display:none}nav a:not(.home){min-width:0;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:640px){.now,.now-sep{display:none}}
+/* filled in by site/family.js: who is learning, and the class that is on now */
+nav .kid{margin-left:auto;padding:0 10px 0 4px;flex:none}nav .kid svg{width:36px;height:36px}nav .kid~.menu{margin-left:0}
+nav .class{background:#fff;color:#16325c;font-weight:700;margin-left:auto;display:block;line-height:44px;flex:0 1 auto;min-width:0;max-width:15em;overflow:hidden;text-overflow:ellipsis}nav .class:hover{background:#eaf0f8}nav .class~.kid{margin-left:0}nav .class.on{background:#ffffff1f;color:#fff}
+@media(max-width:640px){.now,.now-sep{display:none}nav .kid span{display:none}nav .kid{padding:0 4px}nav:has(.class) .crumb{display:none}}
+@media(max-width:480px){nav:has(.class) .home span{display:none}nav:has(.kid) .home{flex:none}}
 @media(max-width:420px){nav .wide{display:none}nav .short{display:inline}nav{gap:0}nav a,nav button{padding:0 8px;gap:6px}}
 dialog{border:0;padding:0;margin:0 0 0 auto;width:min(440px,100vw);height:100dvh;max-height:none;max-width:none;background:#fff;color:#16243f;overflow-y:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0b1a33a6}dialog :focus-visible{outline-color:#1c67c4}
@@ -145,15 +196,15 @@ li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;bo
 .foot{padding:12px 20px calc(28px + env(safe-area-inset-bottom,0px))}.foot a{color:#1c67c4;text-decoration:underline;display:inline-flex;min-height:44px;align-items:center}
 </style>
 <nav aria-label="Site">
-  <a class="home" href="${homeUrl()}">${ICONS.home}${course ? 'Home' : 'Kids Learning'}</a>
-  ${s ? `<span class="sep" aria-hidden="true">/</span><a href="${homeUrl(s.id)}">${s.name}</a><span class="sep now-sep" aria-hidden="true">/</span><span class="now" aria-current="page">${course.name}</span>` : ''}
+  <a class="home" href="${homeUrl()}" aria-label="${course ? 'Home' : 'Kids Learning, home'}">${ICONS.home}<span>${course ? 'Home' : 'Kids Learning'}</span></a>
+  ${s ? `<span class="sep crumb" aria-hidden="true">/</span><a class="crumb" href="${homeUrl(s.id)}">${s.name}</a><span class="sep now-sep" aria-hidden="true">/</span><span class="now" aria-current="page">${course.name}</span>` : ''}
   <button class="menu" aria-haspopup="dialog" aria-label="All courses">${ICONS.grid}<span class="wide">All courses</span><span class="short">Courses</span></button>
 </nav>
 <dialog aria-label="All courses"><div class="top"><h2>All courses</h2><button aria-label="Close">${ICONS.close}</button></div>
 ${SUBJECTS.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3><ul>${x.courses.map(c =>
   `<li><a href="${c.url}"${c === course ? ' aria-current="page"' : ''}>${icon(c)}${c.name}</a></li>`).join('')}</ul></section>`).join('')}
-<p class="foot"><a href="${homeUrl('parents')}">For parents: back up progress</a></p></dialog>`;
-const root = bar.shadowRoot, menu = root.querySelector('dialog');
+<p class="foot"><a href="${homeUrl('parents')}">For parents: progress and timetable</a></p></dialog>`;
+const root = KL.barRoot = bar.shadowRoot, menu = root.querySelector('dialog');
 root.querySelector('.menu').onclick = () => { menu.showModal(); const c = menu.querySelector('[aria-current]'); if (c) c.scrollIntoView({ block: 'center' }); };
 root.querySelector('.top button').onclick = () => menu.close();
 menu.onclick = e => { if (e.target === menu || e.target.closest('a')) menu.close(); };
@@ -183,6 +234,8 @@ function start() {
   const old = document.getElementById('home-btn'); if (old) old.remove();
   if (!bar.isConnected) document.body.prepend(bar);
   addNext();
+  /* Home loads this itself, because its own views need it. */
+  if (course && child) { const f = document.createElement('script'); f.src = new URL('site/family.js', ROOT).href; document.body.append(f); }
 }
 if (document.body) document.body.prepend(bar);
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
