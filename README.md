@@ -18,7 +18,7 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `site/qr.js` | Draws the square that another device scans to join |
 | `Ontario-curriculum/` | Grade 1 subjects |
 | `Supplementary/` | Math games and English |
-| `Islam/` | Iqra Path and Noor Path |
+| `Islam/` | Islamic Studies (`studies/`), Iqra Path and Noor Path |
 | `Yoruba/`, `AI/`, `Library/` | Yoruba, computers and stories |
 
 ## Add a course
@@ -32,6 +32,10 @@ Anything a page fixes to the top of the screen should use `top: var(--site-bar, 
 ## Text that is read aloud
 
 Every page can call `Voice.say('…')`. A line with a recording in `site/voice/` sounds natural; any other line uses the device's own voice. To record new or changed lines, follow the notes at the top of `site/voice/record.py`. Spelling Academy keeps its own recordings in its `voice/` folder.
+
+## Islamic Studies
+
+The lessons are plain lines in `Islam/studies/lessons.js`, explained at its top. Verses, hadith and duas are never typed by hand: add them to `Islam/studies/sources.py`, which copies them from their sources into `sources.js` and stops if a text doesn't match. Check everything with `node site/tests/studies.cjs`.
 
 ## Children and the timetable
 
