@@ -252,6 +252,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
 </head>
 <body>
 <script src="../site/nav.js"></script>
+<script src="../site/back.js"></script>
 <div class="toolbar">
   <button class="tbtn" id="mapBtn" hidden>🗺️ Map</button>
   <button class="tbtn" id="voiceBtn" aria-pressed="true">🔊 Read to me</button>
@@ -614,7 +615,16 @@ const WORDS = [
    VIEWS
    ===================================================================== */
 const mapBtn = $("#mapBtn");
-mapBtn.onclick = () => { hush(); renderMap(); };
+mapBtn.onclick = () => { hush(); screens.to("map"); };
+/* Back returns to the map from an island, the word cards or the grown-ups page */
+let mapSeen = false;
+const screens = Steps(s => {
+  $$(".overlay").forEach(o => o.remove());
+  if (Array.isArray(s)) return openLesson(s[1]);
+  if (s === "words") return renderWords();
+  if (s === "grownups") return renderGrownups();
+  renderMap(mapSeen); mapSeen = true;
+});
 
 function renderMap(scrollTo) {
   hush();
@@ -643,9 +653,9 @@ function renderMap(scrollTo) {
       <button class="extra" id="wordsBtn"><span class="e emo">🃏</span><span><b>Beep's Word Cards</b><small>Tap a card to flip it and hear what the word means</small></span></button>
       <button class="extra" id="grownBtn"><span class="e emo">🧑‍🧒</span><span><b>For Grown-ups</b><small>How to use this, talk prompts, and the road to becoming an AI expert</small></span></button>
     </div>`;
-  $$(".island").forEach(b => b.onclick = () => { sfx.click(); openLesson(+b.dataset.i); });
-  $("#wordsBtn").onclick = renderWords;
-  $("#grownBtn").onclick = renderGrownups;
+  $$(".island").forEach(b => b.onclick = () => { sfx.click(); screens.to(["island", +b.dataset.i]); });
+  $("#wordsBtn").onclick = () => screens.to("words");
+  $("#grownBtn").onclick = () => screens.to("grownups");
   window.scrollTo({ top: scrollTo ? $(".islands").offsetTop - 80 : 0, behavior: "smooth" });
 }
 
@@ -681,7 +691,7 @@ function openLesson(ci) {
       if (k === s.quiz.ans) { b.classList.add("right"); sfx.ding(); speak(s.quiz.yes); }
       else { b.classList.remove("wrong"); void b.offsetWidth; b.classList.add("wrong"); sfx.boop(); speak(s.quiz.no); }
     });
-    $("#back").onclick = () => { sfx.click(); if (si === 0) renderMap(true); else { si--; scene(); } };
+    $("#back").onclick = () => { sfx.click(); if (si === 0) screens.to("map"); else { si--; scene(); } };
     $("#next").onclick = () => { sfx.click(); if (si < c.scenes.length - 1) { si++; scene(); } else game(); };
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -723,9 +733,9 @@ function finish(ci) {
     </div></div>`;
   document.body.appendChild(ov);
   setTimeout(() => speak(msg), 700);
-  $("#toMap", ov).onclick = () => { ov.remove(); renderMap(true); };
+  $("#toMap", ov).onclick = () => { ov.remove(); screens.to("map"); };
   const nx = $("#toNext", ov);
-  if (nx) nx.onclick = () => { ov.remove(); openLesson(ci + 1); };
+  if (nx) nx.onclick = () => { ov.remove(); screens.to(["island", ci + 1], true); };
 }
 
 function confetti() {
@@ -1296,11 +1306,11 @@ function renderGrownups() {
     </ul>
     <p style="margin-top:16px"><button class="big" id="reset">🔄 Reset stickers</button></p>
   </div>`;
-  $("#reset").onclick = () => { if (confirm("Reset all stickers and start again?")) { save = { done: {}, name: "", dream: null }; persist(); renderMap(); } };
+  $("#reset").onclick = () => { if (confirm("Reset all stickers and start again?")) { save = { done: {}, name: "", dream: null }; persist(); screens.to("map"); } };
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-renderMap();
+screens.to("map");
 </script>
 </body>
 </html>

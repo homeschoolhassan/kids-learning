@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="../site/nav.css">
 </head><body>
 <script src="../site/nav.js"></script>
+<script src="../site/back.js"></script>
 <title>Ìjàpá's Yoruba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@500;700;800&display=swap">
 <style>
@@ -846,7 +847,14 @@ function ijapa(w = 220, extra = '', k) {
 
 /* ---------------- Router ---------------- */
 let view = 'start', viewArgs = [], inGame = false;
-function go(v, ...args) { view = v; viewArgs = args; inGame = false; window.scrollTo(0, 0); render(); }
+/* Back returns from a game to its week, then to the child's home. It never skips the grown-ups question. */
+const screens = Steps(([v, ...args], back) => {
+  if (Voice.cur) Voice.cur.pause();
+  if (v === 'game') return back ? (args[0] === null ? go('home') : go('unit', args[0])) : playGame(...args);
+  if (v === 'parent' && back) { v = 'gate'; args = ['guide']; }
+  view = v; viewArgs = args; inGame = false; window.scrollTo(0, 0); render();
+});
+function go(v, ...args) { screens.to([v, ...args], view === 'gate' && v === 'parent'); }
 function render() {
   const V = { start: vStart, pick: vPick, home: vHome, unit: vUnit, shop: vShop, year: vYear, gate: vGate, parent: vParent };
   (V[view] || vPick)(...viewArgs);
@@ -926,7 +934,8 @@ function gameShell(title, total) {
   return { stage: $('#stage'), prog: n => { const i = $('.prog i'); if (i) i.style.width = Math.round(n / total * 100) + '%'; } };
 }
 let quitTo = () => go('home');
-function startGame(ui, k) {
+function startGame(ui, k) { screens.to(['game', ui, k], inGame); }
+function playGame(ui, k) {
   const u = ui === null ? null : YO.units[ui];
   quitTo = () => (u ? go('unit', ui) : go('home'));
   const G = { learn: gLearn, listen: gListen, read: gRead, letters: gLetters, phrases: gPhrases, build: gBuild, match: gMatch, count: gCount, simon: gSimon, talk: gTalk, mission: gMission, review: gReview };
