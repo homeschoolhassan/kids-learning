@@ -46,9 +46,6 @@ def full(word, sounds):
 def sounds(g2p, phrase):
     text = phrase["text"]
     said = g2p(text)[0]
-    if text.startswith("Capital "):
-        letter, word = said.split(", ")
-        return letter.replace("T", "t") + ", " + full(text.split(", ")[1], word) + "."
     if phrase["word"] and " " not in text:
         return full(text, said) + "."
     return said
