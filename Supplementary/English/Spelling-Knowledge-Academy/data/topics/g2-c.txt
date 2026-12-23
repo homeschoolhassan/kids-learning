@@ -1,0 +1,171 @@
+== g2-alphabetical | 2 | Language | Words and writing | Alphabetical order
+Mr. Singh has a problem. He has a pile of name cards for his new class, and they are all mixed up. "Who can help me to put these in order?" he asks. "I can!" says Fatima. "I know the alphabet."
+
+The alphabet always goes the same way, from a to z. When we put words in the same order as the alphabet, it is called alphabetical order. It makes a word easy to find in a long list.
+
+Fatima picks up three cards. They say Maya, Ben and Theo. She looks at the first letter of each name. B comes first in the alphabet, then M, and then T. So the order is Ben, Maya, Theo.
+
+The next cards are harder. They say Sam, Sofia and Simon. All of them start with S! What now? "Look at the second letter," says Mr. Singh. The second letters are a, o and i. In the alphabet, a comes first, then i, and then o. So the order is Sam, Simon, Sofia.
+
+What if the second letters are the same, too? Then you look at the third letter. For Mia and Mila, the third letters are a and l. Mia comes first.
+
+Soon all the cards are in order. Fatima finds her own name between Ethan and George. "Now I can find anyone in a flash," says Mr. Singh.
+
+Alphabetical order is used in many places. You will see it in a dictionary, in the back of some books, and on the shelves of a library. You may even see it on a list of teams.
+
+Try it with your family. Write each name on a card. Who comes first? Who comes last? If your name starts with A, you may be at the front every time!
+* alphabet = all the letters from a to z
+* order = the way things follow one another
+* letter = a sign used to write words
+* second = coming after the first
+* library = a place where you can borrow books
+* front = the part that comes first
+? What is alphabetical order? | The same order as the letters from a to z | From short to long | From old to new | It makes a word easy to find.
+? Which name comes first? | Ben | Maya | Theo | B comes before M and T.
+? What do you do if the first letters are the same? | Look at the second letter | Pick any one | Leave them out | Sam comes before Simon.
+? Put these in order: dog, cat, fish. | Cat, dog, fish | Dog, cat, fish | Fish, dog, cat | The first letters are c, d and f.
+? Where can you see alphabetical order? | In a dictionary | On a clock | In a puddle | The words go from a to z.
+& Put the names of four animals in alphabetical order. | Bear, fox, goat, lion. The first letters are b, f, g and l.
+
+== g2-fractions | 2 | Mathematics | Number | Halves, thirds and fourths
+Mama made a big, flat bread for supper. She wants to share it fairly. "There are two of us," says Eli. "Cut it in half!"
+
+When you cut something into two equal parts, each part is one half. Equal means the same size. If one part is big and the other is small, they are not halves. Then someone will say, "That is not fair!"
+
+Just then, Papa comes in. Now there are three people. Two parts will not do. Mama thinks about where to cut. She makes three equal parts. Each part is one third. Three thirds make the whole bread.
+
+Then Grandma knocks at the door. Now there are four! Mama can cut the bread in half, and then cut each half in half. That makes four equal parts. Each part is one fourth. Some people call it a quarter. Four fourths make one whole.
+
+Eli looks at his part. "Every time someone comes, my part gets smaller," he says. He is right! The more parts you make, the smaller each part is. One half is bigger than one third. One third is bigger than one fourth. That may seem odd, because 4 is a bigger number than 2. But here, the number tells how many parts there are.
+
+What if you cut a square into fourths? You can cut it into four small squares, or four long strips, or four triangles. The parts look different, but each one is still one fourth of the square.
+
+You can find these parts in many places. A window may have four equal panes. An orange can be cut into halves. A clock face can be cut into quarters.
+
+"I hope that nobody else comes to the door," says Eli. Then he smiles. "But if they do, I will share."
+* half = one of two equal parts
+* third = one of three equal parts
+* fourth = one of four equal parts
+* equal = the same in size or number
+* whole = all of something
+* bread = a food made from flour and baked
+? What is one of two equal parts called? | One half | One third | One fourth | Two halves make a whole.
+? How many thirds make a whole? | Three | Two | Four | Each person got one third.
+? Which is the biggest part of the same bread? | One half | One third | One fourth | The fewer parts you make, the bigger each one is.
+? What is another name for one fourth? | A quarter | A half | A whole | Four quarters make one whole.
+? A cookie is cut into one big part and one small part. Are they halves? | No, the parts are not equal | Yes, there are two parts | Yes, if you eat both | Halves must be the same size.
+& Fold a paper into four equal parts. How did you do it? | I folded it in half, and then I folded it in half again. When I opened it, there were four parts.
+
+== g2-floats | 2 | Science | Matter, energy and structures | What floats?
+Nora fills the sink with water. She has a cork, a coin, an apple, a stone and a plastic spoon. "Which of these will float?" asks her brother Finn. To float means to stay on top of the water. To sink means to go down to the bottom.
+
+"Heavy things sink, and light things float," says Nora. She puts in the coin. It is small and light, but it sinks right away! She puts in the apple. It is much heavier than the coin, but it bobs on top. Nora scratches her head. Her idea does not work.
+
+Size and weight both matter. A coin is small, but it is heavy for its size. An apple is bigger, but it is light for its size. About a quarter of an apple is air! Things that are light for their size float. Things that are heavy for their size sink.
+
+What about shape? Finn takes a ball of clay and drops it in. It sinks. Then he takes the same clay and makes it into a little boat with high sides. He sets it down gently. It floats! He did not add any clay or take any away. But the boat is wide, and there is air inside it. It pushes a lot of water out of the way, and the water pushes back up.
+
+That is how a ship made of steel can float. A solid lump of steel would sink like a stone. But a ship is wide and full of air.
+
+Now Finn puts coins in his clay boat, one at a time. How many can it hold? One, two, three, four, five. Splash! Water comes over the side, and down it goes.
+
+"Let us make a better boat," says Nora. "We can make it wider." They write down each test, so they can see which boat is best.
+
+Try this at home with a grown-up. Before you put each thing in the water, make a guess. It is fine to be wrong. That is how scientists learn!
+* float = to stay on top of water
+* sink = to go down in water
+* water = the clear liquid that falls as rain
+* heavy = having a lot of weight
+* weight = how heavy something is
+* clay = soft earth that can be shaped
+? What does float mean? | To stay on top of the water | To go to the bottom | To get wet | The cork and the apple can float.
+? Why was Nora surprised? | A small coin sank and a big apple floated | The water was cold | The spoon broke | Being light is not enough. A thing must be light for its size.
+? How did Finn make the clay float? | He made it into a boat | He added more clay | He made the water hot | The boat was wide, with air inside it.
+? Why can a steel ship float? | It is wide and full of air | Steel is very light | It is tied up | A solid lump of steel would sink.
+? Why did they write down each test? | To see which boat was best | To fill the page | To dry the boat | Then they can compare the results.
+& Find three things at home. Will each one float or sink? Give a reason. | A key will sink, because it is heavy for its size. A plastic lid and a cork will float.
+
+== g2-oceans | 2 | Social Studies | Global communities | The five oceans
+Spin a globe slowly. What colour do you see the most? It is blue! Most of our world is covered with water. Nearly all of it is in the oceans, and it is salty.
+
+There is really one big ocean, because all the water joins up. But people have given names to five parts of it. They are the Pacific, the Atlantic, the Indian, the Southern and the Arctic.
+
+The Pacific Ocean is the largest and the deepest. All of the land in the world could fit inside it! The Atlantic Ocean is the second largest. It lies between the Americas on one side, and Europe and Africa on the other.
+
+The Indian Ocean is warm. It touches Africa, Asia and Australia. The Southern Ocean goes all the way around Antarctica, at the bottom of the globe. It is cold and windy, and many penguins live near it. The Arctic Ocean is at the top of the globe. It is the smallest, and ice floats on much of it.
+
+Canada touches three oceans. The Pacific is to the west, the Atlantic is to the east, and the Arctic is to the north. No other country has a longer coast.
+
+Oceans help everyone, even people who live far from the sea. Water rises from the ocean into the air and comes down as rain. Tiny living things in the sea make a lot of the oxygen that we breathe. Ships carry food, clothes and toys from place to place. Many families fish for their food.
+
+But oceans have a problem. Garbage, such as plastic bags and bottles, washes into the sea. A turtle may think that a bag is food, and it can get very sick. We can help. Use a bottle again and again, and pick up garbage before the rain takes it away.
+
+Which ocean would you like to see? Find it on a map, and then trace a path to it with your finger.
+* ocean = a very large body of salt water
+* globe = a ball with a map of the world on it
+* world = the Earth and all the people on it
+* deepest = going down the farthest
+* country = a land with its own government
+* garbage = things that people throw away
+? Which ocean is the largest? | The Pacific | The Arctic | The Indian | It is also the deepest.
+? How many oceans does Canada touch? | Three | One | Five | They are the Pacific, the Atlantic and the Arctic.
+? Where is the Southern Ocean? | Around Antarctica | Near Canada | Between Europe and Africa | It is at the bottom of the globe.
+? How do oceans help people who live far away from them? | They help to make rain | They make roads | They keep the moon up | Water rises from the ocean and comes down as rain.
+? Why is a plastic bag bad for a turtle? | The turtle may think it is food | It makes the water salty | It is too loud | Eating plastic can make it very sick.
+& How can you help to keep the ocean clean, even if you do not live near it? | I can use the same water bottle each day and put my garbage in a bin, so it does not wash into a river.
+
+== g2-teeth | 2 | Health | Healthy living | What teeth do
+Luca bites into an apple. Crunch! He feels something wiggle. "My tooth is loose!" he shouts. He runs to a mirror to have a look.
+
+Teeth have important work to do. They break food into small bits, so that you can swallow it. They also help you to talk. Try to say "thirty-three teeth" without letting your tongue touch your teeth. It is not easy!
+
+Look at your own teeth in a mirror. They are not all the same shape, because they do not all have the same job. The flat, sharp ones at the front cut your food, like scissors. When you bite an apple, you use these. Next to them are pointed teeth. They grip and tear food, such as meat or tough bread. At the back are wide, bumpy teeth. They crush and grind food, like a stone that turns grain into flour.
+
+Animals have teeth to match their food. A lion has long, pointed teeth for meat. A cow has wide, flat ones for grass. A beaver has big front teeth that never stop growing. It wears them down by chewing on wood.
+
+Children have twenty baby teeth. When you are about six, they begin to get loose. Why do they fall out? Your new teeth are pushing up from below. The new ones are bigger, because your mouth is growing. Most grown-ups have up to thirty-two teeth.
+
+Luca wiggles his tooth with his tongue. Two days later, it comes out while he is eating toast. There is a little blood, but it does not hurt very much. "Look, I have a window in my mouth!" he says.
+
+His new tooth will have to last for the rest of his life. So Luca brushes for two minutes in the morning and two minutes at night. He brushes the front, the back and the top of each one. He does not forget the ones at the back. After all, they do the hardest work!
+* tooth = one of the hard white parts in your mouth
+* teeth = more than one tooth
+* mirror = glass in which you can see yourself
+* tongue = the soft part in your mouth used for tasting
+* loose = not held tightly
+* swallow = to let food go down your throat
+? What do the front teeth do? | Cut food | Grind food | Nothing | They are flat and sharp, like scissors.
+? What are the wide teeth at the back for? | Crushing and grinding | Cutting | Whistling | They are bumpy on top.
+? Why does a cow have flat teeth? | To grind grass | To catch fish | To cut down trees | Teeth match the food that an animal eats.
+? How many baby teeth do children have? | Twenty | Two | Thirty-two | Most grown-ups have up to thirty-two teeth.
+? Why do baby teeth fall out? | New teeth push up from below | They get tired | Apples are too hard | The new ones are bigger.
+& Think about your last meal. Which teeth did you use for each food? | I cut my carrot with my front teeth, and I crushed it with my back teeth.
+
+== g2-collage | 2 | Arts | The Arts | Collage
+Dara has a box under her bed. It is full of bits and scraps. There are old tickets, a blue ribbon, some leaves, a torn map and shiny paper from a gift. "Is that garbage?" asks her cousin. "No," says Dara. "That is art. It just does not know it yet!"
+
+Dara is going to make a collage. A collage is a picture made by gluing many different things onto a page. The word comes from French, and it means gluing.
+
+First, she thinks of an idea. She wants to show a city at night. She picks a big sheet of dark blue paper. That will be the sky.
+
+Next, she looks for shapes. The torn map can be cut into tall buildings. The tickets make good doors. The shiny paper is just right for windows. She cuts some shapes with scissors, and she tears others with her fingers. A torn edge looks soft and rough. A cut edge looks sharp and neat.
+
+She does not glue yet! First, she moves the shapes around on the page. She puts some of the buildings on top of others, so that they look close and far away. This is called overlapping. When she likes the way it looks, she starts to glue. She puts down the things at the back first, and the things at the front last.
+
+Dara runs her finger over the page. The ribbon is smooth, and the leaves are bumpy. A collage is nice to touch as well as to look at. Artists call this texture.
+
+Now the city is ready. The ribbon is a river, and the leaves are trees in a park. From far away, it looks like a real place. When you come closer, you can see the tickets and the names of streets on the map. It is like finding a secret.
+
+What could you save for a collage? Look for things that no one needs any more. Ask before you cut them up. Then find a box, and start to fill it.
+* collage = a picture made by gluing things onto a page
+* paper = thin sheets for writing or drawing
+* scissors = a tool with two blades for cutting
+* shapes = forms, such as circles and squares
+* texture = how something feels when you touch it
+* ribbon = a thin strip of cloth
+? What is a collage? | A picture made by gluing things onto a page | A song | A kind of box | The word comes from French, and it means gluing.
+? What does Dara use for the buildings? | A torn map | Leaves | A ribbon | She cuts the map into tall shapes.
+? What does she do before she glues? | Moves the shapes around | Paints the box | Throws out the scraps | She wants to see how it looks first.
+? What is texture? | How something feels | How loud something is | How old something is | The ribbon is smooth, and the leaves are bumpy.
+? Which shapes does she glue down first? | The ones at the back | The ones at the front | The smallest ones | The front ones go on top.
+& What would you make a collage about, and what would you glue on it? | I would make a garden. I would use buttons for flowers and green wool for grass.
