@@ -114,5 +114,6 @@ const BASE = process.argv[2] || 'http://localhost:8788', SHOTS = process.argv[3]
     assert.equal(await post('nope'), 400); assert.equal(await post({ id: 'x' }), 400); assert.equal(await post({ id }), 404);
     assert.equal(await post({ id, put: [{ item: 'x', base: 0, data: 'a' }] }), 400); assert.equal(await post({ id, put: [{ item: 'family', base: 0, data: 'a' }] }), 404);
   });
+  await phone.evaluate(() => Sync.wipe()); /* leave nothing in the database */
   await browser.close(); assert.deepEqual(errors, []); console.log('All checks passed.');
 })().catch(e => { console.error(e); process.exit(1); });
