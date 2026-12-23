@@ -98,7 +98,7 @@ function child(name) {
   };
 }
 let db = JSON.parse(localStorage.getItem(key) || "null") || {
-  profiles: [child("Explorer")],
+  profiles: [child(window.KL?.child?.name || "Explorer")],
   active: 0,
   pin: "",
 };
@@ -1410,6 +1410,11 @@ function addPassage() {
                     },
                     plain,
                   ),
+                  ...siblings()
+                    .filter((c) => !academyOf(c).own.some((x) => x.id === o.id))
+                    .map((c) =>
+                      button("Give to " + esc(c.name), () => giveTo(c, o), plain),
+                    ),
                   button("Delete", () => removeOwn(o), plain),
                 )}</li>`,
             )
@@ -1417,6 +1422,31 @@ function addPassage() {
         )
       : "")
   );
+}
+/* Each child's account keeps its own copy, so a passage can be given to a brother or sister. */
+const siblings = () =>
+  (window.KL?.family?.()?.children || []).filter((c) => c.id !== KL.child?.id);
+function academyOf(c) {
+  const saved = JSON.parse(KL.storeOf(c).getItem(key) || "null") || {
+    profiles: [child(c.name)],
+    active: 0,
+    pin: "",
+  };
+  saved.own ??= [];
+  return saved;
+}
+function giveTo(c, { id, title, text, words }) {
+  const theirs = academyOf(c);
+  theirs.own.push({ id, title, text, words });
+  // It is the next thing they read, even if they have opened another passage today.
+  theirs.profiles[theirs.active].assigned = id;
+  try {
+    KL.storeOf(c).setItem(key, JSON.stringify(theirs));
+  } catch {
+    return tell("Storage full or unavailable. Nothing was copied.");
+  }
+  show(11);
+  tell(`${c.name} now has “${title}” too.`);
 }
 function useToday(id) {
   pickTopic(id);

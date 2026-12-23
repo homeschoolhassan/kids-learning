@@ -54,7 +54,7 @@ Dictation steps are words. The marks around a word are shown with it and never s
 
 ### A parent's own passages
 
-Saved as `{id, title, text, words}` in `db.own`, shared by the children on the device and included in backups. `own.mjs` turns one into a lesson: parts of up to 60 words, sentences to write, and missing-word questions. They are spoken by the device's voice, because recordings are made in advance. All of this text must go through `esc()` before it reaches the page.
+Saved as `{id, title, text, words}` in `db.own`, and included in backups. With child accounts (`site/family.js`) each child has a separate `academy-v1`, so "Give to …" copies a passage into another child's. `own.mjs` turns one into a lesson: parts of up to 60 words, sentences to write, and missing-word questions. They are spoken by the device's voice, because recordings are made in advance. All of this text must go through `esc()` before it reaches the page.
 
 These are initial implementations. Daily time targets are advisory. One reviewed sentence can count as a dictation activity. A plan selects the first unfinished topic in library order and keeps it for the day. Parents can explicitly assign another topic. No grade advancement or certificates are awarded.
 
