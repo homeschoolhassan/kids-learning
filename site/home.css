@@ -1,17 +1,17 @@
 :root {
   color-scheme: light;
   --bg: #fff; --ink: #16243f; --soft: #4c5b78; --line: #d9e2ef; --tint: #eef4fb; --link: #1759ad; --pick: #fff0bf;
-  --sky1: #8fd3f5; --sky2: #dff4fd; --hill: #9ad48a; --grass: #6fbf6a; --path: #f0d9a8; --path-edge: #d9b877; --win: #cfeefd; --orb: #ffd24a;
+  --sky1: #8fd3f5; --sky2: #dff4fd; --hill: #9ad48a; --grass: #6fbf6a; --path: #f0d9a8; --path-edge: #d9b877; --win: #cfeefd; --orb: #ffd24a; --cloud: #fff;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   color-scheme: dark;
-  --bg: #0f1b33; --ink: #eef3fc; --soft: #b3c0d8; --line: #2b3b5c; --tint: #182846; --link: #9cc8ff; --pick: #3b3a2a;
-  --sky1: #0c1734; --sky2: #2c4478; --hill: #24564a; --grass: #1c4a3a; --path: #7a6a55; --path-edge: #5c4e3d; --win: #ffdf7a; --orb: #f5f0dc;
+  --bg: #0f1b33; --ink: #eef3fc; --soft: #b3c0d8; --line: #2b3b5c; --tint: #182846; --link: #9cc8ff; --pick: #26396b;
+  --sky1: #0c1734; --sky2: #2c4478; --hill: #24564a; --grass: #1c4a3a; --path: #7a6a55; --path-edge: #5c4e3d; --win: #ffdf7a; --orb: #f5f0dc; --cloud: #5c74a8;
 } }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0f1b33; --ink: #eef3fc; --soft: #b3c0d8; --line: #2b3b5c; --tint: #182846; --link: #9cc8ff; --pick: #3b3a2a;
-  --sky1: #0c1734; --sky2: #2c4478; --hill: #24564a; --grass: #1c4a3a; --path: #7a6a55; --path-edge: #5c4e3d; --win: #ffdf7a; --orb: #f5f0dc;
+  --bg: #0f1b33; --ink: #eef3fc; --soft: #b3c0d8; --line: #2b3b5c; --tint: #182846; --link: #9cc8ff; --pick: #26396b;
+  --sky1: #0c1734; --sky2: #2c4478; --hill: #24564a; --grass: #1c4a3a; --path: #7a6a55; --path-edge: #5c4e3d; --win: #ffdf7a; --orb: #f5f0dc; --cloud: #5c74a8;
 }
 *, ::before, ::after { box-sizing: border-box; min-width: 0; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 Nunito, "Segoe UI", system-ui, sans-serif; overflow-x: clip; }
@@ -29,7 +29,7 @@ main:focus { outline: none; }
 .hero-top { position: relative; z-index: 1; padding: clamp(24px, 4vw, 44px) 16px 0; text-align: center; }
 .hero h1 { font-size: clamp(32px, 5vw, 52px); }
 .orb { position: absolute; width: clamp(56px, 9vw, 110px); aspect-ratio: 1; border-radius: 50%; background: var(--orb); left: 6%; top: 28px; }
-.cloud { position: absolute; overflow: visible; fill: #fff; opacity: .9; width: clamp(90px, 14vw, 190px); }
+.cloud { position: absolute; overflow: visible; fill: var(--cloud); opacity: .9; width: clamp(90px, 14vw, 190px); }
 .cloud.a { right: 5%; top: 34px; } .cloud.b { left: 20%; top: 130px; width: clamp(60px, 9vw, 120px); }
 .street { position: relative; } .village { position: relative; z-index: 0; display: grid; grid-template-columns: repeat(7, 1fr); padding: clamp(28px, 4vw, 56px) max(8px, calc(50% - 680px)) 0; }
 .hills { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; }
