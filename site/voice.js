@@ -130,7 +130,8 @@ window.Voice = window.Voice || (() => {
         if (lines[k + 1]) lines[k + 1].blob ??= find(lines[k + 1]);
         if (paused) await new Promise((go) => { waiting = go; });
         if (mine !== run) return;
-        if (blob) await playBlob(blob, o).catch(() => mine === run && playDevice(lines[k], o));
+        /* Before the first tap a browser may refuse to play. That is no reason to use the device's voice. */
+        if (blob) await playBlob(blob, o).catch(() => mine === run && navigator.userActivation?.hasBeenActive !== false && playDevice(lines[k], o));
         else await playDevice(lines[k], o);
         if (mine !== run) return;
       }
