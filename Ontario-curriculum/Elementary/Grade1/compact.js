@@ -96,7 +96,7 @@
   function sayable(text) {
     text = text.replace(/\.\.\.+/g, '…').replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ' '; })
       .replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
-      .replace(/\b[A-Z]{2,}\b/g, function (w) { return /^(ABC?D?|AAB|TV|OK)$/.test(w) ? w : w.toLowerCase(); }) /* a voice may spell out words in capitals */
+      .replace(/[\p{L}\d]+/gu, function (w) { return !/^\p{Lu}{2,}$/u.test(w) || /^(ABC?D?|AAB|TV|OK)$/.test(w) ? w : w.toLowerCase(); }) /* a voice may spell out words in capitals */
       .replace(/^>$/, 'greater than').replace(/^<$/, 'less than').replace(/^=$/, 'equals')
       .replace(/> means/g, 'This sign means').replace(/< means/g, 'This sign means').replace(/(^|[.,] )= means/g, '$1This sign means')
       .replace(/→/g, ', then ').replace(/_+|□/g, ' blank ')
