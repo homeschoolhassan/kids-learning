@@ -309,7 +309,7 @@ PARTS.forEach(P=>{
     book.insertAdjacentHTML('beforeend',`<article class="ch" hidden style="--pc:${P.c};--pc2:${P.c2}">
       <div class="ch-art"><svg class="art" viewBox="0 0 320 200" role="img" aria-label="Illustration for ${w.name}">${w.svg}</svg>
         <div class="ch-num"><span>${w.num}</span><em>Part ${P.n} · ${P.name}</em></div></div>
-      <div class="ch-body"><h1>${w.name}</h1><p class="tag">${w.tag}</p>${'speechSynthesis' in window?`<button class="go2" data-read="${w.num}">🔊 Read it to me</button>`:''}<p class="story">${w.story}</p>
+      <div class="ch-body"><h1>${w.name}</h1><p class="tag">${w.tag}</p><button class="go2" data-read="${w.num}">🔊 Read it to me</button><p class="story">${w.story}</p>
         <div class="boxes"><div class="box idea"><b>The big idea</b><p>${w.idea}</p></div>
         <div class="box try"><b>Try it</b><p>${w.tryit}</p></div>
         <div class="box talk"><b>Talk about it</b><p>${w.talk}</p></div></div>
@@ -323,7 +323,7 @@ const read=()=>{try{return +localStorage.getItem(KEY)||0}catch(e){return 0}};
 let first=true;
 function show(){
   const n=+(location.hash.match(/^#w(\d+)$/)||[])[1],w=W[n-1],last=read(),start=document.getElementById('start');
-  if('speechSynthesis' in window)speechSynthesis.cancel();
+  window.Voice?.stop();
   document.querySelectorAll('.ch').forEach((el,i)=>{el.hidden=!w||i!==n-1});
   document.querySelectorAll('.steps').forEach(el=>el.remove());
   cover.hidden=!!w;end.hidden=n!==W.length;
@@ -335,9 +335,9 @@ function show(){
   }else if(last){start.href='#w'+last;start.textContent=last>1?`Carry on: ${W[last-1].name}`:'Read the first story'}
   if(!first)scrollTo(0,0);first=false;
 }
-book.addEventListener('click',e=>{const b=e.target.closest('[data-read]');if(!b)return;const w=W[b.dataset.read-1];speechSynthesis.cancel();
-  const t=document.createElement('div');t.innerHTML=[w.name,w.story,'The big idea. '+w.idea].join('. ');const u=new SpeechSynthesisUtterance(t.textContent);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)});
-addEventListener('hashchange',show);addEventListener('pagehide',()=>window.speechSynthesis&&speechSynthesis.cancel());show();
+book.addEventListener('click',e=>{const b=e.target.closest('[data-read]');if(!b)return;const w=W[b.dataset.read-1];
+  const t=document.createElement('div');t.innerHTML=[w.name,w.story,'The big idea. '+w.idea].join('. ');Voice.say(t.textContent)});
+addEventListener('hashchange',show);show();
 </script>
 </body>
 </html>

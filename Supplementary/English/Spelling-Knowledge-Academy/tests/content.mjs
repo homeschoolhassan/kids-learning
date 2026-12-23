@@ -47,9 +47,10 @@ for (const l of lessons) {
   );
 }
 for (const { file, text } of phrases)
-  assert(
-    existsSync(new URL("../voice/" + file, import.meta.url)),
-    `No recording of "${text}". Run voice/make.py.`,
-  );
+  for (const folder of ["", "man/"])
+    assert(
+      existsSync(new URL("../voice/" + folder + file, import.meta.url)),
+      `No ${folder}recording of "${text}". Run voice/make.py.`,
+    );
 assert.equal(new Set(phrases.map((x) => x.file)).size, phrases.length);
 console.log(phrases.length, "recordings");

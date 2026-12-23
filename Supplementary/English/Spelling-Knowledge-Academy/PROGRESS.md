@@ -66,7 +66,7 @@ Profiles share the browser's localStorage key `academy-v1`. Export before cleari
 
 ### Recorded voice
 
-Everything spoken is an mp3 in `voice/`, made with the Kokoro voice `af_heart` (Apache 2.0). `voice.mjs` turns a text into its file name. After changing lesson text, run `voice/make.py` (instructions at its top): it records only the missing phrases and deletes unused ones. `tests/content.mjs` fails if a recording is missing. If a recording can't load, or a parent picks a device voice, the device's own speech is used.
+Everything spoken is an mp3, made with Kokoro (Apache 2.0): voice 1 (`af_heart`) is in `voice/` and voice 2 (`am_michael`) in `voice/man/`. The choice is shared with the rest of the site (`site/voice.js`). `voice.mjs` turns a text into its file name. After changing lesson text, run `voice/make.py` (instructions at its top): it records only the missing phrases and deletes unused ones. `tests/content.mjs` fails if a recording is missing. If a recording can't load, or a parent picks a device voice, the device's own speech is used.
 
 ## Next development steps
 

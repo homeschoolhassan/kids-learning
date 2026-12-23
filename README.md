@@ -9,6 +9,7 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `index.html` | The home page |
 | `site/nav.js` | The list of every course, the bar at the top, the course menu and the links at the end of pages |
 | `site/course.css`, `site/course.js` | The shared look, quiz and course home of the learning pages |
+| `site/voice.js`, `site/voice/` | Reads text aloud with recorded voices. `site/voice/record.py` makes new recordings |
 | `site/back.js` | Makes Back work between the screens of the one-page apps |
 | `site/home.js`, `site/village.js`, `site/home.css` | The home page's views, drawings and styles |
 | `site/family.js` | Children, the timetable, class time, learning time, and how far a child is in each course |
@@ -27,6 +28,10 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 3. Add the two lines described there to the new page.
 
 Anything a page fixes to the top of the screen should use `top: var(--site-bar, 0px)`.
+
+## Text that is read aloud
+
+Every page can call `Voice.say('…')`. A line with a recording in `site/voice/` sounds natural; any other line uses the device's own voice. To record new or changed lines, follow the notes at the top of `site/voice/record.py`. Spelling Academy keeps its own recordings in its `voice/` folder.
 
 ## Children and the timetable
 

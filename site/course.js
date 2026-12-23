@@ -14,20 +14,8 @@ window.Kit = (() => {
   const load = (key, start) => { try { return { ...start, ...JSON.parse(localStorage.getItem(key) || '{}') }; } catch { return { ...start }; } };
   const save = (key, data) => { try { localStorage.setItem(key, JSON.stringify(data)); } catch { /* storage can be blocked; the course still works */ } };
 
-  let voiceTimer;
-  const synth = window.speechSynthesis;
-  const hush = () => { clearTimeout(voiceTimer); synth?.cancel(); };
-  function say(text, rate = 0.85) {
-    if (!synth) return;
-    hush();
-    voiceTimer = setTimeout(() => {
-      const u = new SpeechSynthesisUtterance(text);
-      const voices = synth.getVoices();
-      u.lang = 'en-US'; u.rate = rate;
-      u.voice = voices.find((v) => /^en/.test(v.lang) && /Samantha|Karen|Google|Natural/.test(v.name)) || voices.find((v) => /^en/.test(v.lang)) || null;
-      synth.speak(u);
-    }, 80);
-  }
+  const hush = () => window.Voice?.stop();
+  const say = (text) => window.Voice?.say(text);
 
   function cheer() {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;

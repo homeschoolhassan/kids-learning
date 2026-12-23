@@ -166,6 +166,9 @@ if (!document.querySelector('link[href*="site/nav.css"]')) head.insertAdjacentHT
 if (!document.querySelector('link[href*="family=Fredoka:"]')) head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">');
 if (!document.querySelector('link[rel="icon"]')) head.insertAdjacentHTML('beforeend', `<link rel="icon" type="image/svg+xml" href="${new URL('site/icon.svg', ROOT).href}">`);
 
+/* Reading aloud: window.Voice (see site/voice.js). */
+head.append(Object.assign(document.createElement('script'), { src: new URL('site/voice.js', ROOT).href }));
+
 const BASE = `*{box-sizing:border-box}:host{font:600 16px/1.3 Nunito,"Segoe UI",system-ui,sans-serif;color:#fff;text-align:left;direction:ltr;letter-spacing:normal}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 :focus-visible{outline:3px solid #ffd24a;outline-offset:2px}h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}${ICON_CSS}`;
@@ -195,7 +198,8 @@ dialog[open]{animation:in .2s ease-out}@keyframes in{from{transform:translateX(4
 h2{font:600 24px/1.1 Fredoka,Nunito,sans-serif}.top button{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#eaf0f8}.top svg{width:22px}
 section{padding:8px 12px 10px}h3 a{display:flex;align-items:center;min-height:40px;padding:0 8px;font:600 18px/1.2 Fredoka,Nunito,sans-serif;color:var(--c);border-radius:10px}h3 a:hover{text-decoration:underline}
 li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;border-radius:14px}li a:hover{background:#eaf0f8}li a[aria-current]{background:#fff0bf}
-.foot{padding:12px 20px calc(28px + env(safe-area-inset-bottom,0px))}.foot a{color:#1c67c4;text-decoration:underline;display:inline-flex;min-height:44px;align-items:center}
+.foot{padding:12px 20px calc(28px + env(safe-area-inset-bottom,0px))}.voice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:8px}.voice select{font:inherit;color:inherit;min-height:44px;padding:0 12px;border:2px solid #c9d6e8;border-radius:12px;background:#fff}
+.foot a{color:#1c67c4;text-decoration:underline;display:inline-flex;min-height:44px;align-items:center}
 </style>
 <nav aria-label="Site">
   <a class="home" href="${homeUrl()}" aria-label="${course ? 'Home' : 'Kids Learning, home'}">${ICONS.home}<span>${course ? 'Home' : 'Kids Learning'}</span></a>
@@ -205,11 +209,14 @@ li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;bo
 <dialog aria-label="All courses"><div class="top"><h2>All courses</h2><button aria-label="Close">${ICONS.close}</button></div>
 ${SUBJECTS.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3><ul>${x.courses.map(c =>
   `<li><a href="${c.url}"${c === course ? ' aria-current="page"' : ''}>${icon(c)}${c.name}</a></li>`).join('')}</ul></section>`).join('')}
-<p class="foot"><a href="${homeUrl('parents')}">For parents: progress and timetable</a></p></dialog>`;
+<p class="foot"><label class="voice">Reading voice <select><option value="woman">Voice 1 (woman)</option><option value="man">Voice 2 (man)</option></select></label><a href="${homeUrl('parents')}">For parents: progress and timetable</a></p></dialog>`;
 const root = KL.barRoot = bar.shadowRoot, menu = root.querySelector('dialog');
 root.querySelector('.menu').onclick = () => { menu.showModal(); const c = menu.querySelector('[aria-current]'); if (c) c.scrollIntoView({ block: 'center' }); };
 root.querySelector('.top button').onclick = () => menu.close();
 menu.onclick = e => { if (e.target === menu || e.target.closest('a')) menu.close(); };
+const who = root.querySelector('.voice select');
+who.onchange = () => { Voice.choose(who.value); Voice.say('Can you hear the word garden?'); };
+root.querySelector('.menu').addEventListener('click', () => { who.value = Voice.speaker(); });
 /* Pages listen for keys (space, arrows); don't let the bar or menu trigger them. */
 bar.addEventListener('keydown', e => e.stopPropagation());
 
