@@ -31,13 +31,15 @@ Each lesson follows the same steps: Watch (picture story), Practise (questions o
 - Font: KFGQPC Uthmanic Hafs (fonts/UthmanicHafs.woff2), with Amiri Quran as a fallback.
 - Recitation: Sheikh Mahmoud Khalil Al-Husary. Murattal chapter audio with word timings (download.quranicaudio.com) is used for word-by-word and ayah playback. The slow teaching recitation (Al-Muallim) comes from everyayah.com. Both stream from those sites, so the device needs internet.
 
-## Adding the tutor's human voice later
+## The tutor's voice
 
-Every line the tutor says has an id (see js/lines.js, or download the voice script from the Parents tab).
+Hilal speaks in the site's natural recorded voices (`site/voice.js` and `site/voice/`). After changing a line in js/lines.js, record it again with `site/voice/record.py`. A line with no recording is read by the device's own voice.
+
+A person's voice can replace any of them. Every line the tutor says has an id (see js/lines.js, or download the voice script from the Parents tab).
 
 1. Record each line as an mp3 named after its id, for example `voice/hello.mp3`.
 2. List the ids you recorded in `voice/manifest.json`, for example `["hello", "j1_a", "j1_b"]`.
-3. Push. Recorded lines then play automatically. Lines without a recording are shown on screen only, never read by a robotic voice.
+3. Push. Recorded lines then play automatically. The other lines keep the site's voice.
 
 ## Data rebuild (only needed if you change the source data)
 

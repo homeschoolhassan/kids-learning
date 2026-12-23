@@ -5,7 +5,7 @@ import { SECTIONS, UNITS, unitById, questionsFor, questionFor, reviewQuestion, l
 import { runSteps } from './player.js';
 import { analyse, features, joinsForward } from './arabic.js';
 import { LINES } from './lines.js';
-import { englishVoices, setVoice, speak } from './voice.js';
+import { speak } from './voice.js';
 
 const FEATURE_UNIT = { pieces: 'j5', sukun: 's2', shadda: 's3', long: 's4', tanween: 's5', quiet: 's6', wasl: 's6' };
 const READ_ORDER = [...Array.from({ length: 37 }, (_, i) => 114 - i), 1];
@@ -244,7 +244,7 @@ export async function parentsScreen(view) {
   const set = h(`<div class="card path">
     <label class="row"><input type="checkbox" class="taj" ${st.settings.tajweed ? 'checked' : ''}> Show tajweed colours</label>
     <label class="row"><input type="checkbox" class="von" ${st.settings.voiceOn !== false ? 'checked' : ''}> Hilal reads everything aloud</label>
-    <div class="row">Hilal's voice: <select class="vname"></select><button class="btn vtest">▶ Test</button></div>
+    <div class="row">Hilal's voice: <select class="vname"><option value="woman">Voice 1 (woman)</option><option value="man">Voice 2 (man)</option></select><button class="btn vtest">▶ Test</button></div>
     <div class="row">Speed: <input type="range" class="vrate" min="0.7" max="1.1" step="0.05" value="${st.settings.voiceRate || 0.92}"></div>
     <label class="row">Reading path starts at: <select class="rs">${READ_ORDER.map(c => `<option value="${c}" ${st.reading.c === c ? 'selected' : ''}>${idx.surahs[c - 1].en}</option>`).join('')}</select></label>
     <div class="row"><button class="btn exp">Save a backup</button><label class="btn">Restore backup<input type="file" accept=".json" class="imp" hidden></label></div>
@@ -252,10 +252,10 @@ export async function parentsScreen(view) {
     <div class="row"><button class="btn place">Redo the placement check</button><button class="btn rst">Reset all progress</button></div>
   </div>`);
   set.querySelector('.taj').onchange = e => { st.settings.tajweed = e.target.checked; store.save(); };
+  // The same choice as "Reading voice" in the All courses menu.
   const vs = set.querySelector('.vname');
-  const fillVoices = () => { const list = englishVoices(); const cur = st.settings.voiceName || (list[0] && list[0].name); vs.innerHTML = list.map(v => `<option ${v.name === cur ? 'selected' : ''}>${esc(v.name)}</option>`).join('') || '<option>No voices found</option>'; };
-  fillVoices(); if (window.speechSynthesis) speechSynthesis.addEventListener('voiceschanged', fillVoices);
-  vs.onchange = e => setVoice(e.target.value);
+  vs.value = window.Voice?.speaker() || 'woman';
+  vs.onchange = () => { window.Voice?.choose(vs.value); speak('good2'); };
   set.querySelector('.vtest').onclick = () => speak('hello');
   set.querySelector('.von').onchange = e => { st.settings.voiceOn = e.target.checked; store.save(); };
   set.querySelector('.vrate').onchange = e => { st.settings.voiceRate = +e.target.value; store.save(); speak('good2'); };

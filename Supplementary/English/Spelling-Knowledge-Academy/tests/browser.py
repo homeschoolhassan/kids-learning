@@ -24,7 +24,7 @@ with sync_playwright() as pw:
     # From here sounds are simulated: `spoken` lists the recordings, `device` what the device's voice said.
     page.add_init_script("""window.spoken=[];window.device=[]
     HTMLMediaElement.prototype.play=function(){spoken.push(this.src.split('/').pop())
-    setTimeout(()=>window.broken?this.onerror():this.onended(),5);return Promise.resolve()}
+    setTimeout(()=>window.broken?this.onerror?.():this.onended?.(),5);return Promise.resolve()}
     Object.defineProperty(window,'speechSynthesis',{value:{
     getVoices:()=>[],addEventListener(){},cancel(){},pause(){},resume(){},
     speak(u){device.push(u.text);setTimeout(()=>u.onend(),5)}}})""")

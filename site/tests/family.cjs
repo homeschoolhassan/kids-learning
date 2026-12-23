@@ -59,7 +59,7 @@ const BASE = process.argv[2] || 'http://localhost:8000', SHOTS = process.argv[3]
     assert.deepEqual(await saved(p, 'cb-stars'), { problems: 4 });
     await p.goto(BASE + iqra);
     assert.match(await p.textContent('body'), /Test Two/);
-    await p.waitForSelector('text=Alif to Thaa');
+    await p.waitForSelector('.khero');
   });
   await step('a new class is checked, then saved', async () => {
     await p.goto(BASE + '/#/parents/timetable/new');

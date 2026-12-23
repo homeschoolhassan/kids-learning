@@ -32,7 +32,7 @@ LEAD = "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd ɪn ðə lˈɪst. "
 ALONE = {"a": "ˈA", "evaporation": "ivˌæpəɹˈAʃən"}
 
 # Names the model would say wrongly.
-NAMES = {"Tunde": "tˈundA"}
+NAMES = {"Tunde": "tˈundA", "Hadiza": "hɑdˈizə"}
 
 
 def full(word, sounds):
