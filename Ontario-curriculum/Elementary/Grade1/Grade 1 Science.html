@@ -55,6 +55,7 @@ img{max-width:100%}
 
 /* ── LESSON NAV SIDEBAR ── */
 .lesson-nav{background:var(--surface);border-radius:var(--r);box-shadow:var(--shd);overflow-y:auto;max-height:calc(100vh - 130px - var(--site-bar,0px));position:sticky;top:calc(120px + var(--site-bar,0px))}
+@media(max-width:720px){.lesson-nav{position:static;max-height:none}}
 .nav-section{padding:8px 12px 4px;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text2);border-bottom:1px solid var(--border)}
 .lesson-btn{display:flex;align-items:center;gap:8px;width:100%;background:none;border:none;border-bottom:1px solid var(--border);color:var(--text2);font-family:'Nunito',sans-serif;font-size:.8rem;font-weight:600;padding:9px 12px;cursor:pointer;text-align:left;transition:background .15s,color .15s}
 .lesson-btn:last-child{border-bottom:none}
@@ -176,8 +177,10 @@ textarea:focus{outline:none;border-color:var(--strand-dark,#1A6640)}
 <script src="practice.js"></script>
 <script src="data-sci.js"></script>
 <script src="compact.js"></script>
+<link rel="stylesheet" href="../../../site/nav.css">
 </head>
 <body>
+<script src="../../../site/nav.js"></script>
 <a id="home-btn" href="../../../index.html">🏠 Home</a>
 
 
@@ -8504,6 +8507,5 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 
 </script>
-<script defer src="../../../site/nav.js"></script>
 </body>
 </html>

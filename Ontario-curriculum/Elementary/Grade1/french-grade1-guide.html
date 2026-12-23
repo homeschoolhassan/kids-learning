@@ -305,7 +305,7 @@ body.child-mode .p-only{display:none!important}
 .node.trophy{background:linear-gradient(135deg,#FFE58A,#FFC23B)}
 @keyframes pulse{0%,100%{box-shadow:0 4px 0 rgba(0,0,0,.18),0 0 0 0 rgba(255,255,255,.9)}50%{box-shadow:0 4px 0 rgba(0,0,0,.18),0 0 0 8px rgba(255,255,255,0)}}
 /* overlay */
-#gov{position:fixed;inset:0;z-index:60;background:rgba(15,20,18,.55);display:flex;align-items:flex-start;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + 16px) 12px 16px;overflow:auto}
+#gov{position:fixed;inset:0;z-index:60;background:rgba(15,20,18,.55);display:flex;align-items:flex-start;justify-content:center;padding:calc(env(safe-area-inset-top,0px) + var(--site-bar,0px) + 16px) 12px 16px;overflow:auto}
 .gov-card{width:min(760px,100%);background:var(--bg);border-radius:26px;box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden;animation:pop .25s ease}
 @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
 .gov-h{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--play);color:#fff}
@@ -399,7 +399,7 @@ body:not(.child-mode):not(.on-play) #mascot{display:none}
 @keyframes talk{50%{transform:scale(1.06)}}
 .char-svg .eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
 @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-#toast{position:fixed;top:calc(80px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%) translateY(-20px);z-index:80;background:var(--surface);border:3px solid var(--gold);border-radius:20px;padding:10px 18px;font-family:var(--f-disp);font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;transition:.3s;pointer-events:none;display:flex;gap:10px;align-items:center;max-width:92vw}
+#toast{position:fixed;top:calc(80px + var(--site-bar,0px) + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%) translateY(-20px);z-index:80;background:var(--surface);border:3px solid var(--gold);border-radius:20px;padding:10px 18px;font-family:var(--f-disp);font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;transition:.3s;pointer-events:none;display:flex;gap:10px;align-items:center;max-width:92vw}
 #toast.show{opacity:1;transform:translateX(-50%)}
 #toast .t-e{font-size:2rem}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:90}
@@ -436,8 +436,10 @@ body:not(.child-mode):not(.on-play) #mascot{display:none}
 <script src="practice.js"></script>
 <script src="data-fr.js"></script>
 <script src="compact.js"></script>
+<link rel="stylesheet" href="../../../site/nav.css">
 </head>
 <body>
+<script src="../../../site/nav.js"></script>
 <a id="home-btn" href="../../../index.html">🏠 Home</a>
 
 <header class="site-h"><div class="wrap"><div class="brand-row"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i></span><h1 lang="fr">Mon année en français<small>Grade 1 French Immersion · Ontario FSL curriculum · a full home year</small></h1></div><div class="ctrls"><button type="button" class="ctl" id="spBtn" aria-pressed="false">Voice: Normal</button><button type="button" class="ctl" id="enBtn" aria-pressed="false">English shown</button><button type="button" class="ctl" id="themeBtn">Theme: System</button></div></div><nav class="tabs" role="tablist" aria-label="Strands"><button type="button" role="tab" class="stab" data-strand="play" style="--acc:var(--play)"><span class="tab-l">★</span><span class="tab-fr" lang="fr">Jouer</span><span class="tab-en">Play</span></button><button type="button" role="tab" class="stab" data-strand="start" style="--acc:var(--start)"><span class="tab-l"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><span class="tab-fr" lang="fr">Commencer</span><span class="tab-en">Start Here</span></button><button type="button" role="tab" class="stab" data-strand="a" style="--acc:var(--a)"><span class="tab-l">A</span><span class="tab-fr" lang="fr">Écouter</span><span class="tab-en">Listening</span></button><button type="button" role="tab" class="stab" data-strand="b" style="--acc:var(--b)"><span class="tab-l">B</span><span class="tab-fr" lang="fr">Parler</span><span class="tab-en">Speaking</span></button><button type="button" role="tab" class="stab" data-strand="c" style="--acc:var(--c)"><span class="tab-l">C</span><span class="tab-fr" lang="fr">Lire</span><span class="tab-en">Reading</span></button><button type="button" role="tab" class="stab" data-strand="d" style="--acc:var(--d)"><span class="tab-l">D</span><span class="tab-fr" lang="fr">Écrire</span><span class="tab-en">Writing</span></button></nav></div></header>
@@ -2288,6 +2290,5 @@ function boot(){
 boot();
 })();
 </script>
-<script defer src="../../../site/nav.js"></script>
 </body>
 </html>
