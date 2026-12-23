@@ -26,8 +26,8 @@ RATE = 24000
 # A little under normal pace, for a child. "Say it slowly" gets its own recording.
 SENTENCE, WORD, SLOW = 0.82, 0.85, 0.6
 # The model puts a stray "uh" before a very short phrase. So a word is recorded after this lead-in,
-# "Here is the next word.", and cut out at the pause.
-LEAD = "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd. "
+# "Here is the next word in the list.", and cut out at the pause.
+LEAD = "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd ɪn ðə lˈɪst. "
 # Said alone, these need their full vowel.
 ALONE = {"a": "ˈA", "evaporation": "ivˌæpəɹˈAʃən"}
 
