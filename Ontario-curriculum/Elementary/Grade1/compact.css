@@ -1,0 +1,36 @@
+/* Short lessons shared by all Grade 1 pages. Colours come from each page's own theme. */
+.g1{--g1-ink:var(--text,var(--ink,#1f2330));--g1-soft:var(--text2,var(--text-muted,var(--muted,var(--ink-2,#5a6070))));
+  --g1-line:var(--border,var(--line,#ddd));--g1-bg:var(--surface,#fff);
+  background:var(--g1-bg);color:var(--g1-ink);border:1px solid var(--g1-line);border-top:5px solid var(--g1-acc,#2b9960);
+  border-radius:16px;padding:22px 24px;margin:16px 0;font-size:1.08rem;line-height:1.6;text-align:left}
+.g1 *{box-sizing:border-box}
+.g1-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.g1-time{font-size:.88rem;font-weight:700;color:var(--g1-soft)}
+.g1 button{font:inherit;color:var(--g1-ink);background:var(--g1-bg);border:2px solid var(--g1-line);border-radius:12px;cursor:pointer;min-height:44px;margin:0}
+.g1 button:focus-visible,.g1-more>summary:focus-visible{outline:3px solid var(--g1-acc,#2b9960);outline-offset:2px}
+.g1 .g1-read{padding:6px 16px;font-weight:700;font-size:.95rem}
+.g1 .g1-idea{font-size:1.3rem;line-height:1.45;font-weight:700;margin:0 0 14px;color:var(--g1-ink)}
+.g1 .g1-h{font-size:1.05rem;font-weight:800;margin:20px 0 8px;padding:0;border:0;background:none;color:var(--g1-ink)}
+.g1 .g1-learn{margin:0;padding:0 0 0 1.3em;list-style:disc}
+.g1 .g1-learn li{margin:0 0 8px;padding:0;background:none;border:0}
+.g1 .g1-learn li::marker{color:var(--g1-acc,#2b9960)}
+.g1 .g1-try{margin:0;padding:12px 16px;border-radius:12px;background:var(--surface2,var(--surface-2,#f3f3ee));color:var(--g1-ink)}
+.g1-words{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:0 0 4px}
+.g1-q{margin:0 0 16px;padding:0;border:0;min-width:0}
+.g1-q legend{font-weight:700;padding:0;margin:0 0 8px;color:var(--g1-ink)}
+.g1-opts{display:flex;flex-wrap:wrap;gap:10px}
+.g1 .g1-opt{padding:8px 18px;font-weight:600;text-align:left}
+.g1 .g1-opt:hover:not(:disabled){border-color:var(--g1-acc,#2b9960)}
+.g1 .g1-opt:disabled{cursor:default}
+.g1 .g1-opt.ok{background:#1d7a45;border-color:#1d7a45;color:#fff}
+.g1 .g1-opt.no{text-decoration:line-through;opacity:.6}
+.g1 .g1-msg{margin:6px 0 0;min-height:1.5em;font-size:.95rem;font-weight:700;color:var(--g1-soft)}
+.g1-end{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-weight:800}
+.g1 .g1-again{padding:6px 16px;font-weight:700}
+.g1-more{margin:16px 0;border:1px solid var(--border,var(--line,#ddd));border-radius:14px;background:transparent}
+.g1-more>summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px;color:var(--text,var(--ink,#1f2330))}
+.g1-more>summary small{display:block;font-weight:500;color:var(--text2,var(--text-muted,var(--muted,var(--ink-2,#5a6070))))}
+.g1-more[open]>summary{border-bottom:1px solid var(--border,var(--line,#ddd))}
+.g1-more-in{padding:14px}
+@media(max-width:600px){.g1{padding:16px}.g1 .g1-idea{font-size:1.15rem}.g1-more-in{padding:8px}.g1 .g1-opt{flex:1 1 100%}}
+@media print{.g1-read,.g1-again,.g1-more:not([open]){display:none}}
