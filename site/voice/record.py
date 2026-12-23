@@ -6,7 +6,7 @@
 The first makes one mp3 for each line and can be stopped and started again. Run several workers side by side to go
 faster. The second puts the clips in packs and adds them to the site. Lines the site already has are skipped, so
 LINES.json can hold only the new ones: [{"text": "...", "lang": "en-CA" or "fr-CA", "kind": "word" or "sentence"}].
-An optional "ipa" says how to pronounce a line that is a letter sound.
+An optional "ipa" says how to pronounce a line, and "again": true records a line the site already has once more.
 
 Uses Kokoro (https://github.com/hexgrad/kokoro, Apache 2.0), which runs on your own computer. Needs Python 3.12
 and ffmpeg: pip install kokoro-onnx soundfile "misaki[en]". Download kokoro-v1.0.onnx and voices-v1.0.bin from
@@ -26,8 +26,8 @@ RATE = 24000
 VOICES = {"woman": ("af_heart", "en"), "man": ("am_michael", "en"), "french": ("ff_siwis", "fr")}
 PER_PACK = 16
 # The model puts a stray "uh" before a very short phrase. So those are recorded after a lead-in
-# ("Here is the next word." or "Voici le mot suivant."), and cut out at the pause.
-LEAD = {"en": "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd. ", "fr": "vwasˈi lə mˈo sɥivˈɑ̃. "}
+# ("Here is the next word in the list." or "Voici le mot suivant."), and cut out at the pause.
+LEAD = {"en": "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd ɪn ðə lˈɪst. ", "fr": "vwasˈi lə mˈo sɥivˈɑ̃. "}
 SPEED = {"en": 0.82, "fr": 0.82}
 
 
@@ -74,10 +74,12 @@ def cut_lead(audio):
     import numpy as np
 
     step = RATE // 100
-    loud = [np.sqrt(np.mean(audio[i : i + step] ** 2)) > 0.006 for i in range(0, len(audio), step)]
-    for i in range(loud.index(True), len(loud) - 9):
-        if not any(loud[i : i + 9]) and True in loud[i:]:
-            return audio[max(0, loud.index(True, i) - 1) * step :]
+    level = [np.sqrt(np.mean(audio[i : i + step] ** 2)) for i in range(0, len(audio), step)]
+    for quiet in (0.006, 0.012, 0.02):  # some pauses have a breath in them
+        loud = [x > quiet for x in level]
+        for i in range(loud.index(True), len(loud) - 9):
+            if not any(loud[i : i + 9]) and True in loud[i:]:
+                return audio[max(0, loud.index(True, i) - 1) * step :]
     raise ValueError("No pause after the lead-in")
 
 
@@ -110,7 +112,7 @@ def record(model, lines_file, clips, worker=0, workers=1):
     english = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False))
     french = espeak.EspeakG2P(language="fr-fr")
     have = {lang: set(re.findall("." * 6, "".join(index(lang)))) for lang in LEAD}
-    jobs = [(key, line, voice) for key, line in load(lines_file).items() if key[1] not in have[key[0]]
+    jobs = [(key, line, voice) for key, line in load(lines_file).items() if line.get("again") or key[1] not in have[key[0]]
             for voice, (_, lang) in VOICES.items() if lang == key[0]]
     for i, ((lang, file), line, voice) in enumerate(jobs):
         out = clips / voice / f"{file}.mp3"
@@ -152,7 +154,7 @@ def pack(lines_file, clips):
         rows = index(lang)
         have = set(re.findall("." * 6, "".join(rows)))
         voices = [v for v, (_, l) in VOICES.items() if l == lang]
-        ready = [file for l, file in lines if l == lang and file not in have
+        ready = [file for l, file in lines if l == lang and (file not in have or lines[l, file].get("again"))
                  and all((clips / v / f"{file}.mp3").exists() for v in voices)]
         for i in range(0, len(ready), PER_PACK):
             some = ready[i : i + PER_PACK]

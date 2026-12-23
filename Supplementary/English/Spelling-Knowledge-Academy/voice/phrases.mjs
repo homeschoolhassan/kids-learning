@@ -1,7 +1,15 @@
 // Lists every phrase the academy can say. `node phrases.mjs` prints it for make.py.
 import { fileURLToPath } from "node:url";
 import lessons from "../data/lessons.mjs";
-import { tokens, sayToken, sentences, explain, voiceTest } from "../logic.mjs";
+import {
+  steps,
+  marks,
+  plainWord,
+  capital,
+  sentences,
+  explain,
+  voiceTest,
+} from "../logic.mjs";
 import { clip } from "../voice.mjs";
 
 const all = new Map();
@@ -11,6 +19,8 @@ const add = (text, word = false) => {
     all.set(clip(text, slow), { file: clip(text, slow), text, word, slow });
 };
 add(voiceTest);
+// Said only if a parent turns on spoken punctuation.
+for (const name of [capital, ...marks(".,?!").map((m) => m[1])]) add(name);
 for (const l of lessons) {
   l.text.flatMap(sentences).forEach((s) => add(s));
   for (const entry of l.words) {
@@ -19,11 +29,11 @@ for (const l of lessons) {
   }
   for (const s of l.dictation) {
     add(s);
-    for (const w of tokens(s)) {
-      add(sayToken(w), true);
+    steps(s).forEach(({ word }, i) => {
+      add(plainWord(word, i === 0), true);
       // A word marked "try again" comes back in lower case.
-      if (/[a-z]/i.test(w)) add(w.toLowerCase(), true);
-    }
+      add(word.toLowerCase(), true);
+    });
   }
 }
 export default [...all.values()];

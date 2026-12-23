@@ -238,9 +238,8 @@ const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
 const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 const pickOne=a=>a[rnd(0,a.length-1)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
-const canSpeak="speechSynthesis" in window;
-function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(plain(t).replace(/\$(\d+)/g,"$1 dollars"));u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-const speakBtn=t=>canSpeak?`<button class="kl-btn-2 speak" data-say="${esc(plain(t))}">🔊 Read it to me</button>`:"";
+function speak(t){Voice.say(plain(t).replace(/\$(\d+)/g,"$1 dollars"))}
+const speakBtn=t=>`<button class="kl-btn-2 speak" data-say="${esc(plain(t))}">🔊 Read it to me</button>`;
 document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say)});
 function numberChoices(ans){const s=new Set([ans]);const c=[ans+1,ans-1,ans+2,ans-2,ans+3];for(const x of shuffle(c)){if(x>=0&&s.size<4)s.add(x)}return shuffle([...s])}
 

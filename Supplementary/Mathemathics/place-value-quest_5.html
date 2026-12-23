@@ -54,6 +54,8 @@ function words(n) {
   if (!n) return 'zero';
   return [[1e12, ' trillion'], [1e9, ' billion'], [1e6, ' million'], [1e3, ' thousand'], [1, '']].map(([size, name]) => { const x = Math.floor(n / size) % 1000; return x ? small(x) + name : ''; }).filter(Boolean).join(' ');
 }
+/* Each part has its own recording: 'two hundred', 'thousand', 'five'. */
+const spoken = (text) => text.match(/(?:thousand|million|billion|trillion)|(?:(?!thousand|million|billion|trillion)\S+ ?)+/g).map((x) => x.trim());
 const parts = (n) => fmt(n).split(',').map((d, i, a) => ({ digits: d, at: a.length - 1 - i }));
 const worth = (d, pos) => fmt(+d * 10 ** pos);
 const marked = (n, pos) => { let p = String(n).length; return [...fmt(n)].map((ch) => ch === ',' ? ',' : --p === pos ? `<mark>${ch}</mark>` : ch).join(''); };
@@ -118,7 +120,7 @@ const LESSONS = [
   { title: 'Read a big number', text: 'One group at a time, from the left', min: 3,
     draw(el, n) { el.innerHTML = `<p>Read each group like a small number, then say the group’s name. Don’t say “ones” at the end.</p><p class="num" style="margin-top:16px">${fmt(n)}</p><ul class="kl-list">${parts(n).map(({ digits, at }) => `<li><b>${digits}</b>: ${+digits ? `${words(+digits)}${at ? ` ${GROUPS[at][0].toLowerCase().slice(0, -1)}` : ''}` : 'all zeros, so skip it'}</li>`).join('')}</ul><div class="kl-say"><strong>${cap(words(n))}</strong></div><button class="kl-btn-2" style="margin-top:16px" data-hear>🔊 Hear it</button>`; el.querySelector('[data-hear]').onclick = () => Kit.say(words(n), .7); } },
   { title: 'From small to huge', text: 'Hear numbers grow, from 7 to a trillion',
-    draw(el) { const all = [7, 63, 409, 5200, 84000, 312750, 1500000, 47300000, 500000000, 1000000000, 7500000000, 1000000000000]; el.innerHTML = `<p>Tap a number to hear it. Try to say it first.</p><ul class="kl-list">${all.map((n) => `<li><button class="kl-btn-2" data-n="${n}">🔊 ${fmt(n)}</button> <span>${cap(words(n))}</span></li>`).join('')}</ul>`; el.onclick = (e) => { const b = e.target.closest('[data-n]'); if (b) Kit.say(words(+b.dataset.n), .7); }; } },
+    draw(el) { const all = [7, 63, 409, 5200, 84000, 312750, 1500000, 47300000, 500000000, 1000000000, 7500000000, 1000000000000]; el.innerHTML = `<p>Tap a number to hear it. Try to say it first.</p><ul class="kl-list">${all.map((n) => `<li><button class="kl-btn-2" data-n="${n}">🔊 ${fmt(n)}</button> <span>${cap(words(n))}</span></li>`).join('')}</ul>`; el.onclick = (e) => { const b = e.target.closest('[data-n]'); if (b) Kit.say(spoken(words(+b.dataset.n))); }; } },
 ];
 function learn(i) {
   const l = LESSONS[i], last = i === LESSONS.length - 1;
@@ -142,11 +144,11 @@ function findQuestion() {
   return q;
 }
 function readQuestion() {
-  const n = make(data.max), text = words(n), q = { ask: 'How do you say this number?', show: `<p class="num">${fmt(n)}</p>`, why: `${fmt(n)} is <b>${text}</b>.`, hear: text };
+  const n = make(data.max), text = words(n), q = { ask: 'How do you say this number?', show: `<p class="num">${fmt(n)}</p>`, why: `${fmt(n)} is <b>${text}</b>.`, hear: spoken(text) };
   if (data.selfRead) return { ...q, ask: 'Say this number out loud', hear: '', mount(el, done) {
     el.innerHTML = '<div class="kl-row"><button class="kl-btn">Show me the words</button></div>';
     el.querySelector('button').onclick = () => {
-      Kit.say(text, .7);
+      Kit.say(spoken(text));
       el.innerHTML = `<div class="kl-say"><strong>${cap(text)}</strong>Did you say it like this?</div><div class="kl-row"><button class="kl-btn-2" data-ok="1">Yes, I did</button><button class="kl-btn-2" data-ok="">Not yet</button></div>`;
       el.onclick = (e) => { const b = e.target.closest('[data-ok]'); if (b) { el.innerHTML = ''; done(!!b.dataset.ok); } };
     };

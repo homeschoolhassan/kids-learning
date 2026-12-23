@@ -25,13 +25,13 @@ for (const l of lessons) {
   strings(l.reflect, 2);
   let count = l.text.join(" ").split(/\s+/).length;
   assert(count >= [0, 300, 450, 600, 900, 1200, 1400, 1500, 1600][l.grade]);
-  assert(l.words.length >= 5 && l.questions.length >= 5);
+  assert(l.words.length >= 5 && l.questions.length >= 10);
   for (let [w, d, e, n, p] of l.words) {
     strings([w, d, e, p], 4);
     assert(
       Number.isInteger(n) &&
         n > 0 &&
-        l.text.join(" ").toLowerCase().includes(w),
+        new RegExp("\\b" + w + "\\b", "i").test(l.text.join(" ")),
     );
   }
   for (let q of l.questions) {
@@ -47,9 +47,10 @@ for (const l of lessons) {
   );
 }
 for (const { file, text } of phrases)
-  assert(
-    existsSync(new URL("../voice/" + file, import.meta.url)),
-    `No recording of "${text}". Run voice/make.py.`,
-  );
+  for (const folder of ["", "man/"])
+    assert(
+      existsSync(new URL("../voice/" + folder + file, import.meta.url)),
+      `No ${folder}recording of "${text}". Run voice/make.py.`,
+    );
 assert.equal(new Set(phrases.map((x) => x.file)).size, phrases.length);
 console.log(phrases.length, "recordings");

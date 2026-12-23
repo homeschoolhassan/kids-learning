@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     clip=lambda text,slow=False: page.evaluate("async([t,s])=>(await import('/Supplementary/English/Spelling-Knowledge-Academy/voice.mjs')).clip(t,s)",[text,slow])
     def click(label):
         page.get_by_role("button",name=label,exact=True).first.click()
-    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents"]
+    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add"]
     def tile(n):
         page.goto("http://127.0.0.1:8031/Supplementary/English/Spelling-Knowledge-Academy/index.html#"+slugs[n])
         page.wait_for_selector(".kl-crumb")
@@ -42,11 +42,11 @@ with sync_playwright() as pw:
         click("‹ Today’s plan")
     for width in [375,768,1280]:
         page.set_viewport_size({"width":width,"height":900})
-        for i in range(10):
+        for i in range(12):
             tile(i)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(i,width)
             home()
-    print("All ten views at three widths")
+    print("All twelve views at three widths")
     tile(0)
     click("Read to me")
     page.wait_for_timeout(1700)
@@ -72,14 +72,18 @@ with sync_playwright() as pw:
     click("Next word")
     click("Back a word")
     click("Hear the word")
-    assert page.evaluate('spoken.slice(-2)')==[clip('Capital A, A')]*2
+    assert page.evaluate('spoken.slice(-2)')==[clip('a')]*2
+    assert 'Start with a capital letter' in page.inner_text("main")
     click("Say it slowly")
-    assert page.evaluate('spoken.at(-1)')==clip('Capital A, A',True)
-    for _ in range(6):
+    assert page.evaluate('spoken.at(-1)')==clip('a',True)
+    for _ in range(5):
         assert 'bean' not in page.inner_text("main")
+        assert ('Full stop after it' in page.inner_text("main"))==(_==4)
         click("Next word")
     page.wait_for_timeout(100)
-    assert page.evaluate('spoken.slice(-2)')==[clip('Full stop'),clip('A bean is a seed.')]
+    # The mark is shown with the last word and never said.
+    assert page.evaluate('spoken.slice(-2)')==[clip('seed'),clip('A bean is a seed.')]
+    assert not page.evaluate("spoken.some(x=>/full-stop|capital/.test(x))")
     assert page.evaluate('device.length')==0
     click("Finish and check my work")
     click("bean · not checked")
@@ -88,10 +92,15 @@ with sync_playwright() as pw:
     assert state()['bank']['bean']['wrong']==1
     print("Dictation sequence and manual review")
     tile(2)
+    # A new word is learned before it is tested.
+    assert page.locator(".word").inner_text()=="seed"
+    click("Cover it and spell")
+    assert page.locator(".word").count()==0
     page.fill("#answer","wrong")
     click("Check")
     assert state()['bank']['seed']['wrong']==1
     click("Next word")
+    click("Cover it and spell")
     page.fill("#answer","root")
     click("Check")
     assert state()['bank']['root']['right']==1
@@ -100,7 +109,7 @@ with sync_playwright() as pw:
     page.get_by_label('Subject').select_option("Mathematics")
     assert 'bridge' in page.inner_text('main')
     page.get_by_label('Grade',exact=True).select_option("8")
-    assert 'No lessons' in page.inner_text('main')
+    assert 'No passages' in page.inner_text('main')
     page.get_by_label('Grade',exact=True).select_option("2")
     assert 'puddle' in page.inner_text('main')
     with page.expect_download() as out: click("Download a backup")
