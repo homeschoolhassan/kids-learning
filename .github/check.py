@@ -6,7 +6,7 @@ clips = pathlib.Path("clips")
 P, W = "sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8", "sherpa-onnx-whisper-small/small"
 en = sherpa_onnx.OfflineRecognizer.from_transducer(*[f"{P}/{f}" for f in ("encoder.int8.onnx", "decoder.int8.onnx", "joiner.int8.onnx", "tokens.txt")], num_threads=4, model_type="nemo_transducer")
 fr = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=W + "-encoder.int8.onnx", decoder=W + "-decoder.int8.onnx", tokens=W + "-tokens.txt", language="fr", num_threads=4)
-text = {name(x["text"].strip()): x["text"].strip() for x in json.load(open(".github/voice-lines.json"))}
+text = {name(x["text"].strip()): x["text"].strip() for x in json.load(open(sys.argv[1] if len(sys.argv) > 1 else ".github/voice-lines.json"))}
 quiet = np.zeros(8000, np.float32)
 words = lambda s: re.sub(r"[^\w ]", "", s.lower().replace("-", " ")).split()
 n = 0
