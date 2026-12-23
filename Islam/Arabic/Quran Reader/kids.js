@@ -91,7 +91,7 @@ function clip(text) {
   return buffers.get(text);
 }
 function hush() {
-  talk++; Voice.stop(); stopAyah();
+  talk++; window.Voice?.stop(); stopAyah();
   try { clipSource?.stop(); } catch (e) { /* already over */ }
   try { currentSrc?.stop(); } catch (e) { /* already over */ }
 }
@@ -121,7 +121,12 @@ function startsWith(text) {
   return starts.get(text);
 }
 const recited = word => new Promise(done => { playAudio('w:' + word, () => done(true)).then(ok => ok || done(false)); setTimeout(() => done(true), 6000); });
-const english = text => new Promise(done => { Voice.say(text, { onend: () => done(true) }); setTimeout(() => done(true), 1500 + text.length * 130); });
+const english = async text => {
+  const mine = talk;
+  for (let i = 0; i < 50 && !window.Voice; i++) await wait(100); /* nav.js may still be loading the voice */
+  if (mine !== talk || !window.Voice) return false;
+  return new Promise(done => { Voice.say(text, { onend: () => done(true) }); setTimeout(() => done(true), 1500 + text.length * 130); });
+};
 /* speak('Find', { ar: 'ب' }, { word: 'هُوَ' }) says one after another. A new speak() or hush() cuts it off. */
 async function speak(...parts) {
   hush(); const mine = talk;

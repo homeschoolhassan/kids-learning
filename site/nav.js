@@ -42,13 +42,14 @@ const SUBJECTS = [
       { id: 'spelling', name: 'Spelling and Knowledge Academy', icon: 'abc', path: 'Supplementary/English/Spelling-Knowledge-Academy/index.html', about: 'Read, spell and write along in a notebook' },
       { id: 'grammar', name: 'Grammar Quest', icon: '“ ”', path: 'Supplementary/grammar-quest.html', about: 'Eleven grammar worlds, from nouns to sentences' },
     ] },
-  { id: 'quran', name: 'Quran', color: '#2f7a3a',
-    about: 'Learn the letters, join them and read the Quran.',
+  { id: 'quran', name: 'Islam', color: '#2f7a3a',
+    about: 'Learn about Islam, and learn to read the Quran.',
     courses: [
+      { id: 'islamic-studies', name: 'Islamic Studies', icon: 'moon', path: 'Islam/studies/index.html', about: 'Pillars, faith, prayer, hadith, prophets and duas, in pictures' },
       { id: 'iqra', name: 'Iqra Path', icon: 'ا', app: true, path: 'Islam/Arabic/Quran Reader/Iqra Path.html', about: 'Letters and first words, then all 114 surahs with audio' },
       { id: 'noor', name: 'Noor Path', icon: 'نور', app: true, path: 'Islam/noor-path/index.html', about: 'Joining letters, vowels and tajweed with Hilal' },
     ],
-    later: ['Memorization (Hifz)', 'Pillars of Islam', 'Seerah', 'Adab and Akhlaq', 'Du’a and Dhikr'] },
+    later: ['Memorization (Hifz)'] },
   { id: 'yoruba', name: 'Yoruba', color: '#a8560a',
     about: 'Speak Yoruba with Ìjàpá the tortoise.',
     courses: [
@@ -80,6 +81,7 @@ const ICONS = {
   times: svg('<path d="M7 7l10 10M17 7 7 17" stroke-width="3.500"/>'),
   mic: svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'),
   robot: svg('<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 17h6M9 13h.01M15 13h.01"/>'),
+  moon: svg('<path d="M19 14.5A8 8 0 1 1 10 4a6.5 6.5 0 0 0 9 10.5Z"/><path d="m17.5 3.5.8 1.9 2 .2-1.5 1.3.5 2-1.8-1.1-1.7 1.1.4-2-1.5-1.3 2-.2z"/>'),
   bulb: svg('<path d="M9 17c0-3-3-4-3-8a6 6 0 0 1 12 0c0 4-3 5-3 8ZM10 21h4"/>'),
   home: svg('<path d="m3 11 9-8 9 8M6 9v11h12V9M10 20v-6h4v6"/>'),
   grid: svg('<rect x="4" y="4" width="6" height="6" rx="1.500"/><rect x="14" y="4" width="6" height="6" rx="1.500"/><rect x="4" y="14" width="6" height="6" rx="1.500"/><rect x="14" y="14" width="6" height="6" rx="1.500"/>'),
@@ -256,6 +258,6 @@ for (const type of ['pagereveal', 'pageswap']) addEventListener(type, e => { if 
 /* Day or night, as chosen on the home page, for pages that support it. */
 try {
   const t = localStorage.getItem('portal-theme');
-  if (t && course && ['iqra', 'little-laws', 'spelling', 'compare-bars', 'multiplication', 'place-value', 'grammar'].includes(course.id)) document.documentElement.dataset.theme = t;
+  if (t && course && ['iqra', 'little-laws', 'spelling', 'compare-bars', 'multiplication', 'place-value', 'grammar', 'islamic-studies'].includes(course.id)) document.documentElement.dataset.theme = t;
 } catch (e) {}
 })();
