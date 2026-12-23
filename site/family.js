@@ -93,6 +93,7 @@ const of = (done, total, word) => ({ done, total, text: done ? `${done} of ${tot
 const values = o => Object.values(o || {});
 const COURSES = {
   iqra(r) { const d = r('iqra-path-v1'), k = d?.kids?.find(x => x.id === d.active) || d?.kids?.[0]; return { ...of(values(k?.lessons).filter(x => x.passed).length, 61, 'lessons'), more: some(k?.stars, 'star') }; },
+  'islamic-studies'(r) { const l = values(r('islamic-studies-v1')?.lessons).filter(x => x.stars); return { ...of(l.length, 69, 'lessons'), more: some(l.reduce((a, x) => a + x.stars, 0), 'star') }; },
   noor(r) { const n = values(r('noorpath.v1')?.units).reduce((a, u) => a + (u.placed ? 3 : Math.min(3, (u.days || []).length)), 0); return of(n, 33, 'stars'); },
   beep(r) { return of(values(r('beep-ai-adventure-v1')?.done).filter(Boolean).length, 9, 'stickers'); },
   grammar(r) { const g = r('gq_state'); return { ...of(values(g?.topicProgress).filter(t => t.bestScore >= 80).length, 11, 'topics'), more: some(g?.totalStars, 'star') }; },
