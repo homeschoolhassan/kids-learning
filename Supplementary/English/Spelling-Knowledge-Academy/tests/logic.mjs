@@ -47,6 +47,14 @@ test("sentences survive short forms, decimals, quotes and missing full stops", (
     "he said",
     "The end",
   ]));
+test("clock times stay whole and French quotes stay with their sentence", () => {
+  assert.deepEqual(steps("We left at 9:40.").map((x) => x.word), ["We", "left", "at", "9:40"]);
+  assert.deepEqual(sentences("Karim dit : « Bonjour, Léa ! » Je dis : « Ça va ? » Merci."), [
+    "Karim dit : « Bonjour, Léa ! »",
+    "Je dis : « Ça va ? »",
+    "Merci.",
+  ]);
+});
 test("a second reading asks questions the child has not seen", () => {
   for (const l of lessons) {
     const t = {},

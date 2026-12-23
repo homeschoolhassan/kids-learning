@@ -39,7 +39,7 @@ export const mastery = (w) =>
     Math.min(4, w.level)
   ];
 const wordPattern =
-  "\\p{N}+(?:[.,]\\p{N}+)+|[\\p{L}\\p{M}\\p{N}]+(?:['’-][\\p{L}\\p{M}\\p{N}]+)*";
+  "\\p{N}+(?:[.,:]\\p{N}+)+|[\\p{L}\\p{M}\\p{N}]+(?:['’-][\\p{L}\\p{M}\\p{N}]+)*";
 /* Splits text into [between, word, between, word, … between]. */
 export const splitWords = (s) => s.split(new RegExp(`(${wordPattern})`, "u"));
 /* The words of a sentence, each with the marks written before and after it. */
@@ -105,7 +105,7 @@ export const correct = (value, entry) =>
 export const sentences = (part) =>
   part.split("\n").flatMap((line) => {
     const list = [];
-    for (const s of line.match(/.+?(?:[.!?…]+["”’')\]]*(?=\s|$)|$)/g) || []) {
+    for (const s of line.match(/.+?(?:[.!?…]+["”’')\]]*(?:\s?»)?(?=\s|$)|$)/g) || []) {
       const text = s.trim();
       if (!text) continue;
       if (/(?:^|[\s("“])(?:Mr|Mrs|Ms|Dr|St)\.$/.test(list.at(-1) || ""))
