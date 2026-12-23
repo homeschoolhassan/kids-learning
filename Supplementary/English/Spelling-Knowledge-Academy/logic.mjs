@@ -59,3 +59,7 @@ export function scramble(word) {
 }
 export const correct = (value, entry) =>
   [entry[0], ...(entry[5] || [])].includes(value.trim().toLowerCase());
+export const sentences = (part) => part.match(/[^.!?]+[.!?]+/g);
+export const explain = ([word, meaning, example]) =>
+  word + ". " + meaning + ". " + example;
+export const voiceTest = "Can you hear the word garden?";

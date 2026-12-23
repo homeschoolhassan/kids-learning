@@ -8,10 +8,16 @@ import {
   sayToken,
   scramble,
   correct,
+  sentences,
+  explain,
+  voiceTest,
 } from "./logic.mjs";
+import { clip } from "./voice.mjs";
 const $ = (s) => document.querySelector(s),
   main = $("main"),
-  audio = window.speechSynthesis;
+  audio = window.speechSynthesis,
+  /* One player for every recording: iPads only let a tapped player carry on by itself. */
+  player = new Audio();
 /* Activities are saved by number, so keep this order. `slug` is the address. */
 const names = [
   "Read",
@@ -61,7 +67,7 @@ function child(name) {
     rate: 1,
     volume: 1,
     delay: 3,
-    voice: "",
+    voice: "", // no longer used; backups made before the recordings must still restore
     plan: [0, 1],
     days: {},
     bank: {},
@@ -134,51 +140,81 @@ const card = (i, num, title, note, done) =>
 const opts = (a) => a.map((v) => [v, v]);
 const voices = () =>
   audio?.getVoices().filter((v) => /^en/i.test(v.lang)) || [];
+let playing = false;
 function stop() {
   speechId++;
   clearTimeout(autoTimer);
+  playing = false;
+  player.pause();
   audio?.cancel();
   audio?.resume();
   paused = false;
   listening = "";
 }
-function speak(text, done, rate = 1) {
+const recording = (text, slow) =>
+  new URL("voice/" + clip(text, slow), import.meta.url).href;
+/* Plays the recording. The device's own voice is used only if a parent chose it or the recording can't load. */
+function speak(text, done, slow = false) {
   stop();
+  if (p.device) return speakDevice(text, done, slow);
+  const id = speechId;
+  const fail = (e) => {
+    if (id !== speechId || !playing || e?.name === "AbortError") return;
+    playing = false;
+    speakDevice(text, done, slow);
+  };
+  playing = true;
+  player.onended = () => {
+    if (id !== speechId) return;
+    playing = false;
+    done?.();
+  };
+  player.onerror = fail;
+  player.src = recording(text, slow);
+  player.volume = p.volume;
+  player.defaultPlaybackRate = player.playbackRate = p.rate;
+  player.play().catch(fail);
+}
+function speakDevice(text, done, slow) {
   if (!audio || !window.SpeechSynthesisUtterance)
-    return tell(
-      "Speech unavailable. Try a device with English speech installed.",
-    );
+    return tell("Could not play the sound. Check the internet and try again.");
   let id = speechId,
     u = new SpeechSynthesisUtterance(text),
     list = voices();
   u.lang = "en-CA";
   u.voice =
-    list.find((v) => v.name === p.voice) ||
+    list.find((v) => v.name === p.device) ||
     list.find((v) => /^en[-_]CA/i.test(v.lang)) ||
     list[0] ||
     null;
-  u.rate = p.rate * rate;
+  u.rate = p.rate * (slow ? 0.6 : 1);
   u.volume = p.volume;
   u.onend = () => {
     if (id === speechId) done?.();
   };
   u.onerror = () => {
     if (id === speechId)
-      tell(
-        "Could not play audio. Check English voices in device settings and retry.",
-      );
+      tell("Could not play the sound. Check the internet and try again.");
   };
   audio.speak(u);
 }
 function pause() {
   paused = true;
+  player.pause();
   audio?.pause();
   clearTimeout(autoTimer);
 }
 function resume() {
   paused = false;
+  if (playing) player.play().catch(() => {});
   audio?.resume();
-  if (mode === 1 && !audio?.speaking && t.dict?.auto && !t.dict.finished)
+  if (
+    mode === 1 &&
+    !playing &&
+    !audio?.speaking &&
+    t.dict?.auto &&
+    !t.dict.finished
+  )
     playDict();
 }
 function allowed() {
@@ -338,7 +374,7 @@ function definition(w) {
   $("#gloss").innerHTML =
     `<strong>${entry[0]}</strong>${entry[1]}. ${entry[2]}`;
   setListening("");
-  speak(w + ". " + entry[1] + ". " + entry[2]);
+  speak(explain(entry));
 }
 function setListening(state) {
   listening = state;
@@ -346,19 +382,20 @@ function setListening(state) {
     $("#listen").textContent =
       state === "on" ? "Pause" : state === "off" ? "Keep reading" : "Read to me";
 }
-const sentences = () => l.text[t.para].match(/[^.!?]+[.!?]+/g);
 function read(i = 0) {
-  let parts = sentences();
+  let parts = sentences(l.text[t.para]);
   document
     .querySelectorAll("article span")
     .forEach((el, j) => el.classList.toggle("now", j === i));
   if (i >= parts.length) return setListening("");
   speak(parts[i], () => read(i + 1));
+  if (parts[i + 1] && !p.device)
+    fetch(recording(parts[i + 1])).catch(() => {}); // ready in time, so there is no gap
   setListening("on");
 }
 function reader() {
   let end = t.para === l.text.length - 1;
-  let content = sentences()
+  let content = sentences(l.text[t.para])
     .map(
       (s) =>
         "<span>" +
@@ -440,7 +477,7 @@ function reader() {
     )
   );
 }
-function playDict(rate = 1) {
+function playDict(slow = false) {
   let r = t.dict,
     s = l.dictation[r.index],
     a = tokens(s),
@@ -459,7 +496,7 @@ function playDict(rate = 1) {
       } else if (r.auto && !paused)
         autoTimer = setTimeout(() => move(1), p.delay * 1000);
     },
-    full ? 1 : rate * 0.8,
+    slow && !full,
   );
 }
 function move(step) {
@@ -513,7 +550,7 @@ function dictation() {
             ? button(r.heard ? "Hear it again" : "Play the sentence", again, r.heard ? plain : main1)
             : word
               ? button("Hear the word", () => playDict(), plain) +
-                button("Say it slowly", () => playDict(0.65), plain)
+                button("Say it slowly", () => playDict(true), plain)
               : button("Hear the sentence", () => speak(s), plain),
           word || (r.pos < 0 && !r.finished)
             ? button(
@@ -852,7 +889,7 @@ function game() {
     title +
     `<p>${mode === 4 ? "Tap the letters in the right order." : mode === 6 ? "You missed this word before. Listen, then spell it." : "Listen to the word, then spell it."}</p>` +
     panel(
-      row(hear, button("Say it slowly", () => speak(word, null, 0.6), plain)) +
+      row(hear, button("Say it slowly", () => speak(word, null, true), plain)) +
         letters +
         `<div class="spell"><input class="kl-in" aria-label="Your spelling" id="answer" placeholder="${mode === 4 ? "" : "Type it here"}" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" value="${esc(g.input || "")}">${
           mode === 4
@@ -1141,12 +1178,12 @@ function parent() {
           select(
             "Voice",
             [
-              ["", "Automatic (Canadian if there is one)"],
-              ...voices().map((v) => [v.name, v.name + " " + v.lang]),
+              ["", "Natural voice (recorded)"],
+              ...voices().map((v) => [v.name, "This device: " + v.name]),
             ],
-            p.voice,
+            p.device || "",
             (v) => {
-              p.voice = v;
+              p.device = v;
               show(9);
             },
           ),
@@ -1154,7 +1191,7 @@ function parent() {
           setting("Volume", "volume", [0.25, 0.5, 0.75, 1]),
           button(
             "Test the voice",
-            () => speak("Can you hear the word garden?"),
+            () => speak(voiceTest),
             plain,
           ),
         ),
