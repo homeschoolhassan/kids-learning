@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { order, plan, topics } from "../data/topics/make.mjs";
+import { parseWords, topLevel } from "../ladder.mjs";
 import lessons from "../data/lessons.mjs";
 import phrases from "../voice/phrases.mjs";
 let ids = new Set(),
@@ -46,6 +48,43 @@ for (const l of lessons) {
     l.dictation.length,
   );
 }
+/* The larger library in data/topics. */
+const planned = new Set(plan.map(([grade, subject, , title]) => [grade, subject, title].join()));
+for (const t of topics) {
+  const fail = (what) => `${t.id}: ${what}`,
+    filled = (a, n) => a.length === n && a.every((x) => typeof x === "string" && x);
+  assert(/^g[1-8]-[a-z0-9-]+$/.test(t.id) && !ids.has(t.id), fail("id"));
+  ids.add(t.id);
+  assert(planned.has([t.grade, t.subject, t.title].join()), fail("not in plan.txt"));
+  assert(t.count >= (t.lang ? 100 : [0, 200, 240, 300, 320][t.grade] || 320), fail("too short"));
+  assert(t.words.length >= 5 && t.dictation.length >= 10, fail("words or sentences"));
+  for (const w of t.words) assert(w[1] && w[2], fail(`“${w[0]}” needs a meaning and must be in the passage`));
+  assert(t.questions.length >= 9, fail("questions"));
+  for (const q of t.questions)
+    assert(filled(q, 5) && new Set(q.slice(1, 4)).size === 3, fail("question " + q[0]));
+  assert(filled(t.reflect, 2), fail("talk about it"));
+}
+const index = JSON.parse(readFileSync(new URL("../data/topics/index.json", import.meta.url)));
+assert.deepEqual(
+  index.topics,
+  order.map((t) => [t.id, t.grade, t.subject, t.strand, t.title, t.count, t.pack]),
+  "Run node data/topics/make.mjs",
+);
+assert(plan.length > 2000 && index.planned === plan.length);
+console.log(topics.length, "topics of", plan.length);
+
+/* The word ladder: whole levels, no word twice, and nothing that is not a plain word. */
+const seen = new Set();
+for (let n = 0; n * 10 < topLevel; n++) {
+  const list = parseWords(readFileSync(new URL(`../data/words/${n}.txt`, import.meta.url), "utf8"));
+  assert(list.length === Math.min(1000, topLevel * 100 - n * 1000), `words/${n}.txt`);
+  for (const [w] of list) {
+    assert(/^[a-z]{2,20}$/.test(w) && !seen.has(w), w);
+    seen.add(w);
+  }
+}
+console.log(seen.size, "ladder words");
+
 for (const { file, text } of phrases)
   for (const folder of ["", "man/"])
     assert(

@@ -1,0 +1,306 @@
+== g3-between-lines | 3 | Language | Reading and listening | Reading between the lines
+Read these sentences. "Tomi stamped the snow off her boots. She held the warm mug with both hands and sat as close to the heater as she could."
+
+The writer never tells us that it is winter. The writer never tells us that Tomi is cold. But you know it! How? You put together the clues in the story with things you already know. Snow falls in winter. People hold warm mugs when their hands are cold. This is called making an inference. Some people call it reading between the lines.
+
+An inference is not a wild guess. A guess can be anything. An inference needs evidence, which means proof from the text. If you say, "Tomi is cold," you can point to the words "warm mug" and "close to the heater." If you say, "Tomi has a pet tiger," you have nothing to point to.
+
+Writers do this on purpose. They like to show us things instead of telling us. "Marcus was nervous" tells us how he felt. "Marcus wiped his hands on his trousers and checked the clock again" shows us. The second way lets the reader work like a detective.
+
+Here is one for you to solve. "The hall was dark. Eight people crouched behind the sofa. Somebody giggled, and somebody else whispered, 'Shh! She's coming!' There was a cake on the table with nine candles."
+
+What is happening? Which clues told you? You might say that it is a surprise party for a girl who is turning nine. The dark hall, the hiding, the whisper and the candles are your evidence.
+
+Try three steps when you read. First, ask what the writer said. Next, ask what you already know about that. Last, ask what you can work out from both. If a new clue does not fit, change your mind. Good detectives do that all the time!
+* inference = something you work out from clues
+* evidence = facts or words that help to prove something
+* detective = a person who looks for clues to solve a mystery
+* nervous = worried about what might happen
+* clue = something that helps you find an answer
+* whisper = to speak very softly
+? What is an inference? | Something you work out from clues | A wild guess | A word in bold | You join the clues with what you already know.
+? How do we know that Tomi is cold? | She holds a warm mug and sits by the heater | The writer says so | She is shivering in bed | These words are the evidence.
+? How is an inference different from a guess? | It needs evidence from the text | It is always wrong | It is longer | A guess can be anything.
+? What was happening in the dark hall? | A surprise party | A robbery | A sleepover | People were hiding, and there was a cake with candles.
+? What should you do if a new clue does not fit? | Change your mind | Skip the clue | Stop reading | Good detectives think again.
+& Write two sentences that show someone is happy, without using the word happy. | "Lena skipped all the way home. She could not stop smiling, and she hummed as she opened the gate."
+
+== g3-prefixes | 3 | Language | Words and writing | Prefixes
+Would you like to learn many new words at once? Learn a few prefixes! A prefix is a group of letters that we add to the start of a word. It changes what the word means. The word we start with is called the base word.
+
+Take the word happy. Add un- to the start, and you get unhappy, which means not happy. The prefix un- often means not. Unkind means not kind, and unsafe means not safe. With some verbs, it means to do the opposite. When you untie your shoes, you do the opposite of tying them.
+
+The prefix re- means again, or back. If you rewrite a story, you write it again. If you return a book, you take it back. When you refill a glass, you fill it once more.
+
+The prefix pre- means before. A preview is a look at something before others see it. When you preheat an oven, you heat it before you put in the food. The word prefix begins with pre- too, because a prefix comes before the rest of the word!
+
+The prefix mis- means wrongly or badly. If you misspell a word, you spell it the wrong way. Look closely at that one. It has two of the letter s, because mis- ends with s and spell begins with s. When you add a prefix, keep all the letters of both parts. That is why unnecessary has a double n.
+
+Be careful, though. Some words only look as if they have a prefix. The word uncle does not mean "not cle." The word reach does not mean "each again." To check, cover the first letters. Is there a real word left, and does the meaning make sense?
+
+Prefixes are like the pieces of a building set. With one base word, such as play, you can build replay and misplay. How many words can you build from the word read?
+* prefix = letters added to the start of a word to change its meaning
+* unhappy = sad
+* return = to go back or to give back
+* preview = a look at something before others see it
+* misspell = to write a word with the wrong letters
+* opposite = as different as possible
+? Where does a prefix go? | At the start of a word | At the end of a word | In the middle | Pre- means before.
+? What does re- mean in rewrite? | Again | Not | Wrongly | You write it one more time.
+? Why does misspell have two of the letter s? | Mis- ends with s and spell begins with s | It is a mistake | It makes the word longer | Keep all the letters of both parts.
+? Which word does not have a prefix? | Uncle | Unkind | Unsafe | "Cle" is not a word.
+? What does preheat mean? | To heat before | To heat again | To heat wrongly | Pre- means before.
+& Build three words with un-, re-, pre- or mis-. Use each one in a sentence. | "I will repaint the fence. The road is unsafe in the ice. I misread the sign and turned left."
+
+== g3-arrays | 3 | Mathematics | Number | Arrays
+Mrs. Chen is baking cookies for the school fair. She sets them on a tray in neat lines. There are three rows, and each row has five cookies. How many cookies are on the tray?
+
+You could count them one at a time, but there is a faster way. Each row has the same number, so you can add 5 + 5 + 5. Even faster, you can multiply. Three rows of five is written 3 × 5, and it equals 15.
+
+When things are set out in equal rows and columns, we call it an array. A row goes across, from side to side. A column goes up and down. You can find arrays all around you. Look at an egg carton, a muffin pan, a window with many panes, or the seats in a theatre.
+
+Now Mrs. Chen turns the tray to put it in the oven. She looks again. Now there are five rows with three cookies in each. That is 5 × 3. But she did not add or eat a single cookie! There are still 15. So 3 × 5 and 5 × 3 have the same answer. This is true for any two numbers. It means that when you know one fact, you get another one free.
+
+An array can also help with a hard fact. Suppose you do not know 6 × 7. Draw six rows of seven dots. Then draw a line to split the array into two parts, with five rows above and one row below. You may already know that 5 × 7 is 35. One more row of 7 makes 42. So 6 × 7 is 42.
+
+Arrays help with dividing as well. If you have 24 chairs and want four equal rows, how many chairs go in each row? Build the array and see. You will have six in each row, because 4 × 6 is 24.
+
+Look for an array at supper tonight. Can you find its rows and columns?
+* array = things set out in equal rows and columns
+* row = a line that goes from side to side
+* column = a line that goes up and down
+* multiply = to find the total of equal groups
+* equal = the same in size or number
+* answer = what you find when you solve a problem
+? What is an array? | Things in equal rows and columns | Things in a pile | A kind of cookie | Each row has the same number.
+? How many cookies were on the tray? | 15 | 8 | 35 | Three rows of five is 15.
+? What changed when Mrs. Chen turned the tray? | The rows became columns | The number of cookies | The size of the cookies | 3 × 5 and 5 × 3 are both 15.
+? How can you find 6 × 7 from 5 × 7? | Add one more row of 7 | Take away 7 | Add 5 | 35 and 7 more is 42.
+? How many chairs go in each row if 24 chairs make four equal rows? | Six | Four | Eight | 4 × 6 is 24.
+& Draw every array you can make with 12 dots. What do you notice? | You can make 1 × 12, 2 × 6 and 3 × 4, and each one can be turned around. They all have 12 dots.
+
+== g3-saving | 3 | Mathematics | Shape, measurement and money | Saving for a bicycle
+Amir stops in front of the shop window. There it is, a shiny green bicycle. The tag says $120. Amir has $30 in his jar at home. He does a quick subtraction in his head. He needs $90 more.
+
+"How can I get it?" he asks his mother that night. "You need a plan," she says. She gives him a notebook. On one side of the page, they write the money that comes in. On the other side, they write the money that goes out.
+
+Amir gets $5 each week for helping with extra jobs, such as raking leaves for his aunt. If he saves it all, how long will it take? He counts by fives until he gets to 90. That is 18 weeks. It seems like forever!
+
+"There are two ways to get there sooner," says his mother. "You can earn more, or you can spend less." Amir looks at his notebook. Last month he spent $8 on stickers and candy. He enjoyed them, but he wants the bicycle more. That is called making a choice between two wants.
+
+Amir asks his neighbours if they need help. Mr. Osei pays him $5 a week to water his plants. Now Amir earns $10 each week. He counts by tens. In nine weeks, he will have the money!
+
+He makes a chart with nine boxes and sticks it on the fridge. Every Saturday he fills in a box. In week four, he is tempted by a new game. He looks at the chart, takes a breath and walks past the shop.
+
+In week nine, Amir puts his money on the counter. The shopkeeper counts it and smiles. "You have worked hard for this," she says. There is one surprise. He still needs a helmet, and there is tax to pay too. Luckily, his grandfather had promised to help with those.
+
+Amir learned that a big goal is easier when you break it into small steps. What would you save for?
+* bicycle = a machine with two wheels that you ride
+* choice = when you pick one thing and not another
+* earn = to get money for work
+* spend = to use money to buy something
+* goal = something you want to reach
+* chart = a page that shows facts in a clear way
+? How much more money did Amir need at first? | $90 | $30 | $120 | $120 take away $30 is $90.
+? How long would it take at $5 a week? | 18 weeks | 9 weeks | 5 weeks | 18 fives make 90.
+? What two ways did his mother give to get there sooner? | Earn more or spend less | Borrow or beg | Wait or forget | Both leave more money to save.
+? Why did it take only nine weeks in the end? | He earned $10 a week | The price went down | He found money | Nine tens make 90.
+? What did Amir's grandfather help with? | The helmet and the tax | The bicycle | The stickers | Amir had not planned for those.
+& Choose something you want that costs $20. Make a plan to save for it. | If you save $2 each week, it will take ten weeks. You could earn more by helping, or spend less on small things.
+
+== g3-seeds | 3 | Science | Living things | How seeds travel
+A plant cannot walk. It is held in the soil by its roots. So how does a maple tree end up on the other side of a field? The answer is that its seeds can travel.
+
+Seeds need to move away from the parent plant. If they all fell straight down, the new plants would be crowded together in the shade. They would have to share the same water, light and soil. Seeds that travel have a better chance to grow.
+
+Some seeds use the wind. A dandelion seed hangs from a tiny parachute of soft hairs. One puff, and it floats away. A maple seed has a thin wing. It spins like a helicopter as it falls, which slows it down so that the wind can carry it farther.
+
+Some seeds get a ride on animals. Burrs have little hooks that stick to fur, and to your socks! In the 1940s, an engineer in Switzerland looked at the burrs on his dog under a microscope. The hooks gave him the idea for hook and loop tape, the kind that you may have on your shoes.
+
+Other seeds go right through an animal. A bird eats a sweet berry, but the hard seeds inside are not harmed. Later, they come out in the bird's droppings, far from the bush. The droppings even help to feed the new plant.
+
+Squirrels bury acorns to eat in the winter, but they do not find them all again. Some of the lost acorns grow into oak trees.
+
+Water can carry seeds too. A coconut has a thick husk that helps it float. It can drift across the sea and sprout on a new beach.
+
+A few plants do the job on their own. The pods of the touch-me-not burst open when they are ripe. Pop! The seeds shoot out in every direction.
+
+Next time you pull a burr from your sock, look at it closely. You have just helped a plant to travel.
+* seeds = the small parts of a plant that can grow into new plants
+* travel = to go from one place to another
+* wind = air that moves
+* hooks = curved parts that catch and hold things
+* squirrels = small animals with thick tails that eat nuts
+* coconut = the big, hard fruit of a palm tree
+? Why do seeds need to move away from the parent plant? | So they are not crowded | So they can hide | So they stay wet | They would have to share water, light and soil.
+? How does a maple seed travel? | It spins in the wind | It sticks to fur | It floats on the sea | It has a thin wing.
+? What did burrs give an engineer the idea for? | Hook and loop tape | A helicopter | A parachute | The tiny hooks stick to fur and socks.
+? How do squirrels help oak trees? | They forget some acorns | They water them | They eat all the acorns | Some lost acorns grow into trees.
+? What helps a coconut to float? | Its thick husk | Its hooks | Its wing | It can drift across the sea.
+& Design a seed that could travel in your town. How would it move, and what would it look like? | It might have hooks to stick to a dog, a wing to catch the wind, or a hard coat so that a bird can eat it.
+
+== g3-friction | 3 | Science | Matter, energy and structures | Friction
+Slide your hand across a smooth table. Now slide it across a carpet. Which one is harder? The carpet seems to hold your hand back. The force that slows things down when they rub together is called friction.
+
+A force is a push or a pull. Friction pushes against the way that something is moving. When you kick a ball on the grass, it rolls slower and slower until it stops. The grass rubs on the ball. If you kick the same ball on smooth ice, it goes much farther, because there is less friction.
+
+Rough things make more friction than smooth things. If you look at a surface under a strong microscope, you can see tiny bumps, even on something that feels smooth. When two surfaces rub, their bumps catch on each other. Heavier things press harder, so they make more friction too.
+
+Is friction good or bad? It is both! We need it to walk. Your shoes grip the ground, and that stops you from slipping. This is why winter boots have deep grooves on the bottom. The brakes on a bicycle use friction to stop the wheel. In winter, trucks spread sand on icy roads to help the tires grip.
+
+At other times, friction gets in the way. It makes a door squeak and a heavy box hard to push. It also makes heat. Rub your hands together fast, and feel how warm they get. In a machine, that heat and rubbing can wear out the parts. A drop of oil helps the parts to slide. Wheels help as well, because rolling makes less friction than sliding.
+
+You can test this at home. Make a ramp with a board and some books. Let a toy car roll down it onto the bare floor, and measure how far it goes. Then let it roll onto a towel. Start from the same place each time and do not push, so that your test is fair. What do you think will happen?
+* friction = a force that slows things when they rub together
+* force = a push or a pull
+* smooth = with no bumps
+* rough = not smooth
+* surface = the outside or top of something
+* measure = to find the size of something
+? What does friction do? | It slows things that rub together | It makes things fall up | It makes things lighter | It pushes against the way something is moving.
+? Why does a ball roll farther on ice? | There is less friction | The ball is lighter | Ice pushes the ball | Smooth ice does not rub as much as grass.
+? How does friction help us walk? | It stops our shoes from slipping | It makes us lighter | It warms our feet | Our shoes grip the ground.
+? Why do we put oil in machines? | To help the parts slide | To make them rough | To make them heavy | It cuts down the friction.
+? Why should you not push the toy car in the test? | To make the test fair | To save time | To keep it clean | Everything but the surface should stay the same.
+& Name one place where you want more friction and one where you want less. | You want more on icy steps, so people do not slip. You want less on a slide, so you can go fast.
+
+== g3-wild-rice | 3 | Social Studies | Communities in Canada, 1780 to 1850 | The Anishinaabe and wild rice
+Late in the summer, tall green grass stands in the shallow water of some lakes in Ontario. At the top of each stem are long, thin seeds. In English, people call them wild rice. The Anishinaabe people call this plant manoomin. The name is often explained as "the good berry" or "the good seed."
+
+The Anishinaabe are Indigenous peoples who have lived around the Great Lakes for a very long time. One of their teachings tells of a long journey. Their ancestors were told to travel until they found the place where food grows on the water. When they saw manoomin, they knew that they had found their home.
+
+Two hundred years ago, families met at the lakes at the end of summer to harvest the rice. They worked in pairs in a canoe. One person moved the canoe slowly through the plants with a long pole. The other bent the stems over the canoe with one stick and tapped them gently with another. The ripe seeds fell into the canoe. Some fell into the water, and that was good. Those seeds would sink into the mud and grow the next year.
+
+Back at the camp, there was work for everyone. The rice was spread out to dry. Then it was heated and stirred in a large pot so that it would not spoil. People danced on it lightly in clean moccasins to loosen the hulls. Last, they tossed it in a birchbark tray, and the wind blew the hulls away. Dry rice could be kept for a long time, so it fed families through the cold winter.
+
+Harvest was also a time to see relatives, tell stories and give thanks.
+
+Manoomin needs clean water that stays at the right depth. Dams, dirty water and boats have harmed the rice in some lakes. Today, many Anishinaabe families still harvest it. They teach their children how, and they work to protect the lakes. When they care for the water, the rice takes care of them.
+* harvest = to gather food that has grown
+* canoe = a light, narrow boat moved with a paddle or a pole
+* ancestors = people in your family who lived long ago
+* journey = a long trip
+* shallow = not deep
+* protect = to keep safe
+? What does manoomin mean in English? | Wild rice | A canoe | A lake | The name is often explained as "the good berry" or "the good seed."
+? How did people know they had found their home? | They saw food growing on the water | They saw a big city | They ran out of rice | Their teaching told them to look for it.
+? Why was it good that some seeds fell in the water? | They would grow the next year | They fed the canoe | They made the water clean | The seeds sink into the mud.
+? Why was the rice dried and heated? | So it would not spoil | To make it blue | To make it heavy | It had to last through the winter.
+? What does manoomin need today? | Clean water at the right depth | More dams | Salt water | Many families work to protect the lakes.
+& Why do you think it matters that children learn how to harvest manoomin? | It keeps an important food, skill and teaching alive, and it helps people to care for the lakes.
+
+== g3-great-lakes | 3 | Social Studies | Living and working in Ontario | The Great Lakes
+If you stand on the shore of Lake Superior, you cannot see the other side. There are waves, beaches and storms. It looks like the sea. But if you taste the water, it is not salty. It is fresh.
+
+There are five Great Lakes. Their names are Huron, Ontario, Michigan, Erie and Superior. You can remember them with the word HOMES, because each letter starts the name of a lake. Four of them touch Ontario. Lake Michigan is the only one that lies fully inside the United States.
+
+Lake Superior is the largest and the deepest. It is about 400 metres deep at its deepest point. Lake Erie is the shallowest, so it warms up quickly in summer and often freezes in winter.
+
+How were they made? Thousands of years ago, thick sheets of ice covered this land. As the ice moved, it scraped huge hollows in the ground. When the ice melted, water filled them.
+
+The lakes are joined together. Water flows from Lake Superior down to Lake Huron, then to Lake Erie. From there it rushes over Niagara Falls to Lake Ontario. At last it goes down the St. Lawrence River to the Atlantic Ocean.
+
+People use the lakes in many ways. Tens of millions of people drink water that comes from them, in Canada and in the United States. Large ships carry grain, iron ore and salt. Farmers grow peaches and grapes near the shore, because the lakes keep the air from getting too cold too soon. People also come to swim, sail and fish.
+
+The Great Lakes hold about one fifth of all the fresh water on the surface of the Earth. That is a treasure, but it can be harmed. Garbage, chemicals and new kinds of animals, such as zebra mussels, have caused trouble.
+
+Both countries have agreed to look after the lakes together. You can help too. Pick up litter on the beach, and never pour paint or oil down a drain.
+* shore = the land at the edge of a lake or sea
+* fresh = not salty
+* shallowest = the least deep
+* treasure = something worth a lot
+* metres = units for measuring how long or deep something is
+* chemicals = things used in cleaners, paints and factories that can be harmful
+? How is the water in the Great Lakes different from the sea? | It is fresh, not salty | It is always warm | It has no waves | You can taste the difference.
+? What does HOMES help you remember? | The names of the lakes | How to build a house | The rivers in Ontario | Huron, Ontario, Michigan, Erie and Superior.
+? Which lake does not touch Ontario? | Michigan | Erie | Huron | It lies fully inside the United States.
+? What made the hollows for the lakes? | Moving sheets of ice | People with machines | Volcanoes | Water filled them when the ice melted.
+? Why do peaches grow well near the shore? | The lakes keep the air from getting too cold too soon | The water is salty | There is no wind | Lakes cool down slowly.
+& Why must two countries work together to look after the lakes? | The water flows between them, so if one country makes it dirty, people in both are harmed.
+
+== g3-sleep | 3 | Health | Healthy living | Why sleep matters
+It is nine o'clock, and Jonah does not want to go to bed. "Sleep is a waste of time," he says. "Nothing happens!" His sister Miriam laughs. She is studying to be a nurse. "Nothing happens?" she says. "Your body is busy all night long."
+
+While you sleep, your brain sorts through the day. It keeps the things that matter and strengthens your memories. If you practise your spelling words and then sleep well, you are more likely to remember them in the morning.
+
+Your body grows and repairs itself too. It makes more of the chemical that helps you to grow while you are in deep sleep. Your muscles rest. Your body gets better at fighting germs.
+
+Sleep comes in stages. First you sleep lightly. Then you fall into deep sleep, when it is hard to wake you. Later comes a stage when your eyes move quickly under your eyelids. That is when you have your most lively dreams. You go around these stages several times each night.
+
+Children from five to thirteen years old need about nine to eleven hours of sleep. Without enough, it is hard to pay attention. You may feel grumpy, and you may get sick more often.
+
+"But I am not tired at bedtime," says Jonah. "What were you doing before bed?" asks Miriam. He looks at the tablet in his hand. "Ah," she says. "Bright screens can tell your brain that it is still daytime."
+
+They make a plan. One hour before bed, Jonah puts the tablet away in the kitchen. He has a warm bath and reads a book. His room is cool, dark and quiet. He goes to bed at the same time each night, even at the weekend.
+
+After a week, Jonah wakes up before his alarm. He feels ready for the day, and he gets every one of his spelling words right.
+
+What do you do in the last hour before bed? Is it helping you to sleep?
+* sleep = the rest your body takes at night
+* memories = things that you remember
+* muscles = the parts of your body that make you move
+* attention = careful listening, watching or thinking
+* dreams = pictures and stories in your mind while you sleep
+* quiet = with little or no noise
+? What does your brain do while you sleep? | It sorts and strengthens memories | It turns off | It stops growing | That is why sleep helps you to learn.
+? How much sleep do children from five to thirteen need? | About nine to eleven hours | About five hours | About fifteen hours | Without it, it is hard to pay attention.
+? When do you have your most lively dreams? | When your eyes move under your eyelids | When you brush your teeth | In the first minute | You go through this stage several times a night.
+? Why did the tablet keep Jonah awake? | Bright light told his brain it was daytime | It was too heavy | It was cold | He put it away an hour before bed.
+? What did Jonah do every night in his plan? | Went to bed at the same time | Ate candy | Played a loud game | The same time each night helps your body to be ready.
+& Make a plan for a good hour before bed. What would you change? | You could put screens in another room, wash, choose a book and turn the lights down at the same time each night.
+
+== g3-mistakes | 3 | Health | Safety and feelings | Handling mistakes
+Leila's hands were shaking. She stood on the stage with her violin. She had practised for weeks. She played the first line perfectly. Then her finger slipped. A loud, sour note rang through the hall.
+
+Leila froze. Her cheeks burned. "I have ruined it," she thought. For a moment she wanted to run away. But she remembered something that her teacher had said. "When you make a mistake, breathe, and find the next note." So she did. She played to the end, and people clapped.
+
+Everybody makes mistakes. You may spill the milk, forget your homework or give the wrong answer. You may even hurt a friend's feelings. A mistake can make you feel embarrassed or sad. Those feelings are normal, and they pass.
+
+What matters is what you do next. Here are four steps that can help. First, stop and take a slow breath. Second, tell the truth about what happened. Third, fix what you can. If you spilled something, wipe it up. If you hurt someone, say that you are sorry and ask how you can help. Last, ask yourself what you learned.
+
+Listen to the way you talk to yourself, too. "I am so stupid" does not help, and it is not true. Try saying what you would tell a good friend. "That was hard. You will do better with practice."
+
+Mistakes can even teach us things that we could not learn in any other way. When you get a word wrong and then look at it carefully, your brain takes notice. If you never make a mistake, it may mean that you only do things that are too easy.
+
+That evening, Leila's little brother asked why she looked so pleased. "Because I made a mistake in front of a hundred people," she said, "and I kept going."
+
+What is one mistake that taught you something?
+* mistake = something that is not right
+* practice = doing something again and again to get better
+* embarrassed = feeling shy or uncomfortable about something you did
+* breath = the air you take in and let out
+* truth = what really happened
+* perfectly = with nothing wrong
+? What went wrong for Leila? | Her finger slipped and she played a wrong note | She forgot her violin | Nobody came | It rang through the hall.
+? What did her teacher tell her to do? | Breathe and find the next note | Start again | Run away | She played to the end.
+? What should you do if you hurt someone? | Say sorry and ask how to help | Hide | Blame someone else | Fix what you can.
+? What is a helpful way to talk to yourself? | As you would to a good friend | In an angry way | Not at all | Kind words help you to try again.
+? What may it mean if you never make a mistake? | You only do things that are too easy | You are perfect | You are asleep | Hard things help us learn.
+& Think of a mistake you made this week. What did you learn, and what will you do next time? | A good answer tells what happened, how it was fixed, and one thing to try next time.
+
+== g3-emily-carr | 3 | Arts | The Arts | Emily Carr
+In a small caravan at the edge of a forest, a woman sits on a stool and paints. A monkey named Woo is with her, and so are several dogs. The trees around her are taller than any building in town. She does not paint every leaf. She paints how the forest feels, with big, swirling lines that seem to move.
+
+Her name was Emily Carr. She was born in 1871 in Victoria, British Columbia. At that time, many people thought that girls should not become artists. Emily did not agree. She studied art in San Francisco, in England and in France. In France, she saw painters who used bright colours and bold shapes. She came home and began to paint in a new way.
+
+Emily travelled by boat to villages on the west coast. There she painted the houses and the tall, carved poles made by First Nations artists. She admired their work very much. Today, people also talk about the fact that these were not her own stories to tell, and that the best people to speak about the poles are the nations who made them.
+
+At first, few people bought her paintings. She had to earn a living in other ways. She ran a boarding house, raised dogs and made pottery. For about fifteen years, she painted very little.
+
+Then, in 1927, when she was in her fifties, her work was shown at a big gallery in Ottawa. She met the Group of Seven, a group of painters who loved the Canadian land as much as she did. One of them, Lawren Harris, told her that she was one of them. Emily was full of hope, and she began to paint again.
+
+When she was older and her heart was weak, she turned to writing. Her first book, Klee Wyck, won an important prize in 1941.
+
+Look at a tree today. If you wanted to paint how it feels and not just how it looks, what lines and colours would you use?
+* artists = people who make art
+* forest = a place with many trees
+* paintings = pictures made with paint
+* gallery = a place where people go to see art
+* villages = places smaller than towns
+* carved = cut into a shape
+? What did Emily Carr like to paint? | Forests and villages on the west coast | Ships in the Arctic | Cities in France | She painted how the forest feels.
+? What did she see in France? | Bright colours and bold shapes | Tall carved poles | A monkey named Woo | She came home and began to paint in a new way.
+? Who made the tall carved poles? | First Nations artists | The Group of Seven | Emily Carr | They are the best people to speak about the poles.
+? What happened in 1927? | Her work was shown in Ottawa | She was born | She stopped painting | She met the Group of Seven and began to paint again.
+? What did she do when she was older? | She wrote books | She sailed to France | She built a boat | Klee Wyck won an important prize.
+& Emily went a long time without many people liking her work. What can we learn from her? | She found other ways to earn a living and started again when she had hope. It is never too late to go back to something you love.

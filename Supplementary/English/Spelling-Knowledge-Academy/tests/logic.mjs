@@ -16,6 +16,7 @@ import {
 } from "../logic.mjs";
 import lessons from "../data/lessons.mjs";
 import { isPassage, makeLesson, suggestWords, tidy } from "../own.mjs";
+import { answer, newLadder, nextWord, topLevel } from "../ladder.mjs";
 import { validateProfile } from "../backup.mjs";
 test("Canadian variants", () => {
   let entry = lessons[2].words[0];
@@ -108,6 +109,33 @@ test("only distinct due days promote mastery and a miss resets it", () => {
   practice(false);
   assert.equal(bank.seed.due, day());
   assert.equal(bank.seed.level, 0);
+});
+test("the ladder climbs faster while every word is right, and eases after misses", () => {
+  const s = newLadder(1);
+  assert.equal(s.level, 1);
+  const go = (ok, n) => { for (let i = 0; i < n; i++) answer(s, ok); };
+  go(true, 5);
+  assert.equal(s.level, 2);
+  go(true, 10);
+  assert.equal(s.level, 8);
+  go(false, 3);
+  assert.equal(s.level, 7);
+  go(false, 60);
+  assert.equal(s.level, 1);
+  s.level = topLevel;
+  go(true, 5);
+  assert.equal(s.level, topLevel);
+});
+test("the ladder prefers words the child has not spelled", () => {
+  const list = [["cat"], ["dog"], ["sun"]];
+  assert.equal(nextWord(list, { cat: {}, sun: {} })[0], "dog");
+  assert(nextWord(list, { cat: {}, sun: {}, dog: {} }, ["cat"])[0] !== "cat");
+});
+test("a restored ladder is checked", () => {
+  const c = (ladder) => ({ days: {}, bank: {}, topics: {}, games: {}, results: [], ladder });
+  validateProfile(c({ level: 5, jump: 1, recent: [1], entry: ["cat", "", "", 0, ""] }));
+  assert.throws(() => validateProfile(c({ level: 0, jump: 1, recent: [] })));
+  assert.throws(() => validateProfile(c({ level: 5, jump: 1, recent: [], entry: ["<b>"] })));
 });
 test("reject incompatible restore", () =>
   assert.throws(() =>

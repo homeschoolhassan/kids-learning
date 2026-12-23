@@ -294,6 +294,8 @@ table.prog td, table.prog th { padding: 8px 6px; border-bottom: 1px solid var(--
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="kids.css">
 <div id="app">
   <header class="topbar">
     <button class="kidchip" id="kidchip" type="button"><span class="av" id="kidav">?</span><span id="kidname">Choose a reader</span></button>
@@ -2554,4 +2556,5 @@ function placementStep(run) {
   setTimeout(() => { confetti(); Sfx.play('win'); }, 200);
 }
 </script>
+<script src="kids.js"></script>
 </body></html>
