@@ -61,7 +61,7 @@ html:is([data-g1view=games],[data-g1view=more]) body>:is(main,.app-body){max-wid
 .g1-q legend{font-weight:700;font-size:20px;padding:0;margin:0;color:var(--ink)}.g1-q .kl-opts{margin-top:10px}
 .g1 .g1-msg{margin:8px 0 0;min-height:1.5em;font-weight:700;color:var(--soft)}.g1 .g1-msg:last-child:empty{min-height:0}
 .g1-end{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-weight:700}
-.g1-more{margin-top:32px}.g1-more>summary{color:var(--link)}.g1-more>summary{flex-wrap:wrap;padding:6px 0}.g1-more>summary small{flex:1 0 100%;margin-left:26px;font-weight:500;color:var(--soft)}
+.g1-more{margin-top:32px}.g1-more>summary{color:var(--link)}.g1-more>summary{flex-wrap:wrap;padding:6px 0}.g1-more>summary small{flex:1 0 100%;margin:0;padding-left:26px;font-weight:500;color:var(--soft)}
 .g1-more-in{padding:14px 0}
 .g1 .g1-foot{align-items:stretch}.g1-foot .kl-btn{text-align:center}
 
