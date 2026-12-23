@@ -25,7 +25,7 @@ Review branch `spelling-knowledge-academy` • Static Cloudflare Pages applicati
 
 ### Larger library
 
-`data/topics` holds topics as text files, listed in `index.json` and fetched one file at a time, so the page opens as fast with 2,000 topics as with ten. Its README gives the format. `plan.txt` maps 2,066 topics for Grades 1 to 8: 1,812 across Language, Mathematics, Science, Social Studies and Health, and 254 across The Arts and French. Written so far: 87 (21 each for Grades 1 and 2, 20 for Grade 3 and 25 for Grade 4, four of them in French). Not independently reviewed or matched to curriculum expectations. `Voice.say` uses the recordings in `site/voice/`, and the device's voice for lines that have none: so far the topics in the `-b` files and the last French one.
+`data/topics` holds topics as text files, listed in `index.json` and fetched one file at a time, so the page opens as fast with 2,000 topics as with ten. Its README gives the format. `plan.txt` maps 2,066 topics for Grades 1 to 8: 1,812 across Language, Mathematics, Science, Social Studies and Health, and 254 across The Arts and French. Written so far: 128 (27 each for Grades 1 and 2, 49 for Grade 3 and 25 for Grade 4, four of them in French). Not independently reviewed or matched to curriculum expectations. `Voice.topic(id)` tells the shared player which topic is open. It then uses that topic's recordings in Cloudflare storage, or those in `site/voice/`, and the device's voice for a line that has neither.
 
 ### Word ladder
 

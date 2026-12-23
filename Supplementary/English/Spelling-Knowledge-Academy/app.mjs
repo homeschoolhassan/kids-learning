@@ -217,6 +217,11 @@ const notAcademys = () =>
   (mode === 6
     ? !!p.bank[p.games[(l?.id || "") + 6]?.entry?.[0].toLowerCase()]?.from
     : mode >= 0 && mode < 6 && !!l?.pack);
+/* Tells the shared player which topic is open, so it can fetch that topic's recordings. */
+function openTopic() {
+  const topic = mode === 6 ? source() : mode >= 0 && mode < 6 && l;
+  window.Voice?.topic(topic?.pack ? topic.id : null);
+}
 /* Plays the recording. The device's own voice is used only if a parent chose it or the recording can't load. */
 function speak(text, done, slow = false) {
   stop();
@@ -225,6 +230,7 @@ function speak(text, done, slow = false) {
   // Topics and ladder words: the shared player has a recording, or reads them with the device's voice.
   if (window.Voice && notAcademys()) {
     shared = true;
+    openTopic();
     return Voice.say(
       {
         text,
@@ -458,6 +464,7 @@ function show(i = -1) {
     d.extra = toRead().id;
     choose();
   }
+  openTopic();
   const wait = needs(i);
   if (wait) return opening(i, wait);
   if (modeNow() !== i)
