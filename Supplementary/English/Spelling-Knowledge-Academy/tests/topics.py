@@ -62,9 +62,10 @@ with sync_playwright() as pw:
     assert 0<page.locator(".kl-card").count()<n
     page.locator(".kl-card",has_text="Ma famille").click()
     page.wait_for_selector("article")
-    page.evaluate("device.length=0"); click("Read to me")
-    page.wait_for_function("device.length>1")
-    assert page.evaluate("device.every(([lang])=>lang==='fr-CA')")
+    page.evaluate("device.length=0"); asked.clear(); click("Read to me")
+    page.wait_for_function("!document.querySelector('article .now')"); page.wait_for_timeout(1500)
+    assert any("/voice/french/" in u for u in asked) and not any("/voice/woman/" in u for u in asked),asked
+    assert not page.evaluate("device"),"a recorded topic does not use the device's voice"
     print("Subjects and French")
 
     # The ladder: right answers climb, misses are remembered with their level.
