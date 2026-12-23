@@ -424,7 +424,7 @@ G1.bank = [
 ["What comes next? 20, 18, 16, 14, ___", "12", ["13", "14", "16"], "Subtract 2 each time.", "Subtracting 2: 12 comes next!", "c", 3],
 ["What comes next? 50, 45, 40, 35, ___", "30", ["33", "27", "32"], "Subtract 5 each time.", "Subtracting 5: 30 comes next!", "c", 3],
 ["What comes next? 100, 90, 80, 70, ___", "60", ["56", "63", "58"], "Subtract 10 each time.", "Subtracting 10: 60 comes next!", "c", 3],
-["Which is longer: a finger or an arm?", "arm", ["finger", "Same length", "Can't tell"], "Think about real sizes.", "A arm is longer than a finger!", "e", 1],
+["Which is longer: a finger or an arm?", "arm", ["finger", "Same length", "Can't tell"], "Think about real sizes.", "An arm is longer than a finger!", "e", 1],
 ["Which is LONGER: 100 cm or 1 m?", "They are equal", ["100 cm", "1 m", "Can't tell"], "100 cm = 1 m.", "100 cm = 1 metre — they are equal!", "e", 2],
 ["Which month comes AFTER July?", "August", ["June", "May", "December"], "July is the 7th month.", "August comes after July!", "e", 1],
 ["What season comes after winter?", "Spring", ["Summer", "Fall", "Winter"], "Winter → Spring → Summer → Fall → Winter...", "Spring comes after winter!", "e", 1],

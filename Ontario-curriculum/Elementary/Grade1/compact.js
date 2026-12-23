@@ -57,6 +57,9 @@
       });
       box.classList.add('kl-opts');
       msg.textContent = '';
+      if (q.querySelector('.g1-quiet')) return;
+      var hear = G1.button('🔊 Read it to me', function () { G1.say([q.querySelector('legend').textContent].concat([].slice.call(box.children))); }, null, 'g1-quiet');
+      q.insertBefore(hear, box);
     });
 
     function finish() {
@@ -81,20 +84,119 @@
 
   /* ---------- reading aloud ---------- */
   var speaking = null;
-  G1.canSpeak = !!window.speechSynthesis;
-  G1.speak = function (text, lang, onend) {
-    if (!G1.canSpeak) return;
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text.replace(/→/g, ', then ').replace(/_+/g, ' blank ').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, ''));
-    u.lang = lang || 'en-CA';
-    u.rate = 0.9;
-    if (onend) u.onend = onend;
-    window.speechSynthesis.speak(u);
+  /* How a voice should say what is only clear to the eye: letter sounds, signs and pictures. */
+  var SOUND = {
+    a: 'ah', b: 'buh', c: 'kuh', d: 'duh', e: 'eh', f: 'fuh', g: 'guh', h: 'huh', i: 'ih', j: 'juh', k: 'kuh', l: 'luh', m: 'muh', n: 'nuh', o: 'aw',
+    p: 'puh', r: 'ruh', s: 'suh', t: 'tuh', u: 'uh', v: 'vuh', w: 'wuh', x: 'ks', y: 'yuh', z: 'zuh', sh: 'shuh', ch: 'chuh', th: 'thuh',
+    'ā': 'ay', 'ē': 'ee', 'ī': 'eye', 'ō': 'oh', 'ū': 'you', oi: 'oy', 'ĕ': 'eh'
+  };
+  var SHAPE = { '🔴': ' red ', '🔵': ' blue ', '🟢': ' green ', '🔺': ' triangle ', '⭐': ' star ', '★': ' star ', '🌟': ' star ', '♥': ' heart ', '□': ' square ', '🌸': ' flower ', '🍭': ' lollipop ' };
+  /* Pictures that stand alone on a card. A clock is left out on purpose: its name is the answer. */
+  var PICTURE = { '🍌': 'banana', '🐶': 'dog', '🐱': 'cat', '🐟': 'fish', '🌙': 'moon', '🍎': 'apple', '🚗': 'car', '🍇': 'grapes', '🦷': 'tooth' };
+  function sayable(text) {
+    text = text.replace(/\.\.\.+/g, '…').replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ' '; })
+      .replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
+      .replace(/[\p{L}\d]+/gu, function (w) { return !/^\p{Lu}{2,}$/u.test(w) || /^(ABC?D?|AAB|TV|OK)$/.test(w) ? w : w.toLowerCase(); }) /* a voice may spell out words in capitals */
+      .replace(/^>$/, 'greater than').replace(/^<$/, 'less than').replace(/^=$/, 'equals')
+      .replace(/> means/g, 'This sign means').replace(/< means/g, 'This sign means').replace(/(^|[.,] )= means/g, '$1This sign means')
+      .replace(/→/g, ', then ').replace(/_+|□/g, ' blank ')
+      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d?]| *blank)/g, ' minus ').replace(/ \+ /g, ' plus ').replace(/ ÷ /g, ' divided by ')
+      .replace(/ = \?/g, ' equals what?').replace(/([\d?]|blank *) = /g, '$1 equals ').replace(/ = (?=[\d]| *blank)/g, ' equals ').replace(/ = /g, ' means ').replace(/ ≠ /g, ' does not mean ').replace(/ · /g, '. ')
+      .replace(/ \?(?= )/g, ' what').replace(/, \?$/, ', what?').replace(/(\d)¢/g, '$1 cents').replace(/\b(\d+):00\b/g, "$1 o'clock").replace(/°C/g, ' degrees').replace(/~(?=\d)/g, 'about ')
+      .replace(/and\/or/g, 'or').replace(/ \/ /g, ', or ').replace(/([^\W\d]) ?\/ ?(?=\p{L})/gu, '$1 or ').replace(/ & /g, ' and ').replace(/([a-z])\+([a-z])/g, '$1 plus $2')
+      .replace(/🔴|🔵|🟢|🔺|⭐|★|🌟|♥|🌸|🍭/gu, function (x) { return SHAPE[x]; });
+    /* A picture next to words only repeats them. */
+    var bare = !/[\p{L}\d]/u.test(text);
+    return text.replace(/[\u{1F000}-\u{1FAFF}\u{2190}-\u{21FF}\u{2300}-\u{23FF}\u{25A0}-\u{2BFF}\u{3030}\u{FE0F}\u{200D}]/gu, function (x) { return bare && PICTURE[x] ? ' ' + PICTURE[x] + ' ' : ''; })
+      .replace(/\s+/g, ' ').replace(/ ([?!.…:,])/g, '$1').replace(/([?!.…:,])\.(?!\.)/g, '$1').trim();
+  }
+  /* One line at a time: sentences apart, and sounds to blend ("/c/ /a/ /t/") apart from the words around them. */
+  function sentences(text) {
+    var out = [];
+    text.replace(/([.!?…]["”’)]*) +(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').forEach(function (s) {
+      var sounds = s.match(/\/[^\s\/]+\//g) || [];
+      if (sounds.length > 1 || sounds[0] === s.trim()) s.split(/(\/[^\s\/]+\/)/).forEach(function (x) { out.push(x.replace(/^[\s,.]+$/, '').replace(/^\s*,/, '')); });
+      else out.push(s);
+    });
+    return out;
+  }
+  /* The voice itself is window.Voice, from site/voice.js. It loads after the page does. */
+  function hush() {
+    if (window.Voice) Voice.stop();
+    [].forEach.call(document.querySelectorAll('.g1-said'), function (e) { e.classList.remove('g1-said'); });
+  }
+  G1.hush = hush;
+  /* Reads a list aloud, one thing after another. Things on the page light up while they are read.
+     French words get a French voice: those the lessons teach, and anything inside « ». */
+  G1.say = function (list, onend) {
+    hush();
+    if (!window.Voice) { if (onend) onend(); return; }
+    Voice.say(G1.lines(list).map(function (line) {
+      return {
+        text: line.text, lang: line.lang,
+        onstart: function () { if (line.on) line.on.classList.add('g1-said'); },
+        onend: function () { if (line.on) line.on.classList.remove('g1-said'); }
+      };
+    }), { onend: onend });
+  };
+  /* What G1.say reads for a list, line by line: { text, lang, on, raw }. raw is the text as the page shows it. */
+  G1.lines = function (list) {
+    var out = [];
+    list.forEach(function (x) {
+      var on = x.nodeType ? x : null, text = on ? on.textContent : x;
+      (isFrench(text, on) ? [text] : text.split(/(«[^»]*»)/)).forEach(function (part) {
+        var lang = part[0] === '«' || isFrench(part, on) ? 'fr-CA' : 'en-CA';
+        sentences(part.replace(/[«»]/g, '')).forEach(function (s) {
+          var said = sayable(s);
+          if (/[\p{L}\d]/u.test(said)) out.push({ text: said, lang: lang, on: on, raw: s.trim() });
+        });
+      });
+    });
+    return out;
+  };
+  /* The same for a French text: speakers and choices ("content / contente") apart, and an English aside in English. */
+  G1.french = function (text) {
+    var out = [];
+    text.split(/(\([^)]*\?\)|[«»]| \/ |(?:^| )– )/).forEach(function (part) {
+      var aside = /^\((Who|What|Smaller|Where|How|Why)/.test(part);
+      if (part === ' / ') return;
+      sentences(part.replace(/[«»()]/g, '')).forEach(function (s) {
+        var said = sayable(s.replace(/_+/g, '…').replace(/ — /g, ', ').replace(/(\d) \$ ?/g, '$1 dollars. ')).replace(/^[\s.,?!…]+/, '');
+        if (/[\p{L}\d]/u.test(said)) out.push({ text: said, lang: aside ? 'en-CA' : 'fr-CA', on: null, raw: s.trim() });
+      });
+    });
+    return out;
+  };
+  /* A few words, such as "table", are the same in both languages: choices go by the ones beside them. */
+  var french = null;
+  function isFrench(text, on) {
+    if (G1.subject !== 'fr') return false;
+    if (!french) {
+      french = {};
+      Object.keys(G1.data).forEach(function (id) {
+        G1.data[id].pairs.forEach(function (p) { french[p[0]] = true; });
+        G1.data[id].check.forEach(function (c) { if (/in French\?$/.test(c[0])) c.slice(1).forEach(function (x) { french[x] = true; }); });
+      });
+    }
+    return on ? [].every.call(on.parentNode.children, function (e) { return french[e.textContent]; }) : !!french[text];
+  }
+  /* For children who can't read yet: read every question aloud. Remembered for all the subjects. */
+  G1.reading = function (on) {
+    if (on !== undefined) write('g1read', on ? '1' : '');
+    return !!read('g1read');
+  };
+  /* The two reading buttons above a question. things(): what to read. */
+  G1.reader = function (parent, things) {
+    function hear() { G1.say(things()); }
+    G1.button('🔊 Read it to me', hear, parent, 'g1-quiet');
+    var always = G1.button('', function () { if (G1.reading(!G1.reading())) hear(); else hush(); [].forEach.call(document.querySelectorAll('.g1-always'), label); }, parent, 'g1-quiet g1-always');
+    function label(b) { b.textContent = G1.reading() ? '✓ Always reading' : 'Always read'; b.setAttribute('aria-pressed', String(G1.reading())); }
+    label(always);
   };
   function stopReading() {
     if (speaking) speaking.textContent = '🔊 Read to me';
     speaking = null;
-    window.speechSynthesis.cancel();
+    hush();
   }
   function readCard(card, button) {
     var was = speaking;
@@ -102,7 +204,7 @@
     if (was === button) return;
     speaking = button;
     button.textContent = '⏹ Stop';
-    G1.speak([].map.call(card.querySelectorAll('.g1-idea,.g1-learn li,.g1-try'), function (e) { return e.textContent; }).join(' '), 'en-CA', function () { if (speaking === button) stopReading(); });
+    G1.say([].slice.call(card.querySelectorAll('.g1-idea,.g1-learn li,.g1-try')), function () { if (speaking === button) stopReading(); });
   }
 
   /* ---------- the page ----------
@@ -244,7 +346,7 @@
     var h = decodeURIComponent(location.hash).slice(1), i = h.indexOf('='), what = i < 0 ? h : h.slice(0, i), id = i < 0 ? '' : h.slice(i + 1);
     var card = what === 'lesson' && cardOf(id), extra = what === 'more' && extras.filter(function (x) { return x.key === id; })[0];
     if (view === 'home') homeY = window.scrollY;
-    if (G1.canSpeak) stopReading();
+    stopReading();
     var popup = document.querySelector('#gov .gov-x');
     if (popup) popup.click();
     app.textContent = '';
@@ -291,7 +393,7 @@
   var STEPS = [['learn', 'Learn'], ['play', 'Play'], ['check', 'Check'], ['practise', 'Practise']];
 
   function step(card, n) {
-    if (G1.canSpeak) stopReading();
+    stopReading();
     card.parentNode.dataset.g1step = STEPS[n][0];
     [].forEach.call(card.querySelectorAll('.g1-steps button'), function (b, i) { if (i === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
     var foot = card.querySelector('.g1-foot'), i = cards.indexOf(card);
@@ -318,7 +420,6 @@
     STEPS.forEach(function (s) { parts[s[0]] = el('div', 'g1-part-' + s[0], null, card); });
     kids.forEach(function (k, i) { parts[i < at ? 'learn' : 'check'].appendChild(k); });
     G1.play(parts.play, d, function () { write('g1play_' + key, '1'); mark(card); });
-    el('h2', '', 'Pick your level', parts.practise);
     G1.practice(el('div', '', null, parts.practise), id, 'g1prac_' + key, function () { mark(card); });
     var bar = el('nav', 'g1-steps');
     bar.setAttribute('aria-label', 'Steps in this lesson');
@@ -337,6 +438,8 @@
       return [p.querySelector('b').textContent.trim(), p.querySelector('.en').textContent.trim()];
     }).filter(function (p) { return !seen[p[0]] && !seen[p[1]] && (seen[p[0]] = seen[p[1]] = true); });
     var check = [].map.call(card.querySelectorAll('.g1-q'), function (q) {
+      var title = q.querySelector('legend');
+      title.textContent = title.textContent.replace(/« /g, '«\u00A0').replace(/ »/g, '\u00A0»'); /* keeps the quote marks on the same line as the word */
       var ok = q.querySelector('[data-ok]').textContent, all = [].map.call(q.querySelectorAll('.g1-opt'), function (b) { return b.textContent; });
       return [q.querySelector('legend').textContent, ok].concat(all.filter(function (x) { return x !== ok; }));
     });
@@ -360,13 +463,12 @@
       startCheck(card);
       var button = card.querySelector('.g1-top .g1-read');
       if (!button) return;
-      if (!G1.canSpeak) { button.hidden = true; return; }
       button.onclick = function () { readCard(card, button); };
     });
     app = el('div', '');
     app.id = 'g1-app';
     document.body.insertBefore(app, document.body.querySelector('header'));
-    if (G1.canSpeak) window.addEventListener('pagehide', stopReading);
+    window.addEventListener('pagehide', stopReading);
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     /* Day or night follows the choice made on the site's home page, then the device. */
     var theme = read('portal-theme');

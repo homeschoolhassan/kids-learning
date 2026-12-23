@@ -251,7 +251,7 @@ table.ref th{background:var(--surface2);font-family:Fredoka,sans-serif;font-weig
 <div class="card"><h3>🗓️ A typical week</h3><p><b>Mon–Thu:</b> 15 min Word Lab + one main-lesson session (A, B, C or D).<br><b>Friday:</b> 15 min Word Lab + Author’s Chair (child reads their writing aloud) + library/free reading.<br><b>Every day:</b> 20 minutes of being read to, and 10 minutes of your child reading a decodable book to you.</p></div>
 <div class="card"><h3>💾 Saving work</h3><p>Everything typed into the boxes and every ticked progress item is <b>saved automatically in this browser</b>. Use the same device and browser. Much of the work also belongs in a real notebook — handwriting matters in Grade 1.</p></div>
 <div class="card"><h3>🧑‍🏫 Colour code</h3><p><span style="color:var(--hook-bd)">■</span> Wonder Hook · <span style="color:var(--parent-bd)">■</span> Parent Guide (for you) · <span style="color:var(--lesson-bd)">■</span> The Lesson (read together) · <span style="color:var(--think-bd)">■</span> Think · <span style="color:var(--class-bd)">■</span> Classwork · <span style="color:var(--assign-bd)">■</span> Assignment · <span style="color:var(--home-bd)">■</span> Homework · <span style="color:var(--wonder-bd)">■</span> Keep Wondering</p></div>
-<div class="card"><h3>🔊 Read it to me</h3><p>The “Read to me” button in each short lesson uses your device’s built-in voice. Read the lesson together, and let your child read the words they can.</p></div>
+<div class="card"><h3>🔊 Read it to me</h3><p>The “Read to me” button in each short lesson reads it in a natural voice. You can choose between two voices under “All courses”. Read the lesson together, and let your child read the words they can.</p></div>
 </div></div>
 
 <div class="sec"><h2>The daily routines (the secret sauce)</h2>
@@ -3531,15 +3531,17 @@ Built around <i>The Ontario Curriculum, Grades 1–8: Language (2023)</i>. All w
   b.addEventListener('change',function(){if(b.checked)state.progress[k]=true;else delete state.progress[k];save(K.state,state);updateBars();});});
  updateBars();
  /* read aloud */
- var synth=('speechSynthesis' in window)?window.speechSynthesis:null;var speakingBtn=null;
- if(!synth){[].forEach.call(document.querySelectorAll('[data-speak]'),function(b){b.hidden=true;});}
- function stopSpeak(){if(synth&&speakingBtn){try{synth.cancel();}catch(e){}speakingBtn.classList.remove('on');speakingBtn.textContent='🔊 Read it to me';speakingBtn=null;}}
+ var speakingBtn=null;
+ function stopSpeak(){if(speakingBtn){G1.hush();speakingBtn.classList.remove('on');speakingBtn.textContent='🔊 Read it to me';speakingBtn=null;}}
  function toggleSpeak(btn){
-  if(!synth)return;if(speakingBtn===btn){stopSpeak();return;}stopSpeak();
-  var body=btn.closest('.blk').querySelector('.blk-body');var clone=body.cloneNode(true);
-  [].forEach.call(clone.querySelectorAll('textarea,.ta,.gridwrap,.drawbox'),function(n){n.remove();});
-  var txt=clone.innerText||clone.textContent||'';
-  try{var u=new SpeechSynthesisUtterance(txt);u.rate=0.9;u.lang='en-CA';u.onend=function(){stopSpeak();};synth.speak(u);speakingBtn=btn;btn.classList.add('on');btn.textContent='⏹ Stop reading';}catch(e){}
+  if(speakingBtn===btn){stopSpeak();return;}stopSpeak();
+  speakingBtn=btn;btn.classList.add('on');btn.textContent='⏹ Stop reading';
+  G1.say(blockLines(btn),function(){if(speakingBtn===btn)stopSpeak();});
+ }
+ /* the paragraphs, headings and list items of a block, without the boxes to write in */
+ function blockLines(btn){
+  var each='p,li,h4,h5,td,th,b.co-t';
+  return [].filter.call(btn.closest('.blk').querySelector('.blk-body').querySelectorAll(each),function(n){return !n.querySelector(each)&&!n.closest('.ta,.gridwrap,.drawbox');});
  }
  /* start */
  showStrand(load(K.strand,'start'),false);

@@ -169,8 +169,9 @@
       text.tabIndex = -1;
       if (at) text.focus({ preventScroll: true });
       var tools = el('div', 'g1-tools', null, box);
-      if (G1.canSpeak && G1.subject !== 'fr') button('🔊 Read it to me', function () { G1.speak(q.q.replace('\n', '. ') + '. ' + (q.o ? q.o.join(', or ') : '')); }, tools, 'g1-quiet');
-      if (q.h) button('💡 Hint', function () { say('', '', q.h); }, tools, 'g1-quiet');
+      var things = function () { return q.q.split('\n').concat(q.o ? [].slice.call(area.children) : []); };
+      G1.reader(tools, things);
+      if (q.h) button('💡 Hint', function () { say('', '', q.h); if (G1.reading()) G1.say([q.h]); }, tools, 'g1-quiet');
       var area = el('div', q.o ? 'kl-opts' : 'kl-row', null, box), msg = el('div', '', null, box);
       msg.setAttribute('aria-live', 'polite');
 
@@ -209,6 +210,7 @@
         input.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } };
         button('Check', check, area, 'kl-btn');
       }
+      if (G1.reading()) G1.say(things());
     }
 
     function finish() {
@@ -231,8 +233,9 @@
 
   /* Practice for one lesson, inside box. key: where the stars are saved. */
   G1.practice = function (box, id, key, after) {
-    function menu() { box.textContent = ''; levels(box, key, function (l) { return LENGTH[l] + ' questions'; }, start); }
-    function start(level) { run(box, { level: level, list: choose(G1.questions(id, level), LENGTH[level]), key: key, again: start, menu: menu, after: after }); }
+    function list(level) { return choose(G1.questions(id, level), LENGTH[level]); }
+    function menu() { box.textContent = ''; el('h2', '', 'Pick your level', box); levels(box, key, function (l) { return list(l).length + ' questions'; }, start); }
+    function start(level) { run(box, { level: level, list: list(level), key: key, again: start, menu: menu, after: after }); }
     menu();
   };
 
