@@ -131,7 +131,7 @@ def record(model, lines_file, clips, worker=0, workers=1):
             say = lambda s: kokoro.create(s, voice=VOICES[voice][0], speed=SPEED[lang], is_phonemes=True)[0]
             if few <= 3:
                 try:
-                    audio = cut_lead(say(LEAD[lang] + said + ("" if said[-1] in ".?!" else ".")))
+                    audio = cut_lead(say(LEAD[lang] + said + ("" if said[-1] in ".?!," else ".")))
                 except ValueError:
                     audio = say(said)
             else:
