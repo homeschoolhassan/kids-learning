@@ -1,0 +1,294 @@
+== g2-fables | 2 | Language | Reading and listening | Fables with a lesson
+A fable is a short story that teaches a lesson. The characters are often animals that talk and act like people. Many well-known fables are said to come from a man named Aesop, who lived in Greece a very long time ago. People told his stories aloud before they were ever written down.
+
+Here is one of them. A hare laughed at a tortoise because she was so slow. "Do you ever get anywhere?" he asked. "Yes," said the tortoise, "and I will race you to prove it."
+
+The hare ran off as fast as the wind. Soon he was so far ahead that he could not see the tortoise at all. "I have plenty of time," he said. He lay down under a tree and fell asleep.
+
+The tortoise did not stop. Step by step, she walked down the road. She passed the hare while he was snoring.
+
+When the hare woke up, he ran as fast as he could. It was too late. The tortoise had already crossed the finish line!
+
+The lesson of a fable is called the moral. In this one, the moral is that slow and steady wins the race. It means that if you keep trying, you can do better than someone who is quick but careless.
+
+People all over the world tell stories like this. In West Africa, many tales are about a clever spider named Anansi. When you read a fable, ask yourself, "What did the character learn? How can that help me?"
+* fable = a short story that teaches a lesson
+* lesson = something that you learn
+* tortoise = a slow animal with a hard shell that lives on land
+* steady = going on without stopping or changing
+* moral = what a story teaches us
+* careless = not thinking about what you are doing
+? What does a fable do? | It teaches a lesson | It tells the news | It gives directions | The lesson is called the moral.
+? Why did the hare stop? | He thought he had plenty of time | He hurt his foot | He was lost | He was far ahead, so he fell asleep.
+? What did the tortoise do while the hare slept? | She kept walking | She slept too | She went home | Step by step, she passed him.
+? What is the moral of the story? | Keep trying and do not be careless | Always run fast | Never race a friend | Slow and steady wins the race.
+? Who is Anansi? | A clever spider in West African tales | A Greek writer | The hare in the story | Many tales from West Africa are about him.
+& Tell about a time when you kept trying at something hard. What happened? | A good answer tells what was hard, what you did again and again, and how it turned out.
+
+== g2-silent | 2 | Language | Words and writing | Words with silent letters
+Say the word knee. What sound do you hear first? You hear the sound of n. But look at how the word is written. It starts with a k! The k is there, but it does not make a sound. It is a silent letter.
+
+English has many silent letters. The k is silent at the start of know, knock and knife. The w is silent at the start of write and wrong. The b is silent at the end of lamb, climb and thumb.
+
+Why do we write letters that we do not say? Long ago, people did say many of them. They said the k in knee and knife. Over hundreds of years, the way people spoke changed. But the spelling stayed the same. So a silent letter is like a footprint from the past.
+
+Some silent letters have a job to do. Look at the word hop. Now add an e to the end, and you get hope. You do not hear the e, but it changes the sound of the o. A silent e does the same thing in cap and cape, and in kit and kite.
+
+How can you remember silent letters? You can say the word in a funny way in your head. Say "k-nee" or "lam-b" when you write it. You can also learn words in families. Knee, kneel and knock all start with the same two letters.
+
+Be a word detective. As you read today, look for a letter that is hiding without a sound!
+* silent = making no sound
+* knee = the part in the middle of your leg that bends
+* knife = a tool for cutting
+* climb = to go up something
+* thumb = the short, thick finger on your hand
+* wrong = not right
+? What is a silent letter? | A letter we write but do not say | A letter we shout | A letter at the start of a name | The k in knee is silent.
+? Which letter is silent in climb? | b | c | l | We say it as if it ended with m.
+? Why does knife have a k? | People used to say it | It is a mistake | It makes the word longer | The way we speak changed, but the spelling stayed.
+? What does the silent e do in hope? | It changes the sound of the o | It makes its own sound | Nothing at all | Hop turns into hope.
+? How can you remember the spelling of lamb? | Say the b in your head as you write | Leave out the b | Write it with a k | Saying "lam-b" in a funny way helps.
+& Find three words with silent letters in a book. Which letter is silent in each? | You might find write with a silent w, night with a silent gh, or comb with a silent b.
+
+== g2-odd-even | 2 | Mathematics | Number | Odd and even
+Ten children are going on a trip. Their teacher says, "Find a partner!" Each child holds hands with one other child. There are five pairs, and nobody is left out. Ten is an even number. Even numbers can be put into pairs with none left over.
+
+Then one more child comes. Now there are eleven. They try to make pairs again. There are still five pairs, but one child has no partner. Eleven is an odd number. When you put an odd number into pairs, one is always left over. "I will be your partner," says the teacher.
+
+You do not have to make pairs every time. You can look at the last digit of a number. If it ends in 0, 2, 4, 6 or 8, the number is even. If it ends in 1, 3, 5, 7 or 9, the number is odd.
+
+This works for big numbers too. Look at 136. The last digit is 6, so it is even. It does not matter that the other digits are odd. Only the ones digit tells you.
+
+What happens when we add? Two even numbers make an even number, because all the pairs stay together. Two odd numbers also make an even number! Each one has a single left over, and those two make a new pair. Try it with 3 and 5.
+
+Now look at the houses on a street. In many towns, the even numbers are on one side and the odd numbers are on the other. That makes it easier for the mail carrier to find your door. Is your house number odd or even?
+* even = able to be put into pairs with none left over
+* odd = having one left over when put into pairs
+* partner = a person you do something with
+* pairs = groups of two
+* number = a word or sign that tells how many
+* street = a road with houses or shops
+? What is an even number? | One that makes pairs with none left | One that always has one left | One that is very big | Ten children made five pairs.
+? Which number is odd? | 27 | 14 | 30 | It ends in 7.
+? Which digit tells you if 136 is even? | The 6 | The 1 | The 3 | Look only at the ones digit.
+? What do you get when you add two odd numbers? | An even number | An odd number | Zero | The two that are left over make a new pair.
+? Why can house numbers help a mail carrier? | Odd and even are often on different sides | All houses are even | They are painted red | That makes a door easier to find.
+& Count the shoes by your door. Is the number odd or even? What would an odd number tell you? | Shoes come in pairs, so the number should be even. If it is odd, one shoe is missing!
+
+== g2-quarter-hour | 2 | Mathematics | Shape, measurement and money | Telling time to the quarter hour
+Ravi's grandfather has an old clock on the wall. It has a round face, twelve numbers and two hands. Ravi wants to learn how to read it.
+
+"Start with the short hand," says Grandpa. "It is the hour hand. It moves slowly from one number to the next. The long hand is the minute hand. It goes all the way around in one hour. That is sixty minutes."
+
+When the long hand points straight up to the 12, it is exactly the hour. If the short hand is on the 3, it is three o'clock.
+
+Grandpa draws a circle and cuts it into four equal parts. Each part is a quarter. A quarter of an hour is fifteen minutes. "Think of the clock like a pie," he says.
+
+When the long hand is on the 3, it has gone a quarter of the way. We say it is a quarter past the hour. When it is on the 6, it has gone half of the way. We say half past. When it is on the 9, there is one quarter left to go. We say a quarter to the next hour.
+
+Ravi looks at the clock. The long hand is on the 9. The short hand is almost at the 4. "It is a quarter to four!" he says. On his mother's phone, the same time is written as 3:45.
+
+"Well done," says Grandpa. "At four o'clock we will go to the park. How many minutes do you have to find your shoes?" Ravi counts by fives and smiles. "Fifteen!"
+* clock = something that shows the time
+* minute = a short time made of sixty seconds
+* hour = sixty minutes
+* quarter = one of four equal parts
+* circle = a round shape
+* almost = nearly
+? Which hand shows the hour? | The short hand | The long hand | Both hands | The long hand shows the minutes.
+? How many minutes are in a quarter of an hour? | Fifteen | Thirty | Four | Sixty minutes in four equal parts is fifteen each.
+? Where is the long hand at half past? | On the 6 | On the 3 | On the 12 | It has gone half of the way around.
+? What time is a quarter to four? | 3:45 | 4:15 | 4:45 | There are fifteen minutes left until four o'clock.
+? How long did Ravi have to find his shoes? | Fifteen minutes | One hour | Five minutes | It was 3:45, and they would leave at 4:00.
+& What do you do at a quarter past seven in the morning? What about at a quarter to eight at night? | You may be eating breakfast at 7:15. At 7:45 at night you may be getting ready for bed.
+
+== g2-camouflage | 2 | Science | Living things | Camouflage
+Look closely at a brown twig on a tree. It has bumps like a twig. It is thin like a twig. But wait. It has legs! It is a stick insect, and it is hiding in plain sight.
+
+When an animal looks like the place where it lives, we call that camouflage. It helps the animal stay alive in two ways.
+
+Some animals use camouflage to hide from danger. A young deer has white spots on its brown back. When it lies still on the forest floor, the spots look like bits of sunlight. A hungry coyote may walk right by. A flounder is a flat fish that can change its colour to match the sand under it.
+
+Other animals use camouflage to catch food. A polar bear's fur looks white, like the snow and ice. A seal may not see the bear until it is very near. A tiger has dark stripes that look like shadows in tall grass.
+
+Some animals change with the seasons. In summer, a snowshoe hare is brown like the earth. In winter, it grows a white coat to match the snow. The change takes about ten weeks. If the snow comes late, the white hare is easy to see on the brown ground, and it is in danger.
+
+An animal does not choose its colour the way you choose a shirt. Animals that are hard to see are more likely to live and have babies. The babies often look like their parents. Over a very long time, more and more of the animals match their home.
+
+Next time you are outside, stand still and look slowly. Who might be hiding?
+* camouflage = looking like the place around you, so you are hard to see
+* hide = to go where no one can see you
+* danger = something that can hurt you
+* stripes = long thin lines of colour
+* forest = a place with many trees
+* winter = the coldest season
+? What is camouflage? | Looking like the place around you | Running very fast | Sleeping all winter | It makes an animal hard to see.
+? How do spots help a young deer? | They look like bits of sunlight | They keep it warm | They help it run | A coyote may walk right by.
+? Why does a polar bear need camouflage? | To catch food | To hide from seals | To stay cool | A seal may not see it until it is very near.
+? What happens to a snowshoe hare in winter? | It grows a white coat | It flies south | It loses its ears | The white fur matches the snow.
+? When is a white hare in danger? | When the snow comes late | When it snows a lot | When it is asleep | It is easy to see on the brown ground.
+& If you had to hide in your bedroom, what colours and patterns would you wear? | You would match the things around you, such as the pattern on your blanket or the colour of the wall.
+
+== g2-pulleys | 2 | Science | Matter, energy and structures | Pulleys
+Amina watches the flag go up at her school. The caretaker stands on the ground and pulls a rope down. As the rope comes down, the flag goes up! How can that be?
+
+At the top of the pole there is a pulley. A pulley is a wheel with a groove around its edge. A rope sits in the groove. When you pull one end of the rope, the wheel turns and the other end moves.
+
+A pulley is a simple machine. A simple machine makes work easier. It is hard to lift a heavy thing straight up. With a pulley at the top, you can pull down instead. Pulling down is easier, because your own weight helps you.
+
+If you use two or more pulleys together, you can lift something very heavy with a smaller pull. But you have to pull much more rope. That is the trade. You use less force, but you pull for a longer way.
+
+People have used pulleys for a very long time. Sailors use them to raise the sails on a ship. Builders use them on tall cranes to lift steel beams. There may even be a pulley in your home, if you have window blinds that go up when you pull a cord.
+
+Amina makes her own. She puts a string over a smooth, round stick and ties a small basket to one end. She pulls the string, and up goes her toy bear. A real wheel would work better, because it turns with the rope. The stick rubs, and rubbing makes the job harder.
+
+What would you lift with a pulley?
+* pulley = a wheel with a rope that helps us lift things
+* wheel = something round that turns
+* machine = something that helps us do work
+* rope = a thick, strong string
+* heavy = hard to lift
+* easier = not as hard
+? What is a pulley? | A wheel with a rope in its groove | A long ramp | A kind of flag | When you pull the rope, the wheel turns.
+? What happens to the flag when the rope is pulled down? | It goes up | It goes down | It falls off | The other end of the rope moves the other way.
+? Why is it easier to pull down? | Your own weight helps you | The rope is short | The flag is heavy | You can lean on the rope.
+? What is the trade when you use more pulleys? | You pull more rope | You need more force | The load gets heavier | You use less force but pull for a longer way.
+? Why would a wheel work better than Amina's stick? | It turns, so there is less rubbing | It is made of wood | It is bigger | Rubbing makes the job harder.
+& Where could a pulley help someone in your home or town? | It could lift a bucket to a tree house, raise a blind, or lift bricks at a building site.
+
+== g2-eid | 2 | Social Studies | Changing traditions | Eid
+Yusuf wakes up early. He can smell something sweet from the kitchen. Then he remembers. Today is Eid!
+
+Eid al-Fitr is a special day for Muslims. It comes at the end of Ramadan. During the month of Ramadan, many Muslims do not eat or drink from dawn until sunset. This is called fasting. Young children and people who are sick do not have to fast. It is a month for praying, being thankful and helping others.
+
+How do people know when Eid comes? The Muslim calendar follows the moon. When the thin new moon is seen, Ramadan is over. This is why Eid comes on a different date each year.
+
+Yusuf puts on his new clothes. His family goes to a big prayer with many other people. "Eid Mubarak!" they say to each other. It means "Blessed Eid." Before the prayer, families give food or money so that people in need can enjoy the day too.
+
+After that, there are visits, hugs and lots of food. Yusuf's grandmother grew up in Nigeria, and she makes spicy jollof rice. His friend Hana's family comes from Pakistan, and they make sweet noodles cooked in milk. Families keep the same day in many ways.
+
+Grandma tells Yusuf about Eid when she was a girl. "We walked from house to house to greet everyone," she says. "Now I greet my sisters on the phone." Some parts of a tradition stay the same, and some parts change.
+
+A tradition is something that people do year after year and pass on to their children. What traditions does your family have?
+* tradition = something a family or group does year after year
+* prayer = words said to God
+* special = not like other days or things
+* thankful = glad for what you have
+* calendar = a list of the days and months
+* family = parents, children and other people related to you
+? When is Eid al-Fitr? | At the end of Ramadan | On the first day of school | In the middle of Ramadan | It comes when the month of fasting is over.
+? What does fasting mean here? | Not eating or drinking from dawn until sunset | Running quickly | Eating sweet food | Many Muslims fast during Ramadan.
+? Why does the date of Eid change each year? | The calendar follows the moon | People vote on it | It depends on the weather | The new moon shows that Ramadan is over.
+? Why do families give food or money before the prayer? | So people in need can enjoy the day | To buy new clothes | To pay for the phone | Eid is a day for everyone.
+? How has Grandma's tradition changed? | She greets her sisters on the phone | She no longer keeps Eid | She stopped cooking | When she was a girl, she walked from house to house.
+& What is one tradition in your family? Has it changed since your grandparents were young? | You could tell about a food, a song or a visit. Ask an older person what was the same and what was different.
+
+== g2-continents | 2 | Social Studies | Global communities | The seven continents
+Imagine that you are an astronaut. You look down at Earth from space. Most of it is blue. That is the water. The big pieces of land are green, brown and white. The biggest pieces of land are called continents. There are seven of them.
+
+Asia is the largest. More than half of the people in the world live there. India, China and Japan are countries in Asia.
+
+Africa is the second largest. It has more than fifty countries. The Sahara, the biggest hot desert in the world, is in the north of Africa. Lions, elephants and giraffes live in Africa.
+
+North America is where you will find Canada, the United States and Mexico. South America is joined to it by a thin piece of land. The Amazon, the largest rain forest in the world, is in South America.
+
+Europe is small, but it has many countries, such as France, Italy and Poland. Europe and Asia are joined together, with no ocean between them.
+
+Australia is the smallest continent. Kangaroos and koalas live there in the wild.
+
+The last one is Antarctica. It is at the very bottom of the globe, and it is covered in thick ice. No one lives there all their life. Scientists come to study the ice and the weather, and then they go home. Penguins live there, but polar bears do not. Polar bears live at the other end of the world!
+
+Here is a trick. The names of six of the continents start and end with the letter a, if you count North America and South America by their last word. Which one does not?
+* continent = one of the seven big pieces of land on Earth
+* largest = the biggest of all
+* countries = lands with their own people and leaders
+* desert = a very dry place where little rain falls
+* ocean = a very large area of salt water
+* globe = a ball with a map of the world on it
+? How many continents are there? | Seven | Five | Fifty | They are the biggest pieces of land on Earth.
+? Which is the largest continent? | Asia | Australia | Europe | More than half of the world's people live there.
+? On which continent is Canada? | North America | South America | Europe | The United States and Mexico are there too.
+? Why does no one live all their life in Antarctica? | It is covered in thick ice | It is too small | It is too hot | Scientists visit to study it, and then they go home.
+? Which continent does not start and end with a? | Europe | Africa | Asia | It starts and ends with e.
+& If you could visit one continent, which would it be? What would you want to see? | Name the continent and one thing that is found there, such as the Amazon rain forest in South America.
+
+== g2-bones | 2 | Health | Healthy living | Bones
+Tap your knee. Feel the top of your head. Under your skin, there is something hard. Those are your bones!
+
+A grown-up has 206 bones. A baby has more than that, about 300! As the baby grows, some of the small bones join together to make bigger ones.
+
+All of your bones together are called your skeleton. Your skeleton has three big jobs. First, it holds you up. Without bones, you would flop like a wet towel. Second, it protects the soft parts inside you. Your skull is like a helmet for your brain. Your ribs are like a cage around your heart and lungs. Third, your bones help you to move. Muscles pull on them, and they bend at the joints. Your elbows and knees are joints.
+
+The longest bone in your body is in the top part of your leg. The smallest bones are deep inside your ear. The very smallest is about as big as a grain of rice!
+
+Bones look like dry sticks, but they are alive. They grow when you grow. If a bone breaks, it can heal. A doctor may put on a hard cast to keep the bone still while it mends.
+
+You can help your bones to be strong. Run, jump and climb, because bones get stronger when you use them. Eat foods with calcium, such as milk, yogurt, beans and leafy greens. Spend time outdoors. And wear a helmet when you ride your bike, so your skull stays safe.
+
+How many bones can you feel in one finger? Bend it and count!
+* bones = the hard parts inside your body
+* skeleton = all the bones in your body
+* skull = the bones of your head
+* brain = the part of your body that thinks
+* muscles = the parts of your body that pull and make you move
+* strong = having a lot of power
+? What is your skeleton? | All of your bones together | The skin on your arm | A kind of muscle | It holds you up.
+? Who has more bones, a baby or a grown-up? | A baby | A grown-up | They have the same | Some of a baby's bones join together as it grows.
+? What do your ribs protect? | Your heart and lungs | Your brain | Your knees | They are like a cage around them.
+? Where are the smallest bones? | In your ear | In your toe | In your leg | The very smallest is about as big as a grain of rice.
+? How can you make your bones stronger? | Run, jump and climb | Sit still all day | Wear a cast | Bones get stronger when you use them.
+& What would it be like to have no bones? What could you not do? | You could not stand, run or hold a cup, and the soft parts inside you would not be safe.
+
+== g2-new-friend | 2 | Health | Safety and feelings | Making a new friend
+It is Sofia's first day at a new school. Her stomach feels funny, as if it is full of butterflies. Everyone seems to know each other. At recess, she stands by the fence and looks at her shoes.
+
+Across the yard, Daniel sees her. He remembers when he was new. He felt lonely too. He walks over and says, "Hi, I am Daniel. Would you like to play with us?"
+
+Sofia wants to say yes, but the word gets stuck. She only nods. That is enough. Daniel shows her how to play four square. When she misses the ball, nobody laughs. "I missed it ten times on my first day," says Daniel.
+
+Making a friend can feel scary, but there are small things that help. You can smile and say your name. You can ask a question, such as "What do you like to draw?" You can ask to join a game. If someone says no, it hurts, but it does not mean that nobody likes you. You can try again with someone else.
+
+You can also be the one who helps. Look for someone who is alone. Ask that person to sit with you. Listen when they talk. A good friend shares, takes turns, keeps promises and says sorry.
+
+You do not have to like all the same things. Daniel loves soccer, and Sofia loves to draw. At lunch, she draws a picture of Daniel kicking a ball right over the moon. He laughs and laughs.
+
+The next morning, Sofia's stomach feels fine. She runs through the gate. Someone is waiting for her.
+* friend = someone you like and trust
+* lonely = sad because you are alone
+* recess = a time to play at school
+* listen = to pay attention to what you hear
+* promises = things you say you will surely do
+* laughs = makes a happy sound
+? How does Sofia feel at first? | Nervous and alone | Angry | Sleepy | Her stomach feels funny, and she stands by the fence.
+? Why does Daniel go to her? | He remembers when he was new | The teacher told him to | He wants her ball | He felt lonely on his first day too.
+? What does Daniel do when Sofia misses the ball? | He tells her that he missed it too | He laughs at her | He stops the game | He missed it ten times on his first day.
+? What can you do if someone says no? | Try again with someone else | Never ask again | Shout at them | It does not mean that nobody likes you.
+? Do friends have to like all the same things? | No | Yes | Only at school | Daniel loves soccer, and Sofia loves to draw.
+& Who might be lonely at your school or in your street? What could you do tomorrow? | You could say hello, ask a question, or invite that person to play or to sit with you.
+
+== g2-instrument | 2 | Arts | The Arts | Making an instrument
+Put your fingers on your throat and hum. Do you feel something shake? Sound is made when something shakes very fast. This shaking is called vibration. All musical instruments make sound by making something vibrate.
+
+There are different families of instruments. You hit or shake some of them, such as drums and maracas. You blow into others, such as flutes and trumpets. Others have strings that you pluck or rub, such as guitars and violins.
+
+You can make your own instruments from things at home. For a shaker, put a handful of dry rice in a small bottle and close the lid tightly. Shake it. Now try dry beans. Does it sound louder? Does it sound lower?
+
+For a drum, turn over an empty tin or a plastic tub. Tap it with your hands and then with a wooden spoon. Tap the middle and then the edge. You can get more than one sound from the same drum.
+
+For a guitar, find an empty box with no lid. Stretch some rubber bands around it. Use thick ones and thin ones. Pluck them one at a time. The thin bands and the tight bands make higher notes. The thick, loose ones make lower notes. The box helps too. It makes the sound louder, just like the wooden body of a real guitar.
+
+Now you have a band! Ask your family to play with you. One person keeps a steady beat on the drum. Another person plays the shaker. Someone else can sing.
+
+Start softly, get louder, and then stop all at the same time. What will you call your band?
+* instruments = things you use to play music
+* musical = having to do with music
+* drum = something you hit to make a beat
+* guitar = an instrument with strings
+* louder = making more noise
+* rubber = something that can stretch
+? How is sound made? | Something shakes very fast | Something stays still | Something gets cold | The fast shaking is called vibration.
+? How do you play a flute? | You blow into it | You hit it | You pluck it | Trumpets are played by blowing too.
+? Which rubber band makes a higher note? | A thin, tight one | A thick, loose one | They all sound the same | Thin and tight bands make higher notes.
+? What does the box do for the guitar? | Makes the sound louder | Makes the bands thick | Stops the sound | A real guitar has a wooden body for this.
+? How can one drum make different sounds? | Tap it in different places | Paint it | Close its lid | The middle and the edge sound different.
+& What could you use in your kitchen to make a high sound and a low sound? | Tap a small glass and a big pot with a spoon, with a grown-up's help. Small things often sound higher.

@@ -25,7 +25,7 @@ RATE = 24000
 # Folder in site/voice: (Kokoro voice, language). voice.js lists the same folders.
 VOICES = {"woman": ("af_heart", "en"), "man": ("am_michael", "en"), "french": ("ff_siwis", "fr")}
 PER_PACK = 16
-# The model puts a stray "uh" before a very short phrase. So those are recorded after a lead-in
+# The model puts a stray "uh" before a very short phrase, and before any French one. So those are recorded after a lead-in
 # ("Here is the next word in the list." or "Voici le mot suivant."), and cut out at the pause.
 LEAD = {"en": "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd ɪn ðə lˈɪst. ", "fr": "vwasˈi lə mˈo sɥivˈɑ̃. "}
 SPEED = {"en": 0.82, "fr": 0.82}
@@ -129,9 +129,9 @@ def record(model, lines_file, clips, worker=0, workers=1):
             if text == "a":
                 said = "ˈA"
             say = lambda s: kokoro.create(s, voice=VOICES[voice][0], speed=SPEED[lang], is_phonemes=True)[0]
-            if few <= 3:
+            if few <= 3 or lang == "fr":
                 try:
-                    audio = cut_lead(say(LEAD[lang] + said + ("" if said[-1] in ".?!" else ".")))
+                    audio = cut_lead(say(LEAD[lang] + said + ("" if said[-1] in ".?!," else ".")))
                 except ValueError:
                     audio = say(said)
             else:

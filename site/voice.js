@@ -60,7 +60,7 @@ window.Voice = window.Voice || (() => {
   const find = (line) => recording(line.text, line.lang.slice(0, 2)).catch(() => null);
 
   /* ---- playing ---- */
-  const sentences = (text) => text.replace(/([.!?…]["”’)]*)\s+(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').map((s) => s.trim()).filter(Boolean);
+  const sentences = (text) => text.replace(/([.!?…]["”’)]*)\s+(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').map((s) => s.trim()).filter((s) => /[\p{L}\d]/u.test(s)); /* not a quotation mark by itself */
 
   function playBlob(blob, o) {
     return new Promise((done, fail) => {
@@ -130,7 +130,8 @@ window.Voice = window.Voice || (() => {
         if (lines[k + 1]) lines[k + 1].blob ??= find(lines[k + 1]);
         if (paused) await new Promise((go) => { waiting = go; });
         if (mine !== run) return;
-        if (blob) await playBlob(blob, o).catch(() => mine === run && playDevice(lines[k], o));
+        /* Before the first tap a browser may refuse to play. That is no reason to use the device's voice. */
+        if (blob) await playBlob(blob, o).catch(() => mine === run && navigator.userActivation?.hasBeenActive !== false && playDevice(lines[k], o));
         else await playDevice(lines[k], o);
         if (mine !== run) return;
       }

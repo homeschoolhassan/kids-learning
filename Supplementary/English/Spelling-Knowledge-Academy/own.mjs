@@ -42,9 +42,9 @@ export function suggestWords(text, known = () => false) {
   );
   return list.filter((w) => best.has(w));
 }
-const size = (s) => s.split(" ").length;
+export const size = (s) => s.split(" ").length;
 /* Short screens: a new part starts after about 50 words, at the end of a sentence. */
-function parts(text) {
+export function parts(text) {
   const list = [];
   let now = [];
   for (const s of sentences(text)) {
@@ -72,11 +72,11 @@ export function pieces(sentence) {
   });
   return [...list, now.join(" ")];
 }
-const has = (sentence, word) =>
+export const has = (sentence, word) =>
   splitWords(sentence).some(
     (w, i) => i % 2 && w.toLowerCase() === word.toLowerCase(),
   );
-function questions(all, words) {
+export function questions(all, words) {
   const pool = [
       ...new Set([
         ...words,
