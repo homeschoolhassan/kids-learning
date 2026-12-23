@@ -29,19 +29,10 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;p
 .exp button{background:var(--leaf)}
 #msg{background:#FFF1CF;border-radius:14px;padding:12px 16px;font-weight:700}
 @media (max-width:800px){main{grid-template-columns:1fr;height:auto}#list{max-height:50vh}}
-</style><style id="home-btn-style">
-#home-btn{position:fixed;top:12px;left:12px;z-index:99999;
-  background:#0b3d5e;color:#fff;border:none;border-radius:8px;
-  padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer;
-  text-decoration:none;display:flex;align-items:center;gap:6px;
-  box-shadow:0 2px 8px rgba(0,0,0,.35);font-family:'Fredoka One',sans-serif;
-  transition:background .2s;}
-#home-btn:hover{background:#1d6ef5;}
-</style>
+</style><link rel="stylesheet" href="../site/nav.css">
 </head>
 <body>
-<a id="home-btn" href="../index.html">🏠 Home</a>
-
+<script src="../site/nav.js"></script>
 <header><h1>🎙️ Ìjàpá Recording Studio</h1><span class="grow">Record each word once in your own voice. The children will hear you in every game.</span><span id="total"></span><div id="bar"><i></i></div></header>
 <main><div id="list"></div><div id="side"><div id="card"></div>
 <div id="msg" hidden></div>

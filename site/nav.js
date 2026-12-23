@@ -1,0 +1,197 @@
+/* Shared by every page: the course list, the bar at the top, the "All courses"
+   menu and the "Keep learning" links at the end of a page.
+
+   TO ADD A COURSE: add one entry to the `courses` of a subject below.
+     id      never change it once published (it remembers the last visit)
+     path    the file, from the top folder of the site
+     icon    a name from ICONS, or one to three characters
+     color   optional, when it should differ from the subject's color
+     app     true for full-screen apps, which get no links at the end
+   Then put these two lines in the new page (adjust the ../ to its folder):
+     in <head>:            <link rel="stylesheet" href="../site/nav.css">
+     just after <body>:    <script src="../site/nav.js"></script>
+   Build the page itself from the classes in site/course.css.                 */
+(() => {
+if (window.KL) return;
+
+const G1 = 'Ontario-curriculum/Elementary/Grade1/';
+const SUBJECTS = [
+  { id: 'grade-1', name: 'Grade 1', color: '#c8402f',
+    about: 'All seven Ontario curriculum subjects, taught lesson by lesson.',
+    courses: [
+      { id: 'g1-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G1 + 'language-grade1-guide.html', about: 'Listening, speaking, reading and writing' },
+      { id: 'g1-math', color: '#0b7f78', name: 'Mathematics', icon: '1+2', path: G1 + 'mathematics.html', about: 'Numbers, patterns, data, shapes and money' },
+      { id: 'g1-science', color: '#2f7a3a', name: 'Science', icon: 'leaf', path: G1 + 'Grade 1 Science.html', about: 'Living things, energy, materials and seasons' },
+      { id: 'g1-social', color: '#5a4fc4', name: 'Social Studies', icon: 'globe', path: G1 + 'social-studies-grade1-guide.html', about: 'People, places and communities' },
+      { id: 'g1-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G1 + 'arts-grade1-guide.html', about: 'Art, music, drama and dance' },
+      { id: 'g1-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G1 + 'health-physical-education-grade1-guide.html', about: 'Moving, playing and staying healthy' },
+      { id: 'g1-french', color: '#c8402f', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
+    ],
+    later: ['Kindergarten', 'Grades 2 to 8', 'High school'] },
+  { id: 'math', name: 'Math Games', color: '#1c67c4',
+    about: 'Extra practice with numbers, as games.',
+    courses: [
+      { id: 'compare-bars', name: 'Compare Bars', icon: 'bars', path: 'Supplementary/Mathemathics/Compare Bars.html', about: 'More, fewer and how many more, step by step' },
+      { id: 'multiplication', name: 'Multiplication Adventure', icon: 'times', path: 'Supplementary/Mathemathics/multiplication_adventure_updated.html', about: 'Learn the times tables, then race the clock' },
+      { id: 'place-value', name: 'Place Value Quest', icon: '345', path: 'Supplementary/Mathemathics/place-value-quest_5.html', about: 'What each digit is worth, up to trillions' },
+    ],
+    later: ['Money basics', 'Saving and goals', 'Giving (Sadaqah)'] },
+  { id: 'english', name: 'English', color: '#0b7f78',
+    about: 'Spelling, reading, writing and grammar.',
+    courses: [
+      { id: 'spelling', name: 'Spelling and Knowledge Academy', icon: 'abc', path: 'Supplementary/English/Spelling-Knowledge-Academy/index.html', about: 'Read, spell and write along in a notebook' },
+      { id: 'grammar', name: 'Grammar Quest', icon: '“ ”', path: 'Supplementary/grammar-quest.html', about: 'Eleven grammar worlds, from nouns to sentences' },
+    ] },
+  { id: 'quran', name: 'Quran', color: '#2f7a3a',
+    about: 'Learn the letters, join them and read the Quran.',
+    courses: [
+      { id: 'iqra', name: 'Iqra Path', icon: 'ا', app: true, path: 'Islam/Arabic/Quran Reader/Iqra Path.html', about: 'Letters and first words, then all 114 surahs with audio' },
+      { id: 'noor', name: 'Noor Path', icon: 'نور', app: true, path: 'Islam/noor-path/index.html', about: 'Joining letters, vowels and tajweed with Hilal' },
+    ],
+    later: ['Memorization (Hifz)', 'Pillars of Islam', 'Seerah', 'Adab and Akhlaq', 'Du’a and Dhikr'] },
+  { id: 'yoruba', name: 'Yoruba', color: '#a8560a',
+    about: 'Speak Yoruba with Ìjàpá the tortoise.',
+    courses: [
+      { id: 'ijapa', name: 'Ìjàpá’s Yoruba', icon: 'ẹ', app: true, path: 'Yoruba/Ijapa-Yoruba.html', about: 'Words, tones and phrases through games' },
+      { id: 'ijapa-studio', name: 'Recording Studio', icon: 'mic', app: true, path: 'Yoruba/Ijapa-Recording-Studio_1.html', about: 'For grown-ups: record the words in your own voice' },
+    ],
+    later: ['Ìjàpá stories', 'Proverbs (Òwe)'] },
+  { id: 'computers', name: 'Computers', color: '#5a4fc4',
+    about: 'How computers and AI work.',
+    courses: [
+      { id: 'beep', name: 'Beep’s AI Adventure', icon: 'robot', path: 'AI/AI-Adventure.html', about: 'Nine islands about computers, code and AI' },
+    ],
+    later: ['Block coding', 'Train your own AI'] },
+  { id: 'stories', name: 'Stories', color: '#b03468',
+    about: 'Books to read together.',
+    courses: [
+      { id: 'little-laws', name: 'Little Laws, Big Lessons', icon: 'bulb', path: 'Library/Murphy-laws.html', about: '19 short stories about how people think and grow' },
+    ],
+    later: ['Picture books', 'Reading log'] },
+];
+
+const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICONS = {
+  leaf: svg('<path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Z"/><path d="M5 19 14 10"/>'),
+  globe: svg('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/>'),
+  brush: svg('<path d="m14 11 6-7M9 13c3-1 5 1 4 4-1 3-5 4-9 3 2-1 2-2 2-4 0-1 1-3 3-3Z"/>'),
+  ball: svg('<circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.500h-5L8 11Z"/><path d="M12 3v5M20.500 9.500 16 11M17 19.500l-2.500-4M7 19.500l2.500-4M3.500 9.500 8 11"/>'),
+  bars: svg('<path d="M3 5h16v5H3zM3 14h9v5H3z"/><path d="M15 16.500h6" stroke-dasharray="1.500 3"/>'),
+  times: svg('<path d="M7 7l10 10M17 7 7 17" stroke-width="3.500"/>'),
+  mic: svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>'),
+  robot: svg('<rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 17h6M9 13h.01M15 13h.01"/>'),
+  bulb: svg('<path d="M9 17c0-3-3-4-3-8a6 6 0 0 1 12 0c0 4-3 5-3 8ZM10 21h4"/>'),
+  home: svg('<path d="m3 11 9-8 9 8M6 9v11h12V9M10 20v-6h4v6"/>'),
+  grid: svg('<rect x="4" y="4" width="6" height="6" rx="1.500"/><rect x="14" y="4" width="6" height="6" rx="1.500"/><rect x="4" y="14" width="6" height="6" rx="1.500"/><rect x="14" y="14" width="6" height="6" rx="1.500"/>'),
+  close: svg('<path d="M6 6l12 12M18 6 6 18"/>'),
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+
+/* Addresses work from any folder, on any host, with or without ".html". */
+const ROOT = new URL('../', document.currentScript.src);
+const plain = p => { try { p = decodeURIComponent(p); } catch (e) {} return p.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, ''); };
+const url = path => new URL(path.split('/').map(encodeURIComponent).join('/'), ROOT).href;
+const homeUrl = (route = '') => new URL(location.protocol === 'file:' ? 'index.html' : './', ROOT).href + (route && '#/' + route);
+
+const all = SUBJECTS.flatMap(s => s.courses.map(c => Object.assign(c, { subject: s, url: url(c.path) })));
+const here = plain(location.pathname);
+const course = all.find(c => plain(new URL(c.url).pathname) === here) || null;
+
+/* Remembers the last pages opened, for "Carry on" on the home page. */
+const RECENT = 'kl-recent-v1';
+const recent = () => { try { const r = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(r) ? r.filter(x => x && all.some(c => c.id === x.id)) : []; } catch (e) { return []; } };
+function remember() {
+  const list = [{ id: course.id, at: Date.now(), hash: location.hash }, ...recent().filter(x => x.id !== course.id)].slice(0, 6);
+  try { localStorage.setItem(RECENT, JSON.stringify(list)); } catch (e) {}
+}
+
+const icon = c => `<span class="ic" style="--c:${c.color || c.subject.color}" aria-hidden="true">${ICONS[c.icon] || `<b data-n="${[...c.icon].length}">${c.icon}</b>`}</span>`;
+const ICON_CSS = `.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:600 22px/1 Fredoka,Nunito,"Segoe UI",sans-serif}
+.ic svg{width:26px;height:26px}.ic b{font-weight:600}.ic b[data-n="3"]{font-size:17px}`;
+
+window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc };
+
+/* ---------- set up the page ---------- */
+const head = document.head;
+if (!document.querySelector('link[href*="site/nav.css"]')) head.insertAdjacentHTML('beforeend', `<link rel="stylesheet" href="${new URL('site/nav.css', ROOT).href}">`);
+if (!document.querySelector('link[href*="family=Fredoka:"]')) head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">');
+if (!document.querySelector('link[rel="icon"]')) head.insertAdjacentHTML('beforeend', `<link rel="icon" type="image/svg+xml" href="${new URL('site/icon.svg', ROOT).href}">`);
+
+const BASE = `*{box-sizing:border-box}:host{font:600 16px/1.3 Nunito,"Segoe UI",system-ui,sans-serif;color:#fff;text-align:left;direction:ltr;letter-spacing:normal}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #ffd24a;outline-offset:2px}h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}${ICON_CSS}`;
+
+/* ---------- the bar and the menu ---------- */
+const bar = document.createElement('kl-bar');
+const s = course && course.subject;
+bar.attachShadow({ mode: 'open' }).innerHTML = `<style>${BASE}
+nav{height:100%;display:flex;align-items:center;gap:4px;background:#16325c;padding:env(safe-area-inset-top,0px) max(10px,env(safe-area-inset-right,0px)) 0 max(10px,env(safe-area-inset-left,0px))}
+nav a,nav button{min-height:44px;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:12px;white-space:nowrap}
+nav a:hover,nav button:hover{background:#ffffff1f}nav svg{width:22px;height:22px;flex:none}
+.home{font:600 18px/1 Fredoka,Nunito,sans-serif}.home svg{color:#ffd24a}
+.sep{opacity:.5}.now{opacity:.85;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 8px;min-width:0}
+.menu{margin-left:auto;background:#ffd24a;color:#16325c;font-weight:700}nav .menu:hover{background:#ffe07d}
+@media(max-width:640px){.now,.now-sep{display:none}}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(440px,100vw);height:100dvh;max-height:none;max-width:none;background:#fff;color:#16243f;overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0b1a33a6}dialog :focus-visible{outline-color:#1c67c4}
+dialog[open]{animation:in .2s ease-out}@keyframes in{from{transform:translateX(40px);opacity:0}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
+.top{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 12px 8px 20px;z-index:1}
+h2{font:600 24px/1.1 Fredoka,Nunito,sans-serif}.top button{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#eaf0f8}.top svg{width:22px}
+section{padding:8px 12px 10px}h3 a{display:flex;align-items:center;min-height:40px;padding:0 8px;font:600 18px/1.2 Fredoka,Nunito,sans-serif;color:var(--c);border-radius:10px}h3 a:hover{text-decoration:underline}
+li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;border-radius:14px}li a:hover{background:#eaf0f8}li a[aria-current]{background:#fff0bf}
+.foot{padding:12px 20px calc(28px + env(safe-area-inset-bottom,0px))}.foot a{color:#1c67c4;text-decoration:underline;display:inline-flex;min-height:44px;align-items:center}
+</style>
+<nav aria-label="Site">
+  <a class="home" href="${homeUrl()}">${ICONS.home}${course ? 'Home' : 'Kids Learning'}</a>
+  ${s ? `<span class="sep" aria-hidden="true">/</span><a href="${homeUrl(s.id)}">${s.name}</a><span class="sep now-sep" aria-hidden="true">/</span><span class="now" aria-current="page">${course.name}</span>` : ''}
+  <button class="menu" aria-haspopup="dialog">${ICONS.grid}All courses</button>
+</nav>
+<dialog aria-label="All courses"><div class="top"><h2>All courses</h2><button aria-label="Close">${ICONS.close}</button></div>
+${SUBJECTS.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3><ul>${x.courses.map(c =>
+  `<li><a href="${c.url}"${c === course ? ' aria-current="page"' : ''}>${icon(c)}${c.name}</a></li>`).join('')}</ul></section>`).join('')}
+<p class="foot"><a href="${homeUrl('parents')}">For parents: back up progress</a></p></dialog>`;
+const root = bar.shadowRoot, menu = root.querySelector('dialog');
+root.querySelector('.menu').onclick = () => { menu.showModal(); const c = menu.querySelector('[aria-current]'); if (c) c.scrollIntoView({ block: 'center' }); };
+root.querySelector('.top button').onclick = () => menu.close();
+menu.onclick = e => { if (e.target === menu || e.target.closest('a')) menu.close(); };
+/* Pages listen for keys (space, arrows); don't let the bar or menu trigger them. */
+bar.addEventListener('keydown', e => e.stopPropagation());
+
+/* ---------- links at the end of a page ---------- */
+function addNext() {
+  if (!course || course.app) return;
+  const inSubject = s.courses, i = inSubject.indexOf(course);
+  let next = [...inSubject.slice(i + 1), ...inSubject.slice(0, i)].slice(0, 3);
+  let title = `More in ${s.name}`;
+  if (!next.length) { const k = SUBJECTS.indexOf(s); next = [1, 2, 3].map(n => SUBJECTS[(k + n) % SUBJECTS.length].courses[0]); title = 'Try something new'; }
+  const el = document.createElement('kl-next');
+  el.attachShadow({ mode: 'open' }).innerHTML = `<style>${BASE}
+  :host{clear:both;margin-top:48px}nav{background:#16325c;padding:32px max(20px,calc(50% - 520px)) calc(36px + var(--next-pad,0px) + env(safe-area-inset-bottom,0px))}
+  h2{font:600 24px/1.2 Fredoka,Nunito,sans-serif;margin-bottom:16px}
+  ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+  li a{height:100%;display:flex;align-items:center;gap:14px;background:#fff;color:#16243f;border-radius:16px;padding:14px;font-weight:700}li a:hover{background:#fff0bf}
+  .all{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;text-decoration:underline}</style>
+  <nav aria-label="Keep learning"><h2>${title}</h2><ul>${next.map(c => `<li><a href="${c.url}">${icon(c)}<span>${c.name}</span></a></li>`).join('')}</ul>
+  <a class="all" href="${homeUrl()}">Back to the home page</a></nav>`;
+  document.body.append(el);
+}
+
+function start() {
+  const old = document.getElementById('home-btn'); if (old) old.remove();
+  if (!bar.isConnected) document.body.prepend(bar);
+  addNext();
+}
+if (document.body) document.body.prepend(bar);
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+if (course) { document.documentElement.style.setProperty('--c', course.color || s.color); remember(); addEventListener('pagehide', remember); }
+
+/* A quick second tap can skip the fade between pages; that isn't an error. */
+for (const type of ['pagereveal', 'pageswap']) addEventListener(type, e => { if (e.viewTransition) e.viewTransition.ready.catch(() => {}); });
+
+/* Day or night, as chosen on the home page, for pages that support it. */
+try {
+  const t = localStorage.getItem('portal-theme');
+  if (t && course && ['iqra', 'place-value', 'grammar', 'little-laws'].includes(course.id)) document.documentElement.dataset.theme = t;
+} catch (e) {}
+})();

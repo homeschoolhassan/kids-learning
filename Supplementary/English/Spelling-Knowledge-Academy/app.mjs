@@ -281,7 +281,7 @@ function home() {
 ${l ? `<p>${l.subject} · ${l.title}</p>${plan.map((i) => (d.done.includes(i) ? "✓ " : "○ ") + (["Read " + p.goal + " min", "Write " + p.minutes + " min"][i] || names[i])).join(" · ")}` : "No lessons here yet. Try Grade 1 or 2."}
 <br>${l ? go(left[0] ?? 8, left.length ? "Continue today’s learning →" : "View my progress →") : go(9, "Choose a grade")}</div>
 <div class="ring" style="--done:${(100 * done) / (plan.length || 1)}%"><b>${done} / ${plan.length}<br>activities</b></div></section>
-${bar("🔥 " + streak() + " day streak", "⭐ " + mastered() + " words mastered", "📖 " + passed() + " / " + lessons.length + " starter topics", "↻ " + due().length + " words due")}
+${bar(...["🔥 " + streak() + " day streak", "⭐ " + mastered() + " words mastered", "📖 " + passed() + " / " + lessons.length + " starter topics", "↻ " + due().length + " words due"].map((x) => `<span>${x}</span>`))}
 <h2>Learning activities</h2><div class="grid">${names.map((n, i) => button(`<i aria-hidden="true">${["📖", "✍️", "🐝", "💡", "🔤", "🔎", "🗂️", "🧭", "🏅", "⚙️"][i]}</i><span>${n} ${d.done.includes(i) ? "✓" : ""}</span><small>${descriptions[i]}</small>`, () => show(i), "tile")).join("")}</div>`
   );
 }
