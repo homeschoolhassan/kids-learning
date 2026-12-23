@@ -57,6 +57,11 @@
       });
       box.classList.add('kl-opts');
       msg.textContent = '';
+      if (!G1.canSpeak || G1.subject === 'fr' || q.querySelector('.g1-quiet')) return;
+      var hear = G1.button('🔊 Read it to me', function () {
+        G1.speak(q.querySelector('legend').textContent + '. ' + [].map.call(box.children, function (b) { return b.textContent; }).join(', or '));
+      }, null, 'g1-quiet');
+      q.insertBefore(hear, box);
     });
 
     function finish() {
@@ -85,7 +90,8 @@
   G1.speak = function (text, lang, onend) {
     if (!G1.canSpeak) return;
     window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text.replace(/→/g, ', then ').replace(/_+/g, ' blank ').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, ''));
+    var u = new SpeechSynthesisUtterance(text.replace(/→/g, ', then ').replace(/_+/g, ' blank ').replace(/\/([^\s\/]+)\//g, ' $1, ')
+      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d_?])/g, ' minus ').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, ''));
     u.lang = lang || 'en-CA';
     u.rate = 0.9;
     if (onend) u.onend = onend;

@@ -569,6 +569,9 @@
       act.textContent = '';
       if (d.ask) el('p', 'g1-ask', d.ask, act);
       el('p', 'g1-how', HOW[d.kind], act);
+      if (G1.canSpeak && G1.subject !== 'fr') button('🔊 Read it to me', function () {
+        G1.speak([d.ask || '', HOW[d.kind]].concat([].map.call(area.querySelectorAll('.g1-now,button:not(:disabled)'), function (e) { return e.textContent; })).join('. '));
+      }, act, 'g1-quiet');
       var area = el('div', '', null, act), msg = el('p', 'g1-msg', '', act);
       msg.setAttribute('aria-live', 'polite');
       ACT[d.kind](area, d, function (t) { msg.textContent = t; }, function () {
