@@ -1,5 +1,7 @@
 import { validateProfile } from "./backup.mjs";
-import library from "./data/lessons.mjs";
+import first from "./data/lessons.mjs";
+import { listTopics, loadTopic } from "./topics.mjs";
+import { answer, isReady, levelWords, newLadder, nextWord, topLevel } from "./ladder.mjs";
 import {
   isPassage,
   limits,
@@ -48,6 +50,8 @@ const names = [
   "Parent settings",
   "Choose a passage",
   "Add your own passage",
+  "Word ladder",
+  "Spelling bee contest",
 ];
 const slugs = [
   "read",
@@ -62,6 +66,8 @@ const slugs = [
   "parents",
   "library",
   "add",
+  "ladder",
+  "contest",
 ];
 const about = [
   "Listen or read by yourself",
@@ -73,6 +79,20 @@ const about = [
   "Words to try again",
   "Six questions to find the right grade",
 ];
+about[12] = "New words at just the right level for you";
+about[13] = "Harder and harder words, until three are missed";
+/* What parents can choose from. The value is saved, so it stays as it is. */
+const subjects = [
+  ["All", "All subjects"],
+  ["Language", "Language"],
+  ["Mathematics", "Mathematics"],
+  ["Science", "Science and Technology"],
+  ["Social Studies", "Social Studies"],
+  ["Health", "Health and Physical Education"],
+  ["Arts", "The Arts"],
+  ["French", "French"],
+];
+const subjectName = (v) => subjects.find(([x]) => x === v)?.[1] || v;
 const grades = [1, 2, 3, 4, 5, 6, 7, 8],
   key = "academy-v1";
 function child(name) {
@@ -103,7 +123,10 @@ let db = JSON.parse(localStorage.getItem(key) || "null") || {
   pin: "",
 };
 db.own ??= [];
-/* Every lesson: the library, then the passages a parent added on this device. */
+/* Every lesson: the library, then the passages a parent added on this device.
+   Most of the library is only a title until it is opened (topics.mjs), so it can grow without slowing the start. */
+const { topics, planned } = await listTopics();
+const library = [...first, ...topics];
 let lessons;
 const gather = () => (lessons = [...library, ...db.own.map(makeLesson)]);
 gather();
@@ -165,9 +188,12 @@ const card = (i, num, title, note, done) =>
 const opts = (a) => a.map((v) => [v, v]);
 const voices = () =>
   audio?.getVoices().filter((v) => /^en/i.test(v.lang)) || [];
-let playing = false;
+let playing = false,
+  shared = false; // the shared player is reading
 function stop() {
   speechId++;
+  if (shared) window.Voice.stop();
+  shared = false;
   clearTimeout(autoTimer);
   playing = false;
   player.pause();
@@ -181,11 +207,37 @@ const recording = (text, slow) =>
     (window.Voice?.speaker() === "man" ? "voice/man/" : "voice/") + clip(text, slow),
     import.meta.url,
   ).href;
+/* The lesson a word being practised again came from, if it is a topic. */
+const source = () =>
+  mode === 6 && lessons.find((x) => x.id === p.bank[p.games[(l?.id || "") + 6]?.entry?.[0].toLowerCase()]?.from);
+const tongue = () => ((mode === 6 ? source() : mode < 6 && l)?.lang === "fr" ? "fr-CA" : "en-CA");
+/* True for words and passages that have no recording in this folder. */
+const notAcademys = () =>
+  mode >= 12 ||
+  (mode === 6
+    ? !!p.bank[p.games[(l?.id || "") + 6]?.entry?.[0].toLowerCase()]?.from
+    : mode >= 0 && mode < 6 && !!l?.pack);
 /* Plays the recording. The device's own voice is used only if a parent chose it or the recording can't load. */
 function speak(text, done, slow = false) {
   stop();
-  if (p.device || l?.own) return speakDevice(text, done, slow);
+  if (p.device || (l?.own && mode < 12)) return speakDevice(text, done, slow);
   const id = speechId;
+  // Topics and ladder words: the shared player has a recording, or reads them with the device's voice.
+  if (window.Voice && notAcademys()) {
+    shared = true;
+    return Voice.say(
+      {
+        text,
+        lang: tongue(),
+        onend: () => {
+          if (id !== speechId) return;
+          shared = false;
+          done?.();
+        },
+      },
+      { rate: p.rate * (slow ? 0.7 : 1), volume: p.volume },
+    );
+  }
   const fail = (e) => {
     if (id !== speechId || !playing || e?.name === "AbortError") return;
     playing = false;
@@ -213,8 +265,10 @@ function speakDevice(text, done, slow) {
     natural = list.filter((v) =>
       /natural|neural|premium|enhanced|siri/i.test(v.name),
     );
-  u.lang = "en-CA";
-  u.voice =
+  u.lang = tongue();
+  if (u.lang.startsWith("fr"))
+    u.voice = audio.getVoices().find((v) => /^fr/i.test(v.lang)) || null;
+  else u.voice =
     list.find((v) => v.name === p.device) ||
     natural.find((v) => /^en[-_]CA/i.test(v.lang)) ||
     natural[0] ||
@@ -238,12 +292,14 @@ function speakAll([first, ...rest], done, slow) {
 }
 function pause() {
   paused = true;
+  if (shared) return Voice.pause();
   player.pause();
   audio?.pause();
   clearTimeout(autoTimer);
 }
 function resume() {
   paused = false;
+  if (shared) return Voice.resume();
   if (playing) player.play().catch(() => {});
   audio?.resume();
   if (
@@ -261,7 +317,7 @@ function allowed() {
 const isNew = (x) => !timesRead(p.topics[x.id]);
 const topicOf = (id) =>
   (p.topics[id] ??= { para: 0, read: false, passed: false, seconds: 0 });
-const minutesFor = (x) => Math.max(1, Math.round(countWords(x) / pace(p)));
+const minutesFor = (x) => Math.max(1, Math.round((x.count ?? countWords(x)) / pace(p)));
 /* What this child can read now: the chosen grade and subject, and a parent's own passages. */
 const shelf = () =>
   lessons.filter(
@@ -332,7 +388,7 @@ function pickTopic(id) {
 function finish(i, score, total, more) {
   // Reading is done for the day when its minutes are used, which choose() decides.
   if (i && !d.done.includes(i)) d.done.push(i);
-  p.results.push({ day: day(), lesson: l.id, mode: i, score, total, ...more });
+  p.results.push({ day: day(), lesson: i < 12 && l ? l.id : "", mode: i, score, total, ...more });
   save();
 }
 setInterval(() => {
@@ -340,7 +396,7 @@ setInterval(() => {
     elapsed = Math.min(2, Math.floor((now - lastTime) / 1000));
   if (!elapsed) return;
   lastTime = now;
-  if (document.hidden || paused || !t || mode < 0 || mode > 7) return;
+  if (document.hidden || paused || mode < 0 || (mode > 7 && mode < 12) || (!t && mode < 12)) return;
   if (d !== p.days[day()]) {
     show(-1);
     return;
@@ -354,6 +410,37 @@ const modeNow = () => slugs.indexOf(location.hash.slice(1));
 addEventListener("popstate", () => {
   if (modeNow() !== mode) show(modeNow());
 });
+/* What has to be fetched before this page can be shown, or nothing. */
+function needs(i) {
+  if (i >= 0 && i <= 5 && l && !l.text) return loadTopic(l);
+  if (i === 6 && due().length) {
+    const from = lessons.find((x) => x.id === due()[0][1].from);
+    if (from && !from.text) return loadTopic(from);
+    const level = +/^level-(\d+)$/.exec(due()[0][1].from)?.[1];
+    if (level && !isReady(level)) return levelWords(level);
+  }
+  if (i === 12 && !isReady(ladder().level)) return levelWords(ladder().level);
+  if (i === 13 && p.contest && !isReady(p.contest.level)) return levelWords(p.contest.level);
+}
+const crumb = () =>
+  `<div class="kl-crumb">${button("‹ Today’s plan", () => show(), "")}<span>${p.name === "Explorer" ? "" : esc(p.name)}</span></div>`;
+function opening(i, wait) {
+  main.className = "kl-page kl-narrow";
+  main.innerHTML = crumb() + panel("<p role=\"status\">Opening…</p>", "kl-center");
+  wait.then(
+    () => mode === i && show(i),
+    () => {
+      if (mode !== i) return;
+      actions = [];
+      main.innerHTML = crumb() + panel(
+        "<h1>This page could not open</h1><p>Check the internet, then try again.</p>" +
+          row(button("Try again", () => show(i), main1), button("Today’s plan", () => show(), plain)),
+        "kl-center",
+      );
+    },
+  );
+  if (modeNow() !== i) history.pushState(null, "", "#" + slugs[i]);
+}
 function show(i = -1) {
   if ((i === 9 || i === 11) && mode !== 9 && mode !== 11 && !allowed()) i = -1;
   stop();
@@ -365,10 +452,14 @@ function show(i = -1) {
   choose();
   lastTime = Date.now();
   if (moved) openMore = false;
+  // Coming back to the ladder starts a new word, not the last answer.
+  if (moved && i === 12 && ladder().reply !== undefined) dropWord();
   if (i === 0 && from === -1 && l && toRead() !== l) {
     d.extra = toRead().id;
     choose();
   }
+  const wait = needs(i);
+  if (wait) return opening(i, wait);
   if (modeNow() !== i)
     history.pushState(null, "", i < 0 ? location.pathname : "#" + slugs[i]);
   main.className = i < 0 ? "" : "kl-page kl-narrow";
@@ -381,10 +472,14 @@ function show(i = -1) {
           ? stats()
           : i === 11
             ? addPassage()
+            : i === 12
+              ? climb()
+              : i === 13
+                ? contest()
             : !l
               ? panel(
-                "<h2>No passages here yet</h2><p>Passages are ready for Grade 1 and Grade 2. Choose one of those grades in Parent settings, or add your own passage.</p>" +
-                  row(go(9, "Open parent settings", main1), go(11)),
+                "<h2>No passages here yet</h2><p>Passages for this choice are still being written. Choose another grade or subject in Parent settings, or add your own passage. The word ladder works for every grade.</p>" +
+                  row(go(9, "Open parent settings", main1), go(11), go(12)),
               )
               : i === 10
                 ? chooser()
@@ -394,7 +489,7 @@ function show(i = -1) {
   main.innerHTML =
     (i < 0
       ? ""
-      : `<div class="kl-crumb">${button("‹ Today’s plan", () => show(), "")}<span>${p.name === "Explorer" ? "" : esc(p.name)}</span></div>`) +
+      : crumb()) +
     body;
   save();
   if (moved) window.scrollTo(0, 0);
@@ -432,7 +527,15 @@ function home() {
     1: `${about[1]} · about ${p.minutes} minutes`,
     6: `${due().length} ${due().length === 1 ? "word" : "words"} to try again`,
   };
+  notes[12] = `Level ${ladder().level.toLocaleString("en-CA")} · ${about[12].toLowerCase()}`;
+  notes[13] = p.contest?.best ? `Your best: ${p.contest.best} ${p.contest.best === 1 ? "word" : "words"} right` : about[13];
   const games = [2, 3, 4].filter((i) => !plan.includes(i));
+  const can = spelled();
+  const grow = part(
+    "Grow your words",
+    `<ul class="kl-cards">${card(12, "↑", names[12], notes[12], d.done.includes(12))}${card(13, "★", names[13], notes[13])}</ul>`,
+    can ? `You can spell ${can.toLocaleString("en-CA")} ${can === 1 ? "word" : "words"} so far.` : "Start with easy words and climb. The words get harder as you do.",
+  );
   return `<section class="kl-hero"><h1>${esc(p.name === "Explorer" ? "Spelling and Knowledge Academy" : "Hello, " + p.name + "!")}</h1>
 <p>${l ? (left.length ? `Today’s topic is “${esc(l.title)}”.` : "You finished today’s plan. Well done!") : "Choose a grade that has lessons to begin."}</p>
 ${l ? go(left[0] ?? 2, left.length ? begun ? "Carry on" : "Start today’s plan" : "Play the Spelling Bee", main1) : go(9, "Choose a grade", main1)}
@@ -444,12 +547,13 @@ ${streak() || mastered() || passed() ? `<div class="kl-stats"><span><b>${streak(
           `<ul class="kl-cards">${plan.map((i, n) => card(i, n + 1, names[i], notes[i] || about[i], d.done.includes(i))).join("")}</ul>`,
           "Do these in order. A tick shows what you have finished.",
         ) +
+        grow +
         part(
           "Word games",
           `<ul class="kl-cards">${games.map((i) => card(i, { 2: "abc", 3: "?", 4: "↔" }[i], names[i], about[i])).join("")}${plan.includes(6) || !due().length ? "" : card(6, due().length, names[6], about[6])}</ul>`,
           `Play with the words from “${esc(l.title)}”.`,
         )
-      : ""
+      : grow
   }
 ${part(
   "Passages",
@@ -480,8 +584,10 @@ function definition(w) {
   $("#gloss").innerHTML =
     `<strong>${esc(entry[0])}</strong>${esc(explain(["", entry[1], entry[2]]))}`;
   setListening("");
-  speak(explain(entry));
+  speak(said(entry));
 }
+/* A French word's meaning is in English, so only the French is said. */
+const said = (entry) => (l.lang ? [entry[0] + ".", entry[2]].join(" ") : explain(entry));
 function setListening(state) {
   listening = state;
   if ($("#listen"))
@@ -495,7 +601,7 @@ function read(i = 0) {
     .forEach((el, j) => el.classList.toggle("now", j === i));
   if (i >= parts.length) return setListening("");
   speak(parts[i], () => read(i + 1));
-  if (parts[i + 1] && !p.device && !l.own)
+  if (parts[i + 1] && !p.device && !l.own && !l.pack)
     fetch(recording(parts[i + 1])).catch(() => {}); // ready in time, so there is no gap
   setListening("on");
 }
@@ -705,7 +811,7 @@ function wordDictation(r, list) {
         row(
           button("Hear the word", () => speak(entry[0]), main1),
           button("Say it slowly", () => speak(entry[0], null, true), plain),
-          button("Hear it in a sentence", () => speak(explain(entry)), plain),
+          button("Hear it in a sentence", () => speak(said(entry)), plain),
         ),
       "kl-center",
     ) +
@@ -1043,20 +1149,211 @@ function shuffle(a) {
 /* Meanings to choose from. A short list from a parent's passage is filled up from the library. */
 function meanings(entry) {
   const list = l.words.map((a) => a[1]).filter(Boolean);
-  for (const w of library.flatMap((x) => x.words))
+  for (const w of library.filter((x) => !!x.lang === !!l.lang).flatMap((x) => x.words || []))
     if (list.length < 3 && w[0] !== entry[0] && !list.includes(w[1])) list.push(w[1]);
   return list;
+}
+/* Where a word is spelled: a box to type in and, for a scramble, letters to tap. `g` keeps what was typed. */
+function speller(g, word, mixed, submit) {
+  const page = mode;
+  function draft() {
+    g.input = $("#answer").value;
+    save();
+  }
+  queueMicrotask(() => {
+    const input = $("#answer");
+    if (!input) return;
+    input.oninput = draft;
+    input.onkeydown = (e) => {
+      if (e.key === "Enter") submit(input.value);
+    };
+  });
+  let tiles = "";
+  if (mixed) {
+    g.mix ??= scramble(word);
+    const typed = [...(g.input || "").toLowerCase()];
+    tiles = `<div class="tiles">${[...g.mix]
+      .map((c) => {
+        const at = typed.indexOf(c.toLowerCase());
+        if (at >= 0) typed.splice(at, 1);
+        return button(
+          c,
+          () => {
+            g.input = $("#answer").value + c;
+            show(page);
+          },
+          "",
+          at >= 0,
+        );
+      })
+      .join("")}</div>`;
+  }
+  const clear = () => {
+    g.input = "";
+    show(page);
+  };
+  const box = `<div class="spell"><input class="kl-in" aria-label="Your spelling" id="answer" placeholder="${mixed ? "" : "Type it here"}" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" value="${esc(g.input || "")}">${mixed ? button("Clear", clear, plain) : ""}</div>`;
+  return { tiles, box, draft };
+}
+/* A sentence with the word left out. */
+const gap = (sentence, word) =>
+  splitWords(sentence)
+    .map((x) => (x.toLowerCase() === word.toLowerCase() ? "____" : x))
+    .join("");
+const spelled = () => bank().filter(([, w]) => w.level > 0).length;
+const ladder = () => (p.ladder ??= newLadder(p.grade));
+const clue = ([word, meaning, example]) =>
+  meaning || example
+    ? `<div class="kl-say">${esc([meaning && meaning[0].toUpperCase() + meaning.slice(1) + ".", example && `“${gap(example, word)}”`].filter(Boolean).join(" "))}</div>`
+    : "";
+const verdict = ([word, meaning, example], ok) =>
+  `<div class="kl-say ${ok ? "ok" : "no"}" role="status"><strong>${ok ? "Well done!" : `It is spelled “${esc(word)}”.`}</strong>${esc(explain(["", meaning, example]))}</div>`;
+const hearing = (word, cls) =>
+  row(
+    button("Hear the word", () => speak(word), cls),
+    button("Say it slowly", () => speak(word, null, true), plain),
+  );
+/* A word from the ladder is remembered with its level, so it can come back with its meaning. */
+function keep(word, ok, level) {
+  record(p.bank, word, ok, mode, { grade: p.grade, subject: "Words" });
+  p.bank[word].from ??= "level-" + level;
+}
+function dropWord() {
+  for (const k of ["entry", "reply", "moved", "input", "mix"]) delete p.ladder[k];
+}
+/* The word ladder: ten words a day at the child's own level, heard or scrambled. */
+function climb() {
+  const s = ladder(),
+    list = isReady(s.level);
+  const e = (s.entry ??= nextWord(list, p.bank));
+  const [word] = e,
+    of = 10,
+    n = (d.climbed || 0) + (s.reply === undefined ? 1 : 0);
+  function submit(value) {
+    if (!value.trim() || s.reply !== undefined) return;
+    s.reply = correct(value, e);
+    keep(word, s.reply, s.level);
+    s.moved = answer(s, s.reply);
+    d.climbed = (d.climbed || 0) + 1;
+    finish(12, +s.reply, 1);
+    if (d.climbed < of) d.done = d.done.filter((i) => i !== 12);
+    show(12);
+  }
+  const next = () => {
+    dropWord();
+    show(12);
+    if (ladder().entry && !s.mixed) speak(s.entry[0]);
+  };
+  const head = `<h1>${names[12]}</h1><p class="kl-soft">Level ${s.level.toLocaleString("en-CA")} · ${n <= of ? `word ${n} of ${of} today` : `${n} words today`}</p>${progress(Math.min(of, d.climbed || 0), of)}`;
+  if (s.reply !== undefined)
+    return (
+      head +
+      verdict(e, s.reply) +
+      (s.moved > 0
+        ? `<p><strong>You climbed to level ${s.level.toLocaleString("en-CA")}!</strong></p>`
+        : s.moved < 0
+          ? "<p>The next words will be a little easier.</p>"
+          : "") +
+      (d.climbed === of
+        ? `<p>That is ${of} words today. You can stop here or keep climbing.</p>`
+        : "") +
+      foot(
+        button("Hear the word", () => speak(word), plain),
+        d.climbed >= of ? button("Today’s plan", () => show(), plain) : "",
+        button("Next word", next, main1),
+      )
+    );
+  const { tiles, box } = speller(s, word, s.mixed, submit);
+  const way = (label, mixed) =>
+    button(
+      label,
+      () => {
+        s.mixed = mixed;
+        delete s.input;
+        show(12);
+      },
+      !!s.mixed === mixed ? "on" : "",
+    );
+  return (
+    head +
+    `<div class="kl-seg" role="group" aria-label="How to play">${way("Listen and spell", false)}${way("Unscramble", true)}</div>` +
+    panel(hearing(word, main1) + tiles + box, "kl-center") +
+    clue(e) +
+    foot(button("Check", () => submit($("#answer").value), main1))
+  );
+}
+/* Like a real bee: one try for each word, each word harder, and out after three misses. */
+function contest() {
+  const c = (p.contest ??= { best: 0 });
+  const begin = () => {
+    p.contest = {
+      best: c.best,
+      level: Math.max(1, ladder().level - 3),
+      right: 0,
+      missed: [],
+      used: [],
+    };
+    show(13);
+    if (p.contest.entry) speak(p.contest.entry[0]);
+  };
+  if (!c.level)
+    return panel(
+      `<h1>${names[13]}</h1><p>Listen to each word and spell it. You get one try. The words get harder every time, and the contest ends after three misses.</p>${c.best ? `<p>Your best so far is <strong>${c.best} ${c.best === 1 ? "word" : "words"}</strong>.</p>` : ""}` +
+        row(button("Start the contest", begin, main1), go(12, "Practise on the ladder")),
+      "kl-center",
+    );
+  if (c.missed.length === 3 && c.reply === undefined)
+    return panel(
+      `<h1>${c.right && c.right === c.best && c.newBest ? "A new best!" : "The contest is over"}</h1><p>You spelled <strong>${c.right} ${c.right === 1 ? "word" : "words"}</strong> right. Your best is ${c.best}.</p><p>Learn these for next time: ${c.missed.map((w) => `<strong>${esc(w)}</strong>`).join(", ")}</p>` +
+        row(button("Play again", begin, main1), go(6, "Practise missed words")),
+      "kl-center",
+    );
+  const e = (c.entry ??= nextWord(isReady(c.level), p.bank, c.used)),
+    [word] = e;
+  function submit(value) {
+    if (!value.trim() || c.reply !== undefined) return;
+    c.reply = correct(value, e);
+    keep(word, c.reply, c.level);
+    c.used.push(word);
+    if (c.reply) c.right++;
+    else c.missed.push(word);
+    if (c.right > c.best) {
+      c.best = c.right;
+      c.newBest = true;
+    }
+    finish(13, +c.reply, 1);
+    show(13);
+  }
+  const next = () => {
+    // Steps grow as the contest goes on, as they do in a real bee.
+    if (c.reply) c.level = Math.min(topLevel, c.level + 1 + Math.floor(c.right / 5));
+    for (const k of ["entry", "reply", "input"]) delete c[k];
+    show(13);
+    if (c.entry) speak(c.entry[0]);
+  };
+  const head = `<h1>${names[13]}</h1><p class="kl-soft">Round ${c.used.length + (c.reply === undefined ? 1 : 0)} · ${c.right} right · ${3 - c.missed.length} ${c.missed.length === 2 ? "chance" : "chances"} left</p>`;
+  if (c.reply !== undefined)
+    return head + verdict(e, c.reply) + foot(button(c.missed.length === 3 ? "See how you did" : "Next word", next, main1));
+  const { box } = speller(c, word, false, submit);
+  return (
+    head +
+    panel(hearing(word, main1) + box, "kl-center") +
+    clue(e) +
+    foot(button("Check", () => submit($("#answer").value), main1))
+  );
 }
 function game() {
   let pool = l.words.slice().sort((a, b) => a[0].length - b[0].length);
   if (mode === 6)
     pool = due().map(
-      ([w]) => lessons.flatMap((x) => x.words).find((x) => x[0].toLowerCase() === w) || [w],
+      ([w, { from }]) =>
+        lessons.flatMap((x) => x.words || []).find((x) => x[0].toLowerCase() === w) ||
+        isReady(+/^level-(\d+)$/.exec(from)?.[1])?.find((x) => x[0] === w) || [w],
     );
   const known = (e) => p.bank[e[0].toLowerCase()];
   if (mode === 4) pool = [...pool.filter((e) => known(e)?.wrong), ...pool];
   if (mode === 3) pool = pool.filter((e) => e[1]);
-  let k = l.id + mode,
+  let k = (l?.id || "") + mode,
     g = (p.games[k] ??= { index: 0 });
   if (!pool.length && !g.entry && mode !== 6)
     return panel(
@@ -1078,6 +1375,7 @@ function game() {
     let ok = mode === 3 ? value === meaning : correct(value, entry);
     g.reply = ok;
     record(p.bank, word, ok, mode, l);
+    if (mode !== 6 && l.pack) p.bank[word.toLowerCase()].from = l.id;
     finish(mode, +ok, 1);
     // One word is not a practice: go on until five are tried or none is left.
     if (mode === 6) {
@@ -1161,56 +1459,14 @@ function game() {
     );
   }
   if (feedback) return title + result + foot(hear, next);
-  let letters = "";
-  if (mode === 4) {
-    g.mix ??= scramble(word);
-    const typed = [...(g.input || "").toLowerCase()];
-    letters = `<div class="tiles">${[...g.mix]
-      .map((c) => {
-        const at = typed.indexOf(c.toLowerCase());
-        if (at >= 0) typed.splice(at, 1);
-        return button(
-          c,
-          () => {
-            g.input = $("#answer").value + c;
-            show(mode);
-          },
-          "",
-          at >= 0,
-        );
-      })
-      .join("")}</div>`;
-  }
-  function draft() {
-    g.input = $("#answer").value;
-    save();
-  }
-  queueMicrotask(() => {
-    let input = $("#answer");
-    if (!input) return;
-    input.oninput = draft;
-    input.onkeydown = (e) => {
-      if (e.key === "Enter") submit(input.value);
-    };
-  });
+  const { tiles, box, draft } = speller(g, word, mode === 4, submit);
   return (
     title +
     `<p>${mode === 4 ? "Tap the letters in the right order." : mode === 6 ? "You missed this word before. Listen, then spell it." : "Listen to the word, then spell it."}</p>` +
     panel(
       row(hear, button("Say it slowly", () => speak(word, null, true), plain)) +
-        letters +
-        `<div class="spell"><input class="kl-in" aria-label="Your spelling" id="answer" placeholder="${mode === 4 ? "" : "Type it here"}" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" value="${esc(g.input || "")}">${
-          mode === 4
-            ? button(
-                "Clear",
-                () => {
-                  g.input = "";
-                  show(mode);
-                },
-                plain,
-              )
-            : ""
-        }</div>`,
+        tiles +
+        box,
       "kl-center",
     ) +
     (g.hint ? `<div class="kl-say" role="status">${esc(
@@ -1305,12 +1561,13 @@ function log() {
   return `<ul class="log">${rows
     .map((r) => {
       const x = lessons.find((y) => y.id === r.lesson),
-        quick = x && r.seconds !== undefined && r.seconds < (countWords(x) * 60) / 250;
+        quick = x && r.seconds !== undefined && r.seconds < ((x.count ?? countWords(x)) * 60) / 250;
       return `<li><span><b>${esc(x?.title || "A passage you deleted")}</b><small>${esc(r.day)}${r.times ? ` · ${r.times === 1 ? "first time" : `read ${often(r.times)}`}` : ""}${r.seconds !== undefined ? ` · ${r.seconds < 60 ? "under 1 minute" : Math.round(r.seconds / 60) + " min"}` : ""}${quick ? " · very quick, so talk about it together" : ""}</small></span>${r.total ? `<b>${r.score} of ${r.total}</b>` : ""}</li>`;
     })
     .join("")}</ul>`;
 }
-/* Every passage the child can read, new ones first. */
+/* Every passage the child can read, new ones first. `only` is the subject they are looking at. */
+let only = "";
 function chooser() {
   const list = (items, note) =>
     `<ul class="kl-cards">${items
@@ -1326,14 +1583,30 @@ function chooser() {
           )}</li>`,
       )
       .join("")}</ul>`;
-  const fresh = shelf().filter(isNew).sort((a, b) => !!b.own - !!a.own),
-    old = shelf().filter((x) => !isNew(x));
+  const kinds = subjects.filter(([v]) => v !== "All" && shelf().some((x) => x.subject === v));
+  if (!kinds.some(([v]) => v === only)) only = "";
+  const here = shelf().filter((x) => !only || x.subject === only),
+    fresh = here.filter(isNew).sort((a, b) => !!b.own - !!a.own),
+    old = here.filter((x) => !isNew(x));
+  const chip = (v, name) =>
+    button(
+      name,
+      () => {
+        only = v;
+        show(10);
+      },
+      "kl-opt" + (only === v ? " on" : ""),
+    );
   return (
     "<h1>Choose a passage</h1>" +
+    (kinds.length > 1
+      ? `<div class="kinds">${chip("", "All")}${kinds.map(([v]) => chip(v, v === "Arts" ? "The Arts" : v)).join("")}</div>`
+      : "") +
     part(
       "New",
       fresh.length
-        ? list(fresh, (x) => `${x.subject} · ${about0(x)}`)
+        ? list(fresh.slice(0, 30), (x) => `${subjectName(x.subject)} · ${about0(x)}`) +
+          (fresh.length > 30 ? `<p class="kl-soft">And ${fresh.length - 30} more. They appear as you read these.</p>` : "")
         : `<p class="kl-soft">You have read every passage here. A grown-up can add one or choose another grade.</p>${row(go(11, names[11], main1), go(9, "Choose a grade"))}`,
     ) +
     (old.length
@@ -1631,7 +1904,7 @@ function restore(file) {
   if (!file) return;
   file
     .text()
-    .then((raw) => {
+    .then(async (raw) => {
       let next = JSON.parse(raw);
       if (
         !Array.isArray(next.profiles) ||
@@ -1642,6 +1915,8 @@ function restore(file) {
       next.own ??= [];
       if (!Array.isArray(next.own) || !next.own.every(isPassage)) throw Error();
       const known = [...library, ...next.own.map(makeLesson)];
+      const begun = new Set(next.profiles.flatMap((c) => Object.keys(c.topics || {})));
+      await Promise.all(known.filter((x) => !x.text && begun.has(x.id)).map(loadTopic));
       for (let c of next.profiles) {
         validateProfile(c, known);
         if (
@@ -1651,7 +1926,7 @@ function restore(file) {
           ) ||
           !Array.isArray(c.results) ||
           !Array.isArray(c.plan) ||
-          !c.plan.every((i) => Number.isInteger(i) && i >= 0 && i <= 6)
+          !c.plan.every((i) => [0, 1, 2, 3, 4, 5, 6, 12].includes(i))
         )
           throw Error();
       }
@@ -1706,12 +1981,12 @@ function parent() {
         ),
     ) +
     panel(
-      `<h2>What to learn</h2><p>${l ? `Today’s topic is “${esc(l.title)}”.` : "No passages for this choice yet. Grades 1 and 2 have them, or you can add your own."}${p.suggestion ? ` The starter check suggests Grade ${p.suggestion}.` : ""}</p>` +
+      `<h2>What to learn</h2><p>${library.length} topics are ready${planned ? ` of ${(planned + first.length).toLocaleString("en-CA")} planned` : ""}, ${library.filter((x) => x.grade === p.grade).length} of them for Grade ${p.grade}. ${l ? `Today’s topic is “${esc(l.title)}”.` : "No passages for this choice yet. Try another grade or subject, or add your own."}${p.suggestion ? ` The starter check suggests Grade ${p.suggestion}.` : ""}</p>` +
         row(
           select("Grade", opts(grades), p.grade, (v) => assign(+v, "All")),
           select(
             "Subject",
-            opts(["All", "Science", "Mathematics"]),
+            subjects,
             p.subject,
             (v) => assign(p.grade, v),
           ),
@@ -1732,9 +2007,9 @@ function parent() {
     panel(
       "<h2>Daily plan</h2><p>Tap to choose what is in today’s plan.</p>" +
         '<div class="kl-opts">' +
-        names
-          .slice(0, 7)
-          .map((n, i) =>
+        [0, 1, 2, 3, 4, 5, 6, 12]
+          .map((i) => [names[i], i])
+          .map(([n, i]) =>
             button(
               (p.plan.includes(i) ? "✓ " : "") + n,
               () => {
@@ -1768,7 +2043,7 @@ function parent() {
         ),
     ) +
     panel(
-      "<h2>Voice</h2><p>The app’s own passages use a recorded voice. Your own passages use this device’s voice.</p>" +
+      "<h2>Voice</h2><p>The app uses a recorded voice where there is one. Your own passages, and words or topics that are not recorded yet, use this device’s voice.</p>" +
         row(
           select(
             "Voice",

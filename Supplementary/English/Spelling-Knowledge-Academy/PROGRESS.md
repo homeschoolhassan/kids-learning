@@ -23,6 +23,14 @@ Review branch `spelling-knowledge-academy` • Static Cloudflare Pages applicati
 
 14 distinct topics created and structurally validated, 0 independently reviewed for curriculum alignment. 140 multiple choice questions, 14 modelled discussions, 70 vocabulary entries, 168 dictation sentences. 2 grades populated, 0 grades complete. Six starter assessment items are separate. The curriculum links in `reference` follow the site's address pattern and have not been opened.
 
+### Larger library
+
+`data/topics` holds topics as text files, listed in `index.json` and fetched one file at a time, so the page opens as fast with 2,000 topics as with ten. Its README gives the format. `plan.txt` maps 2,066 topics for Grades 1 to 8: 1,812 across Language, Mathematics, Science, Social Studies and Health, and 254 across The Arts and French. Written so far: 47 (11 each for Grades 1 to 3, 14 for Grade 4 with three in French). Not independently reviewed or matched to curriculum expectations. They have no recordings yet, so `Voice.say` reads them with the device's voice until `site/voice/` has their lines.
+
+### Word ladder
+
+`data/words` holds 232,900 words in 2,329 levels of 100, easiest and most common first, made by `data/words/make.py` (sources and licences in `LICENCES.txt`). About 102,000 have a meaning or example. Unsuitable words are filtered by rule, not read one by one. `ladder.mjs` moves a child up after five right in a row, by more each time, and down after three misses in five. Words are saved in `p.bank` with `from` (`level-12` or a topic id), so a missed word comes back with its clue.
+
 ## Views
 
 The page opens on Today's plan, with the word games and a "For grown-ups" section below it. Each view has its own address, such as `#read` or `#spelling-bee`, and links back to Today's plan.
@@ -40,6 +48,9 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 
 11. Choose a passage: new ones first, then ones read before.
 12. Add your own passage (`#add`): a parent types a passage, picks spelling words and may add meanings.
+
+13. Word ladder (`#ladder`): ten words a day at the child's level, heard or scrambled.
+14. Spelling bee contest (`#contest`): one try for each word, harder every time, out after three misses.
 
 ### New and repeated reading
 
@@ -77,9 +88,10 @@ Everything spoken is an mp3, made with Kokoro (Apache 2.0): voice 1 (`af_heart`)
 
 ## Latest verification
 
-From this directory, with the server above running, twelve automated tests passed when counting each standalone script as one test and Node cases individually.
+From this directory, with the server above running, sixteen automated tests passed when counting each standalone script as one test and Node cases individually.
 
 - `node tests/content.mjs` passed one content validation run for all lessons.
-- `node --test tests/logic.mjs` passed nine unit tests covering spelling variants, punctuation, sentences, question choice, own passages, scrambles, scheduling and invalid restore state.
+- `node --test tests/logic.mjs` passed twelve unit tests covering the word ladder, spelling variants, punctuation, sentences, question choice, own passages, scrambles, scheduling and invalid restore state.
 - `python tests/own.py` passed one Chromium workflow at phone and computer widths: new and repeated reading, a parent's passage from typing to deleting, punctuation settings and its backup.
+- `python tests/topics.py` passed one Chromium workflow: a fetched topic from reading to missed words, French, the ladder, the contest, a backup and no internet.
 - `python tests/browser.py` passed one Chromium workflow with Python Playwright installed. It checks portal navigation, 375/768/1280 px layouts, recovery, quiz credit, dictation order and review, spelling, grade and subject choices, profiles, backup restoration, vocabulary, scramble, assessment, topic sequencing, audio failure and rendering of Compare Bars and Noor Path. One recording is played for real; other speech is simulated. Width checks do not establish physical device compatibility. Other existing apps were not exercised.
