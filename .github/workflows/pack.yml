@@ -1,0 +1,92 @@
+# Temporary: checks the recordings, packs them and commits them to this branch. Removed before this branch is merged.
+name: Pack voices
+on:
+  push:
+    branches: [claude/project-thread-8qb2ry]
+    paths: [.github/workflows/pack.yml]
+permissions:
+  contents: write
+  actions: read
+env:
+  RUN: '51358713296'
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  wait:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - run: gh run watch $RUN --interval 60 --exit-status > /dev/null
+  spelling:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-4rin5q }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q kokoro-onnx soundfile "misaki[en]" https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          pip uninstall -yq spacy-curated-transformers curated-transformers curated-tokenizers torch
+          mkdir /tmp/model && cd /tmp/model
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - run: |
+          cd Supplementary/English/Spelling-Knowledge-Academy/voice
+          rm -f *.mp3
+          sed -i 's/^VOICE = .*/VOICE = "am_michael"/' make.py
+          python make.py /tmp/model > /dev/null
+          mkdir /tmp/man && mv *.mp3 /tmp/man/
+      - uses: actions/upload-artifact@v4
+        with: { name: spelling-man, path: /tmp/man }
+  check:
+    needs: wait
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: clips-*, merge-multiple: true, path: clips, run-id: '51358713296', github-token: '${{ github.token }}' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q sherpa-onnx numpy
+          curl -sSfL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj
+          python .github/check.py sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8 clips ${{ matrix.part }} 18 > report-${{ matrix.part }}.tsv
+      - uses: actions/upload-artifact@v4
+        with: { name: 'report-${{ matrix.part }}', path: 'report-*.tsv' }
+  pack:
+    needs: [wait, spelling]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-8qb2ry }
+      - uses: actions/download-artifact@v4
+        with: { pattern: clips-*, merge-multiple: true, path: /tmp/clips, run-id: '51358713296', github-token: '${{ github.token }}' }
+      - uses: actions/download-artifact@v4
+        with: { name: spelling-man, path: Supplementary/English/Spelling-Knowledge-Academy/voice/man }
+      - run: |
+          python3 site/voice/record.py pack .github/voice-lines.json /tmp/clips
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/voice Supplementary
+          git commit -qm "Add the recordings in both voices and in French"
+          git pull -q --rebase && git push -q
+  report:
+    needs: [check, pack]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-8qb2ry }
+      - uses: actions/download-artifact@v4
+        with: { pattern: report-*, merge-multiple: true, path: /tmp/reports }
+      - run: |
+          cat /tmp/reports/*.tsv > .github/voice-report.tsv
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add .github && git commit -qm "Add the check of the recordings" && git pull -q --rebase && git push -q
