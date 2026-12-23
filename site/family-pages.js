@@ -13,6 +13,7 @@ const go = r => { location.hash = '#/' + r; };
 const SAY = { now: 'On now', later: 'Later', done: 'Done', part: 'Started', missed: 'Not done yet' };
 const MARK = { now: '●', later: '○', done: '✓', part: '½', missed: '○' };
 function today() {
+  if (KL.grownUp() && F.family()) return overview();
   if (!child) return '';
   const l = F.readLog(child), key = F.dayKey(), items = F.classesOn(child).map(k => ({ k, ...F.status(k, key, l) }));
   if (!items.length) return F.family().classes.some(k => k.kids.includes(child.id)) ? '<section class="band today"><h2>No classes today</h2><p>Choose anything you like below.</p></section>' : '<section class="today" hidden></section>';
@@ -21,6 +22,12 @@ function today() {
     <ol>${items.map(({ k, state, sec, left: mins }) => { const c = F.courseOf(k), inside = `${F.look(k)}<span class="what"><strong>${esc(k.title)}</strong><small>${state === 'now' ? `${mins} min left` : F.span(k)}</small>${k.note ? `<small class="aim">${esc(k.note)}</small>` : ''}</span>
       <span class="state">${state === 'now' ? 'Go to class' : `<span aria-hidden="true">${MARK[state]}</span> ${state === 'later' ? `At ${F.clock(F.minuteOf(k.start))}` : state === 'part' ? `${F.long(sec / 60)} of ${F.long(k.mins)}` : SAY[state]}`}</span>`;
       return `<li class="${state}"><a href="${esc(F.linkOf(k))}">${inside}</a></li>`; }).join('')}</ol></section>`;
+}
+/* On a grown-up's own device: how every child is doing today. */
+function overview() {
+  const key = F.dayKey();
+  return `<section class="band today kids-today" aria-label="The children today"><h2>Today</h2><ol>${F.family().children.map(c => { const l = F.readLog(c), items = F.classesOn(c).map(k => F.status(k, key, l)), mins = Object.values(l.days[key]?.t || {}).reduce((a, n) => a + n, 0) / 60, on = F.current(c);
+    return `<li><a href="#/parents/progress/${c.id}">${F.face(c.face)}<span class="what"><strong>${esc(c.name)}</strong><small>${mins >= 1 ? `${F.long(mins)} of learning` : 'Not started yet'}${on ? `. ${esc(on.title)} is on now` : ''}</small></span><span class="state">${items.length ? `${items.filter(x => x.state === 'done').length} of ${items.length} classes done` : 'No classes today'}</span></a></li>`; }).join('')}</ol></section>`;
 }
 const invite = () => `<section class="band invite"><div><h2>Grown-ups: make a daily timetable</h2><p>Add each child, choose what they learn and when, and see how they are doing.</p></div><a class="btn" href="#/parents">Set it up</a></section>`;
 
@@ -83,7 +90,7 @@ function parents(view, [tab = 'progress', id], backup) {
   const box = view.querySelector('#p');
   if (f.pin) view.querySelector('#lock').onclick = () => { lock(); go(''); };
   if (!f.children.some(c => c.id === shownChild)) shownChild = (child && f.children.some(c => c.id === child.id) ? child : f.children[0]).id;
-  if (tab === 'progress') progress(box, f);
+  if (tab === 'progress') { if (f.children.some(c => c.id === id)) shownChild = id; progress(box, f); }
   if (tab === 'timetable') id ? editClass(box, f, id) : timetable(box, f);
   if (tab === 'children') id ? editChild(box, f, id) : children(box, f);
   if (tab === 'settings') settings(box, f, backup);
@@ -113,6 +120,7 @@ function setup(view) {
     ${pinBox('pin', 'A PIN for you', 'Four digits. It keeps children out of these pages. You can leave it empty.')}
     <label class="check"><input type="checkbox" id="arabic" checked><span><strong>Start with Arabic every day, 5:30 PM to 6:30 PM</strong><small>It opens Iqra Path. You can change the time, the course and the days next.</small></span></label>
     <p class="err" role="alert"></p><button class="btn">Create the account</button></form>
+    <p class="panel other">Already set up on another device? <a href="#/join">Join with your family code</a></p>
     <p>Progress already saved on this device will belong to this first child. <a href="#/parents/settings">Backups and other settings</a></p></div>`;
   view.querySelector('form').onsubmit = e => {
     e.preventDefault();
@@ -245,7 +253,7 @@ function progress(box, f) {
     <div class="cols"><div><h2>Classes</h2>${days.some(x => x.classes.length) ? `<table class="log"><thead><tr><th scope="col">Day</th><th scope="col">Class</th><th scope="col">Learned</th><th scope="col">Result</th></tr></thead><tbody>${[...days].reverse().map(({ d, classes }) => classes.map(({ k, state, sec }, i) => `<tr>${i ? '' : `<th scope="row" rowspan="${classes.length}">${d === now ? 'Today' : DAYS[F.dayOf(d).getDay()]}</th>`}<td>${esc(k.title)}<small>${F.clock(F.minuteOf(k.start))}</small></td><td>${short(sec / 60)} of ${short(k.mins)}</td><td class="s-${state}"><span aria-hidden="true">${WORD[state][0]}</span> ${WORD[state][1]}</td></tr>`).join('')).join('')}</tbody></table>` : `<p class="lead">No classes ${week ? 'were planned that week' : 'so far this week'}. <a href="#/parents/timetable">Open the timetable</a></p>`}</div>
     <div><h2>Courses</h2>${courses.length ? `<ul class="courses">${courses.map(({ x, p, last }) => `<li>${icon(x)}<div><strong>${x.name}</strong>${p.total ? `<span class="meter" aria-hidden="true"><i style="width:${Math.min(100, p.done / p.total * 100)}%"></i></span>` : ''}<small>${[p.text || (p.total ? `0 of ${p.total} so far` : ''), p.more].filter(Boolean).join(', ') || 'Opened, nothing finished yet'}</small></div>
       <p>${used[x.id] >= 30 ? `<b>${short(used[x.id] / 60)}</b> this week` : last ? `Last used ${last[0] === now ? 'today' : nice(last[0])}` : 'Before accounts'}</p></li>`).join('')}</ul>` : '<p class="lead">No course has been started yet.</p>'}</div></div>
-    <p class="hint">Time counts only while a course is open and in use. A class is done when the child learns for most of its length. Everything here is from this device.</p>`;
+    <p class="hint">Time counts only while a course is open and in use. A class is done when the child learns for most of its length. ${Sync.load() ? `It covers all your synced devices. ${lastSync()}` : 'Everything here is from this device. <a href="#/parents/settings">See it on your phone too</a>'}</p>`;
   wireChips(box, () => progress(box, f));
   box.querySelectorAll('[data-w]').forEach(b => { b.onclick = () => { week = Math.min(0, week + +b.dataset.w); progress(box, f); (box.querySelector(`[data-w="${b.dataset.w}"]`) || box.querySelector('[data-w]')).focus(); }; });
 }
@@ -253,13 +261,64 @@ function progress(box, f) {
 /* ---------- settings ---------- */
 function settings(box, f, backup) {
   box.innerHTML = `<div class="grown"><h2>At class time</h2><label class="check"><input type="checkbox" id="auto"${f.auto === false ? '' : ' checked'}><span><strong>Take the child to class by itself</strong><small>The app counts down, then opens the class. When this is off, it shows a button instead.</small></span></label>
-    <h2>Your PIN</h2><form novalidate id="pinform">${pinBox('pin', f.pin ? 'New PIN' : 'Choose a PIN', 'Four digits. It keeps children out of these pages, but it isn’t strong security.')}<button class="btn">${f.pin ? 'Change the PIN' : 'Set the PIN'}</button>${f.pin ? '<button class="btn-2" type="button" id="nopin">Remove the PIN</button>' : ''}<p class="err" role="status"></p></form><div id="bk"></div></div>`;
+    <h2>Your PIN</h2><form novalidate id="pinform">${pinBox('pin', f.pin ? 'New PIN' : 'Choose a PIN', 'Four digits. It keeps children out of these pages, but it isn’t strong security.')}<button class="btn">${f.pin ? 'Change the PIN' : 'Set the PIN'}</button>${f.pin ? '<button class="btn-2" type="button" id="nopin">Remove the PIN</button>' : ''}<p class="err" role="status"></p></form><div id="sync"></div><div id="bk"></div></div>`;
   const $ = q => box.querySelector(q);
   $('#auto').onchange = e => { f.auto = e.target.checked; F.save(f); };
   $('#pinform').onsubmit = e => { e.preventDefault(); const v = $('#pin').value; if (!okPin(v)) { $('.err').textContent = 'The PIN needs four digits.'; return; } f.pin = F.makePin(v); F.save(f); unlock(); $('#pin').value = ''; $('.err').textContent = 'Your new PIN is set.'; };
   if ($('#nopin')) $('#nopin').onclick = () => { f.pin = null; F.save(f); again(); };
+  syncing($('#sync'));
   backup($('#bk'));
 }
 
-return { today, invite, who, own, parents };
+/* ---------- the family's other devices ---------- */
+const lastSync = () => { const s = Sync.load(); if (!s) return ''; if (s.trouble) return s.trouble === 'unknown-code' ? 'The online copy was deleted, so this device has stopped syncing. Join again with the new code.' : Sync.say(s.trouble); if (!s.at) return 'Syncing now.'; const m = Math.floor((Date.now() - s.at) / 60000); return `Last synced ${m < 1 ? 'just now' : m < 60 ? `${m} min ago` : `on ${new Date(s.at).toLocaleString('en-CA', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' })}`}.`; };
+addEventListener('kl-synced', () => { const x = document.getElementById('last-sync'); if (x) x.textContent = lastSync(); });
+function syncing(box) {
+  const s = Sync.load(), say = t => { box.querySelector('.err').textContent = t; };
+  const lost = s?.trouble === 'unknown-code';
+  if (!s || lost) {
+    box.innerHTML = `<h2>See progress on your other devices</h2><p>Turn on syncing to follow the children from your own phone, and to use the same accounts and timetable on every device. Names and progress are locked with a private family code before they are saved online.</p>${lost ? `<p><strong>${lastSync()}</strong></p>` : ''}
+      <button class="btn" id="on" type="button">Turn on syncing</button> <a class="btn-2" href="#/join">I have a family code</a><p class="err" role="alert"></p>`;
+    box.querySelector('#on').onclick = async e => { e.target.disabled = true; say(''); try { await Sync.start(); syncing(box); box.querySelector('h2').scrollIntoView(); } catch (x) { e.target.disabled = false; say(Sync.say(x.message)); } };
+    return;
+  }
+  const link = `${homeUrl()}#/join/${s.code}`, parent = KL.grownUp();
+  box.innerHTML = `<h2>Your other devices</h2><p id="last-sync" role="status">${lastSync()}</p>
+    <div class="panel link-card"><div>${QR.svg(link)}</div><div><strong>Add another device</strong><p>Point its camera at this square, or open <b>For parents</b> there and choose “Join with your family code”.</p><p class="code">${Sync.spaced(s.code)}</p><button class="btn-2" id="copy" type="button">Copy the link</button><p>Anyone with this code can see and change the children’s progress. Share it only with your family.</p></div></div>
+    <fieldset class="f"><legend>Who uses this device?</legend><div class="pills"><label><input type="radio" name="role" value="child"${parent ? '' : ' checked'}><span>The children</span></label><label><input type="radio" name="role" value="parent"${parent ? ' checked' : ''}><span>A grown-up</span></label></div><small>On a grown-up’s device nobody is taken to class, and nothing done there counts for a child.</small></fieldset>
+    <p class="err" role="alert"></p><details class="danger"><summary>Stop syncing</summary><p>Stopping on this device keeps what is here. Your other devices go on syncing.</p><button class="btn-2" id="stop" type="button">Stop on this device</button>
+    <p>Deleting the online copy stops syncing for every device. Each one keeps what it has. Do this if someone else has your code, then turn syncing on again to get a new one.</p><button class="btn-2" id="wipe" type="button">Delete the online copy</button></details><p class="hint">Recordings from Noor Path and the Yoruba Recording Studio stay on the device they were made on.</p>`;
+  const $ = q => box.querySelector(q);
+  $('#copy').onclick = async e => { try { await navigator.clipboard.writeText(link); e.target.textContent = 'Copied'; } catch (x) { say('This browser didn’t allow copying. Type the code instead.'); } };
+  box.querySelectorAll('[name=role]').forEach(r => { r.onchange = () => { KL.raw.setItem(KL.ROLE, r.value); location.reload(); }; });
+  $('#stop').onclick = () => { Sync.stop(); syncing(box); };
+  $('#wipe').onclick = async e => { if (!e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = 'Press again to delete the online copy'; return; } try { await Sync.wipe(); syncing(box); } catch (x) { say(Sync.say(x.message)); } };
+}
+function join(view, given = '') {
+  const f = F.family();
+  if (f?.pin && !unlocked()) { gate(view, f); return 'Join your family'; }
+  if (Sync.load() && Sync.load().trouble !== 'unknown-code') { location.replace('#/parents/settings'); return ''; }
+  view.innerHTML = `<div class="band parents"><a class="back" href="#/parents">‹ For parents</a><h1>Join your family</h1><p class="lead">The code is on the device you set up first, under For parents, Settings.</p>
+    <form novalidate class="panel"><label class="f" for="code">Family code<input id="code" class="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" value="${esc(given)}"></label><p class="err" role="alert"></p><button class="btn">Find my family</button></form></div>`;
+  const form = view.querySelector('form'), err = () => form.querySelector('.err');
+  form.onsubmit = async e => {
+    e.preventDefault(); const b = form.querySelector('button'); b.disabled = true; err().textContent = '';
+    let found; try { found = await Sync.look(form.querySelector('#code').value); } catch (x) { b.disabled = false; err().textContent = Sync.say(x.message); return; }
+    const kids = found.family.children, loose = Sync.loose();
+    form.innerHTML = `<p><strong>Found ${esc(list(kids.map(c => c.name)))}.</strong>${f ? ` ${esc(list(f.children.map(c => c.name)))} on this device will be added. A child with the same name is treated as the same child, and their progress is joined.` : ''}</p>
+      <fieldset class="f"><legend>Who uses this device?</legend><div class="pills"><label><input type="radio" name="role" value="parent"${f || loose ? '' : ' checked'}><span>A grown-up</span></label><label><input type="radio" name="role" value="child"${f || loose ? ' checked' : ''}><span>The children</span></label></div></fieldset>
+      ${loose ? `<label class="f" for="whose">Whose progress is already on this device?<select id="whose">${kids.map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join('')}<option value="">Nobody’s, leave it out</option></select></label>` : ''}<p class="err" role="alert"></p><button class="btn">Join</button>`;
+    form.onsubmit = async v => {
+      v.preventDefault(); form.querySelector('button').disabled = true;
+      const role = form.querySelector('[name=role]:checked').value;
+      await Sync.join(found, { role, whose: form.querySelector('#whose')?.value || '' });
+      unlock(); history.replaceState(null, '', role === 'parent' ? '#/parents/progress' : '#/who'); location.reload();
+    };
+  };
+  /* Don't leave the code in the address bar. */
+  if (given) { history.replaceState(null, '', '#/join'); form.requestSubmit(); }
+  return 'Join your family';
+}
+
+return { today, invite, who, own, parents, join };
 })();

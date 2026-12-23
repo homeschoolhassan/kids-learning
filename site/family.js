@@ -4,11 +4,12 @@
 
    kl-family-v1        { pin, auto, children: [{ id, name, face, pin, main, made }], classes: [...] }
      a class           { id, kids: [child ids], title, course (an id from nav.js, or ''), note, days: [0-6], start: '17:30', mins, made }
-   kl-log-v1           one for each child: { days: { '2026-01-31': { t: { course: seconds }, c: { class: { sec, began, finished } }, p: [that day's classes] } } }  */
+   kl-log-v1           one for each child: { days: { '2026-01-31': { t: { course: seconds }, c: { class: { sec, began, finished } }, p: [that day's classes], pt: when p was noted } } }
+   kl-logs-v1          the same from the child's other devices: { device: log } (see site/sync.js)  */
 (() => {
 if (window.Family) return;
-const { raw, family, child, storeOf, all, course, homeUrl, icon, esc, FAMILY, ACTIVE } = KL;
-const LOG = 'kl-log-v1', SEEN = 'kl-seen-v1';
+const { raw, family, child, storeOf, all, course, homeUrl, icon, esc, FAMILY, ACTIVE, ROLE } = KL;
+const LOG = 'kl-log-v1', LOGS = 'kl-logs-v1', SEEN = 'kl-seen-v1';
 
 /* ---------- days and times, always the device's own ---------- */
 const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -23,10 +24,23 @@ const long = mins => { mins = Math.round(mins); const h = Math.floor(mins / 60),
 /* ---------- saving ---------- */
 const newId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 function save(f) { plan(); raw.setItem(FAMILY, JSON.stringify(f)); }
-function readLog(c) { try { const l = JSON.parse(storeOf(c).getItem(LOG)); if (l && l.days) return l; } catch (e) {} return { days: {} }; }
+/* What this device noted, and what every device noted put together. */
+function ownLog(c) { try { const l = JSON.parse(storeOf(c).getItem(LOG)); if (l && l.days) return l; } catch (e) {} return { days: {} }; }
+function readLog(c) {
+  let others = []; try { others = Object.values(JSON.parse(storeOf(c).getItem(LOGS)) || {}); } catch (e) {}
+  const out = ownLog(c); if (!others.length) return out;
+  for (const l of others) for (const [key, d] of Object.entries(l.days || {})) {
+    const o = dayIn(out, key);
+    for (const [id, s] of Object.entries(d.t || {})) o.t[id] = (o.t[id] || 0) + s;
+    for (const [id, x] of Object.entries(d.c || {})) { const y = o.c[id] ||= {}; if (x.sec) y.sec = (y.sec || 0) + x.sec; if (x.began) y.began = Math.min(x.began, y.began || x.began); if (x.finished) y.finished = true; }
+    /* The device that noted the day's classes first knew the timetable of that day best. */
+    if (d.p && (!o.p || (d.pt || 0) < (o.pt || 0))) { o.p = d.p; o.pt = d.pt || 0; }
+  }
+  return out;
+}
 function writeLog(c, l) { try { storeOf(c).setItem(LOG, JSON.stringify(l)); } catch (e) {} }
 const dayIn = (l, key) => { const d = l.days[key] ||= {}; d.t ||= {}; d.c ||= {}; return d; };
-function change(c, fn) { const l = readLog(c); fn(dayIn(l, dayKey()), l); writeLog(c, l); }
+function change(c, fn) { const l = ownLog(c); fn(dayIn(l, dayKey()), l); writeLog(c, l); }
 
 /* A PIN keeps children out of the grown-ups' pages. It is a child lock, not real security:
    everything is on this device, so this only avoids storing the digits as they are. */
@@ -44,11 +58,11 @@ const classesOn = (c, key = dayKey()) => (family()?.classes || [])
 function plan() {
   const f = family(), today = dayKey(); if (!f) return;
   for (const c of f.children) {
-    const l = readLog(c), first = [dayKey(new Date(c.made || Date.now())), addDays(today, -60)].sort()[1];
+    const l = ownLog(c), first = [dayKey(new Date(c.made || Date.now())), addDays(today, -60)].sort()[1];
     let changed = false;
     for (let d = addDays(today, -1); d >= first && !l.days[d]?.p; d = addDays(d, -1)) {
       dayIn(l, d).p = classesOn(c, d).map(({ id, title, course, start, mins }) => ({ id, title, course, start, mins }));
-      changed = true;
+      l.days[d].pt = Date.now(); changed = true;
     }
     for (const d in l.days) if (d < addDays(today, -400)) { delete l.days[d]; changed = true; }
     if (changed) writeLog(c, l);
@@ -129,7 +143,8 @@ function count() {
 function keep() {
   const s = Math.round(waiting / 1000); waiting = 0;
   if (!s || !child || !course || !family()?.children.some(c => c.id === child.id)) return;
-  change(child, (d, l) => {
+  const l = readLog(child);
+  change(child, d => {
     d.t[course.id] = (d.t[course.id] || 0) + s;
     /* The class on now gets the time. After that, doing a class late still counts for it. */
     const mine = classesOn(child).filter(k => k.course === course.id).map(k => [k, status(k, dayKey(), l).state]);
@@ -236,11 +251,11 @@ function check() {
 }
 
 /* Asks who is learning after two hours without anyone, when there is more than one child. */
-const askWho = () => (family()?.children.length || 0) > 1 && Date.now() - (+raw.getItem(SEEN) || 0) > 2 * 3600000;
+const askWho = () => !KL.grownUp() && (family()?.children.length || 0) > 1 && Date.now() - (+raw.getItem(SEEN) || 0) > 2 * 3600000;
 const seen = () => { try { raw.setItem(SEEN, Date.now()); } catch (e) {} };
-function choose(id) { raw.setItem(ACTIVE, id); seen(); }
+function choose(id) { raw.setItem(ACTIVE, id); raw.setItem(ROLE, 'child'); seen(); }
 
-window.Family = { family, save, child, readLog, change, newId, makePin, isPin, classesOn, planOf, status, current, courseOf, look, linkOf, progress, FACES, face,
+window.Family = { LOG, LOGS, family, save, child, readLog, ownLog, change, newId, makePin, isPin, classesOn, planOf, status, current, courseOf, look, linkOf, progress, FACES, face,
   dayKey, dayOf, addDays, minuteOf, clock, span, long, choose, askWho, seen, check, closeNote };
 if (raw) {
   try { plan(); } catch (e) {}
@@ -254,4 +269,6 @@ if (raw) {
     addEventListener('pageshow', e => { if (e.persisted) { last = used = Date.now(); closeNote(); check(); } });
   }
 }
+/* Home loads this itself, because its own views need it. */
+if (course) { const x = document.createElement('script'); x.src = new URL('site/sync.js', homeUrl()).href; document.body.append(x); }
 })();

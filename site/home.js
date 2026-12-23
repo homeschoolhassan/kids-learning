@@ -19,7 +19,7 @@ function home() {
   <section class="band find"><div class="find-top"><h2>All courses</h2><input id="q" type="search" placeholder="Find a course" aria-label="Find a course"></div>
     ${SUBJECTS.map(s => `<div class="row"><h3><a href="#/${s.id}">${s.name}</a></h3>${cards(s.courses.map(c => card(c)))}</div>`).join('')}
     <p class="none" role="status" hidden>No course matches that. Try a shorter word.</p></section>
-  ${KL.child ? '' : FamilyPages.invite()}`;
+  ${KL.child || KL.family() ? '' : FamilyPages.invite()}`;
   view.querySelector('#q').oninput = e => {
     const words = e.target.value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
@@ -70,7 +70,7 @@ async function readAll(name) {
 }
 async function makeBackup() {
   const out = { app: 'kids-learning', version: 1, saved: new Date().toISOString(), progress: {}, recordings: {} };
-  for (const k of Object.keys(KL.raw || {})) out.progress[k] = KL.raw.getItem(k);
+  for (const k of Object.keys(KL.raw || {})) if (!['kl-sync-v1', KL.ROLE].includes(k)) out.progress[k] = KL.raw.getItem(k);
   for (const name of dbNames()) out.recordings[name] = await readAll(name);
   return out;
 }
@@ -94,7 +94,7 @@ const clips = b => Object.values(b.recordings || {}).reduce((a, r) => a + r.leng
 
 function backup(box) {
   box.innerHTML = `<h2>Keep progress safe</h2>
-    <p>The children, the timetable, stars, answers and voice recordings are saved in this browser, on this device only. Clearing the browser’s data erases them, and some browsers clear a site’s data when it hasn’t been opened for a while.</p>
+    <p>The children, the timetable, stars, answers and voice recordings are saved in this browser${Sync.load() ? '. Everything but the recordings is also synced' : ', on this device only'}. Clearing the browser’s data erases them, and some browsers clear a site’s data when it hasn’t been opened for a while.</p>
     <p>Download a backup now and then. You can also use it to move everything to another tablet or computer.</p>
     <button class="btn" id="save" type="button">Download a backup</button>
     <input class="file" id="file" type="file" accept=".json,application/json"><label class="btn-2" for="file">Bring back a backup</label>
@@ -132,7 +132,7 @@ let route = null;
 function show() {
   const next = location.hash.replace(/^#\/?/, ''), first = route === null;
   const s = SUBJECTS.find(x => x.id === next), [page, ...rest] = next.split('/');
-  const title = page === 'parents' ? FamilyPages.parents(view, rest, backup) : page === 'who' || (next === '' && Family.askWho()) ? FamilyPages.who(view)
+  const title = page === 'parents' ? FamilyPages.parents(view, rest, backup) : page === 'join' ? FamilyPages.join(view, rest[0]) : page === 'who' || (next === '' && Family.askWho()) ? FamilyPages.who(view)
     : page === 'class' && KL.child ? FamilyPages.own(view, rest[0]) || home() : s ? subject(s) : home();
   document.title = title ? `${title} | Kids Learning` : 'Kids Learning';
   route = next;
@@ -144,7 +144,13 @@ addEventListener('hashchange', () => {
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (document.startViewTransition && !calm) document.startViewTransition(show).ready.catch(() => {}); else show();
 });
-addEventListener('pageshow', e => { if (e.persisted && !/^(parents|class)/.test(route)) show(); });
+addEventListener('pageshow', e => { if (e.persisted && !/^(parents|class|join)/.test(route)) show(); });
+/* Something came in from another device. */
+addEventListener('kl-news', e => {
+  if (e.detail.family && KL.child && !KL.family()?.children.some(c => c.id === KL.child.id)) return location.reload();
+  if (route === '') { if (scrollY < 80 && !document.querySelector('kl-note')) show(); else dispatchEvent(new Event('kl-day')); }
+  else if (/^parents(\/(progress|timetable|children))?$/.test(route)) { const y = scrollY; show(); scrollTo({ top: y, behavior: 'instant' }); }
+});
 /* A class started or ended, or nobody has been here for a while. */
 addEventListener('kl-day', () => {
   if (route !== '') return;

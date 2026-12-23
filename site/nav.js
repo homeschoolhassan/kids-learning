@@ -102,13 +102,15 @@ const course = all.find(c => plain(new URL(c.url).pathname) === here) || null;
    saved (main: true). For every other child, this gives the page a localStorage of their own,
    where each key really starts with kl~<child id>~. It has to run before the course's scripts.
    The rest of the family (timetable, class time, the clock) is in site/family.js.            */
-const FAMILY = 'kl-family-v1', ACTIVE = 'kl-active-v1', SHARED = ['portal-theme', FAMILY, ACTIVE, 'kl-seen-v1', 'kl-parent-v1'];
+const FAMILY = 'kl-family-v1', ACTIVE = 'kl-active-v1', ROLE = 'kl-role-v1', SHARED = ['portal-theme', FAMILY, ACTIVE, 'kl-seen-v1', 'kl-sync-v1', ROLE];
 let raw = null;
 try { raw = window.localStorage; raw.getItem(FAMILY); } catch (e) { raw = null; }
 function family() {
   try { const f = JSON.parse(raw.getItem(FAMILY)); return f && Array.isArray(f.children) && f.children.length ? f : null; } catch (e) { return null; }
 }
-function activeChild() { const f = family(); return f && (f.children.find(c => c.id === raw.getItem(ACTIVE)) || f.children[0]); }
+/* On a grown-up's own device nobody is learning, so nothing there counts for a child. */
+const grownUp = () => { try { return raw.getItem(ROLE) === 'parent'; } catch (e) { return false; } };
+function activeChild() { const f = family(); return f && !grownUp() && (f.children.find(c => c.id === raw.getItem(ACTIVE)) || f.children[0]) || null; }
 const child = activeChild();
 const openIdb = window.indexedDB && indexedDB.open.bind(indexedDB);
 /* One child's saved keys: get, set, remove and list. */
@@ -156,7 +158,7 @@ const icon = c => `<span class="ic" style="--c:${c.color || c.subject.color}" ar
 const ICON_CSS = `.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:600 22px/1 Fredoka,Nunito,"Segoe UI",sans-serif}
 .ic svg{width:26px;height:26px}.ic b{font-weight:600}.ic b[data-n="3"]{font-size:17px}`;
 
-window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc, raw, family, child, storeOf, openIdb, FAMILY, ACTIVE };
+window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc, raw, family, child, storeOf, openIdb, FAMILY, ACTIVE, ROLE, grownUp };
 
 /* ---------- set up the page ---------- */
 const head = document.head;
