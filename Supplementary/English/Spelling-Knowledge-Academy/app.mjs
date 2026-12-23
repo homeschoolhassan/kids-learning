@@ -12,29 +12,40 @@ import {
 const $ = (s) => document.querySelector(s),
   main = $("main"),
   audio = window.speechSynthesis;
+/* Activities are saved by number, so keep this order. `slug` is the address. */
 const names = [
-  "Daily Knowledge Reading",
-  "Daily Dictation",
+  "Read",
+  "Write in your notebook",
   "Spelling Bee",
-  "Vocabulary Builder",
-  "Word Scramble",
-  "Reading Comprehension",
-  "Word Revision",
-  "Grade Assessment",
-  "My Progress",
-  "Parent Dashboard",
+  "Word meanings",
+  "Word scramble",
+  "Lesson check",
+  "Practise missed words",
+  "Starter check",
+  "My progress",
+  "Parent settings",
 ];
-const descriptions = [
-  "Explore a new idea",
-  "Grab your notebook",
-  "Spell by ear",
-  "Discover meanings",
-  "Put letters in order",
-  "Check your understanding",
-  "Practise due words",
-  "Try a starter check",
-  "See your milestones",
-  "Profiles, settings & backups",
+const slugs = [
+  "read",
+  "write",
+  "spelling-bee",
+  "meanings",
+  "scramble",
+  "check",
+  "practise",
+  "starter",
+  "progress",
+  "parents",
+];
+const about = [
+  "Listen or read by yourself",
+  "Hear a sentence and write it on paper",
+  "Hear a word and spell it",
+  "Choose what a word means",
+  "Put the letters in order",
+  "Five questions about the reading",
+  "Words to try again",
+  "Six questions to find the right grade",
 ];
 const grades = [1, 2, 3, 4, 5, 6, 7, 8],
   key = "academy-v1";
@@ -74,6 +85,8 @@ let p,
   speechId = 0,
   autoTimer,
   paused = false,
+  listening = "",
+  order = {},
   lastTime = Date.now();
 const esc = (s) =>
   String(s)
@@ -93,7 +106,7 @@ function button(label, fn, cls = "", disabled = false, id = "") {
   return `<button ${id ? `id="${id}"` : ""} type="button" class="${cls}" data-action="${actions.push(fn) - 1}" ${disabled ? "disabled" : ""}>${label}</button>`;
 }
 function select(label, items, value, fn) {
-  return `<label>${label} <select data-change="${actions.push(fn) - 1}">${items.map(([v, n]) => `<option value="${esc(v)}" ${v === value ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>`;
+  return `<label class="kl-field">${label}<select aria-label="${esc(label)}" data-change="${actions.push(fn) - 1}">${items.map(([v, n]) => `<option value="${esc(v)}" ${v === value ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></label>`;
 }
 document.onclick = (e) => {
   const b = e.target.closest("[data-action]");
@@ -102,9 +115,22 @@ document.onclick = (e) => {
 document.onchange = (e) => {
   if (e.target.dataset.change) actions[e.target.dataset.change](e.target.value);
 };
-const bar = (...a) => '<div class="bar">' + a.join("") + "</div>";
-const panel = (s) => '<section class="panel">' + s + "</section>";
-const go = (i, label = names[i], cls = "") => button(label, () => show(i), cls);
+const row = (...a) => '<div class="kl-row">' + a.join("") + "</div>";
+const foot = (...a) => '<div class="kl-foot">' + a.join("") + "</div>";
+const panel = (s, cls = "") => `<section class="kl-panel ${cls}">${s}</section>`;
+const part = (title, s, note = "") =>
+  `<section class="kl-part"><h2>${title}</h2>${note ? `<p>${note}</p>` : ""}${s}</section>`;
+const progress = (n, of) =>
+  `<div class="kl-prog"><i style="width:${(100 * n) / (of || 1)}%"></i></div>`;
+const more = (title, s) =>
+  `<details class="kl-more" ${openMore ? "open" : ""}><summary>${title}</summary>${s}</details>`;
+const main1 = "kl-btn",
+  plain = "kl-btn-2";
+let openMore = false;
+const go = (i, label = names[i], cls = plain) =>
+  button(label, () => show(i), cls);
+const card = (i, num, title, note, done) =>
+  `<li>${button(`<span class="kl-num" aria-hidden="true">${done ? "✓" : num}</span><span><strong>${title}</strong><small>${note}</small></span>`, () => show(i), "kl-card" + (done ? " done" : ""))}</li>`;
 const opts = (a) => a.map((v) => [v, v]);
 const voices = () =>
   audio?.getVoices().filter((v) => /^en/i.test(v.lang)) || [];
@@ -114,6 +140,7 @@ function stop() {
   audio?.cancel();
   audio?.resume();
   paused = false;
+  listening = "";
 }
 function speak(text, done, rate = 1) {
   stop();
@@ -191,7 +218,6 @@ function finish(i, score, total) {
   p.results.push({ day: day(), lesson: l.id, mode: i, score, total });
   save();
 }
-const clock = (s) => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
 setInterval(() => {
   let now = Date.now(),
     elapsed = Math.min(2, Math.floor((now - lastTime) / 1000));
@@ -204,24 +230,26 @@ setInterval(() => {
   }
   d.time[mode] = (d.time[mode] || 0) + elapsed;
   if (mode === 0) t.seconds += elapsed;
-  if ($("#time")) $("#time").textContent = clock(d.time[mode]);
-  if (mode === 0 && d.time[0] >= p.goal * 60 && $("#readingGoal"))
-    $("#readingGoal").textContent =
-      "Time goal met. Finish your reading and lesson check.";
-  if (mode === 1 && d.time[1] >= p.minutes * 60 && $("#goal"))
-    $("#goal").textContent = "Goal reached! Finish at your own pace.";
   save();
 }, 500);
+/* Each activity has its own address, so the browser's Back button works. */
+const modeNow = () => slugs.indexOf(location.hash.slice(1));
+addEventListener("popstate", () => {
+  if (modeNow() !== mode) show(modeNow());
+});
 function show(i = -1) {
-  if (i === 9 && mode !== 9 && !allowed()) return;
+  if (i === 9 && mode !== 9 && !allowed()) i = -1;
   stop();
   tell("");
+  const moved = mode !== i;
   mode = i;
   actions = [];
   choose();
   lastTime = Date.now();
-  $("#profile").textContent = p.name + " · Grade " + p.grade;
-  main.className = i === 0 && p.dark ? "dark" : "";
+  if (moved) openMore = false;
+  if (modeNow() !== i)
+    history.pushState(null, "", i < 0 ? location.pathname : "#" + slugs[i]);
+  main.className = i < 0 ? "" : "kl-page kl-narrow";
   let body =
     i < 0
       ? home()
@@ -231,8 +259,8 @@ function show(i = -1) {
           ? stats()
           : !l
             ? panel(
-                "No starter lessons for this selection yet. Choose Grade 1 or Grade 2 Science in Parent Dashboard." +
-                  bar(go(9)),
+                "<h2>No lessons here yet</h2><p>Lessons are ready for Grade 1 and Grade 2 Science. Choose one in Parent settings.</p>" +
+                  row(go(9, "Open parent settings", main1)),
               )
             : [reader, dictation, game, game, game, quiz, game, assessment][
                 i
@@ -240,13 +268,10 @@ function show(i = -1) {
   main.innerHTML =
     (i < 0
       ? ""
-      : bar(
-          go(-1, "‹ Home"),
-          "<b>" + names[i] + "</b>",
-          i < 8 ? '<span id="time">' + clock(d.time[i] || 0) + "</span>" : "",
-        )) + body;
+      : `<div class="kl-crumb">${button("‹ Today’s plan", () => show(), "")}<span>${p.name === "Explorer" ? "" : esc(p.name)}</span></div>`) +
+    body;
   save();
-  window.scrollTo(0, 0);
+  if (moved) window.scrollTo(0, 0);
 }
 function streak() {
   let n = 0,
@@ -259,50 +284,77 @@ const bank = () => Object.entries(p.bank),
 const passed = () => lessons.filter((x) => p.topics[x.id]?.passed).length;
 const mastered = () => bank().filter(([, w]) => w.level >= 4).length;
 function home() {
-  let plan = p.plan.filter(
-      (i) => i !== 6 || due().length || d.done.includes(i),
-    ),
+  const plan = p.plan
+      .filter((i) => i !== 6 || due().length || d.done.includes(i))
+      .sort((a, b) => a - b),
     left = plan.filter((i) => !d.done.includes(i)),
-    done = plan.length - left.length;
-  return (
-    bar(
-      select(
-        "Learner",
-        db.profiles.map((c, i) => [i, c.name]),
-        db.active,
-        (v) => {
-          db.active = +v;
-          show();
-        },
-      ),
-      go(9, "⚙ Parent Dashboard"),
-    ) +
-    `<section class="hero"><div><b>TODAY’S PLAN · GRADE ${p.grade}</b><h1>Hello, ${esc(p.name)}!</h1>
-${l ? `<p>${l.subject} · ${l.title}</p>${plan.map((i) => (d.done.includes(i) ? "✓ " : "○ ") + (["Read " + p.goal + " min", "Write " + p.minutes + " min"][i] || names[i])).join(" · ")}` : "No lessons here yet. Try Grade 1 or 2."}
-<br>${l ? go(left[0] ?? 8, left.length ? "Continue today’s learning →" : "View my progress →") : go(9, "Choose a grade")}</div>
-<div class="ring" style="--done:${(100 * done) / (plan.length || 1)}%"><b>${done} / ${plan.length}<br>activities</b></div></section>
-${bar(...["🔥 " + streak() + " day streak", "⭐ " + mastered() + " words mastered", "📖 " + passed() + " / " + lessons.length + " starter topics", "↻ " + due().length + " words due"].map((x) => `<span>${x}</span>`))}
-<h2>Learning activities</h2><div class="grid">${names.map((n, i) => button(`<i aria-hidden="true">${["📖", "✍️", "🐝", "💡", "🔤", "🔎", "🗂️", "🧭", "🏅", "⚙️"][i]}</i><span>${n} ${d.done.includes(i) ? "✓" : ""}</span><small>${descriptions[i]}</small>`, () => show(i), "tile")).join("")}</div>`
-  );
+    begun = l && (t.para > 0 || d.done.length || t.dict);
+  const notes = {
+    0: l && `${l.title} · about ${p.goal} minutes`,
+    1: `${about[1]} · about ${p.minutes} minutes`,
+    6: `${due().length} words to try again`,
+  };
+  const games = [2, 3, 4].filter((i) => !plan.includes(i));
+  return `<section class="kl-hero"><h1>${esc(p.name === "Explorer" ? "Spelling and Knowledge Academy" : "Hello, " + p.name + "!")}</h1>
+<p>${l ? (left.length ? `Today’s topic is “${l.title}”.` : "You finished today’s plan. Well done!") : "Choose a grade that has lessons to begin."}</p>
+${l ? go(left[0] ?? 2, left.length ? begun ? "Carry on" : "Start today’s plan" : "Play the Spelling Bee", main1) : go(9, "Choose a grade", main1)}
+${streak() || mastered() || passed() ? `<div class="kl-stats"><span><b>${streak()}</b>days in a row</span><span><b>${mastered()}</b>words mastered</span><span><b>${passed()}</b>of ${lessons.length} topics passed</span></div>` : ""}${window.VILLAGE?.english || ""}</section>
+<div class="kl-page">${
+    l
+      ? part(
+          "Today’s plan",
+          `<ul class="kl-cards">${plan.map((i, n) => card(i, n + 1, names[i], notes[i] || about[i], d.done.includes(i))).join("")}</ul>`,
+          "Do these in order. A tick shows what you have finished.",
+        ) +
+        part(
+          "Word games",
+          `<ul class="kl-cards">${games.map((i) => card(i, { 2: "abc", 3: "?", 4: "↔" }[i], names[i], about[i])).join("")}${plan.includes(6) || !due().length ? "" : card(6, due().length, names[6], about[6])}</ul>`,
+          `Play with the words from “${l.title}”.`,
+        )
+      : ""
+  }
+${more(
+  "For grown-ups",
+  row(
+    db.profiles.length > 1
+      ? select(
+          "Who is learning?",
+          db.profiles.map((c, i) => [i, c.name]),
+          db.active,
+          (v) => {
+            db.active = +v;
+            show();
+          },
+        )
+      : "",
+    go(8, "See progress"),
+    go(9),
+    go(7, "Find the right grade"),
+  ),
+)}</div>`;
 }
 function definition(w) {
   let entry = l.words.find((a) => a[0] === w);
-  $("#gloss").textContent = entry.slice(0, 3).join(" · ");
+  $("#gloss").innerHTML =
+    `<strong>${entry[0]}</strong>${entry[1]}. ${entry[2]}`;
+  setListening("");
   speak(w + ". " + entry[1] + ". " + entry[2]);
+}
+function setListening(state) {
+  listening = state;
+  if ($("#listen"))
+    $("#listen").textContent =
+      state === "on" ? "Pause" : state === "off" ? "Keep reading" : "Read to me";
 }
 const sentences = () => l.text[t.para].match(/[^.!?]+[.!?]+/g);
 function read(i = 0) {
   let parts = sentences();
-  if (i >= parts.length) {
-    return;
-  }
   document
     .querySelectorAll("article span")
-    .forEach((el, j) => (el.style.background = j === i ? "#ffdf76" : ""));
-  document
-    .querySelectorAll("article span")
-    .forEach((el, j) => (el.style.color = j === i ? "#182b4d" : ""));
+    .forEach((el, j) => el.classList.toggle("now", j === i));
+  if (i >= parts.length) return setListening("");
   speak(parts[i], () => read(i + 1));
+  setListening("on");
 }
 function reader() {
   let end = t.para === l.text.length - 1;
@@ -318,62 +370,74 @@ function reader() {
         "</span>",
     )
     .join("");
-  return panel(
-    `<b>${l.subject} · ${l.unit}</b><h1>${l.title}</h1>
-<div id="readingGoal">Today’s reading goal · ${p.goal} minutes</div>Section ${t.para + 1} of ${l.text.length} · About ${Math.ceil(l.text.join(" ").split(/\s+/).length / (p.wpm || [0, 25, 35][l.grade]))} min at your pace
-<progress value="${t.para + 1}" max="${l.text.length}"></progress>` +
-      bar(
-        button("▶ Read aloud", () => read(), "primary"),
-        button("Pause", pause),
-        button("Resume", resume),
-        button("Read independently", stop),
-        button("Restart", () => {
+  return (
+    `<h1>${l.title}</h1><p class="kl-soft">Part ${t.para + 1} of ${l.text.length}</p>${progress(t.para + 1, l.text.length)}` +
+    row(
+      button(
+        "Read to me",
+        () => {
+          if (listening === "on") {
+            pause();
+            setListening("off");
+          } else if (listening === "off") {
+            resume();
+            setListening("on");
+          } else read();
+        },
+        main1,
+        false,
+        "listen",
+      ),
+    ) +
+    `<article style="font-size:${p.size}px">${content}</article><div class="kl-say" id="gloss" aria-live="polite">Tap an underlined word to find out what it means.</div>` +
+    foot(
+      t.para
+        ? button(
+            "Back",
+            () => {
+              t.para--;
+              show(0);
+              window.scrollTo(0, 0);
+            },
+            plain,
+          )
+        : "",
+      button(
+        end ? "Finish reading" : "Next part",
+        () => {
+          if (end) {
+            if (!t.read || t.quiz?.index === l.questions.length) delete t.quiz;
+            t.read = true;
+            save();
+            show(5);
+          } else {
+            t.para++;
+            show(0);
+            window.scrollTo(0, 0);
+          }
+        },
+        main1,
+      ),
+    ) +
+    more(
+      "Text size and reading speed",
+      row(
+        setting("Text size", "size", [18, 21, 23, 26, 30, 36]),
+        setting("Reading speed", "rate", [0.6, 0.8, 1, 1.2, 1.5]),
+        button("Start again from part 1", () => {
           t.para = 0;
           show(0);
-        }),
-      ) +
-      `<article style="font-size:${p.size}px">${content}</article><div id="gloss" aria-live="polite">Tap an underlined word to explore it.</div>` +
-      bar(
+        }, plain),
         button(
-          "‹ Previous",
-          () => {
-            t.para--;
-            show(0);
-          },
-          "",
-          !t.para,
+          "Full screen",
+          () =>
+            document.fullscreenElement
+              ? document.exitFullscreen()
+              : main.requestFullscreen?.(),
+          plain,
         ),
-        button(
-          end ? "Finish reading →" : "Next paragraph →",
-          () => {
-            if (end) {
-              if (!t.read || t.quiz?.index === l.questions.length)
-                delete t.quiz;
-              t.read = true;
-              save();
-              show(5);
-            } else {
-              t.para++;
-              show(0);
-            }
-          },
-          "primary",
-        ),
-      ) +
-      bar(
-        setting("Font", "size", [18, 21, 23, 26, 30, 36]),
-        setting("Speed", "rate", [0.6, 0.8, 1, 1.2, 1.5]),
-        button("Contrast", () => {
-          p.dark = !p.dark;
-          show(0);
-        }),
-        button("Full screen", () =>
-          document.fullscreenElement
-            ? document.exitFullscreen()
-            : main.requestFullscreen?.(),
-        ),
-      ) +
-      go(3, "Review vocabulary"),
+      ),
+    )
   );
 }
 function playDict(rate = 1) {
@@ -419,170 +483,238 @@ function dictation() {
   if (r.review) return review();
   let s = l.dictation[r.index],
     a = tokens(s),
-    word = r.pos >= 0 && r.pos < a.length;
-  return panel(
-    `<h1>Notebook time</h1><p id="goal">Goal · ${p.minutes} minutes. You can finish after the timer.</p>
-Sentence ${r.index + 1} of ${l.dictation.length}<progress value="${r.index}" max="${l.dictation.length}"></progress>
-<h2>${r.finished ? "Check your writing" : r.pos < 0 ? "Listen first, then write." : word ? "Step " + (r.pos + 1) + " of " + a.length : "Listen again."}</h2>` +
-      bar(
-        button("Play complete sentence", () =>
-          r.pos === -1 ? playDict() : speak(s),
+    word = r.pos >= 0 && r.pos < a.length,
+    last = r.index === l.dictation.length - 1;
+  const again = () => {
+    r.pos = -1;
+    r.heard = false;
+    r.finished = false;
+    show(1);
+    playDict();
+  };
+  const toReview = () => {
+    r.review = true;
+    r.count = r.index + Number(r.finished);
+    show(1);
+  };
+  const [title, note] = r.finished
+    ? ["Look at your sentence", "Does it have a capital letter and a full stop?"]
+    : r.pos < 0
+      ? ["Listen to the whole sentence", "Don’t write yet. Just listen."]
+      : word
+        ? [`Write word ${r.pos + 1} of ${a.length}`, "Write it in your notebook, then tap Next word."]
+        : ["Listen one more time", "Check that you wrote every word."];
+  return (
+    `<h1>Write in your notebook</h1><p class="kl-soft" id="goal">Sentence ${r.index + 1} of ${l.dictation.length}</p>${progress(r.index + (r.finished ? 1 : 0), l.dictation.length)}` +
+    panel(
+      `<h2>${title}</h2><p>${note}</p><div class="dots" aria-hidden="true">${a.map((_, i) => `<i class="${i < r.pos ? "past" : i === r.pos ? "at" : ""}"></i>`).join("")}</div>` +
+        row(
+          r.pos < 0
+            ? button(r.heard ? "Hear it again" : "Play the sentence", again, r.heard ? plain : main1)
+            : word
+              ? button("Hear the word", () => playDict(), plain) +
+                button("Say it slowly", () => playDict(0.65), plain)
+              : button("Hear the sentence", () => speak(s), plain),
+          word || (r.pos < 0 && !r.finished)
+            ? button(
+                r.pos < 0 ? "Start writing" : "Next word",
+                () => move(1),
+                main1,
+                r.pos < 0 && !r.heard,
+                "advance",
+              )
+            : "",
         ),
-        button(
-          "Start dictation",
-          () => {
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "primary",
+      "kl-center",
+    ) +
+    foot(
+      r.pos > 0 && word ? button("Back a word", () => move(-1), plain) : "",
+      r.index || r.finished
+        ? button("Finish and check my work", toReview, r.finished && last ? main1 : plain)
+        : "",
+      r.finished && !last
+        ? button(
+            "Next sentence",
+            () => {
+              r.index++;
+              again();
+            },
+            main1,
+          )
+        : "",
+    ) +
+    more(
+      "Move on by itself",
+      `<p class="kl-soft">The next word can play after a pause, with no tapping.</p>` +
+        row(
+          button(
+            r.auto ? "Turn off" : "Turn on",
+            () => {
+              r.auto = !r.auto;
+              show(1);
+              if (r.auto) playDict();
+            },
+            plain,
+          ),
+          setting("Seconds between words", "delay", [1, 2, 3, 5, 8, 10]),
+          r.auto ? button("Pause", pause, plain) + button("Carry on", resume, plain) : "",
         ),
-        button("Previous word", () => move(-1), "", r.pos <= 0),
-        button("Repeat word", () => playDict(), "", !word),
-        button("Say word slowly", () => playDict(0.65), "", !word),
-        button(
-          r.pos < 0 ? "First word" : "Next word",
-          () => move(1),
-          "primary",
-          r.pos >= a.length || (r.pos < 0 && !r.heard),
-          "advance",
-        ),
-      ) +
-      bar(
-        button("Pause", pause),
-        button("Resume", resume),
-        button("Automatic · " + (r.auto ? "on" : "off"), () => {
-          r.auto = !r.auto;
-          show(1);
-          if (r.auto) playDict();
-        }),
-        setting("Delay (s)", "delay", [1, 2, 3, 5, 8, 10]),
-      ) +
-      bar(
-        button(
-          "Next sentence",
-          () => {
-            r.index++;
-            r.pos = -1;
-            r.heard = false;
-            r.finished = false;
-            show(1);
-            playDict();
-          },
-          "",
-          !r.finished || r.index === l.dictation.length - 1,
-        ),
-        button(
-          "Finish session",
-          () => {
-            r.review = true;
-            r.count = r.index + Number(r.finished);
-            show(1);
-          },
-          "",
-          !r.finished && !r.index,
-        ),
-      ),
+    )
   );
 }
 function review() {
-  if (db.pin && p.lock) {
+  if (db.pin && p.lock)
     return panel(
-      button("Parent review", () => {
-        if (allowed()) {
-          renderReview();
-        }
-      }),
+      "<h1>Ask a grown-up to check</h1><p>They will need the parent PIN.</p>" +
+        row(
+          button(
+            "Check the writing",
+            () => {
+              if (allowed()) renderReview();
+            },
+            main1,
+          ),
+        ),
     );
-  }
   return reviewBody();
 }
 
 function renderReview() {
   actions = [];
-  main.innerHTML = bar(go(-1, "‹ Home"), names[1]) + reviewBody();
+  main.innerHTML =
+    `<div class="kl-crumb">${button("‹ Today’s plan", () => show(), "")}</div>` +
+    reviewBody();
 }
 function reviewBody() {
   const r = t.dict,
     all = [],
-    labels = ["Skipped", "Correct", "Incorrect"];
+    labels = ["not checked", "right", "try again"];
   let body = l.dictation
     .slice(0, r.count)
     .map(
       (s) =>
-        "<p>" +
+        '<p class="marks">' +
         tokens(s)
           .map((w) => {
-            if (!/[a-z]/i.test(w)) return w;
-            let i = all.push(w.toLowerCase()) - 1;
-            return button(w + " · " + labels[r.marks[i] || 0], () => {
-              r.marks[i] = ((r.marks[i] || 0) + 1) % 3;
-              save();
-              renderReview();
-            });
+            if (!/[a-z]/i.test(w)) return `<span>${w}</span>`;
+            let i = all.push(w.toLowerCase()) - 1,
+              m = r.marks[i] || 0;
+            return button(
+              `${w}<span class="sr"> · ${labels[m]}</span>`,
+              () => {
+                r.marks[i] = (m + 1) % 3;
+                save();
+                renderReview();
+              },
+              ["", "right", "wrong"][m],
+            );
           })
-          .join(" ") +
+          .join("") +
         "</p>",
     )
     .join("");
   let n = all.length,
     right = r.marks.filter((x) => x === 1).length,
     bad = all.filter((w, i) => r.marks[i] === 2);
-  return panel(
-    "<h1>Notebook review</h1>Compare by hand. Tap each word to cycle through skipped, correct and incorrect." +
+  return (
+    "<h1>Check your writing</h1><p>Look at your notebook. Tap a word once if it is right, and twice if it needs practice.</p>" +
+    panel(
       body +
-      `<p>${n} words · ${right} correct · ${bad.length} incorrect · ${n - right - bad.length} skipped · ${Math.round((100 * right) / n)}%</p>Practise: ${bad.join(", ") || "—"}` +
-      bar(
-        button(
-          "Save review",
-          () => {
-            all.forEach((w, i) => {
-              if (r.marks[i]) record(p.bank, w, r.marks[i] === 1, 1, l);
-            });
-            delete t.dict;
-            finish(1, right, n);
-            show(8);
-          },
-          "primary",
-          !right && !bad.length,
+        row(
+          button(
+            "All of it is right",
+            () => {
+              r.marks = all.map(() => 1);
+              save();
+              renderReview();
+            },
+            plain,
+          ),
         ),
+    ) +
+    `<div class="kl-say" role="status">${right} right, ${bad.length} to practise, ${n - right - bad.length} not checked.</div>` +
+    foot(
+      button(
+        "Save",
+        () => {
+          all.forEach((w, i) => {
+            if (r.marks[i]) record(p.bank, w, r.marks[i] === 1, 1, l);
+          });
+          delete t.dict;
+          finish(1, right, n);
+          show();
+        },
+        main1,
+        !right && !bad.length,
       ),
+    )
   );
 }
 function quiz() {
   let q = (t.quiz ??= { index: 0, score: 0 });
-  if (q.index === l.questions.length) {
-    let pass = q.score * 100 >= l.questions.length * p.threshold;
-    return panel(
-      `<h1>${q.score} / ${l.questions.length}</h1>${!t.read ? "Finish reading before taking the lesson check for credit." : pass ? "Lesson passed!" : "Read again and retry."}
-<h2>Discuss with a grown-up</h2>${l.reflect[0]}<details><summary>Sample answer</summary>${l.reflect[1]}</details>` +
-        bar(
-          button("Try again", () => {
-            delete t.quiz;
-            show(5);
-          }),
-          go(0),
-          go(3),
-          go(1),
-        ),
+  const total = l.questions.length;
+  if (q.index === total) {
+    let pass = q.score * 100 >= total * p.threshold;
+    const [title, note] = !t.read
+      ? ["Read the story first", "Finish the reading, then this check will count."]
+      : pass
+        ? ["You passed!", `You got ${q.score} of ${total} right.`]
+        : ["Good try", `You got ${q.score} of ${total} right. Read it again and have another go.`];
+    const retry = () => {
+      delete t.quiz;
+      show(5);
+    };
+    const next = p.plan.find((i) => !d.done.includes(i) && i !== 0 && i !== 5);
+    return (
+      panel(
+        `<h1>${title}</h1><p>${note}</p>` +
+          row(
+            t.read && pass
+              ? go(next ?? 2, "Next: " + names[next ?? 2].toLowerCase(), main1)
+              : go(0, "Read it again", main1),
+            button("Try the questions again", retry, plain),
+          ),
+        "kl-center",
+      ) +
+      panel(
+        `<h2>Talk about it together</h2><p>${l.reflect[0]}</p><details class="kl-more"><summary>One possible answer</summary><p>${l.reflect[1]}</p></details>`,
+        "tint",
+      )
     );
   }
   let [prompt, answer, b, c, why] = l.questions[q.index];
-  return panel(
-    `<b>${l.title} · ${q.index + 1} / ${l.questions.length}</b><h2>${prompt}</h2>` +
-      (q.reply
-        ? "<p>" +
-          (q.reply === answer ? "Correct! " : "Answer: " + answer + ". ") +
-          why +
-          "</p>" +
-          button(
+  const id = l.id + q.index,
+    choices = (order[id] ??= shuffle([answer, b, c]));
+  return (
+    `<p class="kl-soft">Question ${q.index + 1} of ${total}</p>${progress(q.index, total)}<h1 class="ask">${prompt}</h1>
+<div class="kl-opts one">${choices
+      .map((x) =>
+        button(
+          x,
+          () => {
+            q.reply = x;
+            if (x === answer) q.score++;
+            show(5);
+          },
+          "kl-opt" +
+            (q.reply ? (x === answer ? " right" : x === q.reply ? " wrong" : "") : ""),
+          !!q.reply,
+        ),
+      )
+      .join("")}</div>` +
+    (q.reply
+      ? `<div class="kl-say ${q.reply === answer ? "ok" : "no"}" role="status"><strong>${q.reply === answer ? "That’s right!" : "Not quite."}</strong>${why}</div>`
+      : "") +
+    foot(
+      go(0, "Look back at the story"),
+      q.reply
+        ? button(
             "Continue",
             () => {
+              delete order[id];
               q.index++;
               delete q.reply;
-              if (q.index === l.questions.length) {
+              if (q.index === total) {
                 finish(5, q.score, q.index);
                 if (t.read && q.score * 100 >= q.index * p.threshold) {
                   t.passed = true;
@@ -596,18 +728,10 @@ function quiz() {
               }
               show(5);
             },
-            "primary",
+            main1,
           )
-        : bar(
-            ...shuffle([answer, b, c]).map((x) =>
-              button(x, () => {
-                q.reply = x;
-                if (x === answer) q.score++;
-                show(5);
-              }),
-            ),
-          )) +
-      bar(go(0, "Return to reading")),
+        : "",
+    )
   );
 }
 function shuffle(a) {
@@ -628,7 +752,9 @@ function game() {
     g = (p.games[k] ??= { index: 0 });
   if (!pool.length && !g.entry)
     return panel(
-      "All caught up! Missed words will appear here when due." + bar(go(2)),
+      "<h1>All caught up</h1><p>Words you miss will come back here on the day to try them again.</p>" +
+        row(go(2, "Play the Spelling Bee", main1)),
+      "kl-center",
     );
   let entry = (g.entry ??= pool[g.index % pool.length]),
     [word, meaning, example, n, pos] = entry;
@@ -641,50 +767,74 @@ function game() {
     finish(mode, +ok, 1);
     show(mode);
   }
-  let card =
-    word + " · " + pos + " · " + n + " syllable" + (n === 1 ? "" : "s");
-  if (feedback)
-    return panel(
-      `<h1>${g.reply ? "Well done!" : "Keep practising"} </h1><h2>${meaning ? card : word}</h2>${entry[5] ? "Preferred Canadian spelling · " + word : ""}<p>${meaning || ""}</p>${example || ""}` +
-        bar(
-          button("Listen", () => speak(word + ". " + (meaning || ""))),
+  const title = `<h1>${names[mode]}</h1>`;
+  const next = button(
+    "Next word",
+    () => {
+      p.games[k] = { index: g.index + 1 };
+      delete order[k];
+      show(mode);
+    },
+    main1,
+  );
+  const hear = button(
+    "Hear the word",
+    () => speak(word),
+    feedback || mode === 3 ? plain : main1,
+  );
+  const result = feedback
+    ? `<div class="kl-say ${g.reply ? "ok" : "no"}" role="status"><strong>${g.reply ? "Well done!" : mode === 3 ? "Not quite." : `It is spelled “${word}”.`}</strong>${mode === 3 || !meaning ? "" : `${word} means: ${meaning}. `}${example || ""}</div>`
+    : "";
+  if (mode === 3) {
+    const choices = (order[k] ??= shuffle(l.words.map((a) => a[1])));
+    return (
+      title +
+      `<p>What does this word mean?</p>` +
+      panel(`<div class="word">${word}</div>` + row(hear), "kl-center tint") +
+      `<div class="kl-opts one">${choices
+        .map((x) =>
           button(
-            "Next →",
+            x,
             () => {
-              p.games[k] = { index: g.index + 1 };
-              show(mode);
+              g.said = x;
+              submit(x);
             },
-            "primary",
+            "kl-opt" +
+              (feedback
+                ? x === meaning
+                  ? " right"
+                  : x === g.said
+                    ? " wrong"
+                    : ""
+                : ""),
+            feedback,
           ),
-        ),
+        )
+        .join("")}</div>` +
+      result +
+      (feedback ? foot(next) : "")
     );
-  if (mode === 3)
-    return panel(
-      "<h1>" +
-        card +
-        "</h1>Choose the meaning." +
-        bar(button("Listen", () => speak(word))) +
-        l.words
-          .map((a) => a[1])
-          .sort()
-          .map((x) => bar(button(x, () => submit(x))))
-          .join(""),
-    );
+  }
+  if (feedback) return title + result + foot(hear, next);
   let letters = "";
   if (mode === 4) {
     g.mix ??= scramble(word);
-    letters = bar(
-      ...[...g.mix].map((c) =>
-        button(c.toUpperCase(), () => {
-          $("#answer").value += c;
-          draft();
-        }),
-      ),
-      button("Clear", () => {
-        $("#answer").value = "";
-        draft();
-      }),
-    );
+    const typed = [...(g.input || "").toLowerCase()];
+    letters = `<div class="tiles">${[...g.mix]
+      .map((c) => {
+        const at = typed.indexOf(c);
+        if (at >= 0) typed.splice(at, 1);
+        return button(
+          c,
+          () => {
+            g.input = $("#answer").value + c;
+            show(mode);
+          },
+          "",
+          at >= 0,
+        );
+      })
+      .join("")}</div>`;
   }
   function draft() {
     g.input = $("#answer").value;
@@ -692,36 +842,47 @@ function game() {
   }
   queueMicrotask(() => {
     let input = $("#answer");
+    if (!input) return;
     input.oninput = draft;
     input.onkeydown = (e) => {
       if (e.key === "Enter") submit(input.value);
     };
   });
-  return panel(
-    "<h2>" +
-      (mode === 4
-        ? "Unscramble the letters"
-        : mode === 6
-          ? "Review a word"
-          : "Listen and spell") +
-      "</h2>" +
-      letters +
-      bar(
-        button("▶ Hear word", () => speak(word), "primary"),
-        button("Slowly", () => speak(word, null, 0.6)),
-        ...(meaning
-          ? [
-              button("Definition", () =>
-                tell(meaning + " · " + pos + " · " + n + " syllable(s)"),
-              ),
-              button("Example", () => speak(example)),
-            ]
-          : []),
-      ) +
-      bar(
-        `<input aria-label="Spelling" id="answer" placeholder="Your spelling" autocomplete="off" spellcheck="false" autocapitalize="off" value="${esc(g.input || "")}">`,
-        button("Check", () => submit($("#answer").value), "primary"),
-      ),
+  return (
+    title +
+    `<p>${mode === 4 ? "Tap the letters in the right order." : mode === 6 ? "You missed this word before. Listen, then spell it." : "Listen to the word, then spell it."}</p>` +
+    panel(
+      row(hear, button("Say it slowly", () => speak(word, null, 0.6), plain)) +
+        letters +
+        `<div class="spell"><input class="kl-in" aria-label="Your spelling" id="answer" placeholder="${mode === 4 ? "" : "Type it here"}" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" value="${esc(g.input || "")}">${
+          mode === 4
+            ? button(
+                "Clear",
+                () => {
+                  g.input = "";
+                  show(mode);
+                },
+                plain,
+              )
+            : ""
+        }</div>`,
+      "kl-center",
+    ) +
+    (g.hint ? `<div class="kl-say" role="status">${meaning}. ${example.replace(new RegExp(word, "gi"), "____")}</div>` : "") +
+    foot(
+      meaning && !g.hint
+        ? button(
+            "Give me a hint",
+            () => {
+              draft();
+              g.hint = true;
+              show(mode);
+            },
+            plain,
+          )
+        : "",
+      button("Check", () => submit($("#answer").value), main1),
+    )
   );
 }
 function assessment() {
@@ -746,75 +907,84 @@ function assessment() {
   let a = (p.check ??= { index: 0, score: 0 });
   if (a.index === questions.length)
     return panel(
-      `<h2>Starter score · ${a.score} / 6</h2>Try Grade ${p.suggestion} with a parent. This short check only samples Grades 1–2. It cannot certify a grade.` +
-        bar(
-          go(9),
-          button("Try again", () => {
-            delete p.check;
-            show(7);
-          }),
+      `<h1>Try Grade ${p.suggestion}</h1><p>${a.score} of 6 were right. This short check only looks at Grades 1 and 2, so use it as a hint, not a school grade.</p>` +
+        row(
+          go(9, "Set the grade", main1),
+          button(
+            "Do the check again",
+            () => {
+              delete p.check;
+              show(7);
+            },
+            plain,
+          ),
         ),
+      "kl-center",
     );
   let [prompt, ...choices] = questions[a.index],
     answer = choices[0];
-  return panel(
-    `Starter check · ${a.index + 1} / 6<h2>${prompt}</h2>` +
-      bar(
-        ...shuffle(choices).map((x) =>
-          button(x, () => {
+  return (
+    `<p class="kl-soft">Question ${a.index + 1} of 6</p>${progress(a.index, 6)}<h1 class="ask">${prompt}</h1>` +
+    `<div class="kl-opts one">${shuffle(choices)
+      .map((x) =>
+        button(
+          x,
+          () => {
             if (x === answer) a.score++;
             if (++a.index === 6) {
               p.suggestion = a.score * 100 >= 6 * p.threshold ? 2 : 1;
               finish(7, a.score, 6);
             }
             show(7);
-          }),
+          },
+          "kl-opt",
         ),
-      ),
+      )
+      .join("")}</div>`
   );
 }
 function stats() {
-  let week = Array.from({ length: 7 }, (_, i) => day(-i));
   let sum = (i) =>
     Object.values(p.days).reduce((s, x) => s + (x.time[i] || 0), 0);
-  return panel(
-    `<h2>${esc(p.name)} · Grade ${p.grade}</h2>
-${passed()} of ${lessons.length} starter topics passed · ${lessons.length - passed()} remaining. No full grades available.
-<progress value="${passed()}" max="${lessons.length}"></progress>
-<p>Reading ${clock(sum(0))} · ${p.wpm || "—"} estimated words/min · Dictation ${clock(sum(1))}</p>
-<p>${streak()} day streak · ${week.filter((k) => p.days[k]?.done.length).length} active days this week</p>
-${passed() ? "🏅 First lesson passed" : ""} ${mastered() ? "⭐ Word keeper" : ""}
-<h3>Scores</h3>` +
-      [5, 1, 2, 3, 4, 6, 7]
-        .map((i) => {
-          let rows = p.results.filter((r) => r.mode === i),
-            total = rows.reduce((s, r) => s + r.total, 0);
-          return total
-            ? "<p>" +
-                names[i] +
-                " · " +
-                Math.round(
-                  (rows.reduce((s, r) => s + r.score, 0) * 100) / total,
-                ) +
-                "% (" +
-                total +
-                " answers)</p>"
-            : "";
-        })
-        .join("") +
-      `<h3>Word bank · ${mastered()} / ${bank().length} mastered</h3>` +
-      bank()
-        .map(
-          ([w, r]) =>
-            `<p>${esc(w)} · ${mastery(r)} · ${r.right} right / ${r.wrong} missed · Due ${esc(r.due)}</p>`,
-        )
-        .join("") +
-      bar(go(6), go(9)),
+  const mins = (s) => Math.round(s / 60) + " min";
+  const tiles = [
+    [passed() + " of " + lessons.length, "topics passed"],
+    [mastered(), "words mastered"],
+    [streak(), "days in a row"],
+    [mins(sum(0)), "reading"],
+    [mins(sum(1)), "writing"],
+    ...(p.wpm ? [[p.wpm, "words read a minute"]] : []),
+  ];
+  const scores = [5, 1, 2, 3, 4, 6]
+    .map((i) => {
+      let rows = p.results.filter((r) => r.mode === i),
+        total = rows.reduce((s, r) => s + r.total, 0);
+      if (!total) return "";
+      const pct = Math.round(
+        (rows.reduce((s, r) => s + r.score, 0) * 100) / total,
+      );
+      return `<div class="score"><span>${names[i]}</span><b>${pct}%</b>${progress(pct, 100)}</div>`;
+    })
+    .join("");
+  return (
+    `<h1>${esc(p.name)}’s progress</h1><div class="facts">${tiles.map(([a, b]) => `<div><b>${a}</b>${b}</div>`).join("")}</div>` +
+    part("Right answers", scores || '<p class="kl-soft">Scores appear here after the first activity.</p>') +
+    part(
+      "My words",
+      bank().length
+        ? `<ul class="words">${bank()
+            .map(([w, r]) => `<li><b>${esc(w)}</b><span>${mastery(r)}</span></li>`)
+            .join("")}</ul>`
+        : '<p class="kl-soft">Words you practise are collected here.</p>',
+      bank().length ? "A word is mastered after four good days." : "",
+    ) +
+    foot(due().length ? go(6, `Practise ${due().length} words`, main1) : "")
   );
 }
 function setting(label, key, values) {
   return select(label, opts(values), p[key], (v) => {
     p[key] = +v;
+    openMore = true;
     show(mode);
   });
 }
@@ -885,11 +1055,12 @@ function parent() {
       x.grade === p.grade && (p.subject === "All" || x.subject === p.subject),
   );
   return (
+    "<h1>Parent settings</h1>" +
     panel(
-      "<h2>Family settings</h2>" +
-        bar(
+      "<h2>Children</h2>" +
+        row(
           select(
-            "Learner",
+            "Who is learning?",
             db.profiles.map((c, i) => [i, c.name]),
             db.active,
             (v) => {
@@ -897,41 +1068,34 @@ function parent() {
               show(9);
             },
           ),
-          button("Add child", () => {
-            let n = prompt("Nickname")?.trim();
-            if (n) {
-              db.active = db.profiles.push(child(n.slice(0, 32))) - 1;
-              show(9);
-            }
-          }),
-          button("Rename", () => {
-            let n = prompt("Nickname", p.name)?.trim();
-            if (n) {
-              p.name = n.slice(0, 32);
-              show(9);
-            }
-          }),
-          button("Set or clear PIN", () => {
-            let pin = prompt(
-              "Enter 4 digits or leave blank to remove. This local guard is not secure.",
-            );
-            if (pin !== null && /^(\d{4})?$/.test(pin)) {
-              db.pin = pin;
-              show(9);
-            }
-          }),
-          button("Review PIN · " + (db.pin && p.lock ? "on" : "off"), () => {
-            if (!db.pin) return tell("Set a PIN first.");
-            p.lock = !p.lock;
-            show(9);
-          }),
-        ) +
-        "<h3>Learning plan</h3>Recommended grade: " +
-        (p.suggestion || "Take the starter check") +
-        bar(
-          select("Practice grade", opts(grades), p.grade, (v) =>
-            assign(+v, "All"),
+          button(
+            "Add a child",
+            () => {
+              let n = prompt("Nickname")?.trim();
+              if (n) {
+                db.active = db.profiles.push(child(n.slice(0, 32))) - 1;
+                show(9);
+              }
+            },
+            plain,
           ),
+          button(
+            "Rename",
+            () => {
+              let n = prompt("Nickname", p.name)?.trim();
+              if (n) {
+                p.name = n.slice(0, 32);
+                show(9);
+              }
+            },
+            plain,
+          ),
+        ),
+    ) +
+    panel(
+      `<h2>What to learn</h2><p>${l ? `Today’s topic is “${l.title}”.` : "No lessons for this choice yet. Grades 1 and 2 have lessons."}${p.suggestion ? ` The starter check suggests Grade ${p.suggestion}.` : ""}</p>` +
+        row(
+          select("Grade", opts(grades), p.grade, (v) => assign(+v, "All")),
           select(
             "Subject",
             opts(["All", "Science", "Mathematics"]),
@@ -940,36 +1104,44 @@ function parent() {
           ),
           select(
             "Topic",
-            [["", "Next in sequence"], ...list.map((x) => [x.id, x.title])],
+            [["", "Next one in order"], ...list.map((x) => [x.id, x.title])],
             p.assigned,
             (v) => assign(p.grade, p.subject, v),
           ),
         ) +
-        (l
-          ? "Today · " + l.title
-          : "No lessons for this selection yet. Grades 1 and 2 have starter content.") +
-        bar(
-          setting("Reading min", "goal", [5, 10, 15, 20, 30]),
-          setting("Dictation min", "minutes", [5, 10, 15, 20, 30]),
-          setting("Pass %", "threshold", [60, 70, 80, 90, 100]),
-        ) +
-        "Include in daily plan" +
-        bar(
-          ...names.slice(0, 7).map((n, i) =>
-            button((p.plan.includes(i) ? "✓ " : "○ ") + n, () => {
-              if (p.plan.includes(i)) {
-                if (p.plan.length > 1) p.plan = p.plan.filter((x) => x !== i);
-              } else p.plan.push(i);
-              show(9);
-            }),
-          ),
-        ) +
-        "<h3>English audio</h3>" +
-        bar(
+        row(
+          setting("Reading minutes", "goal", [5, 10, 15, 20, 30]),
+          setting("Writing minutes", "minutes", [5, 10, 15, 20, 30]),
+          setting("Pass mark %", "threshold", [60, 70, 80, 90, 100]),
+        ),
+    ) +
+    panel(
+      "<h2>Daily plan</h2><p>Tap to choose what is in today’s plan.</p>" +
+        '<div class="kl-opts">' +
+        names
+          .slice(0, 7)
+          .map((n, i) =>
+            button(
+              (p.plan.includes(i) ? "✓ " : "") + n,
+              () => {
+                if (p.plan.includes(i)) {
+                  if (p.plan.length > 1) p.plan = p.plan.filter((x) => x !== i);
+                } else p.plan.push(i);
+                show(9);
+              },
+              "kl-opt" + (p.plan.includes(i) ? " on" : ""),
+            ),
+          )
+          .join("") +
+        "</div>",
+    ) +
+    panel(
+      "<h2>Voice</h2>" +
+        row(
           select(
             "Voice",
             [
-              ["", "Automatic · prefer Canadian"],
+              ["", "Automatic (Canadian if there is one)"],
               ...voices().map((v) => [v.name, v.name + " " + v.lang]),
             ],
             p.voice,
@@ -980,33 +1152,69 @@ function parent() {
           ),
           setting("Speed", "rate", [0.6, 0.8, 1, 1.2, 1.5]),
           setting("Volume", "volume", [0.25, 0.5, 0.75, 1]),
-          button("Test voice", () => speak("Can you hear the word garden?")),
-        ) +
-        "<h3>Backups</h3>Saved only in this browser. Clearing site data removes profiles. Keep backups private. The PIN is excluded." +
-        bar(
-          button("Export all profiles", backup),
-          button("Restore backup", () => $("#file").click()),
-          button("Reset current reading", () => {
-            if (
-              t &&
-              confirm(
-                "Clear this topic’s reading and quiz progress? History stays.",
+          button(
+            "Test the voice",
+            () => speak("Can you hear the word garden?"),
+            plain,
+          ),
+        ),
+    ) +
+    panel(
+      "<h2>PIN and backup</h2><p>Everything is saved in this browser only. A backup keeps it safe. The PIN is not in the backup, and it only keeps children out by accident.</p>" +
+        row(
+          button(
+            db.pin ? "Change or remove PIN" : "Set a PIN",
+            () => {
+              let pin = prompt(
+                "Enter 4 digits or leave blank to remove. This local guard is not secure.",
+              );
+              if (pin !== null && /^(\d{4})?$/.test(pin)) {
+                db.pin = pin;
+                show(9);
+              }
+            },
+            plain,
+          ),
+          db.pin
+            ? button(
+                p.lock
+                  ? "Let children check their own writing"
+                  : "Ask for the PIN to check writing",
+                () => {
+                  p.lock = !p.lock;
+                  show(9);
+                },
+                plain,
               )
-            ) {
-              p.topics[l.id] = {
-                para: 0,
-                read: false,
-                passed: false,
-                seconds: 0,
-                dict: t.dict,
-              };
-              d.done = d.done.filter((i) => i !== 0 && i !== 5);
-              show(9);
-            }
-          }),
+            : "",
+          button("Download a backup", backup, plain),
+          button("Bring back a backup", () => $("#file").click(), plain),
+          t
+            ? button(
+                "Start this topic again",
+                () => {
+                  if (
+                    confirm(
+                      "Clear this topic’s reading and quiz progress? History stays.",
+                    )
+                  ) {
+                    p.topics[l.id] = {
+                      para: 0,
+                      read: false,
+                      passed: false,
+                      seconds: 0,
+                      dict: t.dict,
+                    };
+                    d.done = d.done.filter((i) => i !== 0 && i !== 5);
+                    show(9);
+                  }
+                },
+                plain,
+              )
+            : "",
         ) +
         '<input hidden id="file" type="file" accept=".json">',
-    ) + stats()
+    )
   );
 }
 document.addEventListener("change", (e) => {
@@ -1015,4 +1223,4 @@ document.addEventListener("change", (e) => {
 audio?.addEventListener("voiceschanged", () => {
   if (mode === 9) show(9);
 });
-show();
+show(modeNow());

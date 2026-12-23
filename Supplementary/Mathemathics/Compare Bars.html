@@ -3,68 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>:root{color-scheme:light;padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Compare Bars</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Lexend:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../site/nav.css">
+<link rel="stylesheet" href="../../site/course.css">
 <style>
-/* Layout: one centered workbook column; a numbered path of stations from the basics up to word problems. Blue = matching part, orange = the difference. */
-:root{
-  --bg:#EEF3F8; --surface:#FFFFFF; --ink:#1B2332; --muted:#566176; --line:#D5DDE8;
-  --cube:#2F78D0; --cube-hi:#5C9BE6; --extra:#EE8420; --extra-hi:#F7A657;
-  --mark:#FFE58A; --mark-ink:#1B2332;
-  --good:#22895A; --good-bg:#E2F5EB; --bad:#C23B3B; --bad-bg:#FBE7E7;
-  --chip:#E4EBF4; --on-cube:#FFFFFF;
-  --display:"Baloo 2","Trebuchet MS",system-ui,sans-serif;
-  --body:"Lexend",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#121822; --surface:#1B2330; --ink:#E7ECF4; --muted:#9BA7BA; --line:#2C3747;
-  --cube:#4C8FE0; --cube-hi:#78ACEC; --extra:#F0952F; --extra-hi:#F8B46A;
-  --mark:#6B5A12; --mark-ink:#FFF4C8;
-  --good:#4FC48B; --good-bg:#16352A; --bad:#F07A7A; --bad-bg:#3A1E22; --chip:#253041; --on-cube:#FFFFFF; color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#121822; --surface:#1B2330; --ink:#E7ECF4; --muted:#9BA7BA; --line:#2C3747;
-  --cube:#4C8FE0; --cube-hi:#78ACEC; --extra:#F0952F; --extra-hi:#F8B46A;
-  --mark:#6B5A12; --mark-ink:#FFF4C8;
-  --good:#4FC48B; --good-bg:#16352A; --bad:#F07A7A; --bad-bg:#3A1E22; --chip:#253041; --on-cube:#FFFFFF; color-scheme:dark}
-
-*{box-sizing:border-box}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
-.wrap{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:18px;min-width:0}
-h1,h2,h3,h4{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:2.2rem;font-weight:800}
-h2{font-size:1.6rem;font-weight:700}
-h3{font-size:1.25rem;font-weight:700}
-h4{font-size:1.05rem;font-weight:700}
-p{margin:0}
-ul,ol{margin:0}
-.lede{color:var(--muted);max-width:62ch}
+/* Blue = the matching part, orange = the difference. Everything else follows course.css. */
+:root{--muted:var(--soft);--surface:var(--bg);--chip:var(--tint);--cube:#2F78D0;--cube-hi:#5C9BE6;--extra:#C75F00;--extra-hi:#F7A657;--mark:#FFE58A;--mark-ink:#1B2332;--on-cube:#fff;--display:Fredoka,Nunito,sans-serif;--body:Nunito,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cube:#6FA9F0;--cube-hi:#9CC5F7;--extra:#F5A24A;--extra-hi:#F8B46A;--mark:#6B5A12;--mark-ink:#FFF4C8;--on-cube:#0f1b33}}
+:root[data-theme="dark"]{--cube:#6FA9F0;--cube-hi:#9CC5F7;--extra:#F5A24A;--extra-hi:#F8B46A;--mark:#6B5A12;--mark-ink:#FFF4C8;--on-cube:#0f1b33}
 .muted{color:var(--muted)}
-button,select{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--extra);outline-offset:2px}
-
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;border:0;background:none;color:var(--ink);padding:0}
-.logo{display:flex;gap:3px}
-.logo i{width:14px;height:22px;border-radius:3px;background:var(--cube)}
-.logo i:last-child{background:var(--extra)}
-.stars{font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--extra)}
-
-.strip{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
-.strip button{flex:0 0 auto;border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:5px 12px 5px 6px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;white-space:nowrap}
-.strip button b{font-family:var(--display);display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--chip);font-size:1rem}
-.strip button[aria-current="true"]{border-color:var(--cube)}
-.strip button[aria-current="true"] b{background:var(--cube);color:var(--on-cube)}
-
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:16px;min-width:0}
-@media (max-width:480px){.panel{padding:16px}}
-.lesson{border:2px solid var(--cube);border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;background:var(--surface)}
-.lesson .say{font-size:1.1rem}
-.eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.panel,.lesson{border:2px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,30px);display:flex;flex-direction:column;gap:16px;min-width:0;margin-top:16px}
+.lesson{background:var(--tint);border-color:var(--tint);gap:12px}.lesson p,.panel p{margin:0}.lesson .say{font-size:1.1rem}
+.eyebrow{font-size:16px;color:var(--muted);font-weight:700}
+.panel>div:empty{display:none}
+.picker{margin-top:16px}.warn h3,.warn h4,.wgroup h4{margin:0}.warn{margin-top:16px}
 
 /* bar model */
 .model{display:flex;flex-direction:column;gap:8px;padding:14px 0 4px;min-width:0}
@@ -95,7 +47,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;fl
 mark{background:var(--mark);color:var(--mark-ink);padding:1px 4px;border-radius:5px}
 .question{font-weight:600}
 .badge{display:inline-block;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:2px solid var(--extra);color:var(--extra);border-radius:999px;padding:1px 8px;vertical-align:middle}
-.speak{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;font-size:.85rem;font-weight:600;align-self:flex-start}
+.speak{align-self:flex-start;min-height:44px;font-size:17px}
 
 /* steps */
 .steps{display:flex;flex-direction:column;gap:12px}
@@ -115,9 +67,6 @@ mark{background:var(--mark);color:var(--mark-ink);padding:1px 4px;border-radius:
 .fb.no{background:var(--bad-bg);border:1px solid var(--bad)}
 .eq{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--display);font-weight:800;font-size:2.2rem;font-variant-numeric:tabular-nums}
 .eq input{width:4.6rem;font:inherit;text-align:center;border:3px dashed var(--extra);border-radius:12px;background:var(--surface);color:var(--ink);padding:0 4px;height:3.2rem}
-.btn{border:0;background:var(--cube);color:var(--on-cube);padding:12px 22px;border-radius:12px;font-family:var(--display);font-weight:700;font-size:1.15rem}
-.btn.ghost{background:var(--chip);color:var(--ink)}
-.btn.sm{padding:6px 14px;font-size:1rem}
 .win{background:var(--good-bg);border:2px solid var(--good);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
 .win .eq{font-size:1.8rem}
 .win p{font-size:1.1rem;font-weight:600}
@@ -152,14 +101,7 @@ mark{background:var(--mark);color:var(--mark-ink);padding:1px 4px;border-radius:
 .sentence{font-family:var(--display);font-weight:700;font-size:1.6rem;line-height:1.3}
 .blank{display:inline-block;min-width:3.5rem;border-bottom:4px solid var(--extra);text-align:center;color:var(--extra)}
 
-/* path + words */
-.path{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.station{border:2px solid var(--line);background:var(--surface);color:var(--ink);border-radius:16px;padding:12px 14px;text-align:left;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:start}
-.station:hover{border-color:var(--cube)}
-.station b.n{grid-row:span 2;font-family:var(--display);font-size:1.4rem;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;background:var(--chip)}
-.station span.t{font-family:var(--display);font-weight:700;font-size:1.1rem;line-height:1.2}
-.station small{color:var(--muted);font-size:.85rem;line-height:1.35}
-.station .st{color:var(--extra);font-weight:700}
+/* words */
 .wgroup{display:flex;flex-direction:column;gap:8px}
 .wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
 .wcard{border-radius:12px;padding:10px 12px;background:var(--chip);display:flex;flex-direction:column;gap:2px;border-left:5px solid var(--cube)}
@@ -203,52 +145,19 @@ ol.detect li::marker{font-family:var(--display);font-weight:800;color:var(--cube
 .ans{font-weight:600;color:var(--good)}
 .ghead{display:flex;flex-direction:column;gap:2px;padding-top:8px}
 
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 
-<link rel="stylesheet" href="../../site/nav.css">
 </head>
 <body>
 <script src="../../site/nav.js"></script>
-<div class="wrap">
-  <header>
-    <button class="brand" data-go="start" aria-label="Go to the start page"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><h1>Compare Bars</h1></button>
-    <span class="stars" id="starTotal">★ 0</span>
-  </header>
-  <nav class="strip" id="strip" aria-label="Stations"></nav>
-
-  <!-- START -->
-  <section id="view-start" class="wrap">
-    <div class="panel">
-      <h2>Comparing, one small step at a time</h2>
-      <p class="lede">Start at station 1 and go in order. Each station teaches one idea with pictures, then lets her practice with new questions every time. Mistakes are fine: every wrong answer comes with a hint.</p>
-      <div><button class="btn" data-go="more-fewer">Start at station 1</button></div>
-    </div>
-    <div class="ghead"><span class="eyebrow">Part A</span><h3>The basics</h3></div>
-    <div class="path" id="pathA"></div>
-    <div class="ghead"><span class="eyebrow">Part B</span><h3>Word problems</h3></div>
-    <div class="path" id="pathB"></div>
-    <div class="panel">
-      <h3>For grown-ups: how to sit with her</h3>
-      <ol class="detect">
-        <li><b>Look before counting.</b> Ask "What do you notice? Which side looks like more?" before any numbers.</li>
-        <li><b>Match in pairs.</b> One from each side, side by side. The leftovers are "how many more".</li>
-        <li><b>Say it both ways.</b> "7 is 3 more than 4" and "4 is 3 fewer than 7" are the same fact.</li>
-        <li><b>Ask "who has more?" first</b> in every word problem. Most mistakes come from adding or subtracting before deciding this.</li>
-        <li><b>Use real things.</b> Socks, spoons, toy cars. Ask "How could we make them the same?"</li>
-      </ol>
-      <p class="foot">Stars are saved on this device only.</p>
-      <div><button class="btn ghost sm" id="resetStars">Reset stars</button> <span id="resetMsg" class="muted"></span></div>
-    </div>
-  </section>
-
+<main>
+  <section id="view-start"></section>
   <div id="levels"></div>
 
   <!-- BAR MODEL -->
-  <section id="view-bars" class="wrap" hidden>
+  <section id="view-bars" class="kl-page kl-narrow" hidden>
+    <h1>Bar models: every compare story has 3 numbers</h1>
     <div class="lesson">
-      <span class="eyebrow">Station 9</span>
-      <h2>Bar models: every compare story has 3 numbers</h2>
       <p class="say">The <b class="c-b">bigger amount</b>, the <b class="c-b">smaller amount</b>, and the <b class="c-o">difference</b> (the extra bit the bigger one has). It's the same as matching in pairs, but with blocks in a row. The blue parts match. The orange part is the leftovers.</p>
     </div>
     <div class="panel">
@@ -274,29 +183,28 @@ ol.detect li::marker{font-family:var(--display);font-weight:800;color:var(--cube
       <p>"Fewer" or "less" does <b>not</b> always mean subtract. "More" does <b>not</b> always mean add.</p>
       <p class="story">Javier saw <b class="num">16</b> monkeys today. That is <mark>3 fewer than last Saturday</mark>.</p>
       <p>Today is the one with fewer. So last Saturday had <b>more</b>, and it's the bigger bar. To find a bigger bar, we <b>add</b>: 16 + 3 = 19.</p>
-      <div><button class="btn" data-go="problems">Next: her 8 problems</button></div>
     </div>
   </section>
 
   <!-- PROBLEMS -->
-  <section id="view-problems" class="wrap" hidden>
-    <div class="lesson"><span class="eyebrow">Station 10</span><h2>Her 8 homework problems</h2><p class="say">Same four steps every time: who has more, find the ?, add or subtract, solve.</p></div>
+  <section id="view-problems" class="kl-page kl-narrow" hidden>
+    <h1>8 word problems, step by step</h1>
+    <div class="lesson"><p class="say">Same four steps every time: who has more, find the ?, add or subtract, solve.</p></div>
     <div class="picker" id="picker"></div>
     <div class="panel" id="solverMain"></div>
   </section>
 
   <!-- WAYS -->
-  <section id="view-ways" class="wrap" hidden>
+  <section id="view-ways" class="kl-page kl-narrow" hidden>
+    <h1>One story, many ways to ask</h1>
     <div class="lesson">
-      <span class="eyebrow">Station 11</span>
-      <h2>One story, many ways to ask</h2>
       <p class="say">Below are the same three numbers asked in lots of different ways. The numbers never change. Only the words and the missing part change. Tap "Show answer" or "Solve it" on any one.</p>
     </div>
     <div class="panel">
       <div class="filters">
         <label for="wCtx">Story type<select id="wCtx"></select></label>
         <label for="wMax">Numbers up to<select id="wMax"><option value="10">10</option><option value="20" selected>20</option><option value="50">50</option><option value="100">100</option></select></label>
-        <button class="btn sm" id="wNew">New numbers</button>
+        <button class="kl-btn" id="wNew">New numbers</button>
       </div>
       <div id="wFact"></div>
       <div id="wList"></div>
@@ -304,8 +212,9 @@ ol.detect li::marker{font-family:var(--display);font-weight:800;color:var(--cube
   </section>
 
   <!-- PRACTICE -->
-  <section id="view-practice" class="wrap" hidden>
-    <div class="lesson"><span class="eyebrow">Station 12</span><h2>Practice with new stories</h2><p class="say">Every story is new. Pick what to practice, or leave it on "Mixed".</p></div>
+  <section id="view-practice" class="kl-page kl-narrow" hidden>
+    <h1>Practice with new stories</h1>
+    <div class="lesson"><p class="say">Every story is new. Pick what to practice, or leave it on "Mixed".</p></div>
     <div class="panel">
       <div class="filters">
         <label for="fMiss">What's missing<select id="fMiss"><option value="mix">Mixed</option><option value="big">The bigger amount</option><option value="small">The smaller amount</option><option value="diff">The difference</option></select></label>
@@ -316,8 +225,10 @@ ol.detect li::marker{font-family:var(--display);font-weight:800;color:var(--cube
     </div>
     <div class="panel" id="solverPractice"></div>
   </section>
-</div>
+</main>
 
+<script src="../../site/village.js"></script>
+<script src="../../site/course.js"></script>
 <script>
 /* ================= helpers ================= */
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -329,14 +240,14 @@ const pickOne=a=>a[rnd(0,a.length-1)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
 const canSpeak="speechSynthesis" in window;
 function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(plain(t).replace(/\$(\d+)/g,"$1 dollars"));u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-const speakBtn=t=>canSpeak?`<button class="speak" data-say="${esc(plain(t))}">Read it to me</button>`:"";
+const speakBtn=t=>canSpeak?`<button class="kl-btn-2 speak" data-say="${esc(plain(t))}">🔊 Read it to me</button>`:"";
 document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b)speak(b.dataset.say)});
 function numberChoices(ans){const s=new Set([ans]);const c=[ans+1,ans-1,ans+2,ans-2,ans+3];for(const x of shuffle(c)){if(x>=0&&s.size<4)s.add(x)}return shuffle([...s])}
 
 /* stars */
-let stars={};try{stars=JSON.parse(localStorage.getItem("cb-stars")||"{}")||{}}catch(e){}
+let starTotal=0,stars={};try{stars=JSON.parse(localStorage.getItem("cb-stars")||"{}")||{}}catch(e){}
 function addStar(k){stars[k]=(stars[k]||0)+1;try{localStorage.setItem("cb-stars",JSON.stringify(stars))}catch(e){}drawStars()}
-function drawStars(){let t=0;for(const k in stars)t+=stars[k];starTotal.textContent=`★ ${t}`;drawPath()}
+function drawStars(){let t=0;for(const k in stars)t+=stars[k];starTotal=t;drawPath()}
 
 /* ================= bar model ================= */
 function barsHTML(c){
@@ -552,7 +463,7 @@ class Game{
       ${q.visual?`<div>${this.show&&q.after?q.after:q.visual}</div>`:""}
       <div class="choices">${btns}</div>
       ${this.fb?`<p class="fb ${this.fb.ok?"ok":"no"}" role="status">${this.fb.t}</p>`:""}
-      ${this.done?`<div><button class="btn" data-gnext="1">Next question →</button></div>`:""}`;
+      ${this.done?`<div><button class="kl-btn" data-gnext="1">Next question</button></div>`:""}`;
   }
 }
 
@@ -600,25 +511,37 @@ const BASICS=[
  {id:"check",short:"Check the idea",desc:"Show you really understand the difference, not just the answer.",gen:genCheck,
   lesson:`<p class="say">This station checks the big idea. There are no new tricks here. Every question uses one fact:</p>
    <p class="sentence" style="font-size:1.3rem">The <span class="c-o">difference</span> = how many <b>more</b> the bigger one has = how many <b>fewer</b> the smaller one has.</p>
-   <p class="muted">Grown-ups: after each answer, ask her to say <b>why</b> out loud. If she can explain it, she has the concept.</p>`}
+   <p class="muted">Grown-ups: after each answer, ask the child to say <b>why</b> out loud. If they can explain it, they have the idea.</p>`}
 ];
-const PART_B=[{id:"bars",short:"Bar models",desc:"Turn any compare story into two bars."},{id:"problems",short:"Her 8 problems",desc:"Her homework, solved step by step."},{id:"ways",short:"Many ways to ask",desc:"One story asked about 20 different ways."},{id:"practice",short:"Practice",desc:"New word problems every time, with filters."}];
+const PART_B=[{id:"bars",short:"Bar models",desc:"Turn any compare story into two bars."},{id:"problems",short:"8 word problems",desc:"Four steps that solve every one."},{id:"ways",short:"Many ways to ask",desc:"One story asked about 20 different ways."},{id:"practice",short:"Practice",desc:"New word problems every time, with filters."}];
 const ALL=[...BASICS,...PART_B];
 const levelsEl=document.getElementById("levels");
 const games={};
 BASICS.forEach((L,i)=>{
-  const sec=document.createElement("section");sec.id="view-"+L.id;sec.className="wrap";sec.hidden=true;
-  sec.innerHTML=`<div class="lesson"><span class="eyebrow">Station ${i+1}</span><h2>${L.short}</h2>${L.lesson}</div>
-   <div class="panel" id="game-${L.id}"></div>
-   <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" data-go="${i===0?"start":BASICS[i-1].id}">← Back</button><button class="btn" data-go="${i<BASICS.length-1?BASICS[i+1].id:"bars"}">Next station →</button></div>`;
+  const sec=document.createElement("section");sec.id="view-"+L.id;sec.className="kl-page kl-narrow";sec.hidden=true;
+  sec.innerHTML=`<h1>${L.short}</h1><div class="lesson">${L.lesson}</div><h2 class="kl-part">Your turn</h2><div class="panel" id="game-${L.id}"></div>`;
   levelsEl.appendChild(sec);
   games[L.id]=new Game(sec.querySelector(".panel"),L.id,L.gen);games[L.id].next();
 });
 function drawPath(){
-  const card=(L,i)=>`<button class="station" data-go="${L.id}"><b class="n">${i+1}</b><span class="t">${L.short}</span><small>${L.desc} ${stars[L.id]?`<span class="st">★ ${stars[L.id]}</span>`:""}</small></button>`;
-  pathA.innerHTML=BASICS.map(card).join("");pathB.innerHTML=PART_B.map((L,i)=>card(L,i+BASICS.length)).join("");
+  const card=L=>({href:L.id,mark:ALL.indexOf(L)+1,title:L.short,text:L.desc+(stars[L.id]?` <b>★ ${stars[L.id]}</b>`:"")});
+  const next=ALL.find(L=>!stars[L.id]&&L.id!=="bars"&&L.id!=="ways");
+  document.getElementById("view-start").innerHTML=Kit.hero({title:"Compare Bars",art:"math",text:"Learn what more, fewer and the difference mean, one small step at a time.",
+    href:next?next.id:"practice",button:!starTotal?"Start at step 1":next?`Carry on: ${next.short}`:"Practice with new stories",stats:[[starTotal,starTotal===1?"star":"stars"]]})+
+   `<div class="kl-page"><section class="kl-part"><h2>Part 1: The basics</h2><p>Each step teaches one idea with pictures, then asks new questions every time.</p>${Kit.cards(BASICS.map(card))}</section>
+    <section class="kl-part"><h2>Part 2: Word problems</h2>${Kit.cards(PART_B.map(card))}</section>
+    <details class="kl-more"><summary>For grown-ups: how to help</summary><ol class="detect">
+     <li><b>Look before counting.</b> Ask "What do you notice? Which side looks like more?" before any numbers.</li>
+     <li><b>Match in pairs.</b> One from each side, side by side. The leftovers are "how many more".</li>
+     <li><b>Say it both ways.</b> "7 is 3 more than 4" and "4 is 3 fewer than 7" are the same fact.</li>
+     <li><b>Ask "who has more?" first</b> in every word problem. Most mistakes come from adding or subtracting before deciding this.</li>
+     <li><b>Use real things.</b> Socks, spoons, toy cars. Ask "How could we make them the same?"</li></ol>
+     <div class="kl-row"><button class="kl-btn-2" id="resetStars">Reset stars</button><span id="resetMsg" class="muted" role="status"></span></div></details></div>`;
 }
-strip.innerHTML=ALL.map((L,i)=>`<button data-go="${L.id}"><b>${i+1}</b>${L.short}</button>`).join("");
+/* Every step has the same way back and the same Back and Next buttons. */
+function frameSteps(){ALL.forEach((L,i)=>{const sec=document.getElementById("view-"+L.id),prev=ALL[i-1],next=ALL[i+1];
+  sec.insertAdjacentHTML("afterbegin",Kit.crumb("Compare Bars",`Step ${i+1} of ${ALL.length}`));
+  sec.insertAdjacentHTML("beforeend",`<div class="kl-foot">${prev?`<a class="kl-btn-2" href="#${prev.id}">Back</a>`:""}${next?`<a class="kl-btn" href="#${next.id}">Next: ${next.short}</a>`:'<a class="kl-btn" href="#">Finish</a>'}</div>`)})}
 
 /* ================= Learn demo (bars) ================= */
 function drawDemo(){const a=+demoA.value,b=+demoB.value;demoAv.textContent=a;demoBv.textContent=b;
@@ -668,13 +591,13 @@ class Solver{
     h+=box(0,"Step 1",esc(p.moreQ),`<p class="muted">Bigger number, older, taller, longer, or more time all count as "more".</p><div class="choices">${p.order.map(k=>`<button class="choice" data-act="pick0" data-v="${k}">${esc(nm[k])}</button>`).join("")}</div>`,`${esc(B)} is the bigger one, so it gets the top bar.`);
     h+=box(1,"Step 2","Where is the mystery ? in the picture?",`<div class="choices"><button class="choice" data-act="pick1" data-v="big">${esc(B)}'s bar (top)</button><button class="choice" data-act="pick1" data-v="small">${esc(S)}'s bar (bottom)</button><button class="choice" data-act="pick1" data-v="diff">The extra part (orange)</button></div>`,{big:`The ? is ${esc(B)}'s bar.`,small:`The ? is ${esc(S)}'s bar.`,diff:"The ? is the extra part."}[p.unknown]);
     h+=box(2,"Step 3","Add or subtract?",`<p class="muted">Missing the whole bigger bar? Add. Missing anything else? Subtract.</p><div class="choices"><button class="choice big" data-act="pick2" data-v="add">Add +</button><button class="choice big" data-act="pick2" data-v="sub">Subtract −</button></div>`,e[1]==="+"?"We add.":"We subtract.");
-    if(s===3)h+=`<div class="step now"><span class="eyebrow">Step 4</span><h3>Solve it</h3><div class="eq"><span>${e[0]}</span><span>${e[1]}</span><span>${e[2]}</span><span>=</span><input id="${this.inputId}" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="Your answer" value="${esc(this.typed)}"></div><div><button class="btn" data-act="check">Check</button></div>${fb}</div>`;
+    if(s===3)h+=`<div class="step now"><span class="eyebrow">Step 4</span><h3>Solve it</h3><div class="eq"><span>${e[0]}</span><span>${e[1]}</span><span>${e[2]}</span><span>=</span><input id="${this.inputId}" type="text" inputmode="numeric" autocomplete="off" maxlength="4" aria-label="Your answer" value="${esc(this.typed)}"></div><div><button class="kl-btn" data-act="check">Check</button></div>${fb}</div>`;
     h+=`</div>`;
-    if(s===4)h+=`<div class="win" role="status"><div class="eq"><span>${e[0]} ${e[1]} ${e[2]} = ${e[3]}</span></div><p>${esc(p.answer)}</p><div><button class="btn" data-act="next">${esc(this.nextLabel())}</button></div></div>`;
+    if(s===4)h+=`<div class="win" role="status"><div class="eq"><span>${e[0]} ${e[1]} ${e[2]} = ${e[3]}</span></div><p>${esc(p.answer)}</p><div><button class="kl-btn" data-act="next">${esc(this.nextLabel())}</button></div></div>`;
     this.el.innerHTML=h}
 }
 
-/* ================= Her 8 problems ================= */
+/* ================= 8 word problems ================= */
 const PROBLEMS=[
  {short:"Monkeys",story:"Javier went to the zoo today and saw 16 monkeys. That is [[3 fewer than he saw last Saturday]].",question:"How many monkeys did Javier see last Saturday?",moreQ:"When did Javier see more monkeys?",big:{name:"Last Saturday",val:19},small:{name:"Today",val:16},unknown:"big",order:["small","big"],unit:"monkey",tricky:true,why:"Today's 16 is 3 FEWER than last Saturday. So today had fewer, and last Saturday had more. Tricky! The word \"fewer\" is about today.",answer:"Javier saw 19 monkeys last Saturday."},
  {short:"Cards",story:"Katy and Matt are playing a card game. Katy has 6 cards. Matt has [[5 more cards than Katy]].",question:"How many cards does Matt have?",moreQ:"Who has more cards?",big:{name:"Matt",val:11},small:{name:"Katy",val:6},unknown:"big",order:["small","big"],unit:"card",why:"Matt has 5 MORE than Katy, so Matt has more.",answer:"Matt has 11 cards."},
@@ -688,7 +611,7 @@ let solved=new Set();try{solved=new Set(JSON.parse(localStorage.getItem("compare
 let cur=0;
 function drawPicker(){picker.innerHTML=PROBLEMS.map((p,i)=>`<button class="pick${solved.has(i)?" solved":""}" data-i="${i}" aria-current="${i===cur}"><b>${i+1}</b><small>${esc(p.short)}</small></button>`).join("")}
 const main=new Solver(solverMain,{onSolved(){if(!solved.has(cur))addStar("problems");solved.add(cur);try{localStorage.setItem("compare-bars-solved",JSON.stringify([...solved]))}catch(e){}drawPicker()},
-  nextLabel(){return cur<PROBLEMS.length-1?"Next problem →":"Next: many ways to ask →"},onNext(){if(cur<PROBLEMS.length-1)openProblem(cur+1);else go("ways")}});
+  nextLabel(){return cur<PROBLEMS.length-1?"Next problem":"Next: many ways to ask"},onNext(){if(cur<PROBLEMS.length-1)openProblem(cur+1);else go("ways")}});
 function openProblem(i){cur=i;drawPicker();main.load(PROBLEMS[i],`Problem ${i+1} of ${PROBLEMS.length}`)}
 picker.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(b)openProblem(+b.dataset.i)});
 openProblem(0);
@@ -828,7 +751,7 @@ function newPractice(){
   if(pool.length>1)pool=pool.filter(i=>i!==lastT);const ti=pickOne(pool);lastT=ti;
   practice.load(buildProblem(S,TEMPLATES[ti]),"Practice story");
 }
-const practice=new Solver(solverPractice,{onSolved(){addStar("practice")},nextLabel:()=>"New story →",onNext:newPractice});
+const practice=new Solver(solverPractice,{onSolved(){addStar("practice")},nextLabel:()=>"New story",onNext:newPractice});
 [fMiss,fCtx,fMax,fTricky].forEach(x=>x.addEventListener("change",newPractice));
 newPractice();
 
@@ -844,7 +767,7 @@ function drawWays(fresh){
     h+=`<div class="ghead"><h3>${title}</h3><p class="muted">${rule}</p></div><ol class="ways">`;
     wProblems.forEach((p,i)=>{if(p.unknown!==u)return;idx++;const e=u==="big"?`${p.small.val} + ${S.d} = ${p.big.val}`:u==="small"?`${p.big.val} − ${S.d} = ${p.small.val}`:`${p.big.val} − ${p.small.val} = ${S.d}`;
       h+=`<li class="way"><span class="eyebrow">Way ${idx} ${p.tricky?'<span class="badge">Tricky</span>':""}</span><p class="story">${fmt(p.story)} <span class="question">${fmt(p.question)}</span></p>
-        <div class="way-act"><button class="btn ghost sm" data-show="${i}">Show answer</button><button class="btn sm" data-solve="${i}">Solve it step by step</button></div>
+        <div class="way-act"><button class="kl-btn-2" data-show="${i}">Show answer</button><button class="kl-btn" data-solve="${i}">Solve it step by step</button></div>
         <p class="ans" id="wa-${i}" hidden>${esc(p.answer)} (${e})</p></li>`});
     h+=`</ol>`;
   }
@@ -857,15 +780,12 @@ drawWays(true);
 
 /* ================= routing ================= */
 const VIEWS=["start",...ALL.map(L=>L.id)];
-function show(r){if(!VIEWS.includes(r))r="start";
-  VIEWS.forEach(v=>{const el=document.getElementById("view-"+v);if(el)el.hidden=v!==r});
-  strip.querySelectorAll("button").forEach(b=>{const on=b.dataset.go===r;b.setAttribute("aria-current",on);if(on)b.scrollIntoView({block:"nearest",inline:"center"})});
-  window.scrollTo({top:0})}
-function go(r){try{if(location.hash!=="#"+r)location.hash=r}catch(e){}show(r)}
-window.addEventListener("hashchange",()=>show(location.hash.slice(1)));
-document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g)go(g.dataset.go)});
-resetStars.addEventListener("click",()=>{if(resetStars.dataset.armed){stars={};try{localStorage.setItem("cb-stars","{}")}catch(e){}drawStars();resetStars.dataset.armed="";resetStars.textContent="Reset stars";resetMsg.textContent="Stars cleared."}else{resetStars.dataset.armed="1";resetStars.textContent="Tap again to clear all stars";resetMsg.textContent=""}});
-drawStars();show(location.hash.slice(1)||"start");
+function go(r){location.hash=r}
+document.addEventListener("click",e=>{const b=e.target.closest("#resetStars");if(!b)return;
+  if(b.dataset.armed){stars={};try{localStorage.setItem("cb-stars","{}")}catch(e){}drawStars();document.querySelector(".kl-more").open=true;resetMsg.textContent="Stars cleared."}
+  else{b.dataset.armed="1";b.textContent="Tap again to clear all stars"}});
+frameSteps();drawStars();
+Kit.pages(slug=>{const r=VIEWS.includes(slug)?slug:"start";VIEWS.forEach(v=>{document.getElementById("view-"+v).hidden=v!==r})});
 </script>
 
 </body>

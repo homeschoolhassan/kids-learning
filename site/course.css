@@ -29,6 +29,8 @@ button, input, select { font: inherit; color: inherit; } button { cursor: pointe
 .kl-narrow { max-width: 760px; }
 
 /* course home */
+.kl-hero { position: relative; overflow: hidden; } .kl-hero .bld { position: absolute; right: max(24px, calc(50% - 484px)); bottom: -6px; height: min(88%, 220px); } .kl-hero .w { fill: #ffdf7a; }
+@media (max-width: 720px) { .kl-hero .bld { display: none; } } @media (min-width: 721px) { .kl-hero > :not(.bld) { max-width: calc(100% - 260px); } }
 .kl-hero { background: var(--c); color: #fff; padding: clamp(28px, 5vw, 52px) max(16px, calc(50% - 484px)); }
 .kl-hero p { font-size: 20px; margin-top: 8px; max-width: 36em; } .kl-hero .kl-btn { margin-top: 20px; background: #ffd24a; color: #16243f; box-shadow: 0 4px 0 #0003; }
 .kl-hero .kl-btn:hover { background: #ffe07d; } .kl-hero :focus-visible { outline-color: #fff; }
@@ -55,7 +57,7 @@ button, input, select { font: inherit; color: inherit; } button { cursor: pointe
 .kl-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; } .kl-foot > :only-child, .kl-foot > :last-child { margin-left: auto; }
 .kl-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin-top: 20px; } .kl-opts.one { grid-template-columns: 1fr; }
 .kl-opt { min-height: 60px; padding: 12px 18px; border: 2px solid var(--line); border-radius: 16px; background: var(--bg); color: var(--ink); font-weight: 700; font-size: 19px; text-align: left; }
-.kl-opt:hover:not(:disabled) { border-color: var(--c-ink); background: var(--c-soft); } .kl-opt:disabled { cursor: default; }
+@media (hover: hover) { .kl-opt:hover:not(:disabled) { border-color: var(--c-ink); background: var(--c-soft); } } .kl-opt:disabled { cursor: default; }
 .kl-opt.on { border-color: var(--c-ink); background: var(--c-soft); }
 .kl-opt.right { border-color: var(--good); background: var(--good-bg); color: var(--good); } .kl-opt.right::after { content: " ✓"; }
 .kl-opt.wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); }
@@ -66,3 +68,16 @@ button, input, select { font: inherit; color: inherit; } button { cursor: pointe
 .kl-more { margin-top: 24px; border-top: 2px solid var(--line); padding-top: 6px; } .kl-more summary { min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer; font-weight: 700; color: var(--link); } .kl-more summary::before { content: "+"; font: 600 24px/1 Fredoka, sans-serif; width: 18px; } .kl-more[open] summary::before { content: "–"; }
 @media (max-width: 520px) { .kl-foot > * { flex: 1; } .kl-foot > :only-child { margin-left: 0; } .kl-btn, .kl-btn-2 { padding: 10px 18px; } }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation-duration: .01ms !important; } }
+
+/* quiz (course.js) */
+.kl-status { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; } .kl-status b { display: inline-block; min-width: 1.4em; text-align: right; font-size: 22px; line-height: 1; }
+.kl-ask { font-size: clamp(24px, 4vw, 32px); } h1:focus { outline: none; } .kl-ask + * { margin-top: 20px; }
+.kl-big { font: 600 clamp(52px, 12vw, 92px)/1.1 Fredoka, Nunito, sans-serif; font-variant-numeric: tabular-nums; }
+.kl-words { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; } .kl-words .kl-opt { min-height: 52px; padding: 8px 14px; }
+.kl-panel.kl-center .kl-opt { text-align: center; } .kl-panel.kl-center .kl-opts.one .kl-opt { text-align: left; } .kl-panel .kl-more { text-align: left; }
+.kl-in.right { border-color: var(--good); background: var(--good-bg); color: var(--good); opacity: 1; } .kl-in.wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); opacity: 1; }
+.kl-after .kl-foot { margin-top: 16px; }
+.kl-score { font-size: 20px; margin: 8px 0; } .kl-score b { font: 600 64px/1 Fredoka, Nunito, sans-serif; color: var(--c-ink); }
+.kl-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; } .kl-list li { padding: 12px 16px; border-radius: 14px; background: var(--tint); }
+.kl-cheer { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 60; } .kl-cheer i { position: absolute; top: -20px; width: 10px; height: 16px; border-radius: 3px; animation: kl-fall 1.8s ease-in forwards; } @keyframes kl-fall { to { transform: translateY(110vh) rotate(var(--turn)); } }
+.kl-badges { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; } .kl-badges li { display: flex; align-items: center; gap: 8px; padding: 8px 14px; border: 2px solid var(--line); border-radius: 14px; font-size: 16px; font-weight: 700; color: var(--soft); } .kl-badges .on { background: var(--pick); border-color: transparent; color: var(--ink); }
