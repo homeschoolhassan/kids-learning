@@ -3,9 +3,13 @@
         text      'Hello.' or { text, lang: 'fr-CA', onstart, onend }, and so is each item of a list
         options   { lang, rate, volume, onstart, onend }
      Voice.stop(), Voice.pause(), Voice.resume(), Voice.playing
+     Voice.topic(id)                    the spelling topic that is open, so its own recordings are used too; null when none is
      Voice.speaker(), Voice.choose(id)  'woman' or 'man'; the choice is in the "All courses" menu
    The recordings are in voice/, 16 lines to a file, and voice/record.py makes them. A line with no
-   recording, such as one with a child's name in it, is read by the device's own voice.            */
+   recording, such as one with a child's name in it, is read by the device's own voice.
+   Most spelling topics have too many recordings for this folder. Each has one file for each voice in Cloudflare
+   storage, at /voices/topics/<id>/<version>/, and voice/topics.txt lists the topics that do
+   with their version and voices.                                                                  */
 window.Voice = window.Voice || (() => {
   const BASE = new URL('voice/', document.currentScript.src).href;
   const KEY = 'kl-voice';
@@ -13,7 +17,7 @@ window.Voice = window.Voice || (() => {
   const SILENCE = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA=';
   const synth = window.speechSynthesis;
   const player = new Audio();
-  let run = 0, playing = false, paused = false, waiting = null, url = '', unlocked = false, using = '';
+  let run = 0, playing = false, paused = false, waiting = null, url = '', unlocked = false, using = '', topicId = null;
 
   const speaker = () => { try { return localStorage.getItem(KEY) === 'man' ? 'man' : 'woman'; } catch { return 'woman'; } };
   function choose(who) { try { localStorage.setItem(KEY, who); } catch { /* storage can be blocked */ } }
@@ -28,7 +32,7 @@ window.Voice = window.Voice || (() => {
   const kept = new Map();
   function once(path, read) {
     if (!kept.has(path)) {
-      const got = fetch(BASE + path).then((r) => {
+      const got = fetch(new URL(path, BASE)).then((r) => {
         /* The site answers an unknown address with its home page. */
         if (!r.ok || /html/.test(r.headers.get('content-type') || '')) throw Error('No ' + path);
         return read(r);
@@ -57,7 +61,34 @@ window.Voice = window.Voice || (() => {
     for (let k = 0; k < i; k++) from += head.getUint32(4 + 4 * k, true);
     return new Blob([file.slice(from, from + head.getUint32(4 + 4 * i, true))], { type: 'audio/mpeg' });
   }
-  const find = (line) => recording(line.text, line.lang.slice(0, 2)).catch(() => null);
+  /* A topic's file: how many clips, the length of each, their names, then the clips. */
+  const versions = () => once('topics.txt', async (r) => new Map((await r.text()).trim().split('\n').map((row) => row.split(' ')).map(([id, ...rest]) => [id, rest])));
+  async function topicFile(id, folder) {
+    const [version, ...folders] = (await versions()).get(id) || [];
+    return folders.includes(folder) ? once(`../../voices/topics/${id}/${version}/${folder}.bin`, (r) => r.arrayBuffer()) : null;
+  }
+  const topicVoice = async (id) => (await topicFile(id, speaker()).catch(() => null)) || topicFile(id, 'woman');
+  async function topicRecording(id, text, lang) {
+    const file = await (lang === 'fr' ? topicFile(id, 'french') : topicVoice(id));
+    if (!file) return null;
+    const head = new DataView(file), count = head.getUint32(0, true), wanted = name(text);
+    let from = 4 + 10 * count;
+    for (let k = 0; k < count; k++) {
+      const size = head.getUint32(4 + 4 * k, true), at = 4 + 4 * count + 6 * k;
+      if (String.fromCharCode(...new Uint8Array(file, at, 6)) === wanted) return new Blob([file.slice(from, from + size)], { type: 'audio/mpeg' });
+      from += size;
+    }
+    return null;
+  }
+  function topic(id) {
+    topicId = id || null;
+    if (!topicId) return;
+    for (const file of [topicVoice(topicId), topicFile(topicId, 'french')]) file.catch(() => {}); /* loaded now, so the first line starts at once */
+  }
+  async function find({ text, lang }) {
+    const short = lang.slice(0, 2);
+    return (topicId && await topicRecording(topicId, text, short).catch(() => null)) || recording(text, short).catch(() => null);
+  }
 
   /* ---- playing ---- */
   const sentences = (text) => text.replace(/([.!?…]["”’)]*)\s+(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').map((s) => s.trim()).filter((s) => /[\p{L}\d]/u.test(s)); /* not a quotation mark by itself */
@@ -156,5 +187,5 @@ window.Voice = window.Voice || (() => {
   }
   addEventListener('pagehide', stop);
 
-  return { say, stop, pause, resume, speaker, choose, get playing() { return playing; } };
+  return { say, stop, pause, resume, topic, speaker, choose, get playing() { return playing; } };
 })();

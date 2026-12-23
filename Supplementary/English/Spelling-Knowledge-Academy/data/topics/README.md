@@ -20,4 +20,5 @@ Another paragraph.
 - `plan.txt` is the full list of topics to write. A title that is ready has the same title in a `.txt` file.
 
 After any change, run `node make.mjs` here, then `node tests/content.mjs`.
-`node make.mjs lines` prints every line the app can say, for recording.
+`node make.mjs lines` prints every line the app can say and the topics that use it, for recording. New topics are
+recorded into Cloudflare storage: see `python record.py topics` in `site/voice/record.py`.

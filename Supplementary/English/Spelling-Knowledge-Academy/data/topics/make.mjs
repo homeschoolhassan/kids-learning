@@ -1,5 +1,6 @@
 // Lists the topics in index.json. Run after changing any topic: node make.mjs
-// `node make.mjs lines` prints every line that can be said aloud instead: language, tab, text.
+// `node make.mjs lines` prints every line that can be said aloud instead: language, text and the ids of
+// its topics, with tabs between them.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { explain, sentences, steps, plainWord } from "../../logic.mjs";
 import { parseTopics } from "../../topics.mjs";
@@ -27,9 +28,12 @@ while (order.length < topics.length)
 
 if (process.argv[1]?.endsWith("make.mjs")) {
   if (process.argv[2] === "lines") {
-    const lines = new Set();
+    const lines = new Map();
     for (const t of topics) {
-      const add = (text) => lines.add(`${t.lang || "en"}\t${text}`);
+      const add = (text) => {
+        const line = `${t.lang || "en"}\t${text}`;
+        lines.set(line, (lines.get(line) || new Set()).add(t.id));
+      };
       t.text.flatMap(sentences).forEach(add);
       for (const w of t.words) {
         add(w[0]);
@@ -40,7 +44,7 @@ if (process.argv[1]?.endsWith("make.mjs")) {
         steps(s).forEach(({ word }, i) => add(plainWord(word, i === 0)));
       }
     }
-    console.log([...lines].join("\n"));
+    console.log([...lines].map(([line, ids]) => `${line}\t${[...ids].join(" ")}`).join("\n"));
   } else {
     const row = (t) => JSON.stringify([t.id, t.grade, t.subject, t.strand, t.title, t.count, t.pack]);
     writeFileSync(

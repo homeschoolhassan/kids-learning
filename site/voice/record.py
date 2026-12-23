@@ -2,16 +2,22 @@
 
   python record.py MODEL_FOLDER LINES.json CLIPS_FOLDER [worker number] [number of workers]
   python record.py pack LINES.json CLIPS_FOLDER
+  python record.py topics LINES.json CLIPS_FOLDER OUT_FOLDER
 
 The first makes one mp3 for each line and can be stopped and started again. Run several workers side by side to go
 faster. The second puts the clips in packs and adds them to the site. Lines the site already has are skipped, so
 LINES.json can hold only the new ones: [{"text": "...", "lang": "en-CA" or "fr-CA", "kind": "word" or "sentence"}].
+The third is for spelling topics, whose recordings are in Cloudflare storage and not on the site. Each of their lines
+also has "topics": ["topic-id"]. It makes one file for each topic and voice in OUT_FOLDER and lists the topics in
+topics.txt. Upload OUT_FOLDER to the bucket kids-learning-voices before topics.txt goes on the site.
+
 An optional "ipa" says how to pronounce a line, and "again": true records a line the site already has once more.
 
 Uses Kokoro (https://github.com/hexgrad/kokoro, Apache 2.0), which runs on your own computer. Needs Python 3.12
 and ffmpeg: pip install kokoro-onnx soundfile "misaki[en]". Download kokoro-v1.0.onnx and voices-v1.0.bin from
 https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 into MODEL_FOLDER.
 """
+import hashlib
 import io
 import json
 import pathlib
@@ -112,7 +118,7 @@ def record(model, lines_file, clips, worker=0, workers=1):
     english = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False))
     french = espeak.EspeakG2P(language="fr-fr")
     have = {lang: set(re.findall("." * 6, "".join(index(lang)))) for lang in LEAD}
-    jobs = [(key, line, voice) for key, line in load(lines_file).items() if line.get("again") or key[1] not in have[key[0]]
+    jobs = [(key, line, voice) for key, line in load(lines_file).items() if line.get("again") or line.get("topics") or key[1] not in have[key[0]]
             for voice, (_, lang) in VOICES.items() if lang == key[0]]
     for i, ((lang, file), line, voice) in enumerate(jobs):
         out = clips / voice / f"{file}.mp3"
@@ -169,8 +175,36 @@ def pack(lines_file, clips):
         print(lang, len(ready), "lines added,", len(rows), "packs")
 
 
+def pack_topics(lines_file, clips, out):
+    """A file is the number of clips, the length of each, their names, then the clips. Stored files are kept by browsers
+    for a year, so the folder is named after what is in it and a changed topic gets a new one."""
+    topics = {}
+    for (lang, file), line in load(lines_file).items():
+        for topic in line["topics"]:
+            for voice in (v for v, (_, l) in VOICES.items() if l == lang):
+                topics.setdefault(topic, {}).setdefault(voice, []).append(file)
+    listed = SITE / "topics.txt"
+    versions = dict(row.split(" ", 1) for row in listed.read_text().split("\n") if row) if listed.exists() else {}
+    for topic, voices in topics.items():
+        made = {}
+        for voice, files in voices.items():
+            sound = [(clips / voice / f"{file}.mp3").read_bytes() for file in files]
+            made[voice] = (struct.pack(f"<{len(files) + 1}I", len(files), *map(len, sound))
+                           + "".join(files).encode() + b"".join(sound))
+        version = hashlib.sha256(b"".join(made[v] for v in sorted(made))).hexdigest()[:10]
+        versions[topic] = " ".join([version, *sorted(made)])
+        folder = out / "topics" / topic / version
+        folder.mkdir(parents=True, exist_ok=True)
+        for voice, data in made.items():
+            (folder / f"{voice}.bin").write_bytes(data)
+    listed.write_text("".join(f"{t} {v}\n" for t, v in sorted(versions.items())))
+    print(len(topics), "topics packed,", len(versions), "listed")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "pack":
         pack(sys.argv[2], pathlib.Path(sys.argv[3]))
+    elif sys.argv[1] == "topics":
+        pack_topics(sys.argv[2], pathlib.Path(sys.argv[3]), pathlib.Path(sys.argv[4]))
     else:
         record(pathlib.Path(sys.argv[1]), sys.argv[2], pathlib.Path(sys.argv[3]), *map(int, sys.argv[4:6]))
