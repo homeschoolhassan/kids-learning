@@ -19,6 +19,7 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `Ontario-curriculum/` | Grade 1 subjects |
 | `Supplementary/` | Math games and English |
 | `Islam/` | Iqra Path and Noor Path |
+| `Islam/Arabic/Quran Reader/kids.js`, `kids.css` | Iqra Path's simple version for a child who can't read yet. A parent can switch to the full course |
 | `Yoruba/`, `AI/`, `Library/` | Yoruba, computers and stories |
 
 ## Add a course
@@ -51,7 +52,7 @@ Try it locally with `npx wrangler pages dev . --d1 DB --port 8788`, then run `no
 
 ### Tests
 
-Run `node site/tests/family.cjs` with a local server to check all of this in a browser (it needs Playwright).
+Run `node site/tests/family.cjs` with a local server to check all of this in a browser (it needs Playwright). `node site/tests/arabic.cjs` plays the simple Arabic lessons.
 
 ## Saved progress
 
