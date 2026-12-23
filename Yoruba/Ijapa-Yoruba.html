@@ -876,11 +876,14 @@ app.addEventListener('click', e => {
 
 /* ---------------- Screens ---------------- */
 const STUDIO = 'Ijapa-Recording-Studio_1.html';
-/* Shown while the words have no voice, because the drum gives only the tune of a word */
+/* Shown until every word of the week has a voice, because the drum gives only the tune of a word */
 function voiceNote(u) {
   const keys = YK.allItems(YO).find(g => g.id === u.id).items.map(i => i.key);
-  if (Voice.count(keys)) return '';
-  return '<div class="note voicenote"><span><b>Grown-ups:</b> the Week ' + u.wk + ' words have no voice yet, so children hear only a drum playing the tune. Record them in your own voice and they will play here.</span><a class="big sun" href="' + STUDIO + '">🎙️ Record the words</a></div>';
+  const n = Voice.count(keys);
+  if (n === keys.length) return '';
+  const text = n ? n + ' of ' + keys.length + ' Week ' + u.wk + ' recordings are done. Children hear only a drum for the rest.'
+    : 'the Week ' + u.wk + ' words have no voice yet, so children hear only a drum playing the tune. Record them in your own voice and they will play here.';
+  return '<div class="note voicenote"><span><b>Grown-ups:</b> ' + text + '</span><a class="big sun" href="' + STUDIO + '">🎙️ ' + (n ? 'Record more' : 'Record the words') + '</a></div>';
 }
 function vStart() {
   app.innerHTML = '<div class="center">' + ijapa(240, 'bob', {}) + '<h1 class="yo">Ìjàpá ń jí…</h1><p class="small">Ìjàpá is waking up</p></div>';
