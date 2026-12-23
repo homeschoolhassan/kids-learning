@@ -25,7 +25,7 @@ Review branch `spelling-knowledge-academy` • Static Cloudflare Pages applicati
 
 ### Larger library
 
-`data/topics` holds topics as text files, listed in `index.json` and fetched one file at a time, so the page opens as fast with 2,000 topics as with ten. Its README gives the format. `plan.txt` maps 2,066 topics for Grades 1 to 8: 1,812 across Language, Mathematics, Science, Social Studies and Health, and 254 across The Arts and French. Written so far: 47 (11 each for Grades 1 to 3, 14 for Grade 4 with three in French). Not independently reviewed or matched to curriculum expectations. They have no recordings yet, so `Voice.say` reads them with the device's voice until `site/voice/` has their lines.
+`data/topics` holds topics as text files, listed in `index.json` and fetched one file at a time, so the page opens as fast with 2,000 topics as with ten. Its README gives the format. `plan.txt` maps 2,066 topics for Grades 1 to 8: 1,812 across Language, Mathematics, Science, Social Studies and Health, and 254 across The Arts and French. Written so far: 87 (21 each for Grades 1 and 2, 20 for Grade 3 and 25 for Grade 4, four of them in French). Not independently reviewed or matched to curriculum expectations. `Voice.say` uses the recordings in `site/voice/`, and the device's voice for lines that have none: so far the topics in the `-b` files and the last French one.
 
 ### Word ladder
 
@@ -88,10 +88,10 @@ Everything spoken is an mp3, made with Kokoro (Apache 2.0): voice 1 (`af_heart`)
 
 ## Latest verification
 
-From this directory, with the server above running, sixteen automated tests passed when counting each standalone script as one test and Node cases individually.
+From this directory, with the server above running, seventeen automated tests passed when counting each standalone script as one test and Node cases individually.
 
 - `node tests/content.mjs` passed one content validation run for all lessons.
-- `node --test tests/logic.mjs` passed twelve unit tests covering the word ladder, spelling variants, punctuation, sentences, question choice, own passages, scrambles, scheduling and invalid restore state.
+- `node --test tests/logic.mjs` passed thirteen unit tests covering the word ladder, spelling variants, punctuation, sentences, question choice, own passages, scrambles, scheduling and invalid restore state.
 - `python tests/own.py` passed one Chromium workflow at phone and computer widths: new and repeated reading, a parent's passage from typing to deleting, punctuation settings and its backup.
 - `python tests/topics.py` passed one Chromium workflow: a fetched topic from reading to missed words, French, the ladder, the contest, a backup and no internet.
 - `python tests/browser.py` passed one Chromium workflow with Python Playwright installed. It checks portal navigation, 375/768/1280 px layouts, recovery, quiz credit, dictation order and review, spelling, grade and subject choices, profiles, backup restoration, vocabulary, scramble, assessment, topic sequencing, audio failure and rendering of Compare Bars and Noor Path. One recording is played for real; other speech is simulated. Width checks do not establish physical device compatibility. Other existing apps were not exercised.

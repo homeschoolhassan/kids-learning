@@ -78,3 +78,30 @@ J'aime ma famille. Et toi, qui est dans ta famille ?
 ? What does the grandmother do? | She tells stories | She plays soccer | She makes soup | They are about when she was a child in Senegal.
 ? When does the family eat together? | On Sunday | On Saturday | In the morning | Le dimanche means on Sunday.
 & Tell about two people in your family in French. | "Ma mère s'appelle Aisha. Elle aime lire. Mon frère a six ans. Il est drôle."
+
+== g4-fr-animaux | 4 | French | French | Les animaux
+J'aime beaucoup les animaux. Et toi ?
+
+À la maison, j'ai un chat et un lapin. Mon chat est gris. Il est paresseux. Il dort toute la journée. Mon lapin est blanc. Il a de longues oreilles. Il mange des carottes.
+
+Mon oncle a une ferme. Il a dix vaches, un cheval et beaucoup de poules. La vache donne du lait. La poule donne des œufs. Le cheval est grand et brun. Il court très vite.
+
+Au Canada, il y a aussi des animaux sauvages. L'ours vit dans la forêt. En hiver, il dort. Le castor habite dans l'eau. Il coupe les arbres avec ses dents. Le loup marche dans la neige.
+
+Dans le ciel, je vois un oiseau. Il chante le matin. Dans le lac, il y a un poisson. Il nage.
+
+Mon animal préféré est le cheval, parce qu'il est fort et gentil.
+
+Quel est ton animal préféré ? Est-il grand ou petit ? Où habite-t-il ?
+* chat = cat
+* lapin = rabbit
+* vache = cow
+* cheval = horse
+* oiseau = bird
+* poisson = fish
+? What does the rabbit eat? | Carrots | Eggs | Fish | "Il mange des carottes."
+? What does the cow give? | Milk | Eggs | Carrots | "La vache donne du lait."
+? What does the bear do in winter? | It sleeps | It sings | It runs fast | "En hiver, il dort."
+? Which animal cuts trees with its teeth? | The beaver | The wolf | The horse | Le castor is the beaver.
+? Why does the writer like horses best? | They are strong and kind | They are small | They live in the water | "Il est fort et gentil."
+& Tell about your favourite animal in French. What colour is it, and is it big or small? | "Mon animal préféré est le chien. Il est brun. Il est petit."
