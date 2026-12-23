@@ -5,10 +5,12 @@
      id      never change it once published (it remembers the last visit)
      path    the file, from the top folder of the site
      icon    a name from ICONS, or one to three characters
+     color   optional, when it should differ from the subject's color
      app     true for full-screen apps, which get no links at the end
    Then put these two lines in the new page (adjust the ../ to its folder):
      in <head>:            <link rel="stylesheet" href="../site/nav.css">
-     just after <body>:    <script src="../site/nav.js"></script>            */
+     just after <body>:    <script src="../site/nav.js"></script>
+   Build the page itself from the classes in site/course.css.                 */
 (() => {
 if (window.KL) return;
 
@@ -17,13 +19,13 @@ const SUBJECTS = [
   { id: 'grade-1', name: 'Grade 1', color: '#c8402f',
     about: 'All seven Ontario curriculum subjects, taught lesson by lesson.',
     courses: [
-      { id: 'g1-language', name: 'Language', icon: 'Aa', path: G1 + 'language-grade1-guide.html', about: 'Listening, speaking, reading and writing' },
-      { id: 'g1-math', name: 'Mathematics', icon: '1+2', path: G1 + 'mathematics.html', about: 'Numbers, patterns, data, shapes and money' },
-      { id: 'g1-science', name: 'Science', icon: 'leaf', path: G1 + 'Grade 1 Science.html', about: 'Living things, energy, materials and seasons' },
-      { id: 'g1-social', name: 'Social Studies', icon: 'globe', path: G1 + 'social-studies-grade1-guide.html', about: 'People, places and communities' },
-      { id: 'g1-arts', name: 'The Arts', icon: 'brush', path: G1 + 'arts-grade1-guide.html', about: 'Art, music, drama and dance' },
-      { id: 'g1-health', name: 'Health and PE', icon: 'ball', path: G1 + 'health-physical-education-grade1-guide.html', about: 'Moving, playing and staying healthy' },
-      { id: 'g1-french', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
+      { id: 'g1-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G1 + 'language-grade1-guide.html', about: 'Listening, speaking, reading and writing' },
+      { id: 'g1-math', color: '#0b7f78', name: 'Mathematics', icon: '1+2', path: G1 + 'mathematics.html', about: 'Numbers, patterns, data, shapes and money' },
+      { id: 'g1-science', color: '#2f7a3a', name: 'Science', icon: 'leaf', path: G1 + 'Grade 1 Science.html', about: 'Living things, energy, materials and seasons' },
+      { id: 'g1-social', color: '#5a4fc4', name: 'Social Studies', icon: 'globe', path: G1 + 'social-studies-grade1-guide.html', about: 'People, places and communities' },
+      { id: 'g1-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G1 + 'arts-grade1-guide.html', about: 'Art, music, drama and dance' },
+      { id: 'g1-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G1 + 'health-physical-education-grade1-guide.html', about: 'Moving, playing and staying healthy' },
+      { id: 'g1-french', color: '#c8402f', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
     ],
     later: ['Kindergarten', 'Grades 2 to 8', 'High school'] },
   { id: 'math', name: 'Math Games', color: '#1c67c4',
@@ -103,7 +105,7 @@ function remember() {
   try { localStorage.setItem(RECENT, JSON.stringify(list)); } catch (e) {}
 }
 
-const icon = c => `<span class="ic" style="--c:${c.subject.color}" aria-hidden="true">${ICONS[c.icon] || `<b data-n="${[...c.icon].length}">${c.icon}</b>`}</span>`;
+const icon = c => `<span class="ic" style="--c:${c.color || c.subject.color}" aria-hidden="true">${ICONS[c.icon] || `<b data-n="${[...c.icon].length}">${c.icon}</b>`}</span>`;
 const ICON_CSS = `.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:600 22px/1 Fredoka,Nunito,"Segoe UI",sans-serif}
 .ic svg{width:26px;height:26px}.ic b{font-weight:600}.ic b[data-n="3"]{font-size:17px}`;
 
@@ -182,7 +184,7 @@ function start() {
 }
 if (document.body) document.body.prepend(bar);
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
-if (course) { remember(); addEventListener('pagehide', remember); }
+if (course) { document.documentElement.style.setProperty('--c', course.color || s.color); remember(); addEventListener('pagehide', remember); }
 
 /* A quick second tap can skip the fade between pages; that isn't an error. */
 for (const type of ['pagereveal', 'pageswap']) addEventListener(type, e => { if (e.viewTransition) e.viewTransition.ready.catch(() => {}); });
