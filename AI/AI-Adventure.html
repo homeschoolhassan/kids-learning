@@ -321,37 +321,22 @@ try { Object.assign(save, JSON.parse(localStorage.getItem(KEY) || "{}")); } catc
 function persist() { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} }
 
 /* ---------- voice ---------- */
-let voiceOn = true, voice = null;
+let voiceOn = true;
 try { voiceOn = localStorage.getItem(KEY + "-voice") !== "off"; } catch (e) {}
-function pickVoice() {
-  if (!("speechSynthesis" in window)) return;
-  const vs = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
-  const pref = ["Google US English", "Microsoft Aria", "Microsoft Jenny", "Samantha", "Microsoft Zira", "Google UK English Female"];
-  voice = pref.map(p => vs.find(v => v.name.includes(p))).find(Boolean) || vs.find(v => /en-(US|CA|GB)/i.test(v.lang)) || vs[0] || null;
-}
-if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 let navToken = 0;
 function speak(text, cb) {
   const nav = navToken;
   let called = false;
   const finish = () => { if (!called) { called = true; if (nav === navToken && cb) cb(); } };
   const plain = String(text).replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, "").trim();
-  if (!voiceOn || !("speechSynthesis" in window) || !plain) {
+  if (!voiceOn || !window.Voice || !plain) {
     if (cb) setTimeout(finish, 900 + plain.length * 30);
     return;
   }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(plain);
-  if (voice) u.voice = voice;
-  u.rate = 0.92; u.pitch = 1.12;
-  if (cb) {
-    u.onend = () => setTimeout(finish, 250);
-    u.onerror = () => setTimeout(finish, 600);
-    setTimeout(finish, 2500 + plain.length * 95); // safety net
-  }
-  speechSynthesis.speak(u);
+  Voice.say(plain, { onend: () => setTimeout(finish, 250) });
+  if (cb) setTimeout(finish, 6000 + plain.length * 130); // safety net
 }
-function hush() { navToken++; if ("speechSynthesis" in window) speechSynthesis.cancel(); }
+function hush() { navToken++; window.Voice?.stop(); }
 function sayBtn(text) { return `<button class="say emo" data-say="${esc(text)}" aria-label="Read aloud">🔊</button>`; }
 document.addEventListener("click", e => {
   const b = e.target.closest("[data-say]");

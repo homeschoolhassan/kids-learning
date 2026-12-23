@@ -15,7 +15,7 @@ window.Kit = (() => {
   const save = (key, data) => { try { localStorage.setItem(key, JSON.stringify(data)); } catch { /* storage can be blocked; the course still works */ } };
 
   const hush = () => window.Voice?.stop();
-  const say = (text, rate) => window.Voice?.say(text, { rate });
+  const say = (text) => window.Voice?.say(text);
 
   function cheer() {
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
