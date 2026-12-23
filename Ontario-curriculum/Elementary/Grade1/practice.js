@@ -149,14 +149,6 @@
     });
   }
 
-  /* For children who can't read yet: read every question aloud. Remembered for all the subjects. */
-  function reading(on) {
-    try {
-      if (on !== undefined) localStorage.setItem('g1read', on ? '1' : '');
-      return !!localStorage.getItem('g1read');
-    } catch (e) { return false; }
-  }
-
   /* Asks the questions one at a time, then shows the stars.
      o: { level, list, key, again(level), menu(), after(level) } */
   function run(box, o) {
@@ -177,15 +169,9 @@
       text.tabIndex = -1;
       if (at) text.focus({ preventScroll: true });
       var tools = el('div', 'g1-tools', null, box);
-      if (G1.canSpeak && G1.subject !== 'fr') {
-        var hear = function () { G1.speak(q.q.replace(/\n/g, '. ') + '. ' + (q.o ? q.o.join(', or ') : '')); };
-        button('🔊 Read it to me', hear, tools, 'g1-quiet');
-        var always = button('', function () { reading(!reading()); label(); if (reading()) hear(); else window.speechSynthesis.cancel(); }, tools, 'g1-quiet');
-        var label = function () { always.textContent = reading() ? '✓ Reading every question' : 'Read every question'; always.setAttribute('aria-pressed', String(reading())); };
-        label();
-        if (reading()) hear();
-      }
-      if (q.h) button('💡 Hint', function () { say('', '', q.h); }, tools, 'g1-quiet');
+      var things = function () { return q.q.split('\n').concat(q.o ? [].slice.call(area.children) : []); };
+      G1.reader(tools, things);
+      if (q.h) button('💡 Hint', function () { say('', '', q.h); if (G1.reading()) G1.say([q.h]); }, tools, 'g1-quiet');
       var area = el('div', q.o ? 'kl-opts' : 'kl-row', null, box), msg = el('div', '', null, box);
       msg.setAttribute('aria-live', 'polite');
 
@@ -224,6 +210,7 @@
         input.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } };
         button('Check', check, area, 'kl-btn');
       }
+      if (G1.reading()) G1.say(things());
     }
 
     function finish() {
@@ -246,8 +233,9 @@
 
   /* Practice for one lesson, inside box. key: where the stars are saved. */
   G1.practice = function (box, id, key, after) {
-    function menu() { box.textContent = ''; levels(box, key, function (l) { return LENGTH[l] + ' questions'; }, start); }
-    function start(level) { run(box, { level: level, list: choose(G1.questions(id, level), LENGTH[level]), key: key, again: start, menu: menu, after: after }); }
+    function list(level) { return choose(G1.questions(id, level), LENGTH[level]); }
+    function menu() { box.textContent = ''; el('h2', '', 'Pick your level', box); levels(box, key, function (l) { return list(l).length + ' questions'; }, start); }
+    function start(level) { run(box, { level: level, list: list(level), key: key, again: start, menu: menu, after: after }); }
     menu();
   };
 

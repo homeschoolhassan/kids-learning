@@ -73,6 +73,7 @@
         at++;
         say(at % 3 ? 'Yes!' : 'Yes! You are doing great!');
         next();
+        if (at < items.length && G1.reading()) G1.say([card]);
       }, col, 'g1-btn g1-binb');
       var list = el('div', 'g1-inl', null, col);
     });
@@ -110,7 +111,7 @@
         if (picked) picked[0].classList.remove('on');
         picked = [x, p];
         x.classList.add('on');
-        if (d.say) G1.speak(p[0], d.say);
+        if (d.say || G1.reading()) G1.speak(p[0], d.say);
         say('Now tap its match.');
       }, a);
       if (Array.from(p[0]).length < 3) x.classList.add('pic'); /* a lone picture, such as a clock, needs to be big */
@@ -569,15 +570,13 @@
       act.textContent = '';
       if (d.ask) el('p', 'g1-ask', d.ask, act);
       el('p', 'g1-how', HOW[d.kind], act);
-      if (G1.canSpeak && G1.subject !== 'fr') button('🔊 Read it to me', function () {
-        G1.speak([d.ask || '', HOW[d.kind]].concat([].map.call(area.querySelectorAll('.g1-now,button:not(:disabled)'), function (e) { return e.textContent; })).join('. '));
-      }, act, 'g1-quiet');
-      var area = el('div', '', null, act), msg = el('p', 'g1-msg', '', act);
+      var tools = el('div', 'g1-tools', null, act), area = el('div', '', null, act), msg = el('p', 'g1-msg', '', act);
       msg.setAttribute('aria-live', 'polite');
       ACT[d.kind](area, d, function (t) { msg.textContent = t; }, function () {
         onDone();
         button('↻ Play again', start, act, 'g1-again');
       });
+      G1.reader(tools, function () { return [d.ask || '', HOW[d.kind]].concat([].slice.call(area.querySelectorAll('.g1-now,button:not(:disabled)'))); });
     })();
     if (!d.lab) return;
     var cut = (d.lab + ':').indexOf(':'), lab = LAB[d.lab.slice(0, cut)];

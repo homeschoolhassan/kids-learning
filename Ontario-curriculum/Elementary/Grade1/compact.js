@@ -57,10 +57,8 @@
       });
       box.classList.add('kl-opts');
       msg.textContent = '';
-      if (!G1.canSpeak || G1.subject === 'fr' || q.querySelector('.g1-quiet')) return;
-      var hear = G1.button('🔊 Read it to me', function () {
-        G1.speak(q.querySelector('legend').textContent + '. ' + [].map.call(box.children, function (b) { return b.textContent; }).join(', or '));
-      }, null, 'g1-quiet');
+      if (!G1.canSpeak || q.querySelector('.g1-quiet')) return;
+      var hear = G1.button('🔊 Read it to me', function () { G1.say([q.querySelector('legend').textContent].concat([].slice.call(box.children))); }, null, 'g1-quiet');
       q.insertBefore(hear, box);
     });
 
@@ -87,20 +85,92 @@
   /* ---------- reading aloud ---------- */
   var speaking = null;
   G1.canSpeak = !!window.speechSynthesis;
-  G1.speak = function (text, lang, onend) {
-    if (!G1.canSpeak) return;
-    window.speechSynthesis.cancel();
-    var u = new SpeechSynthesisUtterance(text.replace(/→/g, ', then ').replace(/_+/g, ' blank ').replace(/\/([^\s\/]+)\//g, ' $1, ')
-      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d_?])/g, ' minus ').replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, ''));
+  /* How a voice should say what is only clear to the eye: letter sounds, signs and pictures. */
+  var SOUND = {
+    a: 'ah', b: 'buh', c: 'kuh', d: 'duh', e: 'eh', f: 'fuh', g: 'guh', h: 'huh', i: 'ih', j: 'juh', k: 'kuh', l: 'luh', m: 'muh', n: 'nuh', o: 'aw',
+    p: 'puh', r: 'ruh', s: 'suh', t: 'tuh', u: 'uh', v: 'vuh', w: 'wuh', x: 'ks', y: 'yuh', z: 'zuh', sh: 'shuh', ch: 'chuh', th: 'thuh',
+    'ā': 'ay', 'ē': 'ee', 'ī': 'eye', 'ō': 'oh', 'ū': 'you', oi: 'oy'
+  };
+  var SHAPE = { '🔴': ' red ', '🔵': ' blue ', '🟢': ' green ', '🔺': ' triangle ', '⭐': ' star ', '★': ' star ', '🌟': ' star ', '♥': ' heart ', '□': ' square ', '🌸': ' flower ', '🍭': ' lollipop ' };
+  function sayable(text) {
+    text = text.replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ', '; }).replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
+      .replace(/→/g, ', then ').replace(/_+/g, ' blank ')
+      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d_?])/g, ' minus ').replace(/ \+ /g, ' plus ').replace(/ = \?/g, ' equals what?').replace(/ = /g, ' equals ')
+      .replace(/ \?(?= )/g, ' what').replace(/, \?$/, ', what?').replace(/(\d)¢/g, '$1 cents')
+      .replace(/🔴|🔵|🟢|🔺|⭐|★|🌟|♥|□|🌸|🍭/gu, function (x) { return SHAPE[x]; });
+    /* A picture next to words only repeats them. On its own it is the answer, and voices know the names of pictures. */
+    if (/[\p{L}\d]/u.test(text)) text = text.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '');
+    return text.replace(/([?!.…:,])\s*\./g, '$1').trim();
+  }
+  var queue = [];
+  function voice(text, lang) {
+    var u = new SpeechSynthesisUtterance(sayable(text));
     u.lang = lang || 'en-CA';
     u.rate = 0.9;
+    queue.push(u); /* some browsers forget a voice line that nothing points to, and then it never ends */
+    return u;
+  }
+  function hush() {
+    window.speechSynthesis.cancel();
+    queue = [];
+    [].forEach.call(document.querySelectorAll('.g1-said'), function (e) { e.classList.remove('g1-said'); });
+  }
+  G1.speak = function (text, lang, onend) {
+    if (!G1.canSpeak) return;
+    hush();
+    var u = voice(text, lang);
     if (onend) u.onend = onend;
     window.speechSynthesis.speak(u);
+  };
+  /* Reads a list aloud, one thing after another. Things on the page light up while they are read.
+     French words get a French voice: those the lessons teach, and anything inside « ». */
+  G1.say = function (list) {
+    if (!G1.canSpeak) return;
+    hush();
+    list.forEach(function (x) {
+      var on = x.nodeType ? x : null, text = on ? on.textContent : x;
+      (isFrench(text, on) ? [text] : text.split(/(«[^»]*»)/)).forEach(function (part) {
+        if (!/[^\s.?]/.test(sayable(part))) return;
+        var french = part[0] === '«' || isFrench(part, on), u = voice(part.replace(/[«»]/g, ''), french ? 'fr-CA' : 'en-CA');
+        if (on) {
+          u.onstart = function () { on.classList.add('g1-said'); };
+          u.onend = u.onerror = function () { on.classList.remove('g1-said'); };
+        }
+        window.speechSynthesis.speak(u);
+      });
+    });
+  };
+  /* A few words, such as "table", are the same in both languages: choices go by the ones beside them. */
+  var french = null;
+  function isFrench(text, on) {
+    if (G1.subject !== 'fr') return false;
+    if (!french) {
+      french = {};
+      Object.keys(G1.data).forEach(function (id) {
+        G1.data[id].pairs.forEach(function (p) { french[p[0]] = true; });
+        G1.data[id].check.forEach(function (c) { if (/in French\?$/.test(c[0])) c.slice(1).forEach(function (x) { french[x] = true; }); });
+      });
+    }
+    return on ? [].every.call(on.parentNode.children, function (e) { return french[e.textContent]; }) : !!french[text];
+  }
+  /* For children who can't read yet: read every question aloud. Remembered for all the subjects. */
+  G1.reading = function (on) {
+    if (on !== undefined) write('g1read', on ? '1' : '');
+    return G1.canSpeak && !!read('g1read');
+  };
+  /* The two reading buttons above a question. things(): what to read. */
+  G1.reader = function (parent, things) {
+    if (!G1.canSpeak) return;
+    function hear() { G1.say(things()); }
+    G1.button('🔊 Read it to me', hear, parent, 'g1-quiet');
+    var always = G1.button('', function () { if (G1.reading(!G1.reading())) hear(); else hush(); [].forEach.call(document.querySelectorAll('.g1-always'), label); }, parent, 'g1-quiet g1-always');
+    function label(b) { b.textContent = G1.reading() ? '✓ Always reading' : 'Always read'; b.setAttribute('aria-pressed', String(G1.reading())); }
+    label(always);
   };
   function stopReading() {
     if (speaking) speaking.textContent = '🔊 Read to me';
     speaking = null;
-    window.speechSynthesis.cancel();
+    hush();
   }
   function readCard(card, button) {
     var was = speaking;
@@ -324,7 +394,6 @@
     STEPS.forEach(function (s) { parts[s[0]] = el('div', 'g1-part-' + s[0], null, card); });
     kids.forEach(function (k, i) { parts[i < at ? 'learn' : 'check'].appendChild(k); });
     G1.play(parts.play, d, function () { write('g1play_' + key, '1'); mark(card); });
-    el('h2', '', 'Pick your level', parts.practise);
     G1.practice(el('div', '', null, parts.practise), id, 'g1prac_' + key, function () { mark(card); });
     var bar = el('nav', 'g1-steps');
     bar.setAttribute('aria-label', 'Steps in this lesson');
@@ -343,6 +412,8 @@
       return [p.querySelector('b').textContent.trim(), p.querySelector('.en').textContent.trim()];
     }).filter(function (p) { return !seen[p[0]] && !seen[p[1]] && (seen[p[0]] = seen[p[1]] = true); });
     var check = [].map.call(card.querySelectorAll('.g1-q'), function (q) {
+      var title = q.querySelector('legend');
+      title.textContent = title.textContent.replace(/« /g, '«\u00A0').replace(/ »/g, '\u00A0»'); /* keeps the quote marks on the same line as the word */
       var ok = q.querySelector('[data-ok]').textContent, all = [].map.call(q.querySelectorAll('.g1-opt'), function (b) { return b.textContent; });
       return [q.querySelector('legend').textContent, ok].concat(all.filter(function (x) { return x !== ok; }));
     });
