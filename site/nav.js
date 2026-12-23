@@ -192,6 +192,6 @@ for (const type of ['pagereveal', 'pageswap']) addEventListener(type, e => { if 
 /* Day or night, as chosen on the home page, for pages that support it. */
 try {
   const t = localStorage.getItem('portal-theme');
-  if (t && course && ['iqra', 'place-value', 'grammar', 'little-laws'].includes(course.id)) document.documentElement.dataset.theme = t;
+  if (t && course && ['iqra', 'little-laws', 'spelling', 'compare-bars', 'multiplication', 'place-value', 'grammar'].includes(course.id)) document.documentElement.dataset.theme = t;
 } catch (e) {}
 })();

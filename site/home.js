@@ -10,7 +10,8 @@ const sum = o => Object.values(o || {}).reduce((a, n) => a + (+n || 0), 0);
 const PROGRESS = {
   beep() { const n = Object.values(read('beep-ai-adventure-v1')?.done || {}).filter(Boolean).length; return n && `${n} of 9 stickers`; },
   'compare-bars'() { const n = sum(read('cb-stars')); return n && `${n} star${n > 1 ? 's' : ''}`; },
-  grammar() { const n = +read('gq_state')?.stars || 0; return n && `${n} star${n > 1 ? 's' : ''}`; },
+  'place-value'() { const n = +read('place-value-quest-v1')?.points || 0; return n && `${n} point${n > 1 ? 's' : ''}`; },
+  grammar() { const n = +read('gq_state')?.totalStars || 0; return n && `${n} star${n > 1 ? 's' : ''}`; },
   multiplication() { const n = +read('multiplication-adventure-v1')?.stars || 0; return n && `${n} star${n > 1 ? 's' : ''}`; },
   noor() { const n = Object.values(read('noorpath.v1')?.units || {}).reduce((a, u) => a + (u.placed ? 3 : Math.min(3, (u.days || []).length)), 0); return n && `${n} star${n > 1 ? 's' : ''}`; },
 };

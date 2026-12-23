@@ -12,9 +12,11 @@ Review branch `spelling-knowledge-academy` • Static Cloudflare Pages applicati
 
 3 distinct topics created and structurally validated, 0 independently reviewed for curriculum alignment. 3 passages, 18 comprehension prompts (15 multiple choice and 3 modelled discussions), 15 vocabulary entries, 36 dictation sentences. 2 grades populated, 0 grades complete. Six additional starter assessment items are separate.
 
-## Ten working dashboard views
+## Views
 
-1. Reading with section recovery, speech highlighting, glossary, timer, pace estimate, type size and contrast.
+The page opens on Today's plan, with the word games and a "For grown-ups" section below it. Each view has its own address, such as `#read` or `#spelling-bee`, and links back to Today's plan.
+
+1. Reading with section recovery, speech highlighting, glossary, timer, pace estimate, and type size.
 2. Dictation with hidden text, full sentence before and after tokens, manual or delayed advance and manual notebook scoring. A PIN can gate review.
 3. Spelling Bee with spoken prompts, hints, typed answers and variant support.
 4. Vocabulary Builder with definition choices, examples and spoken feedback.
@@ -29,7 +31,7 @@ These are initial implementations. Daily time targets are advisory. One reviewed
 
 ## Storage and operation
 
-No build. Serve the repository root with `python3 -m http.server 8031 --bind 127.0.0.1`. Open Supplementary → English → Spelling & Knowledge Academy. Start with Explorer or add a nickname in Parent Dashboard. Select and test an English voice before notebook practice.
+No build. Serve the repository root with `python3 -m http.server 8031 --bind 127.0.0.1`. Open English → Spelling and Knowledge Academy. Start with Explorer or add a nickname under For grown-ups. Select and test an English voice before notebook practice.
 
 Profiles share the browser's localStorage key `academy-v1`. Export before clearing data. Backups contain all profiles, exclude the PIN and replace all profiles on import. Keep them private and restore only trusted files. The PIN discourages accidental access. It is visible to anyone with browser storage access. No account, cross-device sync or backend. Speech depends on device voices and may use the device provider's network service.
 
