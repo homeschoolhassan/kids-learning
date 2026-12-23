@@ -1,5 +1,7 @@
 // Word tuples: spelling, meaning, example, syllable count, part of speech.
 // Question tuples: prompt, correct choice, distractor, distractor, explanation.
+import more1 from "./more-1.mjs";
+import more2 from "./more-2.mjs";
 export default [
   {
     id: "seed",
@@ -101,6 +103,11 @@ export default [
         "A flower",
         "A trunk holds up branches and carries water.",
       ],
+      ["What does the coat of the seed do in the wet cup?", "It gets soft", "It turns green", "It falls off the pot", "The seed takes in water, swells up, and its coat gets soft."],
+      ["Which way does the root grow?", "Down", "Up", "To the window", "The root grows down, even if the seed lies on its side."],
+      ["What do green leaves help the plant do?", "Make its own food", "Drink soup", "Find the cup", "Leaves use light, water and a gas in the air to make food."],
+      ["When did Maya move the bean to a pot?", "After the stem came up", "Before she wet the paper", "Before the root came out", "The root came first, then the stem, and then she moved it."],
+      ["Where are most of the roots of a tree?", "Under the ground", "On the top leaf", "Inside the trunk", "Most of the roots hide under the ground."],
     ],
     reflect: [
       "How could Maya measure fairly?",
@@ -213,6 +220,11 @@ export default [
         "To leave a gap",
         "Two extra lengths support the ends.",
       ],
+      ["What stands for the river?", "A blue mat", "A red block", "A strip of card", "The river is a blue mat on the floor."],
+      ["How did Sam measure with just one block?", "He marked the end and moved it", "He cut it up", "He guessed", "He moved the block to each new mark and kept count."],
+      ["How many yellow blocks cross the mat?", "Ten", "Six", "Five", "The yellow blocks are small, so it takes more of them."],
+      ["What is a unit?", "The size you count again and again", "A kind of bus", "The end of a mat", "Sam used one block as his unit."],
+      ["Why did Sam need to measure?", "He could not take the mat to the shop", "The bus was lost", "He wanted a new mat", "He needed a way to tell his dad how long the bridge must be."],
     ],
     reflect: [
       "Can you measure with one shoe?",
@@ -328,10 +340,17 @@ export default [
         "Clouds stay still",
         "Water can travel the same path again.",
       ],
+      ["Why did the plate dry before the glass?", "The water was spread out thin", "The plate was hotter", "The glass was bigger", "More of the water touched the air at once."],
+      ["What is water in the air as a gas called?", "Water vapour", "Juice", "Ice", "We cannot see it, but it is all around us."],
+      ["How does wind help things dry?", "It carries damp air away", "It makes rain", "It freezes the water", "Wind brings in fresh air that may have room for more vapour."],
+      ["How do we know the can was not leaking?", "The drops were clear but the juice was purple", "The can was empty", "The can was warm", "Leaking juice would be purple."],
+      ["What are clouds made of?", "Tiny drops of water and bits of ice", "Smoke", "Cotton", "Water vapour turns into tiny drops on bits of dust."],
     ],
     reflect: [
       "How could you test whether wind helps a towel dry?",
       "Hang two equally wet matching towels at the same temperature and aim a fan at just one. Compare them after an hour.",
     ],
   },
+  ...more1,
+  ...more2,
 ];
