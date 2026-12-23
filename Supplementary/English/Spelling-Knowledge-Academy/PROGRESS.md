@@ -31,13 +31,17 @@ These are initial implementations. Daily time targets are advisory. One reviewed
 
 ## Storage and operation
 
-No build. Serve the repository root with `python3 -m http.server 8031 --bind 127.0.0.1`. Open English → Spelling and Knowledge Academy. Start with Explorer or add a nickname under For grown-ups. Select and test an English voice before notebook practice.
+No build. Serve the repository root with `python3 -m http.server 8031 --bind 127.0.0.1`. Open English → Spelling and Knowledge Academy. Start with Explorer or add a nickname under For grown-ups. Speech is recorded, so no voice needs choosing.
 
-Profiles share the browser's localStorage key `academy-v1`. Export before clearing data. Backups contain all profiles, exclude the PIN and replace all profiles on import. Keep them private and restore only trusted files. The PIN discourages accidental access. It is visible to anyone with browser storage access. No account, cross-device sync or backend. Speech depends on device voices and may use the device provider's network service.
+Profiles share the browser's localStorage key `academy-v1`. Export before clearing data. Backups contain all profiles, exclude the PIN and replace all profiles on import. Keep them private and restore only trusted files. The PIN discourages accidental access. It is visible to anyone with browser storage access. No account, cross-device sync or backend. 
+
+### Recorded voice
+
+Everything spoken is an mp3 in `voice/`, made with the Kokoro voice `af_heart` (Apache 2.0). `voice.mjs` turns a text into its file name. After changing lesson text, run `voice/make.py` (instructions at its top): it records only the missing phrases and deletes unused ones. `tests/content.mjs` fails if a recording is missing. If a recording can't load, or a parent picks a device voice, the device's own speech is used.
 
 ## Next development steps
 
-1. Test real en-CA voices, interruptions, automatic delays, PIN review, keyboard navigation and full screen on Safari/iPad and Android. Time the sessions with learners. Support adjustable sentence counts and passage versions using measured pace and comprehension.
+1. Listen to every recording. Test interruptions, automatic delays, PIN review, keyboard navigation and full screen on Safari/iPad and Android. Time the sessions with learners. Support adjustable sentence counts and passage versions using measured pace and comprehension.
 2. Review the starter references against Ontario expectations. In data/lessons.mjs append lessons in prerequisite order with stable IDs. Split by grade and strand as content grows. Check reference destinations and accuracy manually. Add automated duplicate-content and link checks. Expand Grades 1–2 first, then 3–8 across all subjects including Arts and French.
 3. Add independent subject levels, graded placement evidence, longitudinal reports and grade completion gates. Build more vocabulary exercises, competition levels, timed drag-and-drop puzzles and different question formats.
 4. Move history into indexed storage before large-scale use. Test migration, malformed backups, simultaneous tabs, quota failures and the 500,000-record target. No such capacity is claimed yet.
@@ -48,4 +52,4 @@ From this directory, with the server above running, seven automated tests passed
 
 - `node tests/content.mjs` passed one content validation run for all three lessons.
 - `node --test tests/logic.mjs` passed five unit tests covering spelling variants, punctuation, scrambles, scheduling and invalid restore state.
-- `python tests/browser.py` passed one Chromium workflow with Python Playwright installed. It checks portal navigation, 375/768/1280 px layouts, recovery, quiz credit, dictation order and review, spelling, grade and subject choices, profiles, backup restoration, vocabulary, scramble, assessment, topic sequencing, audio failure and rendering of Compare Bars and Noor Path. Speech was simulated because headless Chromium listed zero voices. Width checks do not establish physical device compatibility. Other existing apps were not exercised.
+- `python tests/browser.py` passed one Chromium workflow with Python Playwright installed. It checks portal navigation, 375/768/1280 px layouts, recovery, quiz credit, dictation order and review, spelling, grade and subject choices, profiles, backup restoration, vocabulary, scramble, assessment, topic sequencing, audio failure and rendering of Compare Bars and Noor Path. One recording is played for real; other speech is simulated. Width checks do not establish physical device compatibility. Other existing apps were not exercised.

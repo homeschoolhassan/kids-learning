@@ -13,12 +13,23 @@ with sync_playwright() as pw:
     page.locator('.village a[href="#/english"]').click()
     page.locator(".cards a",has_text="Spelling and Knowledge").last.click()
     page.wait_for_selector(".kl-hero")
-    print("English route, native voice count",page.evaluate("speechSynthesis.getVoices().length"))
-    page.add_init_script("""window.spoken=[]
+    print("English route")
+    # A real recording plays to its end.
+    page.goto("http://127.0.0.1:8031/Supplementary/English/Spelling-Knowledge-Academy/#spelling-bee")
+    page.evaluate("""()=>{const play=HTMLMediaElement.prototype.play
+    HTMLMediaElement.prototype.play=function(){window.player=this;return play.call(this)}}""")
+    page.get_by_role("button",name="Hear the word",exact=True).click()
+    page.wait_for_function("window.player?.ended && player.duration>.3 && player.src.includes('/voice/seed-')")
+    print("Recording played")
+    # From here sounds are simulated: `spoken` lists the recordings, `device` what the device's voice said.
+    page.add_init_script("""window.spoken=[];window.device=[]
+    HTMLMediaElement.prototype.play=function(){spoken.push(this.src.split('/').pop())
+    setTimeout(()=>window.broken?this.onerror():this.onended(),5);return Promise.resolve()}
     Object.defineProperty(window,'speechSynthesis',{value:{
     getVoices:()=>[],addEventListener(){},cancel(){},pause(){},resume(){},
-    speak(u){spoken.push(u.text);setTimeout(()=>u.onend(),5)}}})""")
+    speak(u){device.push(u.text);setTimeout(()=>u.onend(),5)}}})""")
     page.reload()
+    clip=lambda text,slow=False: page.evaluate("async([t,s])=>(await import('/Supplementary/English/Spelling-Knowledge-Academy/voice.mjs')).clip(t,s)",[text,slow])
     def click(label):
         page.get_by_role("button",name=label,exact=True).first.click()
     slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents"]
@@ -56,17 +67,20 @@ with sync_playwright() as pw:
     tile(1)
     click('Play the sentence')
     page.wait_for_timeout(100)
-    assert page.evaluate("spoken.at(-1)")=="A bean is a seed."
+    assert page.evaluate("spoken.at(-1)")==clip("A bean is a seed.")
     click("Start writing")
     click("Next word")
     click("Back a word")
     click("Hear the word")
-    assert page.evaluate('spoken.slice(-2)')==['Capital A, A']*2
+    assert page.evaluate('spoken.slice(-2)')==[clip('Capital A, A')]*2
+    click("Say it slowly")
+    assert page.evaluate('spoken.at(-1)')==clip('Capital A, A',True)
     for _ in range(6):
         assert 'bean' not in page.inner_text("main")
         click("Next word")
     page.wait_for_timeout(100)
-    assert page.evaluate('spoken.slice(-2)')==['Full stop','A bean is a seed.']
+    assert page.evaluate('spoken.slice(-2)')==[clip('Full stop'),clip('A bean is a seed.')]
+    assert page.evaluate('device.length')==0
     click("Finish and check my work")
     click("bean · not checked")
     click("bean · right")
@@ -119,10 +133,15 @@ with sync_playwright() as pw:
     home()
     tile(1)
     assert page.locator("#advance").is_disabled()
-    page.evaluate("()=>{speechSynthesis.speak=u=>u.onerror()}")
+    # A recording that can't load falls back to the device's voice, and says so if that fails too.
+    page.evaluate("()=>{window.broken=true;window.speakOk=speechSynthesis.speak;speechSynthesis.speak=u=>u.onerror()}")
     click('Play the sentence')
-    assert 'Could not play audio' in page.inner_text("aside")
+    page.wait_for_function("document.querySelector('aside').textContent.includes('Could not play')")
     assert page.locator("#advance").is_disabled()
+    page.evaluate("()=>{speechSynthesis.speak=speakOk}")
+    click('Play the sentence')
+    page.wait_for_function("!document.querySelector('#advance').disabled")
+    assert page.evaluate("device")==["The bus is red."]
     assert not errors,errors
     print("Vocabulary, scramble, starter check, sequencing and audio errors")
     for path in ['Islam/noor-path/','Supplementary/Mathemathics/Compare%20Bars.html']:

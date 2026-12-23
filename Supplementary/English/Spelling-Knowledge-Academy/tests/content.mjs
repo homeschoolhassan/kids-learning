@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import lessons from "../data/lessons.mjs";
+import phrases from "../voice/phrases.mjs";
 let ids = new Set(),
   titles = new Set();
 for (const l of lessons) {
@@ -44,3 +46,10 @@ for (const l of lessons) {
     l.dictation.length,
   );
 }
+for (const { file, text } of phrases)
+  assert(
+    existsSync(new URL("../voice/" + file, import.meta.url)),
+    `No recording of "${text}". Run voice/make.py.`,
+  );
+assert.equal(new Set(phrases.map((x) => x.file)).size, phrases.length);
+console.log(phrases.length, "recordings");
