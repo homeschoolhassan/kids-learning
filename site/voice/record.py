@@ -74,10 +74,12 @@ def cut_lead(audio):
     import numpy as np
 
     step = RATE // 100
-    loud = [np.sqrt(np.mean(audio[i : i + step] ** 2)) > 0.006 for i in range(0, len(audio), step)]
-    for i in range(loud.index(True), len(loud) - 9):
-        if not any(loud[i : i + 9]) and True in loud[i:]:
-            return audio[max(0, loud.index(True, i) - 1) * step :]
+    level = [np.sqrt(np.mean(audio[i : i + step] ** 2)) for i in range(0, len(audio), step)]
+    for quiet in (0.006, 0.012, 0.02):  # some pauses have a breath in them
+        loud = [x > quiet for x in level]
+        for i in range(loud.index(True), len(loud) - 9):
+            if not any(loud[i : i + 9]) and True in loud[i:]:
+                return audio[max(0, loud.index(True, i) - 1) * step :]
     raise ValueError("No pause after the lead-in")
 
 

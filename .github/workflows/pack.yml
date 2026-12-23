@@ -20,9 +20,11 @@ jobs:
   spelling:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v4
-        with: { ref: claude/project-thread-4rin5q }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: |
@@ -33,12 +35,11 @@ jobs:
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl -sSfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
       - run: |
           cd Supplementary/English/Spelling-Knowledge-Academy/voice
-          rm -f *.mp3
-          sed -i 's/^VOICE = .*/VOICE = "am_michael"/' make.py
-          python make.py /tmp/model > /dev/null
-          mkdir /tmp/man && mv *.mp3 /tmp/man/
+          for w in 0 1 2 3; do python make.py /tmp/model $((${{ matrix.part }} * 4 + w)) 16 > /tmp/log$w 2>&1 || { tail -5 /tmp/log$w; touch /tmp/bad; } & done
+          wait
+          test ! -e /tmp/bad
       - uses: actions/upload-artifact@v4
-        with: { name: spelling-man, path: /tmp/man }
+        with: { name: 'spelling-${{ matrix.part }}', path: Supplementary/English/Spelling-Knowledge-Academy/voice/man }
   check:
     needs: wait
     runs-on: ubuntu-24.04
@@ -68,7 +69,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: { pattern: clips-*, merge-multiple: true, path: /tmp/clips, run-id: '51358713296', github-token: '${{ github.token }}' }
       - uses: actions/download-artifact@v4
-        with: { name: spelling-man, path: Supplementary/English/Spelling-Knowledge-Academy/voice/man }
+        with: { pattern: spelling-*, merge-multiple: true, path: Supplementary/English/Spelling-Knowledge-Academy/voice/man }
       - run: |
           python3 site/voice/record.py pack .github/voice-lines.json /tmp/clips
           git config user.name 'github-actions[bot]'

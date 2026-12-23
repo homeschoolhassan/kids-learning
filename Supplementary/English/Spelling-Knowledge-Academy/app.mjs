@@ -177,7 +177,10 @@ function stop() {
   listening = "";
 }
 const recording = (text, slow) =>
-  new URL("voice/" + clip(text, slow), import.meta.url).href;
+  new URL(
+    (window.Voice?.speaker() === "man" ? "voice/man/" : "voice/") + clip(text, slow),
+    import.meta.url,
+  ).href;
 /* Plays the recording. The device's own voice is used only if a parent chose it or the recording can't load. */
 function speak(text, done, slow = false) {
   stop();
@@ -1770,12 +1773,15 @@ function parent() {
           select(
             "Voice",
             [
-              ["", "Natural voice (recorded)"],
+              ["", "Voice 1 (woman)"],
+              ["man", "Voice 2 (man)"],
               ...voices().map((v) => [v.name, "This device: " + v.name]),
             ],
-            p.device || "",
+            p.device || (window.Voice?.speaker() === "man" ? "man" : ""),
             (v) => {
-              p.device = v;
+              const recorded = !v || v === "man";
+              if (recorded) window.Voice?.choose(v || "woman"); // the same choice as in the menu
+              p.device = recorded ? "" : v;
               show(9);
             },
           ),
