@@ -111,7 +111,7 @@ main{max-width:1040px;margin:0 auto;padding:24px 16px 80px}
 .nav{display:flex;justify-content:space-between;gap:12px;margin-top:22px}
 .big{border:4px solid var(--ink);border-radius:999px;padding:14px 26px;font-family:var(--display);font-weight:700;font-size:1.3rem;background:#fff;box-shadow:0 6px 0 var(--ink)}
 .big:active{transform:translateY(3px);box-shadow:0 3px 0 var(--ink)}
-.big.go{background:var(--c);color:#fff;-webkit-text-stroke:.5px var(--ink)}
+.big.go{background:var(--c);color:var(--ink)}
 .big:disabled{opacity:.4;cursor:default}
 .game-intro{padding:20px 22px 0}
 
@@ -231,7 +231,36 @@ main{max-width:1040px;margin:0 auto;padding:24px 16px 80px}
 .grown th{background:#eef4fb;font-family:var(--display)}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
 
+/* Inside an island the picture and the Next button come first, so the big banner stays on the map */
+.inner .sky{display:none}
+.inner .toolbar{position:static;max-width:1040px;margin:0 auto;padding:14px 16px 0;justify-content:space-between}
+.inner main{padding-top:14px}
+.inner .nav{position:sticky;bottom:0;z-index:5;margin-top:10px;padding:12px 0 calc(16px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--paper) 30%)}
+.inner .nav.plain{position:static;background:none}
+.inner .sg{padding:8px 20px 20px;gap:10px}
+.inner .sg-card{min-height:160px}
+.inner .sg-card .e{font-size:76px}
+.inner .feedback{min-height:44px}
+@media (min-width:561px){.inner .bin{flex-direction:row;justify-content:center;gap:12px;padding:10px}.inner .sg-card{min-height:140px}}
+.tbtn{min-height:44px}
 @media (max-width:560px){
+  .art{min-height:180px;padding:16px}
+  .lesson-head .ico{width:52px;height:52px;font-size:32px}
+  .lesson-head > div:nth-child(2){flex:1;min-width:0}
+  .dots{width:100%;margin-left:0}
+  .inner .sg{padding:4px 14px 16px;gap:6px}
+  .inner .sg-card{min-height:140px}
+  .inner .sg-card .e{font-size:64px}
+  .game-intro{padding:14px 14px 0}
+  .game-intro .t{font-size:1.15rem}
+  .bin{padding:8px;font-size:1.1rem}
+  .bin .bi{font-size:28px;line-height:1.2}
+  .meter{flex-wrap:wrap;justify-content:center}
+  .cards{grid-template-columns:repeat(2,1fr);gap:12px}
+  .wcard{height:180px}
+  .wcard .f .e{font-size:46px}
+  .wcard .f b{font-size:1.1rem}
+  .wcard .b{font-size:.92rem;padding:8px}
   .sky{padding-top:60px}
   .island .disc{width:100px;height:100px;font-size:48px}
   .island .num{left:calc(50% - 58px)}
@@ -254,7 +283,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
 <script src="../site/nav.js"></script>
 <script src="../site/back.js"></script>
 <div class="toolbar">
-  <button class="tbtn" id="mapBtn" hidden>🗺️ Map</button>
+  <button class="tbtn" id="mapBtn" hidden>‹ Map</button>
   <button class="tbtn" id="voiceBtn" aria-pressed="true">🔊 Read to me</button>
 </div>
 
@@ -266,7 +295,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
     <div class="beep-wrap" id="headerBeep"></div>
     <div>
       <h1>Beep's <span>AI</span> Adventure</h1>
-      <div class="sub">Computers · Coding · AI · Talking Robots · The Future</div>
+      <div class="sub">Computers, coding, AI and robots</div>
     </div>
   </div>
 </header>
@@ -619,7 +648,8 @@ mapBtn.onclick = () => { hush(); screens.to("map"); };
 /* Back returns to the map from an island, the word cards or the grown-ups page */
 let mapSeen = false;
 const screens = Steps(s => {
-  $$(".overlay").forEach(o => o.remove());
+  $$(".overlay, .confetti").forEach(o => o.remove());
+  document.body.classList.toggle("inner", s !== "map");
   if (Array.isArray(s)) return openLesson(s[1]);
   if (s === "words") return renderWords();
   if (s === "grownups") return renderGrownups();
@@ -702,7 +732,7 @@ function openLesson(ci) {
         <div class="textrow game-intro">${sayBtn(c.game.intro)}<div class="t">🎮 ${c.game.name}<br><span style="font-weight:700;font-size:.85em">${c.game.intro}</span></div></div>
         <div id="game"></div>
       </div>
-      <div class="nav"><button class="big" id="back">◀ Back</button><span></span></div>`;
+      <div class="nav plain"><button class="big" id="back">◀ Back</button><span></span></div>`;
     $("#back").onclick = () => { si = c.scenes.length - 1; scene(); };
     speak(c.game.intro);
     const g = $("#game");

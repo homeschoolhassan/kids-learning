@@ -215,7 +215,7 @@ export async function parentsScreen(view) {
 
   // recordings
   view.append(h('<h2>Recordings to check</h2>'));
-  view.append(h('<p class="small muted">Listen to her reading, then to Husary. Mark it Good, or Practise again to send that ayah back into her reading path.</p>'));
+  view.append(h('<p class="small muted">Listen to the child’s reading, then to Husary. Mark it Good, or choose Practise again to send that ayah back into the reading path.</p>'));
   const recs = await store.listRecordings();
   const rbox = h('<div class="path"></div>');
   if (!recs.length) rbox.append(h('<div class="card muted">No recordings yet.</div>'));
@@ -223,7 +223,7 @@ export async function parentsScreen(view) {
   recs.slice(0, 40).forEach(r => {
     const el = h(`<div class="card"><div class="row" style="justify-content:space-between"><b>${idx.surahs[r.c - 1].en} ${r.v}</b><span class="pill ${r.status === 'good' ? 'pill-green' : r.status === 'again' ? 'pill-gold' : 'pill-soft'}">${r.status === 'good' ? 'Good' : r.status === 'again' ? 'Practise again' : 'New'}</span></div><div class="small muted">${r.date} · ${r.secs}s</div><div class="row" style="margin-top:8px"></div></div>`);
     const row = el.querySelector('.row:last-child');
-    const me = h(`<button class="btn">${ICON.spk} Her reading</button>`); me.onclick = () => { stopAll(); new Audio(URL.createObjectURL(r.blob)).play(); };
+    const me = h(`<button class="btn">${ICON.spk} Child’s reading</button>`); me.onclick = () => { stopAll(); new Audio(URL.createObjectURL(r.blob)).play(); };
     const hu = h(`<button class="btn">${ICON.spk} Husary</button>`); hu.onclick = () => audio.playAyah(r.c, r.v);
     const ok = h('<button class="btn">✓ Good</button>'); ok.onclick = async () => { r.status = 'good'; await store.updateRecording(r); parentsScreen(view); };
     const ag = h('<button class="btn">↺ Practise again</button>'); ag.onclick = async () => { r.status = 'again'; await store.updateRecording(r); st.reading = { c: r.c, v: r.v }; store.save(); toast('This ayah is next in her reading path'); parentsScreen(view); };
@@ -237,7 +237,7 @@ export async function parentsScreen(view) {
   view.append(h('<h2>Lessons</h2>'));
   const tb = h(`<table class="t"><tr><th>Lesson</th><th>Stars</th><th>First-try accuracy</th></tr>${UNITS.map(u => { const r = st.units[u.id]; return `<tr><td>${u.title}</td><td>${starsHTML(store.stars(u.id))}${r && r.placed ? ' <span class="pill pill-soft">placed</span>' : ''}</td><td>${r && r.tries ? Math.round(100 * r.right / r.tries) + '%' : '-'}</td></tr>`; }).join('')}</table>`);
   view.append(tb);
-  if (Object.keys(st.weak).length) view.append(h(`<p class="small">Words she is practising: <span class="ar" style="font-size:24px">${Object.keys(st.weak).slice(0, 20).join(' · ')}</span></p>`));
+  if (Object.keys(st.weak).length) view.append(h(`<p class="small">Words being practised: <span class="ar" style="font-size:24px">${Object.keys(st.weak).slice(0, 20).join(' · ')}</span></p>`));
 
   // settings
   view.append(h('<h2>Settings</h2>'));
