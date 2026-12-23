@@ -132,7 +132,7 @@ const face = id => { const f = FACES[id] || FACES.cat; return `<svg class="face"
 const IDLE = 5 * 60000;
 let used = Date.now(), last = Date.now(), waiting = 0;
 for (const t of ['pointerdown', 'keydown', 'scroll', 'touchmove']) addEventListener(t, () => { used = Date.now(); }, { capture: true, passive: true });
-const playing = () => window.speechSynthesis?.speaking || [...document.querySelectorAll('audio,video')].some(a => !a.paused);
+const playing = () => window.Voice?.playing || window.speechSynthesis?.speaking || [...document.querySelectorAll('audio,video')].some(a => !a.paused);
 function count() {
   const now = Date.now(), gone = Math.min(now - last, 30000); last = now;
   if (playing()) used = now;
