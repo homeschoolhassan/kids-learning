@@ -64,7 +64,7 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--acc,var(--start));outline-offset:2px;border-radius:6px}
 .wrap{max-width:1100px;margin:0 auto;padding-inline:16px}
 /* header */
-.site-h{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.site-h{position:sticky;top:max(env(safe-area-inset-top,0px),var(--site-bar,0px));z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .site-h .wrap{display:flex;flex-direction:column;gap:8px;padding-block:10px 0}
 .brand-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;margin-right:auto}
@@ -90,7 +90,7 @@ main{padding-block:22px 60px}
 .hero-b{max-width:66ch;color:var(--ink-2)}
 .eyebrow{font-size:.74rem;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3);font-weight:700;margin:0}
 .cols{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
-.lnav{position:sticky;top:130px;max-height:calc(100vh - 150px);overflow:auto;padding-right:4px}
+.lnav{position:sticky;top:calc(130px + var(--site-bar,0px));max-height:calc(100vh - 150px - var(--site-bar,0px));overflow:auto;padding-right:4px}
 .lnav-h{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3);font-weight:700;margin:0 0 6px 10px}
 .lnav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
 .ln{width:100%;text-align:left;display:flex;flex-direction:column;border:none;background:none;border-radius:10px;padding:7px 10px;cursor:pointer;border-left:3px solid transparent}
@@ -248,7 +248,7 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:10p
 :root{ --play:#D9486B; --gold:#F2B61F; --good:#2E9E5B; --bad:#D9534F; --tile:#FFFFFF; --tile-bd:#D9D2E6; --land-ink:#fff; }
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){ --play:#F27C98; --gold:#F5C94B; --good:#4CC57E; --bad:#F07874; --tile:#232C27; --tile-bd:#3A4640; } }
 :root[data-theme="dark"]{ --play:#F27C98; --gold:#F5C94B; --good:#4CC57E; --bad:#F07874; --tile:#232C27; --tile-bd:#3A4640; }
-body.child-mode .stab:not([data-strand="play"]){display:none}
+body.child-mode .stab[data-strand="start"]{display:none}
 body.child-mode .p-only{display:none!important}
 .stab[data-strand="play"] .tab-l{background:linear-gradient(135deg,var(--play),var(--gold))}
 .ctl.on{background:var(--play);color:#fff;border-color:var(--play)}
@@ -432,6 +432,9 @@ body:not(.child-mode):not(.on-play) #mascot{display:none}
 #home-btn:hover{background:#1d6ef5;}
 </style>
 <link rel="stylesheet" href="compact.css">
+<script src="play.js"></script>
+<script src="practice.js"></script>
+<script src="data-fr.js"></script>
 <script src="compact.js"></script>
 </head>
 <body>
@@ -2127,7 +2130,7 @@ function lessonMenu(lid){ var L=D.lessons[lid], si=D.strands[L.k], u=D.units[L.u
   +'<div class="menu-g">'+GAMES.map(function(g){ var s=G.games[lid+':'+g.id]||0; return '<button type="button" class="gcard" data-g="'+g.id+'"><span class="gi">'+g.ic+'</span><b lang="fr">'+g.fr+'</b><small><b style="font-size:.9rem">'+g.en+'</b> — '+g.how.split('. ')[0]+'.</small><span class="st">'+'★'.repeat(s)+'<span style="opacity:.25">'+'★'.repeat(3-s)+'</span></span></button>'; }).join('')+'</div>'
   +'<div class="wotd" style="margin-top:16px"><div><b style="font-size:1.1rem;font-family:var(--f-disp)">📖 La leçon avec papa ou maman</b><div style="font-size:.85rem;color:var(--ink-3)">Lesson steps done with your parent: <span style="letter-spacing:1px">'+dots+'</span></div></div><button type="button" class="gbtn gold" id="mLesson">📖 '+bi('Ouvrir la leçon','Open the lesson (parent)')+'</button></div>';
  $$('.gcard',b).forEach(function(el){ el.onclick=function(){ SFX.tap(); startGame(lid, el.dataset.g); }; });
- $('#mLesson').onclick=function(){ parentGate(function(){ closeO(true); setMode('parent'); window.__nav.showStrand(L.k); window.__nav.showLesson(L.k, lid); window.scrollTo(0,0); }); };
+ $('#mLesson').onclick=function(){ closeO(true); G1.open('p-'+lid); markStrand(); };
  mascot([pick(['On joue? Choisis un jeu!','Quel jeu veux-tu faire?','Allez, on s\'amuse en français!']), 'Pick a game!'], 'talk');
 }
 
@@ -2285,5 +2288,6 @@ function boot(){
 boot();
 })();
 </script>
+<script defer src="../../../site/nav.js"></script>
 </body>
 </html>
