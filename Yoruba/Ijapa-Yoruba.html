@@ -117,6 +117,9 @@ h3 { font-size: 21px; font-weight: 800; }
 .unithead { border-radius: 28px; padding: 18px 20px; color: #fff; background: var(--c); display: flex; gap: 16px; align-items: center; box-shadow: inset 0 -8px 0 rgba(0,0,0,.12); }
 .unithead .pic { font-size: 64px; }
 .unithead .yo { font-size: clamp(30px, 6vw, 44px); font-weight: 700; display: block; }
+.voicenote { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; text-align: left; }
+.voicenote span { flex: 1 1 260px; }
+a.big { text-decoration: none; }
 .note { background: var(--sun-soft); border-radius: 20px; padding: 14px 18px; margin-block: 14px; font-size: 17px; line-height: 1.45; }
 .acts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
 .tile { background: var(--paper); border-radius: 24px; padding: 16px 10px 12px; box-shadow: var(--shadow); display: grid; justify-items: center; gap: 4px; text-align: center; }
@@ -872,6 +875,13 @@ app.addEventListener('click', e => {
 });
 
 /* ---------------- Screens ---------------- */
+const STUDIO = 'Ijapa-Recording-Studio_1.html';
+/* Shown while the words have no voice, because the drum gives only the tune of a word */
+function voiceNote(u) {
+  const keys = YK.allItems(YO).find(g => g.id === u.id).items.map(i => i.key);
+  if (Voice.count(keys)) return '';
+  return '<div class="note voicenote"><span><b>Grown-ups:</b> the Week ' + u.wk + ' words have no voice yet, so children hear only a drum playing the tune. Record them in your own voice and they will play here.</span><a class="big sun" href="' + STUDIO + '">🎙️ Record the words</a></div>';
+}
 function vStart() {
   app.innerHTML = '<div class="center">' + ijapa(240, 'bob', {}) + '<h1 class="yo">Ìjàpá ń jí…</h1><p class="small">Ìjàpá is waking up</p></div>';
 }
@@ -881,7 +891,7 @@ function vPick() {
     (ks.length ? 'Who is learning today? Tap your picture.' : 'Hello Mummy and Daddy! Add your children to start.') + '</div></div>' +
     '<h1 class="yo">Ta ló fẹ́ kọ́ èdè Yorùbá?</h1><p class="small" style="margin:4px 0 0">Who wants to learn Yoruba?</p>' +
     '<div class="kids">' + ks.map(k => '<button class="kidcard" data-kid="' + k.id + '"><span class="av">' + esc(k.av || '🦁') + '</span>' + esc(k.name) + '<span class="chip">🐚 ' + (k.cowries || 0) + '</span></button>').join('') +
-    '<button class="kidcard add" data-add>＋<span style="font-size:17px">Add a child<br><span class="small">(grown-ups)</span></span></button></div>' +
+    '<button class="kidcard add" data-add>＋<span style="font-size:17px">Add a child<br><span class="small">(grown-ups)</span></span></button></div>' + voiceNote(YO.units[0]) +
     '<div class="row" style="margin-top:22px;justify-content:center"><button class="big ghost" data-parent>👪 Parents’ corner</button><button class="big ghost" data-year>🗺️ Our year</button></div>';
   $$('[data-kid]').forEach(b => b.onclick = () => { Snd.c(); kidId = b.dataset.kid; go('home'); });
   $('[data-add]').onclick = () => go('gate', 'kids');
@@ -920,7 +930,7 @@ function vUnit(i) {
   const acts = ACTS(u); const firstTodo = acts.findIndex(a => !(k.acts || {})[u.id + '.' + a.k]);
   app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="grow"></span><span class="chip">🐚 ' + (k.cowries || 0) + '</span></div>' +
     '<div class="unithead" style="--c:' + u.col + '"><span class="pic">' + u.pic + '</span><span><span class="eyebrow" style="color:rgba(255,255,255,.8)">Week ' + u.wk + '</span><span class="yo">' + esc(u.yo) + '</span><span>' + esc(u.en) + '</span></span></div>' +
-    '<div class="note"><b>Ṣé o mọ̀? Did you know?</b> ' + esc(u.culture) + '</div>' +
+    '<div class="note"><b>Ṣé o mọ̀? Did you know?</b> ' + esc(u.culture) + '</div>' + voiceNote(u) +
     '<div class="acts">' + acts.map((a, j) => { const st = (k.acts || {})[u.id + '.' + a.k] || 0; return '<button class="tile' + (st ? ' done' : '') + (j === firstTodo ? ' next' : '') + '" data-act="' + a.k + '"><span class="ic">' + a.ic + '</span><span class="yo">' + esc(a.yo) + '</span><span class="small">' + esc(a.en) + '</span><span class="stars">' + (st ? '★'.repeat(st) + '☆'.repeat(3 - st) : '☆☆☆') + '</span></button>'; }).join('') + '</div>';
   $('[data-back]').onclick = () => go('home');
   $$('[data-act]').forEach(b => b.onclick = () => startGame(i, b.dataset.act));
@@ -1309,20 +1319,13 @@ function pVoices(el) {
   const groups = YK.allItems(YO); const keys = groups.flatMap(g => g.items.map(i => i.key)); const rec = Voice.count(keys);
   const fx = Store.settings.fixes.map || {};
   el.innerHTML = '<div class="panel"><h3>Your voices: ' + rec + ' of ' + keys.length + ' recorded</h3><div class="goal"><i style="width:' + (rec / keys.length * 100) + '%"></i></div>' +
-    '<p><b>Fastest way:</b> open the <b>Recording Studio</b> on the laptop in Chrome or Edge. It shows each word big, you press Record, say it, and move on. When you finish a week or two, export the voice pack and add it here. Every tablet then plays your voices.</p>' +
-    '<div class="row"><button class="big sun" id="getstudio">⬇ Get the Recording Studio</button><label class="big ghost" style="cursor:pointer">📦 Add voice pack<input type="file" id="pack" accept=".json,application/json" hidden></label></div>' +
+    '<p><b>Fastest way:</b> open the <b>Recording Studio</b>. It shows each word big, you press Record, say it, and move on. Words you record on this device play here straight away. For another device, save a voice pack in the studio and add it there.</p>' +
+    '<div class="row"><a class="big sun" href="' + STUDIO + '">🎙️ Open the Recording Studio</a><label class="big ghost" style="cursor:pointer">📦 Add voice pack<input type="file" id="pack" accept=".json,application/json" hidden></label></div>' +
     '<p class="small">You can also upload a single recording for any line below (a voice memo from your phone works).</p></div>' +
-    '<div class="list" style="margin-top:14px">' + groups.map(g => '<details class="unitv"><summary>' + esc(g.title) + ' · ' + Voice.count(g.items.map(i => i.key)) + '/' + g.items.length + '</summary><div class="list" style="margin-top:10px">' +
+    '<div class="list" style="margin-top:14px">' + groups.map((g, n) => '<details class="unitv"' + (n ? '' : ' open') + '><summary>' + esc(g.title) + ' · ' + Voice.count(g.items.map(i => i.key)) + '/' + g.items.length + '</summary><div class="list" style="margin-top:10px">' +
       g.items.map(it => { const f = fx[it.key]; return '<div class="vrow" data-k="' + esc(it.key) + '"><div><span class="yo">' + esc(f && f.yo ? f.yo : it.yo) + '</span><span class="small">' + esc(f && f.en ? f.en : it.en) + ' · ' + esc(it.kind) + '</span>' +
         (Voice.has(it.key) ? '<span class="pill ok">your voice</span>' : '<span class="pill no">no voice yet</span>') + (f ? ' <span class="pill fix">edited</span>' : '') + '</div><div class="acts2">' +
         '<button class="btn-s" data-say="' + esc(it.yo) + '">▶</button><label class="btn-s" style="cursor:pointer">⬆ Upload<input type="file" accept="audio/*,video/mp4,video/webm" data-up hidden></label><button class="btn-s" data-edit>Edit</button></div></div>'; }).join('') + '</div></details>').join('') + '</div>';
-  $('#getstudio').onclick = async () => {
-    try {
-      const D = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
-      const r = await fetch('studio.html'); if (!r.ok) throw 0; const html = await r.text();
-      if (!D) throw 0; await D.save({ filename: 'Ijapa-Recording-Studio.html', data: html });
-    } catch (e) { if (!(e && e.code === 'declined')) toast(Store.db ? 'Download not available here. The studio file is also in your Claude chat.' : 'Open “Ijapa-Recording-Studio.html” from the same folder as this app.'); }
-  };
   $('#pack').onchange = async e => {
     const f = e.target.files[0]; if (!f) return; toast('Adding voices…');
     try { const j = JSON.parse(await f.text()); if (!j.clips) throw 0; const n = await storeClips(j.clips); if (n) toast(n + ' voices added'); vParent('voices'); }
@@ -1346,8 +1349,18 @@ function pVoices(el) {
 /* Voices kept in this browser when there is no shared store (the offline copy on your computer) */
 const LocalVoices = {
   open() { return new Promise(res => { try { const r = indexedDB.open('ijapa-app-voices', 1); r.onupgradeneeded = () => r.result.createObjectStore('clips'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } }); },
-  async put(clips) { const d = await this.open(); if (!d) return false; return new Promise(res => { try { const tx = d.transaction('clips', 'readwrite'); Object.entries(clips).forEach(([k, v]) => tx.objectStore('clips').put(v, k)); tx.oncomplete = () => res(true); tx.onerror = () => res(false); } catch (e) { res(false); } }); },
-  async load() { const d = await this.open(); if (!d) return; await new Promise(res => { try { const c = d.transaction('clips').objectStore('clips').openCursor(); c.onsuccess = () => { const x = c.result; if (x) { if (x.value && x.value.b64) Voice.local[x.key] = URL.createObjectURL(b64Blob(x.value.b64, x.value.mime)); x.continue(); } else res(); }; c.onerror = () => res(); } catch (e) { res(); } }); }
+  async put(clips) { const d = await this.open(); if (!d) return false; return new Promise(res => { try { const tx = d.transaction('clips', 'readwrite'); Object.entries(clips).forEach(([k, v]) => tx.objectStore('clips').put({ ...v, at: Date.now() }, k)); tx.oncomplete = () => res(true); tx.onerror = () => res(false); } catch (e) { res(false); } }); },
+  /* Recordings made in the Recording Studio in this same browser */
+  openStudio() { return new Promise(res => { try { const r = indexedDB.open('ijapa-studio', 1); r.onupgradeneeded = () => r.result.createObjectStore('clips'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } }); },
+  all(d) { return new Promise(res => { const out = {}; if (!d) return res(out); try { const c = d.transaction('clips').objectStore('clips').openCursor(); c.onsuccess = () => { const x = c.result; if (x) { out[x.key] = x.value; x.continue(); } else { d.close(); res(out); } }; c.onerror = () => res(out); } catch (e) { res(out); } }); },
+  /* Where a word has both an added voice and a studio recording, the newer one plays. */
+  async load() {
+    const [mine, studio] = await Promise.all([this.all(await this.open()), this.all(await this.openStudio())]);
+    const local = {};
+    Object.entries(mine).forEach(([k, v]) => { if (v && v.b64) local[k] = URL.createObjectURL(b64Blob(v.b64, v.mime)); });
+    Object.entries(studio).forEach(([k, v]) => { if (v && v.blob && (!local[k] || (v.at || 0) > (mine[k].at || 0))) local[k] = URL.createObjectURL(v.blob); });
+    Voice.local = local;
+  }
 };
 
 /* ---------------- Boot ---------------- */
@@ -1357,6 +1370,7 @@ Store.init().then(async () => {
   Voice.prefetch();
   go('pick');
 });
+addEventListener('pageshow', async e => { if (e.persisted && !Store.db) { await LocalVoices.load(); if (!inGame) render(); } });
 })();
 
 </script>

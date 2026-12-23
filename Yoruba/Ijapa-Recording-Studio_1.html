@@ -24,11 +24,11 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;p
 .ctl button,.exp button{font:inherit;font-weight:800;font-size:20px;border:0;border-radius:16px;padding:12px 22px;background:var(--aro);color:#fff;cursor:pointer}
 .ctl .rec{background:var(--coral)}.ctl .ghost{background:var(--sky);color:var(--ink)}.ctl button[disabled]{opacity:.4}
 .hint{color:var(--muted);font-size:15px}
-.exp{background:var(--paper);border-radius:20px;padding:18px;display:grid;gap:10px}
+.exp{background:var(--paper);border-radius:20px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 .exp select{font:inherit;padding:8px;border-radius:10px;border:2px solid var(--line)}
 .exp button{background:var(--leaf)}
 #msg{background:#FFF1CF;border-radius:14px;padding:12px 16px;font-weight:700}
-@media (max-width:800px){main{grid-template-columns:1fr;height:auto}#list{max-height:50vh}}
+@media (max-width:800px){main{grid-template-columns:1fr;height:auto;padding:14px}#side{order:-1}#card{padding:18px 14px}#list{max-height:60vh}header{gap:8px 16px;padding:12px 16px}header h1{font-size:22px}header .grow{flex:1 1 100%;font-size:15px}}
 </style><link rel="stylesheet" href="../site/nav.css">
 </head>
 <body>
@@ -37,7 +37,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;p
 <main><div id="list"></div><div id="side"><div id="card"></div>
 <div id="msg" hidden></div>
 <div class="exp"><b>When you have recorded a batch:</b><select id="which"></select><button id="exp">⬇ Export voice pack</button>
-<span class="hint">Then in the app: Parents’ corner → Voices & words → Add voice pack. Recordings stay saved in this browser, so you can come back any time and continue.</span></div></div></main>
+<span class="hint">Your recordings play in Ìjàpá’s Yoruba on this device straight away. To use them on another device, export a voice pack, then add it there in Parents’ corner → Voices & words.</span></div></div></main>
 <script>
 /* Ìjàpá's Yoruba — course content. Words: [yo, en, picture]. Phrases: [yo, en].
    Talk lines: [speakerKey, yo, en, picture?]  or  ['you', [[yo, en, correct(1/0), hint?], ...]]
@@ -437,7 +437,7 @@ function drawList() {
   $$('[data-i]').forEach(b => b.onclick = () => { stopRec(false); cur = +b.dataset.i; drawCur(); drawList(); });
   const n = Object.keys(clips).length; $('#total').textContent = n + ' of ' + flat.length + ' recorded';
   $('#bar i').style.width = (n / flat.length * 100) + '%';
-  const c = $('.row.cur'); if (c) c.scrollIntoView({ block: 'nearest' });
+  const c = $('.row.cur'); if (c) { const l = $('#list'), y = c.getBoundingClientRect().top - l.getBoundingClientRect().top; if (y < 0 || y > l.clientHeight - c.offsetHeight) l.scrollTop += y - l.clientHeight / 3; }
 }
 function drawCur() {
   const it = flat[cur];
@@ -459,7 +459,7 @@ async function startRec() {
   rec.ondataavailable = e => e.data.size && chunks.push(e.data);
   rec.onstop = () => {
     const mime = (rec.mimeType || type || 'audio/webm').split(';')[0];
-    if (rec._keep && chunks.length) { const blob = new Blob(chunks, { type: mime }); clips[recKey] = { blob, mime }; dbPut(recKey, { blob, mime }); }
+    if (rec._keep && chunks.length) { const blob = new Blob(chunks, { type: mime }); clips[recKey] = { blob, mime }; dbPut(recKey, { blob, mime, at: Date.now() }); }
     rec = null; drawCur(); drawList(); if (clipKeep) { clipKeep = false; play(); }
   };
   rec.start(); setTimeout(() => { if (rec && rec.state === 'recording' && recKey === flat[cur].key) stopRec(true); }, 9000);
@@ -478,7 +478,7 @@ async function exportPack(onlyGroup) {
   for (const k of keys) out[k] = { mime: clips[k].mime, b64: await b64(clips[k].blob) };
   const blob = new Blob([JSON.stringify({ app: 'ijapa-yoruba', v: 1, made: new Date().toISOString(), clips: out })], { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'ijapa-voices-' + new Date().toISOString().slice(0, 10) + '.json'; document.body.appendChild(a); a.click(); a.remove();
-  alertBox('Saved ' + keys.length + ' voices to your Downloads folder. Now open the app → Parents’ corner → Voices & words → Add voice pack, and pick that file.');
+  alertBox('Saved ' + keys.length + ' voices to your Downloads folder. This device plays them already. On another device, open Ìjàpá’s Yoruba → Parents’ corner → Voices & words → Add voice pack, and pick that file.');
 }
 document.addEventListener('keydown', e => {
   if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
