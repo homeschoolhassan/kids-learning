@@ -12,6 +12,8 @@ Lessons and games for home learning. It is a set of plain web pages: no server, 
 | `site/voice.js`, `site/voice/` | Reads text aloud with recorded voices. `site/voice/record.py` makes new recordings |
 | `site/back.js` | Makes Back work between the screens of the one-page apps |
 | `site/home.js`, `site/village.js`, `site/home.css` | The home page's views, drawings and styles |
+| `site/family.js` | Children, the timetable, class time, learning time, and how far a child is in each course |
+| `site/family-pages.js`, `site/family.css` | Today's classes, who is learning, and the parents' pages |
 | `Ontario-curriculum/` | Grade 1 subjects |
 | `Supplementary/` | Math games and English |
 | `Islam/` | Iqra Path and Noor Path |
@@ -28,6 +30,16 @@ Anything a page fixes to the top of the screen should use `top: var(--site-bar, 
 ## Text that is read aloud
 
 Every page can call `Voice.say('…')`. A line with a recording in `site/voice/` sounds natural; any other line uses the device's own voice. To record new or changed lines, follow the notes at the top of `site/voice/record.py`. Spelling Academy keeps its own recordings in its `voice/` folder.
+
+## Children and the timetable
+
+A parent adds children and classes under "For parents" on the home page. Nothing about a family is in this repository: it is all saved in the browser.
+
+- The first child keeps the progress already saved. For every other child, `site/nav.js` gives the page a `localStorage` of their own, in which each key really starts with `kl~<child id>~`. Courses don't need to know about it, but they must load `site/nav.js` before their own scripts.
+- To show how far a child is in a new course, add it to `COURSES` in `site/family.js`.
+- PINs keep children out. They are not real security, because everything is on the device.
+
+Run `node site/tests/family.cjs` with a local server to check all of this in a browser (it needs Playwright).
 
 ## Saved progress
 

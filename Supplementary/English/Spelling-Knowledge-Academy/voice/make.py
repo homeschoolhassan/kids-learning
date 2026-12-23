@@ -30,6 +30,9 @@ LEAD = "hˈɪɹ ɪz ðə nˈɛkst wˈɜɹd. "
 # Said alone, these need their full vowel.
 ALONE = {"a": "ˈA", "evaporation": "ivˌæpəɹˈAʃən"}
 
+# Names the model would say wrongly.
+NAMES = {"Tunde": "tˈundA"}
+
 
 def full(word, sounds):
     """The clear form of a word said by itself, such as "and" or "to" with a full vowel."""
@@ -45,10 +48,10 @@ def full(word, sounds):
 
 def sounds(g2p, phrase):
     text = phrase["text"]
+    for name, sound in NAMES.items():
+        text = text.replace(name, f"[{name}](/{sound}/)")
     said = g2p(text)[0]
-    if text.startswith("Capital "):
-        letter, word = said.split(", ")
-        return letter.replace("T", "t") + ", " + full(text.split(", ")[1], word) + "."
+    text = phrase["text"]
     if phrase["word"] and " " not in text:
         return full(text, said) + "."
     return said
