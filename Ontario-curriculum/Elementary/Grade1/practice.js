@@ -75,90 +75,148 @@
     });
   };
 
-  /* Every lesson question in the subject, in the shape its big quiz uses. */
-  G1.all = function (convert) {
-    var out = [];
-    Object.keys(G1.data).forEach(function (id) {
-      [1, 2, 3].forEach(function (level) { G1.questions(id, level).forEach(function (q) { out.push(convert(q, level, G1.data[id].strand)); }); });
+  /* Every question for some strands at one level: the lessons' own, then the extra quiz questions. */
+  function strandPool(strand, level) {
+    var pool = [];
+    Object.keys(G1.data).forEach(function (id) { if (!strand || G1.data[id].strand === strand) pool = pool.concat(G1.questions(id, level)); });
+    (G1.bank || []).forEach(function (r, i) {
+      if (r[6] !== level || (strand && r[5] !== strand)) return;
+      var q = { q: r[0], a: r[1], h: r[3], why: r[4], k: 'extra-' + r[5] + i % 8 }, tf = /^(True|False)$/.test(r[1]);
+      if (tf) q.o = ['True', 'False'];
+      else if (r[2]) q.o = shuffle([r[1]].concat(pick(r[2], level)));
+      else if (level === 1 && /^\d+$/.test(r[1])) q.o = ask('', +r[1], near(+r[1], 1), 3).o; /* easy: choose the number instead of typing it */
+      pool.push(q);
     });
-    return out;
+    return pool;
+  }
+
+  function read(key) { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } }
+  function save(key, level, n) {
+    var s = read(key);
+    s[level] = Math.max(n, s[level] || 0);
+    try { localStorage.setItem(key, JSON.stringify(s)); } catch (e) { /* private mode: just don't save */ }
+  }
+  G1.stars = function (key) { var s = read(key); return (s[1] || 0) + (s[2] || 0) + (s[3] || 0); };
+
+  function levels(box, key, words, start) {
+    var s = read(key), row = el('div', 'g1-levels', null, box);
+    [1, 2, 3].forEach(function (l) {
+      var b = button('', function () { start(l); }, row, 'kl-card g1-level'), n = s[l] || 0;
+      el('span', 'g1-face', LEVELS[l][0], b).setAttribute('aria-hidden', 'true');
+      var t = el('span', '', null, b);
+      el('strong', '', LEVELS[l][1], t);
+      el('small', '', words(l), t);
+      el('span', 'g1-stars', '★★★'.slice(0, n) + '☆☆☆'.slice(n), t).setAttribute('aria-label', n + ' of 3 stars');
+    });
+  }
+
+  /* Asks the questions one at a time, then shows the stars.
+     o: { level, list, key, again(level), menu(), after(level) } */
+  function run(box, o) {
+    var list = o.list, at = 0, right = 0;
+    next();
+
+    function next() {
+      if (at === list.length) { finish(); return; }
+      var q = list[at], missed = false, over = false;
+      box.textContent = '';
+      var top = el('div', 'g1-ptop', null, box);
+      el('strong', '', (at + 1) + ' of ' + list.length, top);
+      el('span', 'kl-soft', LEVELS[o.level].join(' '), top);
+      button('Stop', o.menu, top, 'g1-quiet');
+      el('i', '', null, el('div', 'kl-prog', null, box)).style.width = 100 * at / list.length + '%';
+      var text = el('p', 'g1-pq', null, box);
+      q.q.split('\n').forEach(function (line, i, all) { el('span', i === all.length - 1 && all.length > 1 ? (Array.from(line).length < 3 ? 'huge' : 'big') : '', line, text); });
+      text.tabIndex = -1;
+      if (at) text.focus({ preventScroll: true });
+      var tools = el('div', 'g1-tools', null, box);
+      if (G1.canSpeak && G1.subject !== 'fr') button('🔊 Read it to me', function () { G1.speak(q.q.replace('\n', '. ') + '. ' + (q.o ? q.o.join(', or ') : '')); }, tools, 'g1-quiet');
+      if (q.h) button('💡 Hint', function () { say('', '', q.h); }, tools, 'g1-quiet');
+      var area = el('div', q.o ? 'kl-opts' : 'kl-row', null, box), msg = el('div', '', null, box);
+      msg.setAttribute('aria-live', 'polite');
+
+      function say(kind, head, more) {
+        msg.textContent = '';
+        msg.className = 'kl-say ' + kind;
+        if (head) el('strong', '', head, msg);
+        if (more) el('span', '', more, msg);
+      }
+      function yes() {
+        over = true;
+        [].forEach.call(area.querySelectorAll('button,input'), function (x) { x.disabled = true; });
+        if (!missed) right++;
+        say('ok', missed ? 'You got it!' : ['Yes!', 'Super!', 'Great thinking!', 'You know this!'][rnd(0, 3)], q.why);
+        at++;
+        button(at === list.length ? 'See my stars' : 'Next question', next, el('div', 'kl-foot', null, box), 'kl-btn').focus({ preventScroll: true });
+      }
+      function no() { missed = true; say('no', 'Not quite. Try again!', q.h); }
+
+      if (q.o) q.o.forEach(function (choice) {
+        var b = button(choice, function () {
+          if (over) return;
+          if (choice === q.a) { b.classList.add('right'); yes(); } else { b.classList.add('wrong'); b.disabled = true; no(); }
+        }, area, 'kl-opt');
+      }); else {
+        var answers = q.a.split('|').map(tidy), input = el('input', 'kl-in', null, area), tries = 0;
+        input.setAttribute('aria-label', 'Your answer');
+        input.autocomplete = 'off'; input.autocapitalize = 'off'; input.spellcheck = false;
+        if (/^\d+$/.test(q.a)) input.inputMode = 'numeric';
+        var check = function () {
+          if (over || !tidy(input.value)) return;
+          if (answers.indexOf(tidy(input.value)) >= 0) { yes(); return; }
+          no();
+          if (++tries === 2) say('no', 'The answer is “' + q.a.split('|')[0] + '”.', 'Type it in to go on.');
+        };
+        input.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); check(); } };
+        button('Check', check, area, 'kl-btn');
+      }
+    }
+
+    function finish() {
+      var part = right / list.length, n = part >= 0.9 ? 3 : part >= 0.6 ? 2 : 1;
+      save(o.key, o.level, n);
+      box.textContent = '';
+      var end = el('div', 'kl-center', null, box);
+      el('p', 'g1-bigstars', '★★★'.slice(0, n) + '☆☆☆'.slice(n), end).setAttribute('aria-label', n + ' of 3 stars');
+      el('h2', '', ['', 'Good try!', 'Nice work!', 'Amazing!'][n], end);
+      el('p', '', right + ' of ' + list.length + ' right the first time.', end);
+      var row = el('div', 'kl-row', null, end), up = o.level < 3 && n > 1;
+      button('Play again', function () { o.again(o.level); }, row, up ? 'kl-btn-2' : 'kl-btn');
+      if (o.level < 3) button('Try ' + LEVELS[o.level + 1][1], function () { o.again(o.level + 1); }, row, up ? 'kl-btn' : 'kl-btn-2');
+      button('Choose a level', o.menu, row, 'kl-btn-2');
+      if (o.after) o.after(o.level);
+    }
+  }
+  function tidy(t) { return String(t).trim().toLowerCase().replace(/[.!?“”"]/g, '').replace(/’/g, "'").replace(/\s+/g, ' '); }
+  function choose(pool, n) { return window.G1pick(pool, n, function (q) { return q.k; }, function (q) { return q.q + '|' + q.a; }); }
+
+  /* Practice for one lesson, inside box. key: where the stars are saved. */
+  G1.practice = function (box, id, key, after) {
+    function menu() { box.textContent = ''; levels(box, key, function (l) { return LENGTH[l] + ' questions'; }, start); }
+    function start(level) { run(box, { level: level, list: choose(G1.questions(id, level), LENGTH[level]), key: key, again: start, menu: menu, after: after }); }
+    menu();
   };
 
-  /* Runs practice inside box. ids: the lessons to use. key: where the stars are saved. */
-  G1.practice = function (box, ids, key, after) {
-    function stars() { try { return JSON.parse(localStorage.getItem(key)) || {}; } catch (e) { return {}; } }
-    function save(level, n) {
-      var s = stars();
-      s[level] = Math.max(n, s[level] || 0);
-      try { localStorage.setItem(key, JSON.stringify(s)); } catch (e) { /* private mode: just don't save */ }
-    }
-    menu();
-
-    function menu() {
-      box.textContent = '';
-      var s = stars(), row = el('div', 'g1-levels', null, box);
-      [1, 2, 3].forEach(function (l) {
-        var b = button('', function () { start(l); }, row, 'g1-btn g1-level l' + l);
-        el('b', '', LEVELS[l].join(' '), b);
-        el('small', '', LENGTH[l] + ' questions', b);
-        var n = s[l] || 0;
-        el('span', '', '★★★'.slice(0, n) + '☆☆☆'.slice(n), b).setAttribute('aria-label', n + ' of 3 stars');
+  /* The subject quiz. strands: [[key, name], ...]; strand: the one to begin with, or ''. */
+  G1.quiz = function (box, strands, strand) {
+    var size = 10;
+    function key() { return 'g1prac_' + G1.subject + '-quiz-' + (strand || 'all'); }
+    function seg(title, options, now, set) {
+      el('h2', '', title, box);
+      var row = el('div', 'kl-seg', null, box);
+      options.forEach(function (x) {
+        button(x[1], function () { set(x[0]); menu(); }, row).setAttribute('aria-pressed', String(x[0] === now));
       });
     }
-
-    function start(level) {
-      var pool = [];
-      ids.forEach(function (id) { pool = pool.concat(G1.questions(id, level)); });
-      var list = window.G1pick(pool, LENGTH[level], function (q) { return q.k; }, function (q) { return q.q + q.a; });
-      var at = 0, right = 0;
-      next();
-
-      function next() {
-        if (at === list.length) { finish(); return; }
-        var q = list[at], missed = false;
-        box.textContent = '';
-        var top = el('div', 'g1-ptop', null, box);
-        el('span', '', LEVELS[level].join(' ') + ' · ' + (at + 1) + ' of ' + list.length, top);
-        if (G1.canSpeak && G1.subject !== 'fr') button('🔊', function () { G1.speak(q.q.replace('\n', '. ') + '. ' + q.o.join(', or ')); }, top, 'g1-read').setAttribute('aria-label', 'Read the question to me');
-        button('✖ Stop', menu, top, 'g1-read');
-        var bar = el('div', 'g1-bar', null, box);
-        el('i', '', null, bar).style.width = 100 * at / list.length + '%';
-        var text = el('p', 'g1-pq', null, box);
-        q.q.split('\n').forEach(function (line, i, all) { el('span', i === all.length - 1 && all.length > 1 ? (Array.from(line).length < 3 ? 'huge' : 'big') : '', line, text); });
-        text.tabIndex = -1;
-        if (at) text.focus({ preventScroll: true });
-        var row = el('div', 'g1-opts', null, box), msg = el('p', 'g1-msg', '', box);
-        msg.setAttribute('aria-live', 'polite');
-        q.o.forEach(function (o) {
-          var b = button(o, function () {
-            if (o !== q.a) {
-              missed = true;
-              b.classList.add('no'); b.disabled = true;
-              msg.textContent = 'Not quite. Try again!';
-              return;
-            }
-            b.classList.add('ok');
-            [].forEach.call(row.children, function (x) { x.disabled = true; });
-            if (!missed) right++;
-            msg.textContent = missed ? '✓ You got it!' : ['⭐ Yes!', '⭐ Super!', '⭐ Great thinking!', '⭐ You know this!'][rnd(0, 3)];
-            at++;
-            button(at === list.length ? 'See my stars →' : 'Next →', next, box, 'g1-btn g1-go').focus({ preventScroll: true });
-          }, row, 'g1-opt');
-        });
-      }
-
-      function finish() {
-        var part = right / list.length, n = part >= 0.9 ? 3 : part >= 0.6 ? 2 : 1;
-        save(level, n);
-        box.textContent = '';
-        el('p', 'g1-bigstars', '⭐⭐⭐'.slice(0, n), box);
-        el('p', 'g1-idea', right + ' of ' + list.length + ' right the first time. ' + ['', 'Good try! Practice helps you grow.', 'Nice work!', 'Amazing!'][n], box);
-        var row = el('div', 'g1-opts', null, box);
-        button('↻ Play again', function () { start(level); }, row);
-        if (level < 3) button('Try ' + LEVELS[level + 1].join(' ') + ' →', function () { start(level + 1); }, row, 'g1-btn' + (n > 1 ? ' g1-go' : ''));
-        button('Choose a level', menu, row);
-        if (after) after(level);
-      }
+    function menu() {
+      box.textContent = '';
+      seg('What is it about?', [['', 'Everything']].concat(strands), strand, function (x) { strand = x; });
+      seg('How many questions?', [[5, '5'], [10, '10'], [20, '20'], [30, '30']], size, function (x) { size = x; });
+      el('h2', '', 'Tap a level to start', box);
+      levels(box, key(), function (l) { return ['', 'A gentle start', 'A bit more thinking', 'A real challenge'][l]; }, start);
     }
+    function start(level) { run(box, { level: level, list: choose(strandPool(strand, level), size), key: key(), again: start, menu: menu }); }
+    menu();
   };
+  G1.pool = strandPool;
 })();
