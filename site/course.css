@@ -30,7 +30,7 @@ button, input, select { font: inherit; color: inherit; } button { cursor: pointe
 
 /* course home */
 .kl-hero { position: relative; overflow: hidden; } .kl-hero .bld { position: absolute; right: max(24px, calc(50% - 484px)); bottom: -6px; height: min(88%, 220px); } .kl-hero .w { fill: #ffdf7a; }
-@media (max-width: 720px) { .kl-hero .bld { display: none; } } @media (min-width: 721px) { .kl-hero > :not(.bld) { max-width: calc(100% - 260px); } }
+@media (max-width: 720px) { .kl-hero .bld { display: none; } } @media (min-width: 721px) { .kl-hero:has(.bld) > :not(.bld) { max-width: calc(100% - 260px); } }
 .kl-hero { background: var(--c); color: #fff; padding: clamp(28px, 5vw, 52px) max(16px, calc(50% - 484px)); }
 .kl-hero p { font-size: 20px; margin-top: 8px; max-width: 36em; } .kl-hero .kl-btn { margin-top: 20px; background: #ffd24a; color: #16243f; box-shadow: 0 4px 0 #0003; }
 .kl-hero .kl-btn:hover { background: #ffe07d; } .kl-hero :focus-visible { outline-color: #fff; }
