@@ -1,6 +1,6 @@
 # Kids Learning
 
-Lessons and games for home learning. It is a set of plain web pages: no server, no build step.
+Lessons and games for home learning. It is a set of plain web pages with no build step. The only server part is one small function that syncs a family's devices.
 
 ## How it is organized
 
@@ -14,6 +14,8 @@ Lessons and games for home learning. It is a set of plain web pages: no server, 
 | `site/home.js`, `site/village.js`, `site/home.css` | The home page's views, drawings and styles |
 | `site/family.js` | Children, the timetable, class time, learning time, and how far a child is in each course |
 | `site/family-pages.js`, `site/family.css` | Today's classes, who is learning, and the parents' pages |
+| `site/sync.js`, `functions/api/family.js` | Keeps a family's devices in step, if a parent turns it on |
+| `site/qr.js` | Draws the square that another device scans to join |
 | `Ontario-curriculum/` | Grade 1 subjects |
 | `Supplementary/` | Math games and English |
 | `Islam/` | Iqra Path and Noor Path |
@@ -33,11 +35,21 @@ Every page can call `Voice.say('…')`. A line with a recording in `site/voice/`
 
 ## Children and the timetable
 
-A parent adds children and classes under "For parents" on the home page. Nothing about a family is in this repository: it is all saved in the browser.
+A parent adds children and classes under "For parents" on the home page. Nothing about a family is in this repository: it is saved in the browser and, if a parent turns on syncing, locked in the site's database.
 
 - The first child keeps the progress already saved. For every other child, `site/nav.js` gives the page a `localStorage` of their own, in which each key really starts with `kl~<child id>~`. Courses don't need to know about it, but they must load `site/nav.js` before their own scripts.
 - To show how far a child is in a new course, add it to `COURSES` in `site/family.js`.
 - PINs keep children out. They are not real security, because everything is on the device.
+
+### Syncing
+
+`functions/api/family.js` runs on Cloudflare Pages and needs a D1 database bound to the project as `DB` (Settings, Bindings). It makes its own tables. Without the database the site works as before, on one device.
+
+The family code never leaves the family's devices. Everything is encrypted with it in the browser, so the database holds no names or scores that anyone can read. If every device loses the code, the online copy can't be opened. Recordings aren't synced.
+
+Try it locally with `npx wrangler pages dev . --d1 DB --port 8788`, then run `node site/tests/sync.cjs`.
+
+### Tests
 
 Run `node site/tests/family.cjs` with a local server to check all of this in a browser (it needs Playwright).
 
