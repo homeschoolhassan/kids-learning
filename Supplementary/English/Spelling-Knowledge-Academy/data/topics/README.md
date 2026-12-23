@@ -1,0 +1,23 @@
+# Topics
+
+Each `.txt` file holds several topics, and the app opens only the file it needs. A topic looks like this:
+
+```
+== short-id | grade | subject | strand | Title
+A paragraph of the passage.
+
+Another paragraph.
+* spelling word = what it means
+? Question | right answer | wrong answer | wrong answer | why
+& Something to talk about | One good answer
+```
+
+- Subjects: Language, Mathematics, Science, Social Studies, Health, Arts, French.
+- Every spelling word must be in the passage. The app makes example sentences, sentences to write, and
+  missing-word questions from the passage.
+- Never change an `id` once it is on the site, because children's progress is saved under it.
+- French passages are in French. Meanings and questions are in English.
+- `plan.txt` is the full list of topics to write. A title that is ready has the same title in a `.txt` file.
+
+After any change, run `node make.mjs` here, then `node tests/content.mjs`.
+`node make.mjs lines` prints every line the app can say, for recording.

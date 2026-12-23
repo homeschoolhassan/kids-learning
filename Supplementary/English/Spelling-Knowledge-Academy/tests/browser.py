@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     clip=lambda text,slow=False: page.evaluate("async([t,s])=>(await import('/Supplementary/English/Spelling-Knowledge-Academy/voice.mjs')).clip(t,s)",[text,slow])
     def click(label):
         page.get_by_role("button",name=label,exact=True).first.click()
-    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add"]
+    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add","ladder","contest"]
     def tile(n):
         page.goto("http://127.0.0.1:8031/Supplementary/English/Spelling-Knowledge-Academy/index.html#"+slugs[n])
         page.wait_for_selector(".kl-crumb")
@@ -42,11 +42,11 @@ with sync_playwright() as pw:
         click("‹ Today’s plan")
     for width in [375,768,1280]:
         page.set_viewport_size({"width":width,"height":900})
-        for i in range(12):
+        for i in range(len(slugs)):
             tile(i)
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),(i,width)
             home()
-    print("All twelve views at three widths")
+    print("Every view at three widths")
     tile(0)
     click("Read to me")
     page.wait_for_timeout(1700)

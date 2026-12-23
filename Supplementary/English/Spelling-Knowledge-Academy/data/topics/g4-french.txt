@@ -1,0 +1,80 @@
+== g4-fr-bonjour | 4 | French | French | Bonjour !
+Bonjour ! Je m'appelle Léa. J'ai neuf ans. J'habite à Ottawa, au Canada. Et toi ? Comment t'appelles-tu ?
+
+Voici mon ami. Il s'appelle Karim. Il a dix ans. Il parle anglais, arabe et français.
+
+Le matin, je dis : « Bonjour, Karim ! » Karim dit : « Bonjour, Léa ! Comment ça va ? » Je dis : « Ça va bien, merci. Et toi ? » Karim dit : « Ça va très bien ! »
+
+Dans la classe, le professeur entre. Nous disons : « Bonjour, monsieur ! » Il dit : « Bonjour, les amis ! »
+
+Le soir, on ne dit pas bonjour. On dit : « Bonsoir ! » À la fin de la journée, je dis : « Au revoir, Karim ! À demain ! »
+
+Les mots gentils sont importants. Quand je veux de l'eau, je dis : « De l'eau, s'il vous plaît. » Après, je dis : « Merci. » Mon professeur dit : « De rien ! »
+* bonjour = hello, or good morning
+* merci = thank you
+* ami = friend
+* bonsoir = good evening
+* matin = morning
+* demain = tomorrow
+? What does Léa say in the morning? | Bonjour | Bonsoir | Au revoir | Bonjour means hello or good morning.
+? How old is Karim? | Ten | Nine | Two | "Il a dix ans" means he is ten years old.
+? What does "Comment ça va ?" ask? | How are you? | What is your name? | Where do you live? | Léa answers, "Ça va bien, merci."
+? When do people say "Bonsoir"? | In the evening | In the morning | At noon | Le soir means the evening.
+? What does "À demain" mean? | See you tomorrow | Thank you | You're welcome | Demain means tomorrow.
+& Say hello in French, tell your name and your age. | "Bonjour ! Je m'appelle Maya. J'ai huit ans."
+
+== g4-fr-couleurs | 4 | French | French | Les couleurs
+Regarde ! Il y a beaucoup de couleurs dans le jardin.
+
+Le ciel est bleu. Le soleil est jaune. L'herbe est verte. Les nuages sont blancs.
+
+Voici une fleur. Elle est rouge. Voici une autre fleur. Elle est rose. Mon chat est noir. Il dort sous un arbre.
+
+Mon frère Hugo aime le bleu. Il a un vélo bleu et un chapeau bleu. Moi, j'aime le vert. J'ai un sac vert. Ma mère aime le violet.
+
+Après la pluie, nous regardons le ciel. Il y a un arc-en-ciel ! Je vois le rouge, l'orange, le jaune, le vert, le bleu et le violet.
+
+À la maison, je prends mes crayons. Je dessine le jardin. Hugo demande : « De quelle couleur est le chat ? » Je dis : « Il est noir ! »
+
+Et toi ? Quelle est ta couleur préférée ?
+* rouge = red
+* jaune = yellow
+* bleu = blue
+* noir = black
+* soleil = sun
+* jardin = garden
+? What colour is the sky? | Blue | Yellow | Green | "Le ciel est bleu."
+? What is the cat doing? | Sleeping under a tree | Eating a flower | Riding a bicycle | "Il dort sous un arbre."
+? Which colour does Hugo like? | Blue | Green | Purple | He has a blue bicycle and a blue hat.
+? What do they see after the rain? | A rainbow | The moon | A black cat | Un arc-en-ciel is a rainbow.
+? What does "Quelle est ta couleur préférée ?" ask? | What is your favourite colour? | What colour is the cat? | Where is the garden? | Préférée means favourite.
+& Look around the room. Name three things and their colours in French. | "Le livre est rouge. Le crayon est jaune. Le sac est noir."
+
+== g4-fr-famille | 4 | French | French | Ma famille
+Voici ma famille. Nous sommes six dans la maison.
+
+Mon père s'appelle Paul. Il est grand. Il aime cuisiner. Le samedi, il fait une bonne soupe.
+
+Ma mère s'appelle Awa. Elle est médecin. Elle travaille à l'hôpital. Elle aime lire.
+
+J'ai un frère et une sœur. Mon frère s'appelle Malik. Il a douze ans. Il joue au soccer. Ma sœur s'appelle Inès. Elle est petite. Elle a trois ans. Elle aime chanter.
+
+Ma grand-mère habite avec nous. Elle raconte des histoires de son enfance au Sénégal. J'écoute toujours ses histoires.
+
+Nous avons aussi un chien. Il s'appelle Biscuit. Il est brun et très drôle. Il dort sur mon lit !
+
+Le dimanche, nous mangeons ensemble. Mon père fait du riz et du poisson. Après le repas, nous jouons à un jeu.
+
+J'aime ma famille. Et toi, qui est dans ta famille ?
+* famille = family
+* mère = mother
+* père = father
+* frère = brother
+* sœur = sister
+* maison = house
+? How many people live in the house? | Six | Four | Three | "Nous sommes six dans la maison."
+? What is the mother's job? | Doctor | Teacher | Cook | "Elle est médecin." She works at the hospital.
+? How old is Inès? | Three | Twelve | Six | "Elle a trois ans."
+? What does the grandmother do? | She tells stories | She plays soccer | She makes soup | They are about when she was a child in Senegal.
+? When does the family eat together? | On Sunday | On Saturday | In the morning | Le dimanche means on Sunday.
+& Tell about two people in your family in French. | "Ma mère s'appelle Aisha. Elle aime lire. Mon frère a six ans. Il est drôle."
