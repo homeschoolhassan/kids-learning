@@ -1,8 +1,8 @@
-import lessons from "./data/lessons.mjs";
-import { tokens } from "./logic.mjs";
+import library from "./data/lessons.mjs";
+import { steps } from "./logic.mjs";
 
 // Treat restored files as data only. Reject incompatible activity state before replacing local progress.
-export function validateProfile(c) {
+export function validateProfile(c, lessons = library) {
   function check(value) {
     if (!value) throw Error("Invalid profile");
   }
@@ -17,7 +17,14 @@ export function validateProfile(c) {
     if (!q) return;
     number(q.index, n);
     number(q.score, n);
+    if (q.ask) places(q.ask, n);
   }
+  /* A list of positions in a lesson's questions or sentences. */
+  function places(a, n) {
+    check(Array.isArray(a));
+    for (const i of a) number(i, n - 1);
+  }
+  if (c.marks !== undefined) check(["show", "say", "hide"].includes(c.marks));
   if (c.suggestion !== undefined) number(c.suggestion, 8);
   if (c.wpm !== undefined) number(c.wpm);
   question(c.check, 6);
@@ -26,7 +33,7 @@ export function validateProfile(c) {
     for (const [, n] of entries(d.time)) number(n);
   }
   for (const [w, item] of entries(c.bank)) {
-    check(/^[a-z']+$/.test(w) && !Object.hasOwn(Object.prototype, w));
+    check(/^[\p{L}\p{M}\p{N}'.,-]+$/u.test(w) && !Object.hasOwn(Object.prototype, w));
     number(item.level, 7);
     number(item.right);
     number(item.wrong);
@@ -34,16 +41,34 @@ export function validateProfile(c) {
   }
   for (const [id, t] of entries(c.topics)) {
     const lesson = lessons.find((x) => x.id === id);
+    // A passage can be deleted while its history stays.
+    if (!lesson && /^own-/.test(id)) {
+      delete c.topics[id];
+      continue;
+    }
     check(lesson);
     number(t.para, lesson.text.length - 1);
     number(t.seconds);
+    if (t.times !== undefined) number(t.times);
+    if (t.completedOn !== undefined)
+      check(/^\d{4}-\d\d-\d\d$/.test(t.completedOn));
+    if (t.asked) places(t.asked, lesson.questions.length);
+    if (t.wrote) places(t.wrote, lesson.dictation.length);
     question(t.quiz, lesson.questions.length);
     if (t.dict) {
       let r = t.dict;
-      number(r.index, lesson.dictation.length - 1);
-      number(r.pos + 1, tokens(lesson.dictation[r.index]).length + 1);
+      if (r.order) places(r.order, lesson.dictation.length);
+      const list =
+        r.kind === "words"
+          ? lesson.words.map((w) => w[0])
+          : (r.order || lesson.dictation.map((_, i) => i)).map(
+              (i) => lesson.dictation[i],
+            );
+      number(r.index, list.length - 1);
+      // One more than the words, for backups made when marks were steps of their own.
+      number(r.pos + 1, steps(list[r.index]).length + 4);
       check(Array.isArray(r.marks));
-      if (r.review) number(r.count, lesson.dictation.length);
+      if (r.review) number(r.count, list.length);
     }
   }
   for (const [, g] of entries(c.games)) {
@@ -59,7 +84,7 @@ export function validateProfile(c) {
             Object.hasOwn(c.bank, g.entry[0])),
       );
     if (g.mix !== undefined)
-      check(typeof g.mix === "string" && /^[a-z]+$/.test(g.mix));
+      check(typeof g.mix === "string" && /^[\p{L}\p{M}\p{N}'-]+$/u.test(g.mix));
   }
   for (const r of c.results) {
     number(r.score);

@@ -4,13 +4,24 @@ Review branch `spelling-knowledge-academy` • Static Cloudflare Pages applicati
 
 ## Content inventory
 
-| Grade | Subject | Topic | Words in passage | Scored questions | Discussion prompts | Vocabulary | Dictation |
-|---|---|---|---:|---:|---:|---:|---:|
-|1|Science|A garden in a cup|371|5|1|5|12|
-|1|Mathematics|How long is our bridge?|352|5|1|5|12|
-|2|Science|Where did the puddle go?|494|5|1|5|12|
+| Grade | Subject | Topic | Words in passage | Scored questions | Vocabulary | Dictation |
+|---|---|---|---:|---:|---:|---:|
+|1|Science|A garden in a cup|371|10|5|12|
+|1|Mathematics|How long is our bridge?|352|10|5|12|
+|1|Science|The quiet walk|330|10|5|12|
+|1|Science|One tree, four seasons|343|10|5|12|
+|1|Science|The day the power went out|308|10|5|12|
+|1|Science|A home for a toy bear|313|10|5|12|
+|1|Mathematics|Fair shares at the picnic|300|10|5|12|
+|1|Mathematics|The coin jar|322|10|5|12|
+|2|Science|Where did the puddle go?|494|10|5|12|
+|2|Science|The pond that grew legs|470|10|5|12|
+|2|Science|The great kitchen test|463|10|5|12|
+|2|Science|Moving the giant pumpkin|453|10|5|12|
+|2|Mathematics|The bird count|451|10|5|12|
+|2|Mathematics|Pizza night puzzles|451|10|5|12|
 
-3 distinct topics created and structurally validated, 0 independently reviewed for curriculum alignment. 3 passages, 18 comprehension prompts (15 multiple choice and 3 modelled discussions), 15 vocabulary entries, 36 dictation sentences. 2 grades populated, 0 grades complete. Six additional starter assessment items are separate.
+14 distinct topics created and structurally validated, 0 independently reviewed for curriculum alignment. 140 multiple choice questions, 14 modelled discussions, 70 vocabulary entries, 168 dictation sentences. 2 grades populated, 0 grades complete. Six starter assessment items are separate. The curriculum links in `reference` follow the site's address pattern and have not been opened.
 
 ## Views
 
@@ -26,6 +37,24 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 8. Starter assessment recommending Grade 1 or 2 only. Parents select the practice grade.
 9. Progress with scores, practice time, streaks and first milestones.
 10. Parent dashboard with profile management, practice assignments, daily plan, voice settings, backups and reading reset.
+
+11. Choose a passage: new ones first, then ones read before.
+12. Add your own passage (`#add`): a parent types a passage, picks spelling words and may add meanings.
+
+### New and repeated reading
+
+- Reading is ticked when a passage is passed and the day's reading minutes are used. Until then the next new passage is offered (`d.extra`). Writing and games stay on the day's topic (`d.lesson`).
+- `topic.times` counts finished readings and `topic.asked` the questions asked, oldest first. Each check takes five, unseen ones first, so ten questions give two fully different checks.
+- `topic.wrote` does the same for dictation sentences.
+- The reading log under My progress shows the date, which reading it was, the time and the score.
+
+### Capitals and punctuation
+
+Dictation steps are words. The marks around a word are shown with it and never spoken, unless a parent picks "Show them and say them". "Hide them" shows neither. Set per child in `p.marks`.
+
+### A parent's own passages
+
+Saved as `{id, title, text, words}` in `db.own`, and included in backups. With child accounts (`site/family.js`) each child has a separate `academy-v1`, so "Give to …" copies a passage into another child's. `own.mjs` turns one into a lesson: parts of up to 60 words, sentences to write, and missing-word questions. They are spoken by the device's voice, because recordings are made in advance. All of this text must go through `esc()` before it reaches the page.
 
 These are initial implementations. Daily time targets are advisory. One reviewed sentence can count as a dictation activity. A plan selects the first unfinished topic in library order and keeps it for the day. Parents can explicitly assign another topic. No grade advancement or certificates are awarded.
 
@@ -48,8 +77,9 @@ Everything spoken is an mp3 in `voice/`, made with the Kokoro voice `af_heart` (
 
 ## Latest verification
 
-From this directory, with the server above running, seven automated tests passed when counting each standalone script as one test and Node cases individually.
+From this directory, with the server above running, twelve automated tests passed when counting each standalone script as one test and Node cases individually.
 
-- `node tests/content.mjs` passed one content validation run for all three lessons.
-- `node --test tests/logic.mjs` passed five unit tests covering spelling variants, punctuation, scrambles, scheduling and invalid restore state.
+- `node tests/content.mjs` passed one content validation run for all lessons.
+- `node --test tests/logic.mjs` passed nine unit tests covering spelling variants, punctuation, sentences, question choice, own passages, scrambles, scheduling and invalid restore state.
+- `python tests/own.py` passed one Chromium workflow at phone and computer widths: new and repeated reading, a parent's passage from typing to deleting, punctuation settings and its backup.
 - `python tests/browser.py` passed one Chromium workflow with Python Playwright installed. It checks portal navigation, 375/768/1280 px layouts, recovery, quiz credit, dictation order and review, spelling, grade and subject choices, profiles, backup restoration, vocabulary, scramble, assessment, topic sequencing, audio failure and rendering of Compare Bars and Noor Path. One recording is played for real; other speech is simulated. Width checks do not establish physical device compatibility. Other existing apps were not exercised.
