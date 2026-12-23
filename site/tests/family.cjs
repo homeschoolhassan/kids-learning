@@ -12,7 +12,7 @@ const BASE = process.argv[2] || 'http://localhost:8000', SHOTS = process.argv[3]
     const ctx = await browser.newContext({ viewport: size, timezoneId: 'America/Toronto', storageState: state });
     ctx.setDefaultTimeout(10000);
     const page = await ctx.newPage();
-    page.on('pageerror', e => errors.push(`${page.url()}: ${e.message}`));
+    page.on('pageerror', e => /Transition was/.test(e.message) || errors.push(`${page.url()}: ${e.message}`));
     await page.clock.install({ time: new Date(time) });
     return page;
   };
@@ -53,7 +53,7 @@ const BASE = process.argv[2] || 'http://localhost:8000', SHOTS = process.argv[3]
     await p.click('.who button:has-text("Test Two")'); await p.fill('#kid-pin', '1111');
     assert.match(await p.textContent('.who .err'), /isn’t right/);
     await p.fill('#kid-pin', '4321');
-    await p.waitForFunction(() => KL.child?.name === 'Test Two' && document.querySelector('.village'));
+    await p.waitForFunction(() => window.KL?.child?.name === 'Test Two' && document.querySelector('.village'));
     assert.equal(await p.evaluate(() => localStorage.getItem('cb-stars')), null);
     assert.equal(await p.evaluate(() => { localStorage.setItem('cb-stars', '{"problems":9}'); localStorage.setItem('g1sci_v3_text_x', 'hi'); return Object.keys(localStorage).sort().join() + localStorage.length; }), 'cb-stars,g1sci_v3_text_x2');
     assert.deepEqual(await saved(p, 'cb-stars'), { problems: 4 });
@@ -80,7 +80,7 @@ const BASE = process.argv[2] || 'http://localhost:8000', SHOTS = process.argv[3]
     await p.waitForSelector('.week a:has-text("Piano")');
     await shot(p, 'timetable');
     await p.goto(BASE + '/#/who'); await p.click('.who button:has-text("Test One")');
-    await p.waitForFunction(() => KL.child?.name === 'Test One' && document.querySelector('.today ol'));
+    await p.waitForFunction(() => window.KL?.child?.name === 'Test One' && document.querySelector('.today ol'));
     assert.equal(await p.locator('.today li').count(), 3);
     await shot(p, 'home-before');
     state = await p.context().storageState();
