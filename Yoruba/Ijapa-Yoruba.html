@@ -117,6 +117,9 @@ h3 { font-size: 21px; font-weight: 800; }
 .unithead { border-radius: 28px; padding: 18px 20px; color: #fff; background: var(--c); display: flex; gap: 16px; align-items: center; box-shadow: inset 0 -8px 0 rgba(0,0,0,.12); }
 .unithead .pic { font-size: 64px; }
 .unithead .yo { font-size: clamp(30px, 6vw, 44px); font-weight: 700; display: block; }
+.voicenote { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; text-align: left; }
+.voicenote span { flex: 1 1 260px; }
+a.big { text-decoration: none; }
 .note { background: var(--sun-soft); border-radius: 20px; padding: 14px 18px; margin-block: 14px; font-size: 17px; line-height: 1.45; }
 .acts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
 .tile { background: var(--paper); border-radius: 24px; padding: 16px 10px 12px; box-shadow: var(--shadow); display: grid; justify-items: center; gap: 4px; text-align: center; }
@@ -872,6 +875,16 @@ app.addEventListener('click', e => {
 });
 
 /* ---------------- Screens ---------------- */
+const STUDIO = 'Ijapa-Recording-Studio_1.html';
+/* Shown until every word of the week has a voice, because the drum gives only the tune of a word */
+function voiceNote(u) {
+  const keys = YK.allItems(YO).find(g => g.id === u.id).items.map(i => i.key);
+  const n = Voice.count(keys);
+  if (n === keys.length) return '';
+  const text = n ? n + ' of ' + keys.length + ' Week ' + u.wk + ' recordings are done. Children hear only a drum for the rest.'
+    : 'the Week ' + u.wk + ' words have no voice yet, so children hear only a drum playing the tune. Record them in your own voice and they will play here.';
+  return '<div class="note voicenote"><span><b>Grown-ups:</b> ' + text + '</span><a class="big sun" href="' + STUDIO + '">🎙️ ' + (n ? 'Record more' : 'Record the words') + '</a></div>';
+}
 function vStart() {
   app.innerHTML = '<div class="center">' + ijapa(240, 'bob', {}) + '<h1 class="yo">Ìjàpá ń jí…</h1><p class="small">Ìjàpá is waking up</p></div>';
 }
@@ -881,8 +894,8 @@ function vPick() {
     (ks.length ? 'Who is learning today? Tap your picture.' : 'Hello Mummy and Daddy! Add your children to start.') + '</div></div>' +
     '<h1 class="yo">Ta ló fẹ́ kọ́ èdè Yorùbá?</h1><p class="small" style="margin:4px 0 0">Who wants to learn Yoruba?</p>' +
     '<div class="kids">' + ks.map(k => '<button class="kidcard" data-kid="' + k.id + '"><span class="av">' + esc(k.av || '🦁') + '</span>' + esc(k.name) + '<span class="chip">🐚 ' + (k.cowries || 0) + '</span></button>').join('') +
-    '<button class="kidcard add" data-add>＋<span style="font-size:17px">Add a child<br><span class="small">(grown-ups)</span></span></button></div>' +
-    '<div class="row" style="margin-top:22px;justify-content:center"><button class="big ghost" data-parent>👪🏾 Parents’ corner</button><button class="big ghost" data-year>🗺️ Our year</button></div>';
+    '<button class="kidcard add" data-add>＋<span style="font-size:17px">Add a child<br><span class="small">(grown-ups)</span></span></button></div>' + voiceNote(YO.units[0]) +
+    '<div class="row" style="margin-top:22px;justify-content:center"><button class="big ghost" data-parent>👪 Parents’ corner</button><button class="big ghost" data-year>🗺️ Our year</button></div>';
   $$('[data-kid]').forEach(b => b.onclick = () => { Snd.c(); kidId = b.dataset.kid; go('home'); });
   $('[data-add]').onclick = () => go('gate', 'kids');
   $('[data-parent]').onclick = () => go('gate', 'guide');
@@ -918,9 +931,9 @@ function vHome() {
 function vUnit(i) {
   const k = kid(); if (!k) return go('pick'); const u = YO.units[i];
   const acts = ACTS(u); const firstTodo = acts.findIndex(a => !(k.acts || {})[u.id + '.' + a.k]);
-  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back">⬅️</button><span class="grow"></span><span class="chip">🐚 ' + (k.cowries || 0) + '</span></div>' +
+  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="grow"></span><span class="chip">🐚 ' + (k.cowries || 0) + '</span></div>' +
     '<div class="unithead" style="--c:' + u.col + '"><span class="pic">' + u.pic + '</span><span><span class="eyebrow" style="color:rgba(255,255,255,.8)">Week ' + u.wk + '</span><span class="yo">' + esc(u.yo) + '</span><span>' + esc(u.en) + '</span></span></div>' +
-    '<div class="note"><b>Ṣé o mọ̀? Did you know?</b> ' + esc(u.culture) + '</div>' +
+    '<div class="note"><b>Ṣé o mọ̀? Did you know?</b> ' + esc(u.culture) + '</div>' + voiceNote(u) +
     '<div class="acts">' + acts.map((a, j) => { const st = (k.acts || {})[u.id + '.' + a.k] || 0; return '<button class="tile' + (st ? ' done' : '') + (j === firstTodo ? ' next' : '') + '" data-act="' + a.k + '"><span class="ic">' + a.ic + '</span><span class="yo">' + esc(a.yo) + '</span><span class="small">' + esc(a.en) + '</span><span class="stars">' + (st ? '★'.repeat(st) + '☆'.repeat(3 - st) : '☆☆☆') + '</span></button>'; }).join('') + '</div>';
   $('[data-back]').onclick = () => go('home');
   $$('[data-act]').forEach(b => b.onclick = () => startGame(i, b.dataset.act));
@@ -929,7 +942,7 @@ function vUnit(i) {
 /* ---------------- Game runner ---------------- */
 function gameShell(title, total) {
   inGame = true;
-  app.innerHTML = '<div class="gamebar"><button class="iconbtn" data-quit aria-label="Stop">✖️</button><div class="prog"><i style="width:0%"></i></div><span class="chip">' + esc(title) + '</span></div><div class="stage" id="stage"></div>';
+  app.innerHTML = '<div class="gamebar"><button class="iconbtn" data-quit aria-label="Stop"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="prog"><i style="width:0%"></i></div><span class="chip">' + esc(title) + '</span></div><div class="stage" id="stage"></div>';
   $('[data-quit]').onclick = () => { if (Voice.cur) Voice.cur.pause(); quitTo(); };
   return { stage: $('#stage'), prog: n => { const i = $('.prog i'); if (i) i.style.width = Math.round(n / total * 100) + '%'; } };
 }
@@ -1173,7 +1186,7 @@ function gTalk(u, done) {
 function gMission(u, done) {
   const g = gameShell('Iṣẹ́ ilé', 1);
   g.stage.innerHTML = ijapa(180, 'bob') + '<div class="flash" style="text-align:left;justify-items:start"><span class="eyebrow">This week’s home mission</span><h2 style="font-size:28px">' + esc(u.mission) + '</h2><p class="small" style="margin:0">Real conversations with family make Yoruba stick. Do it today, then ask a grown-up to confirm.</p></div>' +
-    '<button class="big sun" id="hold" style="touch-action:none;user-select:none">👪🏾 Grown-up: press and hold</button><div class="goal" style="width:min(100%,360px)"><i id="hp" style="width:0%"></i></div><button class="link" data-later>Not yet, we will do it later</button>';
+    '<button class="big sun" id="hold" style="touch-action:none;user-select:none">👪 Grown-up: press and hold</button><div class="goal" style="width:min(100%,360px)"><i id="hp" style="width:0%"></i></div><button class="link" data-later>Not yet, we will do it later</button>';
   const b = $('#hold'), hp = $('#hp'); let t0 = 0, raf = 0;
   const tick = () => { const p = Math.min(1, (Date.now() - t0) / 2000); hp.style.width = p * 100 + '%'; if (p >= 1) { cancel(); g.prog(1); Snd.ok(); done({ stars: 3, bonus: 10, items: {} }); } else raf = requestAnimationFrame(tick); };
   const startH = e => { e.preventDefault(); t0 = Date.now(); raf = requestAnimationFrame(tick); };
@@ -1194,7 +1207,7 @@ function gReview(u, done) {
 /* ---------------- Shop ---------------- */
 function vShop() {
   const k = kid(); if (!k) return go('pick'); k.owned = k.owned || []; k.wear = k.wear || {};
-  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back">⬅️</button><h2 class="yo grow">Ọjà Ìjàpá</h2><span class="chip">🐚 ' + (k.cowries || 0) + '</span></div>' +
+  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 class="yo grow">Ọjà Ìjàpá</h2><span class="chip">🐚 ' + (k.cowries || 0) + '</span></div>' +
     '<div class="hero">' + ijapa(220, 'bob') + '<div class="bubble">Long ago, Yoruba people used <b>cowrie shells (owó ẹyọ)</b> as money. Spend yours to dress up Ìjàpá! Tap a name to hear it.</div></div>' +
     '<div class="shop">' + YO.shop.map(it => { const own = k.owned.includes(it.id), wearing = k.wear[it.slot] === it.id;
       return '<div class="item' + (wearing ? ' wearing' : '') + '"><span class="e">' + it.e + '</span><button class="yo" data-say="' + esc(it.yo) + '">' + esc(it.yo) + '</button><span class="small">' + esc(it.en) + '</span>' +
@@ -1208,7 +1221,7 @@ function vShop() {
 function vYear() {
   const k = kid(); let curWk = 0;
   if (k) { const i = YO.units.findIndex((u, j) => unitOpen(k, j) && unitDone(k, u) < ACTS(u).length); curWk = i >= 0 ? YO.units[i].wk : 0; }
-  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back">⬅️</button><span class="grow"></span></div>' +
+  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span class="grow"></span></div>' +
     '<span class="eyebrow">48 weeks · 15–20 minutes a day</span><h1 class="yo">Ọdún wa pẹ̀lú Yorùbá</h1><p class="small" style="margin:6px 0 18px">Our year with Yoruba: from first greetings to real conversations with Grandma.</p>' +
     '<div class="seasons">' + YO.year.map((s, si) => '<div class="seasoncard"><span class="eyebrow">' + esc(s.weeks) + '</span><h2 class="yo">' + esc(s.yo) + '</h2><div><b>' + esc(s.en) + '</b></div><div class="goalline">By the end: ' + esc(s.goal) + '</div><div class="weeks">' +
       s.units.map((t, wi) => { const wk = si * 12 + wi + 1; const ready = YO.units.some(u => u.wk === wk); return '<div class="wkk' + (ready ? ' ready' : '') + (wk === curWk ? ' now' : '') + '"><b>Wk ' + wk + '</b> <span class="yo">' + esc(t.split(' · ')[0]) + '</span><br><span class="small">' + esc(t.split(' · ')[1] || '') + (ready ? ' · ready' : '') + '</span></div>'; }).join('') + '</div></div>').join('') + '</div>';
@@ -1219,7 +1232,7 @@ function vYear() {
 function vGate(dest) {
   const pairs = [[7, 8], [6, 9], [8, 4], [9, 7], [6, 7]]; const [a, b] = pairs[Math.floor(Math.random() * pairs.length)]; const ans = a * b;
   const opts = shuffle([ans, ans + a, ans - b, ans + 2]);
-  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back">⬅️</button></div><div class="center"><span style="font-size:60px">👪🏾</span><h2>Grown-ups only</h2><p>To open the Parents’ corner, tap the answer to <b>' + a + ' × ' + b + '</b>.</p><div class="row" style="justify-content:center">' + opts.map(o => '<button class="big ghost" data-a="' + o + '">' + o + '</button>').join('') + '</div></div>';
+  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div><div class="center"><span style="font-size:60px">👪</span><h2>Grown-ups only</h2><p>To open the Parents’ corner, tap the answer to <b>' + a + ' × ' + b + '</b>.</p><div class="row" style="justify-content:center">' + opts.map(o => '<button class="big ghost" data-a="' + o + '">' + o + '</button>').join('') + '</div></div>';
   $('[data-back]').onclick = () => go(kid() ? 'home' : 'pick');
   $$('[data-a]').forEach(x => x.onclick = () => { if (+x.dataset.a === ans) go('parent', dest || 'guide'); else { Snd.no(); go(kid() ? 'home' : 'pick'); } });
 }
@@ -1228,7 +1241,7 @@ let ptab = 'guide';
 function vParent(tab) {
   if (tab) ptab = tab;
   const T = [['guide', 'How it works'], ['kids', 'Children'], ['voices', 'Voices & words'], ['progress', 'Progress'], ['year', 'Year plan']];
-  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back">⬅️</button><h2 class="grow">Parents’ corner</h2></div><div class="tabs">' + T.map(t => '<button class="tab' + (t[0] === ptab ? ' on' : '') + '" data-tab="' + t[0] + '">' + t[1] + '</button>').join('') + '</div><div id="pbody"></div>';
+  app.innerHTML = '<div class="bar"><button class="iconbtn" data-back aria-label="Back"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 class="grow">Parents’ corner</h2></div><div class="tabs">' + T.map(t => '<button class="tab' + (t[0] === ptab ? ' on' : '') + '" data-tab="' + t[0] + '">' + t[1] + '</button>').join('') + '</div><div id="pbody"></div>';
   $('[data-back]').onclick = () => go(kid() ? 'home' : 'pick');
   $$('[data-tab]').forEach(b => b.onclick = () => { if (b.dataset.tab === 'year') return go('year'); vParent(b.dataset.tab); });
   ({ guide: pGuide, kids: pKids, voices: pVoices, progress: pProgress })[ptab]($('#pbody'));
@@ -1309,20 +1322,13 @@ function pVoices(el) {
   const groups = YK.allItems(YO); const keys = groups.flatMap(g => g.items.map(i => i.key)); const rec = Voice.count(keys);
   const fx = Store.settings.fixes.map || {};
   el.innerHTML = '<div class="panel"><h3>Your voices: ' + rec + ' of ' + keys.length + ' recorded</h3><div class="goal"><i style="width:' + (rec / keys.length * 100) + '%"></i></div>' +
-    '<p><b>Fastest way:</b> open the <b>Recording Studio</b> on the laptop in Chrome or Edge. It shows each word big, you press Record, say it, and move on. When you finish a week or two, export the voice pack and add it here. Every tablet then plays your voices.</p>' +
-    '<div class="row"><button class="big sun" id="getstudio">⬇ Get the Recording Studio</button><label class="big ghost" style="cursor:pointer">📦 Add voice pack<input type="file" id="pack" accept=".json,application/json" hidden></label></div>' +
+    '<p><b>Fastest way:</b> open the <b>Recording Studio</b>. It shows each word big, you press Record, say it, and move on. Words you record on this device play here straight away. For another device, save a voice pack in the studio and add it there.</p>' +
+    '<div class="row"><a class="big sun" href="' + STUDIO + '">🎙️ Open the Recording Studio</a><label class="big ghost" style="cursor:pointer">📦 Add voice pack<input type="file" id="pack" accept=".json,application/json" hidden></label></div>' +
     '<p class="small">You can also upload a single recording for any line below (a voice memo from your phone works).</p></div>' +
-    '<div class="list" style="margin-top:14px">' + groups.map(g => '<details class="unitv"><summary>' + esc(g.title) + ' · ' + Voice.count(g.items.map(i => i.key)) + '/' + g.items.length + '</summary><div class="list" style="margin-top:10px">' +
+    '<div class="list" style="margin-top:14px">' + groups.map((g, n) => '<details class="unitv"' + (n ? '' : ' open') + '><summary>' + esc(g.title) + ' · ' + Voice.count(g.items.map(i => i.key)) + '/' + g.items.length + '</summary><div class="list" style="margin-top:10px">' +
       g.items.map(it => { const f = fx[it.key]; return '<div class="vrow" data-k="' + esc(it.key) + '"><div><span class="yo">' + esc(f && f.yo ? f.yo : it.yo) + '</span><span class="small">' + esc(f && f.en ? f.en : it.en) + ' · ' + esc(it.kind) + '</span>' +
         (Voice.has(it.key) ? '<span class="pill ok">your voice</span>' : '<span class="pill no">no voice yet</span>') + (f ? ' <span class="pill fix">edited</span>' : '') + '</div><div class="acts2">' +
         '<button class="btn-s" data-say="' + esc(it.yo) + '">▶</button><label class="btn-s" style="cursor:pointer">⬆ Upload<input type="file" accept="audio/*,video/mp4,video/webm" data-up hidden></label><button class="btn-s" data-edit>Edit</button></div></div>'; }).join('') + '</div></details>').join('') + '</div>';
-  $('#getstudio').onclick = async () => {
-    try {
-      const D = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
-      const r = await fetch('studio.html'); if (!r.ok) throw 0; const html = await r.text();
-      if (!D) throw 0; await D.save({ filename: 'Ijapa-Recording-Studio.html', data: html });
-    } catch (e) { if (!(e && e.code === 'declined')) toast(Store.db ? 'Download not available here. The studio file is also in your Claude chat.' : 'Open “Ijapa-Recording-Studio.html” from the same folder as this app.'); }
-  };
   $('#pack').onchange = async e => {
     const f = e.target.files[0]; if (!f) return; toast('Adding voices…');
     try { const j = JSON.parse(await f.text()); if (!j.clips) throw 0; const n = await storeClips(j.clips); if (n) toast(n + ' voices added'); vParent('voices'); }
@@ -1346,8 +1352,18 @@ function pVoices(el) {
 /* Voices kept in this browser when there is no shared store (the offline copy on your computer) */
 const LocalVoices = {
   open() { return new Promise(res => { try { const r = indexedDB.open('ijapa-app-voices', 1); r.onupgradeneeded = () => r.result.createObjectStore('clips'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } }); },
-  async put(clips) { const d = await this.open(); if (!d) return false; return new Promise(res => { try { const tx = d.transaction('clips', 'readwrite'); Object.entries(clips).forEach(([k, v]) => tx.objectStore('clips').put(v, k)); tx.oncomplete = () => res(true); tx.onerror = () => res(false); } catch (e) { res(false); } }); },
-  async load() { const d = await this.open(); if (!d) return; await new Promise(res => { try { const c = d.transaction('clips').objectStore('clips').openCursor(); c.onsuccess = () => { const x = c.result; if (x) { if (x.value && x.value.b64) Voice.local[x.key] = URL.createObjectURL(b64Blob(x.value.b64, x.value.mime)); x.continue(); } else res(); }; c.onerror = () => res(); } catch (e) { res(); } }); }
+  async put(clips) { const d = await this.open(); if (!d) return false; return new Promise(res => { try { const tx = d.transaction('clips', 'readwrite'); Object.entries(clips).forEach(([k, v]) => tx.objectStore('clips').put({ ...v, at: Date.now() }, k)); tx.oncomplete = () => res(true); tx.onerror = () => res(false); } catch (e) { res(false); } }); },
+  /* Recordings made in the Recording Studio in this same browser */
+  openStudio() { return new Promise(res => { try { const r = indexedDB.open('ijapa-studio', 1); r.onupgradeneeded = () => r.result.createObjectStore('clips'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch (e) { res(null); } }); },
+  all(d) { return new Promise(res => { const out = {}; if (!d) return res(out); try { const c = d.transaction('clips').objectStore('clips').openCursor(); c.onsuccess = () => { const x = c.result; if (x) { out[x.key] = x.value; x.continue(); } else { d.close(); res(out); } }; c.onerror = () => res(out); } catch (e) { res(out); } }); },
+  /* Where a word has both an added voice and a studio recording, the newer one plays. */
+  async load() {
+    const [mine, studio] = await Promise.all([this.all(await this.open()), this.all(await this.openStudio())]);
+    const local = {};
+    Object.entries(mine).forEach(([k, v]) => { if (v && v.b64) local[k] = URL.createObjectURL(b64Blob(v.b64, v.mime)); });
+    Object.entries(studio).forEach(([k, v]) => { if (v && v.blob && (!local[k] || (v.at || 0) > (mine[k].at || 0))) local[k] = URL.createObjectURL(v.blob); });
+    Voice.local = local;
+  }
 };
 
 /* ---------------- Boot ---------------- */
@@ -1357,6 +1373,7 @@ Store.init().then(async () => {
   Voice.prefetch();
   go('pick');
 });
+addEventListener('pageshow', async e => { if (e.persisted && !Store.db) { await LocalVoices.load(); if (!inGame) render(); } });
 })();
 
 </script>

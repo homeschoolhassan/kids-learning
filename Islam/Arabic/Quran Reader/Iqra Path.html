@@ -138,7 +138,10 @@ nav.tabs button[aria-current="page"] { color: var(--accent); background: var(--a
 .node.open .disc { border-color: var(--accent); box-shadow: 0 5px 0 var(--accent-2); background: var(--accent-soft); animation: pulse 2s ease-in-out infinite; }
 .node.done .disc { border-color: var(--gold); box-shadow: 0 5px 0 #9A680A; background: var(--gold-soft); }
 .node.locked .disc { opacity: .5; }
-.node .lbl { font-size: 13px; font-weight: 600; max-width: 150px; text-align: center; line-height: 1.25; }
+.node { position: relative; }
+.node .here { position: absolute; top: 10px; left: calc(50% + 56px); pointer-events: none; }
+.node .here.left { left: auto; right: calc(50% + 56px); }
+.node .lbl { font-size: 14px; font-weight: 600; max-width: 150px; text-align: center; line-height: 1.25; }
 .node .stars { display: flex; gap: 1px; height: 16px; }
 .node .stars svg { width: 16px; height: 16px; }
 @keyframes pulse { 50% { transform: scale(1.06); } }
@@ -261,7 +264,7 @@ nav.tabs button[aria-current="page"] { color: var(--accent); background: var(--a
 .pager input { width: 84px; text-align: center; font: inherit; font-weight: 700; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
 select, .field { font: inherit; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); max-width: 100%; }
 textarea.field { width: 100%; min-height: 90px; font-family: ui-monospace, monospace; font-size: 12px; }
-.readmeter { display: flex; gap: 10px; align-items: center; }
+.readmeter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
 /* Letters chart */
 .lgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; direction: rtl; }
@@ -1732,7 +1735,7 @@ function screenPath() {
         h('div', { class: 'disc' }, h('span', { lang: 'ar', text: glyph })),
         h('div', { class: 'stars', html: done ? STAR(stars >= 1) + STAR(stars >= 2) + STAR(stars >= 3) : '' }),
         h('div', { class: 'lbl', text: l.title }));
-      if (open && !done && !S().unlockAll || (S().unlockAll && l === nextLesson(k))) { const here = h('div', { style: { alignSelf: 'center', transform: `translateX(${offsets[(i + ui * 3) % offsets.length] + 95}px)`, marginTop: '-118px', marginBottom: '30px', pointerEvents: 'none' } }, nuri('sm', 'cheer')); trail.append(node, here); }
+      if (open && !done && !S().unlockAll || (S().unlockAll && l === nextLesson(k))) { node.append(h('span', { class: 'here' + (offsets[(i + ui * 3) % offsets.length] > 0 ? ' left' : '') }, nuri('sm', 'cheer'))); trail.append(node); }
       else trail.append(node);
     });
     unit.append(trail); wrap.append(unit);
@@ -2073,7 +2076,7 @@ function screenQuran() {
   wrap.append(
     h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('h1', { style: { fontSize: '24px', fontWeight: 800 }, text: 'Read the Quran' }), segMode),
     nav,
-    h('div', { class: 'card readmeter' }, nuri('sm', pct > 50 ? 'cheer' : 'happy'), h('div', { style: { flex: 1, minWidth: 0 } }, h('div', { class: 'small', html: `<b>${k.name} can already read ${pct}% of these words.</b>` }), h('div', { class: 'bar', style: { marginTop: '6px' } }, h('i', { style: { width: pct + '%', background: 'var(--good)' } }))), h('label', { class: 'row small', style: { gap: '8px' } }, readBtn, 'Highlight them')),
+    h('div', { class: 'card readmeter' }, nuri('sm', pct > 50 ? 'cheer' : 'happy'), h('div', { style: { flex: '1 1 190px', minWidth: 0 } }, h('div', { class: 'small', html: `<b>${k.name} can already read ${pct}% of these words.</b>` }), h('div', { class: 'bar', style: { marginTop: '6px' } }, h('i', { style: { width: pct + '%', background: 'var(--good)' } }))), h('label', { class: 'row small', style: { gap: '8px' } }, readBtn, 'Highlight them')),
     h('div', { class: 'row' }, followBtn, h('button', { class: 'btn', type: 'button', onclick: () => startChallenge() }, 'Word Challenge'), h('span', { class: 'small muted', style: { flex: '1 1 220px' }, text: audioNote })),
     followStatus,
     h('details', { class: 'card stack', style: { padding: '10px 14px', gap: '8px' }, open: S().optsOpen ? true : null, ontoggle: e => { S().optsOpen = e.currentTarget.open; Store.save(); } }, h('summary', { style: { fontWeight: 700, cursor: 'pointer' }, text: 'Repeat and tajwid colours' }),

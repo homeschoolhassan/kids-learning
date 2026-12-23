@@ -131,7 +131,9 @@ nav a:hover,nav button:hover{background:#ffffff1f}nav svg{width:22px;height:22px
 .home{font:600 18px/1 Fredoka,Nunito,sans-serif}.home svg{color:#ffd24a}
 .sep{opacity:.5}.now{opacity:.85;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 8px;min-width:0}
 .menu{margin-left:auto;background:#ffd24a;color:#16325c;font-weight:700}nav .menu:hover{background:#ffe07d}
+nav .short{display:none}nav a:not(.home){min-width:0;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:640px){.now,.now-sep{display:none}}
+@media(max-width:420px){nav .wide{display:none}nav .short{display:inline}nav{gap:0}nav a,nav button{padding:0 8px;gap:6px}}
 dialog{border:0;padding:0;margin:0 0 0 auto;width:min(440px,100vw);height:100dvh;max-height:none;max-width:none;background:#fff;color:#16243f;overflow-y:auto;overscroll-behavior:contain}
 dialog::backdrop{background:#0b1a33a6}dialog :focus-visible{outline-color:#1c67c4}
 dialog[open]{animation:in .2s ease-out}@keyframes in{from{transform:translateX(40px);opacity:0}}
@@ -145,7 +147,7 @@ li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;bo
 <nav aria-label="Site">
   <a class="home" href="${homeUrl()}">${ICONS.home}${course ? 'Home' : 'Kids Learning'}</a>
   ${s ? `<span class="sep" aria-hidden="true">/</span><a href="${homeUrl(s.id)}">${s.name}</a><span class="sep now-sep" aria-hidden="true">/</span><span class="now" aria-current="page">${course.name}</span>` : ''}
-  <button class="menu" aria-haspopup="dialog">${ICONS.grid}All courses</button>
+  <button class="menu" aria-haspopup="dialog" aria-label="All courses">${ICONS.grid}<span class="wide">All courses</span><span class="short">Courses</span></button>
 </nav>
 <dialog aria-label="All courses"><div class="top"><h2>All courses</h2><button aria-label="Close">${ICONS.close}</button></div>
 ${SUBJECTS.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3><ul>${x.courses.map(c =>

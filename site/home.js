@@ -109,6 +109,8 @@ function parents() {
     <div id="say" role="status"></div>
     <h2>Record the Yoruba words yourself</h2>
     <p>The children can hear your own voice in Ìjàpá’s Yoruba. Record the words in the <a href="${all.find(c => c.id === 'ijapa-studio').url}">Recording Studio</a>.</p>
+    <h2>Day and night colours</h2>
+    <p>The night setting on the home page also changes most courses. Beep, Noor Path and Ìjàpá’s Yoruba always keep their daytime colours.</p>
     <h2>Use it like an app</h2>
     <p>On a phone or tablet, open the browser menu and choose “Add to Home Screen”. The lessons need an internet connection.</p></div></div>`;
   const $ = id => view.querySelector('#' + id), say = t => { $('say').textContent = t; };
