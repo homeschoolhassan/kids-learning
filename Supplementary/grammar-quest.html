@@ -1180,10 +1180,10 @@ sentences:[
 };
 
 /* ---- the course ---- */
-const { $, shuffle } = KL;
+const { $, shuffle } = Kit;
 const NAME = 'Grammar Quest', app = $('app');
-const state = KL.load('gq_state', { totalStars: 0, streak: 0, lastPlayDate: null, earnedBadges: [], topicProgress: {}, diffLevel: '1' });
-const keep = () => KL.save('gq_state', state);
+const state = Kit.load('gq_state', { totalStars: 0, streak: 0, lastPlayDate: null, earnedBadges: [], topicProgress: {}, diffLevel: '1' });
+const keep = () => Kit.save('gq_state', state);
 const LEVELS = { 1: ['Easy', 'Spot what kind of word it is.'], 2: ['Medium', 'Tell apart the different kinds.'], 3: ['Hard', 'Trickier sentences and rules.'], all: ['All', 'A mix of easy, medium and hard.'] };
 const best = (id) => state.topicProgress[id]?.bestScore || 0, done = (id) => best(id) >= 80;
 
@@ -1204,26 +1204,26 @@ function giveBadges(pct) {
 
 function home() {
   const next = TOPIC_ORDER.find((id) => !done(id));
-  app.innerHTML = KL.hero({
+  app.innerHTML = Kit.hero({
     title: NAME, art: 'english', text: 'Learn the jobs that words do, one topic at a time.',
     href: next || 'mixed', button: next ? `${state.topicProgress[next] ? 'Carry on with' : 'Learn'} ${TOPICS[next].name.toLowerCase()}` : 'Play the mixed challenge',
     stats: [[state.totalStars, 'stars'], [state.streak, state.streak === 1 ? 'day in a row' : 'days in a row'], [TOPIC_ORDER.filter(done).length, `of ${TOPIC_ORDER.length} topics finished`]],
   }) + `<div class="kl-page">
-    <section class="kl-part"><h2>Topics</h2><p>Read about a topic, then answer its questions. Score 80% to finish it.</p>${KL.cards(TOPIC_ORDER.map((id) => ({ href: id, title: TOPICS[id].name, done: done(id), text: `${TOPICS[id].subtitle}${best(id) ? `. Best score: ${best(id)}%` : ''}` })))}</section>
-    <section class="kl-part"><h2>Mix them up</h2>${KL.cards([{ href: 'mixed', mark: 'Aa', title: 'Mixed challenge', text: '15 questions from every topic' }])}</section>
+    <section class="kl-part"><h2>Topics</h2><p>Read about a topic, then answer its questions. Score 80% to finish it.</p>${Kit.cards(TOPIC_ORDER.map((id) => ({ href: id, title: TOPICS[id].name, done: done(id), text: `${TOPICS[id].subtitle}${best(id) ? `. Best score: ${best(id)}%` : ''}` })))}</section>
+    <section class="kl-part"><h2>Mix them up</h2>${Kit.cards([{ href: 'mixed', mark: 'Aa', title: 'Mixed challenge', text: '15 questions from every topic' }])}</section>
     <section class="kl-part"><h2>Badges</h2><ul class="kl-badges">${BADGE_DEFS.map((b) => { const on = state.earnedBadges.includes(b.id); return `<li class="${on ? 'on' : ''}"><span aria-hidden="true">${on ? b.emoji : '🔒'}</span>${b.name}: ${b.desc.toLowerCase()}</li>`; }).join('')}</ul></section></div>`;
 }
 
 function topic(id) {
   const t = TOPICS[id], i = TOPIC_ORDER.indexOf(id), prev = TOPIC_ORDER[i - 1];
   const pairs = (list) => `<dl class="pairs">${list.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`;
-  app.innerHTML = `<div class="kl-page">${KL.crumb(NAME, `Topic ${i + 1} of ${TOPIC_ORDER.length}`)}<h1>${t.name}</h1>
+  app.innerHTML = `<div class="kl-page">${Kit.crumb(NAME, `Topic ${i + 1} of ${TOPIC_ORDER.length}`)}<h1>${t.name}</h1>
     <section class="kl-panel tint"><p class="rule">${t.definition}</p>${t.tip ? `<p>${t.tip}</p>` : ''}<button class="kl-btn-2" id="hear" style="margin-top:16px">🔊 Read it to me</button></section>
     <section class="kl-part"><h2>Examples</h2>${pairs(t.examples.map((e) => [e.word, e.type.replace(/ – /g, ': ').replace(/ — /g, ': ')]))}</section>
     <section class="kl-part"><h2>Kinds to know</h2>${pairs(t.subcategories.map((s) => [s.name, s.desc]))}</section>
     <section class="kl-panel"><h2>Now try the questions</h2><div class="kl-row"><div class="kl-seg" id="level" role="group" aria-label="How hard?">${['1', '2', '3', 'all'].map((k) => `<button data-v="${k}" aria-pressed="${k === state.diffLevel}">${LEVELS[k][0]}</button>`).join('')}</div></div>
       <p class="kl-soft" id="about" style="margin-top:10px">${LEVELS[state.diffLevel][1]}</p><div class="kl-foot">${prev ? `<a class="kl-btn-2" href="#${prev}">‹ ${TOPICS[prev].name}</a>` : ''}<a class="kl-btn" href="#${id}/quiz">Start the questions</a></div></section></div>`;
-  $('hear').onclick = () => KL.say(`${t.name}. ${t.definition} ${t.tip || ''}`);
+  $('hear').onclick = () => Kit.say(`${t.name}. ${t.definition} ${t.tip || ''}`);
   $('level').onclick = (e) => {
     const b = e.target.closest('button'); if (!b) return;
     state.diffLevel = b.dataset.v; keep(); $('about').textContent = LEVELS[state.diffLevel][1];
@@ -1243,7 +1243,7 @@ function quiz(id) {
   let pool = id ? QB[id] : TOPIC_ORDER.flatMap((t) => QB[t]);
   if (id && state.diffLevel !== 'all') pool = pool.filter((q) => q.d === +state.diffLevel);
   const list = shuffle(pool).slice(0, 15);
-  KL.quiz({
+  Kit.quiz({
     el: app, name: id ? TOPICS[id].name : NAME, back: id || '', total: list.length, next: (i) => toQuiz(list[i]), again: () => quiz(id),
     onAnswer(ok) { playedToday(); if (ok) state.totalStars += 10; keep(); },
     end({ right }) {
@@ -1256,7 +1256,7 @@ function quiz(id) {
   });
 }
 
-KL.pages((slug) => {
+Kit.pages((slug) => {
   const [id, view] = slug.split('/');
   if (id === 'mixed') quiz(''); else if (!Object.hasOwn(TOPICS, id)) home(); else if (view === 'quiz') quiz(id); else topic(id);
 });

@@ -1,8 +1,8 @@
 /* Shared parts for the skill courses (see course.css for the look).
-   KL.pages  one address per view, so Back, reload and links all work
-   KL.hero, KL.cards, KL.crumb  the course home and the way back to it
-   KL.quiz   one quiz for every course: pick, type, tap words, or a custom question */
-window.KL = (() => {
+   Kit.pages  one address per view, so Back, reload and links all work
+   Kit.hero, Kit.cards, Kit.crumb  the course home and the way back to it
+   Kit.quiz   one quiz for every course: pick, type, tap words, or a custom question */
+window.Kit = (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   const rand = (a, b) => Math.floor(Math.random() * (b - a + 1)) + a;

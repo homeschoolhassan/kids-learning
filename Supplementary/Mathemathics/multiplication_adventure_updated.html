@@ -23,24 +23,24 @@
 <script src="../../site/village.js"></script>
 <script src="../../site/course.js"></script>
 <script>
-const { $, rand, shuffle } = KL;
+const { $, rand, shuffle } = Kit;
 const NAME = 'Multiplication Adventure', KEY = 'multiplication-adventure-v1';
 /* stars and best were saved by the first version; tables holds the best score out of 12 for each table */
-const data = KL.load(KEY, { stars: 0, best: 0, tables: {}, race: 0, from: 1, to: 12, count: 10, pick: false, seconds: 60 });
-const keep = () => KL.save(KEY, data);
+const data = Kit.load(KEY, { stars: 0, best: 0, tables: {}, race: 0, from: 1, to: 12, count: 10, pick: false, seconds: 60 });
+const keep = () => Kit.save(KEY, data);
 const app = $('app'), all = Array.from({ length: 12 }, (_, i) => i + 1);
 const nextTable = () => [2, 10, 5, 3, 4, 6, 7, 8, 9, 11, 12, 1].find((t) => (data.tables[t] || 0) < 11);
 
 function home() {
   const next = nextTable();
-  app.innerHTML = KL.hero({
+  app.innerHTML = Kit.hero({
     title: NAME, art: 'math', text: 'Learn one times table at a time, then see how fast you can go.',
     href: next ? `table-${next}` : 'race', button: next ? `Learn the ${next} times table` : 'Race the clock',
     stats: [[data.stars, 'stars'], [data.best, 'best in a row'], [all.filter((t) => data.tables[t] >= 11).length, 'of 12 tables learned']],
   }) + `<div class="kl-page">
     <section class="kl-part"><h2>Choose a times table</h2><p>See the pattern first, then answer 12 questions. Get 11 right to finish a table.</p><div class="tables">
-      ${KL.cards(all.map((t) => ({ href: `table-${t}`, mark: t, done: data.tables[t] >= 11, title: `${t} times table`, text: data.tables[t] ? `Best score: ${data.tables[t]} of 12` : `${t}, ${t * 2}, ${t * 3}, ${t * 4}…` })))}</div></section>
-    <section class="kl-part"><h2>Mix them up</h2>${KL.cards([
+      ${Kit.cards(all.map((t) => ({ href: `table-${t}`, mark: t, done: data.tables[t] >= 11, title: `${t} times table`, text: data.tables[t] ? `Best score: ${data.tables[t]} of 12` : `${t}, ${t * 2}, ${t * 3}, ${t * 4}…` })))}</div></section>
+    <section class="kl-part"><h2>Mix them up</h2>${Kit.cards([
       { href: 'practise', mark: '×', title: 'Mixed practice', text: 'Questions from many tables, with no clock' },
       { href: 'race', mark: '⏱', title: 'Race the clock', text: data.race ? `Your best race: ${data.race} right` : 'How many can you answer in one minute?' },
     ])}</section></div>`;
@@ -48,7 +48,7 @@ function home() {
 
 function table(t) {
   let hidden = false, n = 3;
-  app.innerHTML = `<div class="kl-page">${KL.crumb(NAME, `Table ${t} of 12`)}<h1>The ${t} times table</h1>
+  app.innerHTML = `<div class="kl-page">${Kit.crumb(NAME, `Table ${t} of 12`)}<h1>The ${t} times table</h1>
     <section class="kl-panel tint look"><div><p class="kl-big" id="fact"></p><p id="words"></p></div><div class="dots" id="dots" aria-hidden="true"></div></section>
     <ol class="facts" id="facts"></ol>
     <div class="kl-row"><button class="kl-btn-2" id="hide"></button></div>
@@ -64,7 +64,7 @@ function table(t) {
   $('facts').onclick = (e) => {
     const b = e.target.closest('button'); if (!b) return;
     n = +b.dataset.k; draw(); $('facts').querySelector(`[data-k="${n}"]`).focus();
-    KL.say(`${t} times ${n} is ${t * n}`);
+    Kit.say(`${t} times ${n} is ${t * n}`);
   };
   $('hide').onclick = () => { hidden = !hidden; draw(); };
   draw();
@@ -95,7 +95,7 @@ const answers = () => seg('How do you want to answer?', 'pick', [[false, 'Type i
 
 function practiseTable(t) {
   const d = deck([t]);
-  KL.quiz({
+  Kit.quiz({
     el: app, name: `${t} times table`, back: `table-${t}`, total: 12, next: (i) => question(d[i]), onAnswer: score, again: () => practiseTable(t),
     end: ({ right }) => {
       data.tables[t] = Math.max(data.tables[t] || 0, right); keep();
@@ -107,7 +107,7 @@ function practiseTable(t) {
 
 function practise() {
   const pick = (id, label) => `<label class="kl-field">${label}<select id="${id}">${all.map((n) => `<option ${n === data[id] ? 'selected' : ''}>${n}</option>`).join('')}</select></label>`;
-  app.innerHTML = `<div class="kl-page kl-narrow">${KL.crumb(NAME)}<h1>Mixed practice</h1><section class="kl-panel"><div class="kl-row" style="margin-top:0">${pick('from', 'From table')}${pick('to', 'To table')}</div>
+  app.innerHTML = `<div class="kl-page kl-narrow">${Kit.crumb(NAME)}<h1>Mixed practice</h1><section class="kl-panel"><div class="kl-row" style="margin-top:0">${pick('from', 'From table')}${pick('to', 'To table')}</div>
     <div class="kl-row">${seg('How many questions?', 'count', [10, 15, 20, 25].map((n) => [n, n]), data.count)}</div><div class="kl-row">${answers()}</div>
     <div class="kl-foot"><button class="kl-btn" id="go">Start</button></div></section></div>`;
   bindSegs();
@@ -119,19 +119,19 @@ function practise() {
   const start = () => {
     const tables = all.filter((t) => t >= data.from && t <= data.to); let d = deck(tables);
     while (d.length < data.count) d = d.concat(deck(tables));
-    KL.quiz({ el: app, name: NAME, total: data.count, next: (i) => question(d[i]), onAnswer: score, end: () => ({}), again: start });
+    Kit.quiz({ el: app, name: NAME, total: data.count, next: (i) => question(d[i]), onAnswer: score, end: () => ({}), again: start });
   };
   $('go').onclick = start;
 }
 
 function race() {
-  app.innerHTML = `<div class="kl-page kl-narrow">${KL.crumb(NAME)}<h1>Race the clock</h1><section class="kl-panel"><p>Answer as many as you can before the time runs out.${data.race ? ` Your best race so far is <b>${data.race}</b> right.` : ''}</p>
+  app.innerHTML = `<div class="kl-page kl-narrow">${Kit.crumb(NAME)}<h1>Race the clock</h1><section class="kl-panel"><p>Answer as many as you can before the time runs out.${data.race ? ` Your best race so far is <b>${data.race}</b> right.` : ''}</p>
     <div class="kl-row">${seg('How long?', 'seconds', [[30, '30 seconds'], [60, '1 minute'], [90, '90 seconds'], [120, '2 minutes']], data.seconds)}</div><div class="kl-row">${answers()}</div>
     <div class="kl-foot"><button class="kl-btn" id="go">Start the clock</button></div></section></div>`;
   bindSegs();
   const start = () => {
     const d = deck(all);
-    KL.quiz({
+    Kit.quiz({
       el: app, name: NAME, seconds: data.seconds, next: () => question(d.pop() || [rand(1, 12), rand(1, 12)]), onAnswer: score, again: start,
       end: ({ right, asked }) => { const record = right > data.race; data.race = Math.max(data.race, right); keep(); return { title: record ? 'A new best race!' : 'Time’s up!', text: `You answered ${asked} question${asked === 1 ? '' : 's'}.` }; },
     });
@@ -139,7 +139,7 @@ function race() {
   $('go').onclick = start;
 }
 
-KL.pages((slug) => {
+Kit.pages((slug) => {
   const [, view, n] = slug.match(/^(table|practise)-(1[0-2]|[1-9])$/) || [];
   if (view === 'table') table(+n); else if (view) practiseTable(+n);
   else if (slug === 'practise') practise(); else if (slug === 'race') race(); else home();

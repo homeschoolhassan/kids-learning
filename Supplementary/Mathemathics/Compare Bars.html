@@ -526,10 +526,10 @@ BASICS.forEach((L,i)=>{
 function drawPath(){
   const card=L=>({href:L.id,mark:ALL.indexOf(L)+1,title:L.short,text:L.desc+(stars[L.id]?` <b>★ ${stars[L.id]}</b>`:"")});
   const next=ALL.find(L=>!stars[L.id]&&L.id!=="bars"&&L.id!=="ways");
-  document.getElementById("view-start").innerHTML=KL.hero({title:"Compare Bars",art:"math",text:"Learn what more, fewer and the difference mean, one small step at a time.",
+  document.getElementById("view-start").innerHTML=Kit.hero({title:"Compare Bars",art:"math",text:"Learn what more, fewer and the difference mean, one small step at a time.",
     href:next?next.id:"practice",button:!starTotal?"Start at step 1":next?`Carry on: ${next.short}`:"Practice with new stories",stats:[[starTotal,starTotal===1?"star":"stars"]]})+
-   `<div class="kl-page"><section class="kl-part"><h2>Part 1: The basics</h2><p>Each step teaches one idea with pictures, then asks new questions every time.</p>${KL.cards(BASICS.map(card))}</section>
-    <section class="kl-part"><h2>Part 2: Word problems</h2>${KL.cards(PART_B.map(card))}</section>
+   `<div class="kl-page"><section class="kl-part"><h2>Part 1: The basics</h2><p>Each step teaches one idea with pictures, then asks new questions every time.</p>${Kit.cards(BASICS.map(card))}</section>
+    <section class="kl-part"><h2>Part 2: Word problems</h2>${Kit.cards(PART_B.map(card))}</section>
     <details class="kl-more"><summary>For grown-ups: how to help</summary><ol class="detect">
      <li><b>Look before counting.</b> Ask "What do you notice? Which side looks like more?" before any numbers.</li>
      <li><b>Match in pairs.</b> One from each side, side by side. The leftovers are "how many more".</li>
@@ -540,7 +540,7 @@ function drawPath(){
 }
 /* Every step has the same way back and the same Back and Next buttons. */
 function frameSteps(){ALL.forEach((L,i)=>{const sec=document.getElementById("view-"+L.id),prev=ALL[i-1],next=ALL[i+1];
-  sec.insertAdjacentHTML("afterbegin",KL.crumb("Compare Bars",`Step ${i+1} of ${ALL.length}`));
+  sec.insertAdjacentHTML("afterbegin",Kit.crumb("Compare Bars",`Step ${i+1} of ${ALL.length}`));
   sec.insertAdjacentHTML("beforeend",`<div class="kl-foot">${prev?`<a class="kl-btn-2" href="#${prev.id}">Back</a>`:""}${next?`<a class="kl-btn" href="#${next.id}">Next: ${next.short}</a>`:'<a class="kl-btn" href="#">Finish</a>'}</div>`)})}
 
 /* ================= Learn demo (bars) ================= */
@@ -785,7 +785,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("#resetStars");if
   if(b.dataset.armed){stars={};try{localStorage.setItem("cb-stars","{}")}catch(e){}drawStars();document.querySelector(".kl-more").open=true;resetMsg.textContent="Stars cleared."}
   else{b.dataset.armed="1";b.textContent="Tap again to clear all stars"}});
 frameSteps();drawStars();
-KL.pages(slug=>{const r=VIEWS.includes(slug)?slug:"start";VIEWS.forEach(v=>{document.getElementById("view-"+v).hidden=v!==r})});
+Kit.pages(slug=>{const r=VIEWS.includes(slug)?slug:"start";VIEWS.forEach(v=>{document.getElementById("view-"+v).hidden=v!==r})});
 </script>
 
 </body>

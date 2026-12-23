@@ -31,14 +31,14 @@
 <script src="../../site/village.js"></script>
 <script src="../../site/course.js"></script>
 <script>
-const { $, rand, shuffle } = KL;
+const { $, rand, shuffle } = Kit;
 const NAME = 'Place Value Quest', KEY = 'place-value-quest-v1';
 const PLACES = ['Ones', 'Tens', 'Hundreds', 'Thousands', 'Ten-thousands', 'Hundred-thousands', 'Millions', 'Ten-millions', 'Hundred-millions', 'Billions', 'Ten-billions', 'Hundred-billions', 'Trillions'];
 const GROUPS = [['Ones', '#2f8f4e'], ['Thousands', '#0f8a8a'], ['Millions', '#c2453a'], ['Billions', '#7a55c7'], ['Trillions', '#b0621a']];
 const LEVELS = [[2, 'Hundreds'], [5, 'Hundred-thousands'], [6, 'Millions'], [8, 'Hundred-millions'], [9, 'Billions'], [12, 'Trillions']];
-const data = KL.load(KEY, { max: 2, points: 0, typed: false, selfRead: false, learned: 0, find: null, read: null, commas: null });
+const data = Kit.load(KEY, { max: 2, points: 0, typed: false, selfRead: false, learned: 0, find: null, read: null, commas: null });
 for (const k of ['find', 'read', 'commas']) data[k] ||= { right: 0, asked: 0, best: 0, round: 0 };
-const keep = () => KL.save(KEY, data);
+const keep = () => Kit.save(KEY, data);
 const app = $('app');
 
 const fmt = (n) => n.toLocaleString('en-US');
@@ -77,14 +77,14 @@ function levelPicker(note) {
 }
 function home() {
   const learned = data.learned >= LESSONS.length, next = !learned ? `learn-${data.learned + 1}` : Object.keys(GAMES).find((k) => data[k].round < 8) || 'find';
-  app.innerHTML = KL.hero({
+  app.innerHTML = Kit.hero({
     title: NAME, art: 'math', text: 'Find out what each digit is worth, and read numbers as big as trillions.',
     href: next, button: !learned ? data.learned ? 'Carry on learning' : 'Start learning' : `Play ${GAMES[next]}`,
     stats: [[data.points, 'points'], [best(), 'best in a row'], [BADGES.filter((b) => b[2]()).length, `of ${BADGES.length} badges`]],
   }) + `<div class="kl-page">
     <section class="kl-part"><h2>How big should the numbers be?</h2><p>Start small. Go up when it feels easy.</p><div class="kl-opts" id="levels">${LEVELS.map(([m, n], i) => `<button class="kl-opt${m === data.max ? ' on' : ''}" data-m="${m}" aria-pressed="${m === data.max}">Level ${i + 1}<br><small class="kl-soft">Up to ${n.toLowerCase()}</small></button>`).join('')}</div></section>
-    <section class="kl-part"><h2>Learn</h2>${KL.cards(LESSONS.map((l, i) => ({ href: `learn-${i + 1}`, title: l.title, text: l.text, done: data.learned > i })))}</section>
-    <section class="kl-part"><h2>Play</h2>${KL.cards([
+    <section class="kl-part"><h2>Learn</h2>${Kit.cards(LESSONS.map((l, i) => ({ href: `learn-${i + 1}`, title: l.title, text: l.text, done: data.learned > i })))}</section>
+    <section class="kl-part"><h2>Play</h2>${Kit.cards([
       { href: 'find', mark: '?', title: GAMES.find, text: best10('find', 'Which place is the gold digit in, and what is it worth?'), done: data.find.round >= 8 },
       { href: 'read', mark: 'Aa', title: GAMES.read, text: best10('read', 'Match a number to its words'), done: data.read.round >= 8 },
       { href: 'commas', mark: ',', title: GAMES.commas, text: best10('commas', 'Split big numbers into groups of three'), done: data.commas.round >= 8 },
@@ -116,13 +116,13 @@ const LESSONS = [
   { title: 'Stretch a number out', text: 'Expanded form shows what each digit is worth', min: 1,
     draw(el, n) { const s = String(n); el.innerHTML = `<p>Write what every digit is worth, then add them. This is called <b>expanded form</b>.</p><p class="num" style="margin-top:16px">${fmt(n)}</p><p class="expand">= ${[...s].map((d, i) => +d ? worth(d, s.length - 1 - i) : '').filter(Boolean).join(' + ')}</p>`; } },
   { title: 'Read a big number', text: 'One group at a time, from the left', min: 3,
-    draw(el, n) { el.innerHTML = `<p>Read each group like a small number, then say the group’s name. Don’t say “ones” at the end.</p><p class="num" style="margin-top:16px">${fmt(n)}</p><ul class="kl-list">${parts(n).map(({ digits, at }) => `<li><b>${digits}</b>: ${+digits ? `${words(+digits)}${at ? ` ${GROUPS[at][0].toLowerCase().slice(0, -1)}` : ''}` : 'all zeros, so skip it'}</li>`).join('')}</ul><div class="kl-say"><strong>${cap(words(n))}</strong></div><button class="kl-btn-2" style="margin-top:16px" data-hear>🔊 Hear it</button>`; el.querySelector('[data-hear]').onclick = () => KL.say(words(n), .7); } },
+    draw(el, n) { el.innerHTML = `<p>Read each group like a small number, then say the group’s name. Don’t say “ones” at the end.</p><p class="num" style="margin-top:16px">${fmt(n)}</p><ul class="kl-list">${parts(n).map(({ digits, at }) => `<li><b>${digits}</b>: ${+digits ? `${words(+digits)}${at ? ` ${GROUPS[at][0].toLowerCase().slice(0, -1)}` : ''}` : 'all zeros, so skip it'}</li>`).join('')}</ul><div class="kl-say"><strong>${cap(words(n))}</strong></div><button class="kl-btn-2" style="margin-top:16px" data-hear>🔊 Hear it</button>`; el.querySelector('[data-hear]').onclick = () => Kit.say(words(n), .7); } },
   { title: 'From small to huge', text: 'Hear numbers grow, from 7 to a trillion',
-    draw(el) { const all = [7, 63, 409, 5200, 84000, 312750, 1500000, 47300000, 500000000, 1000000000, 7500000000, 1000000000000]; el.innerHTML = `<p>Tap a number to hear it. Try to say it first.</p><ul class="kl-list">${all.map((n) => `<li><button class="kl-btn-2" data-n="${n}">🔊 ${fmt(n)}</button> <span>${cap(words(n))}</span></li>`).join('')}</ul>`; el.onclick = (e) => { const b = e.target.closest('[data-n]'); if (b) KL.say(words(+b.dataset.n), .7); }; } },
+    draw(el) { const all = [7, 63, 409, 5200, 84000, 312750, 1500000, 47300000, 500000000, 1000000000, 7500000000, 1000000000000]; el.innerHTML = `<p>Tap a number to hear it. Try to say it first.</p><ul class="kl-list">${all.map((n) => `<li><button class="kl-btn-2" data-n="${n}">🔊 ${fmt(n)}</button> <span>${cap(words(n))}</span></li>`).join('')}</ul>`; el.onclick = (e) => { const b = e.target.closest('[data-n]'); if (b) Kit.say(words(+b.dataset.n), .7); }; } },
 ];
 function learn(i) {
   const l = LESSONS[i], last = i === LESSONS.length - 1;
-  app.innerHTML = `<div class="kl-page kl-narrow">${KL.crumb(NAME, `Lesson ${i + 1} of ${LESSONS.length}`)}<h1>${l.title}</h1><section class="kl-panel" id="lesson"></section>
+  app.innerHTML = `<div class="kl-page kl-narrow">${Kit.crumb(NAME, `Lesson ${i + 1} of ${LESSONS.length}`)}<h1>${l.title}</h1><section class="kl-panel" id="lesson"></section>
     ${last ? '' : '<div class="kl-row"><button class="kl-btn-2" id="other">Show another number</button></div>'}
     <div class="kl-foot">${i ? `<a class="kl-btn-2" href="#learn-${i}">Back</a>` : ''}<a class="kl-btn" id="next" href="#${last ? 'find' : `learn-${i + 2}`}">${last ? 'Now play' : 'Next lesson'}</a></div></div>`;
   const min = l.min || 0, draw = () => l.draw($('lesson'), make(Math.max(data.max, min + 2 * (min === 3)), min));
@@ -146,7 +146,7 @@ function readQuestion() {
   if (data.selfRead) return { ...q, ask: 'Say this number out loud', hear: '', mount(el, done) {
     el.innerHTML = '<div class="kl-row"><button class="kl-btn">Show me the words</button></div>';
     el.querySelector('button').onclick = () => {
-      KL.say(text, .7);
+      Kit.say(text, .7);
       el.innerHTML = `<div class="kl-say"><strong>${cap(text)}</strong>Did you say it like this?</div><div class="kl-row"><button class="kl-btn-2" data-ok="1">Yes, I did</button><button class="kl-btn-2" data-ok="">Not yet</button></div>`;
       el.onclick = (e) => { const b = e.target.closest('[data-ok]'); if (b) { el.innerHTML = ''; done(!!b.dataset.ok); } };
     };
@@ -193,13 +193,13 @@ const INTRO = {
 };
 function game(k) {
   const [text, set, modes] = INTRO[k], rec = data[k];
-  app.innerHTML = `<div class="kl-page kl-narrow">${KL.crumb(NAME)}<h1>${GAMES[k]}</h1><section class="kl-panel"><p>${text}</p>
+  app.innerHTML = `<div class="kl-page kl-narrow">${Kit.crumb(NAME)}<h1>${GAMES[k]}</h1><section class="kl-panel"><p>${text}</p>
     <div class="kl-row">${levelPicker('')}</div>
     ${modes ? `<div class="kl-row"><div class="kl-seg" id="mode" role="group" aria-label="How to answer">${modes.map((m, i) => `<button aria-pressed="${data[set] === !!i}" data-v="${i}">${m}</button>`).join('')}</div></div>` : ''}
     <div class="kl-foot"><button class="kl-btn" id="go">Start 10 questions</button></div></section></div>`;
   $('max').onchange = () => { data.max = +$('max').value; keep(); };
   if (modes) $('mode').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; data[set] = b.dataset.v === '1'; keep(); $('mode').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x === b)); };
-  const start = () => KL.quiz({
+  const start = () => Kit.quiz({
     el: app, name: NAME, total: 10, next: MAKE[k], again: start,
     onAnswer(ok, q, run) { rec.asked++; if (ok) { rec.right++; rec.best = Math.max(rec.best, run); data.points += 10 + (run > 1 ? run * 2 : 0); } keep(); },
     end({ right }) {
@@ -211,7 +211,7 @@ function game(k) {
   $('go').onclick = start;
 }
 
-KL.pages((slug) => {
+Kit.pages((slug) => {
   const lesson = LESSONS[+(slug.match(/^learn-(\d)$/) || [])[1] - 1];
   if (lesson) learn(LESSONS.indexOf(lesson)); else if (GAMES[slug]) game(slug); else home();
 });
