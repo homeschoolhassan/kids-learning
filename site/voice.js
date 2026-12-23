@@ -60,7 +60,7 @@ window.Voice = window.Voice || (() => {
   const find = (line) => recording(line.text, line.lang.slice(0, 2)).catch(() => null);
 
   /* ---- playing ---- */
-  const sentences = (text) => text.replace(/([.!?…]["”’)]*)\s+(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').map((s) => s.trim()).filter(Boolean);
+  const sentences = (text) => text.replace(/([.!?…]["”’)]*)\s+(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').map((s) => s.trim()).filter((s) => /[\p{L}\d]/u.test(s)); /* not a quotation mark by itself */
 
   function playBlob(blob, o) {
     return new Promise((done, fail) => {
