@@ -139,14 +139,19 @@
       };
     }), { onend: onend });
   };
+  /* The text of an element, with its French parts in « ». */
+  function written(on) {
+    if (on.lang || !on.querySelector('[lang=fr]')) return on.lang === 'fr' ? '«' + on.textContent + '»' : on.textContent;
+    return [].map.call(on.childNodes, function (n) { return n.lang === 'fr' ? '«' + n.textContent + '»' : n.textContent; }).join('');
+  }
   /* What G1.say reads for a list, line by line: { text, lang, on, raw }. raw is the text as the page shows it. */
   G1.lines = function (list) {
     var out = [];
     list.forEach(function (x) {
-      var on = x.nodeType ? x : null, text = on ? on.textContent : x;
+      var on = x.nodeType ? x : null, text = on ? written(on) : x;
       (isFrench(text, on) ? [text] : text.split(/(«[^»]*»)/)).forEach(function (part) {
         var lang = part[0] === '«' || isFrench(part, on) ? 'fr-CA' : 'en-CA';
-        sentences(part.replace(/[«»]/g, '')).forEach(function (s) {
+        sentences(part.replace(/[«»]|\(e\)/g, '').replace(/^[\s,;:.]+(?=\p{L})/u, '')).forEach(function (s) {
           var said = sayable(s);
           if (/[\p{L}\d]/u.test(said)) out.push({ text: said, lang: lang, on: on, raw: s.trim() });
         });
@@ -204,7 +209,7 @@
     if (was === button) return;
     speaking = button;
     button.textContent = '⏹ Stop';
-    G1.say([].slice.call(card.querySelectorAll('.g1-idea,.g1-learn li,.g1-try')), function () { if (speaking === button) stopReading(); });
+    G1.say([].slice.call(card.querySelectorAll('.g1-words b,.g1-words .en,.g1-idea,.g1-learn li,.g1-try')), function () { if (speaking === button) stopReading(); });
   }
 
   /* ---------- the page ----------
