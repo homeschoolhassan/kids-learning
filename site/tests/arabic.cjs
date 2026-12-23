@@ -69,6 +69,18 @@ const BASE = process.argv[2] || 'http://localhost:8000', SHOTS = process.argv[3]
       assert.equal((await p.locator('.kayah').first().textContent()).replace(/\s*[٠-٩]+\s*$/, ''), await p.evaluate(() => QDATA.surahs[111].a[0]));
     }),
   ]);
+  await step('every Arabic letter, sound and picture word in the lessons has a recording', async () => {
+    const p = await open(tablet);
+    const missing = await p.evaluate(async () => {
+      await clipList;
+      const parts = STEPS.filter(s => s.kind === 'words').flatMap(s => s.items).flatMap(w => { const t = []; QR.clusters(w).forEach(x => !x.marks.length && t.length ? t[t.length - 1] += x.base : t.push(x.base + x.marks.join(''))); return t; });
+      const all = [...ALPHABET, ...ALPHABET.map(c => PICTURES[c][1]), ...STEPS.filter(s => /sounds|mix/.test(s.kind)).flatMap(s => s.items), ...parts];
+      const bad = all.filter(t => !clips.has(t));
+      for (const n of clips.values()) if (!/audio/.test((await fetch(`../voice/${n}.mp3`)).headers.get('content-type'))) bad.push(n);
+      return bad;
+    });
+    assert.deepEqual(missing, []);
+  });
   await browser.close();
   assert.deepEqual(errors, []);
 })().catch(e => { console.error(e); process.exit(1); });
