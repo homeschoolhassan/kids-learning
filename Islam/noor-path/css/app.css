@@ -18,7 +18,7 @@ body{background:var(--cream);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro 
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23E6DAC4' stroke-width='1'%3E%3Cpath d='M40 18l6.4 15.6L62 40l-15.6 6.4L40 62l-6.4-15.6L18 40l15.6-6.4z'/%3E%3Crect x='26' y='26' width='28' height='28' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E")}
 button{font:inherit;color:inherit}
 #app{max-width:760px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
-#top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 6px;padding-top:max(12px,env(safe-area-inset-top))}
+#top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 6px;padding-top:12px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--green);font-size:20px}
 .brand svg{width:30px;height:30px}
 #view{flex:1;padding:6px 16px calc(var(--tab-h) + 24px + env(safe-area-inset-bottom))}
@@ -75,7 +75,7 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .talking .face{animation:bob 1s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-3px)}}
 /* lesson player */
-.player{display:flex;flex-direction:column;gap:10px;height:calc(100dvh - 78px - env(safe-area-inset-top));min-height:420px}
+.player{display:flex;flex-direction:column;gap:10px;height:calc(100dvh - 78px - var(--site-bar));min-height:420px}
 .player .stage{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:12px;padding:4px 2px}
 .progress{display:flex;gap:6px}
 .progress span{flex:1;height:8px;border-radius:4px;background:var(--line)}
@@ -147,14 +147,12 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .soon{opacity:.55}
 table.t{width:100%;border-collapse:collapse;font-size:15px}
 table.t td,table.t th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
-.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:60;font-size:15px}
+.toast{position:fixed;left:50%;top:calc(var(--site-bar) + 18px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:60;font-size:15px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
 .confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:fall 1.6s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (min-width:700px){body{font-size:18px}}
-#home-btn{background:#0b3d5e;color:#fff;border-radius:8px;padding:7px 12px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 8px rgba(0,0,0,.2);white-space:nowrap}
-#home-btn:hover{background:#1d6ef5}
 .pagefoot .pno{white-space:nowrap;font-size:13px}
 /* lessons and quizzes use the whole screen: no tab bar, buttons always visible */
 body.focus #tabs{display:none}

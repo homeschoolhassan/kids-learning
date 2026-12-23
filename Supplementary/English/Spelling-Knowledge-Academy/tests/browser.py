@@ -5,13 +5,13 @@ with sync_playwright() as pw:
     browser=pw.chromium.launch(executable_path=shutil.which("chromium"),args=["--no-sandbox"])
     page=browser.new_page()
     errors=[]
-    page.on("pageerror",lambda e:errors.append(str(e)))
+    # Blocking the web fonts below makes Chromium skip the fade between pages, which it reports as an error.
+    page.on("pageerror",lambda e:"ViewTransition opt-in" in str(e) or errors.append(str(e)))
     page.set_default_timeout(3000)
     page.route("https://**",lambda r:r.abort())
     page.goto("http://127.0.0.1:8031")
-    page.get_by_text("Supplementary",exact=True).first.click()
-    page.locator(".card-unit-label",has_text="Spelling & Knowledge").click()
-    page.locator("a.card",has_text="Spelling & Knowledge").click()
+    page.locator('.village a[href="#/english"]').click()
+    page.locator(".cards a",has_text="Spelling and Knowledge").last.click()
     page.wait_for_selector(".tile")
     print("English route, native voice count",page.evaluate("speechSynthesis.getVoices().length"))
     page.add_init_script("""window.spoken=[]

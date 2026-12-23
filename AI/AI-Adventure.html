@@ -7,15 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
-<style id="home-btn-style">
-#home-btn{position:fixed;top:12px;left:12px;z-index:99999;
-  background:#0b3d5e;color:#fff;border:none;border-radius:8px;
-  padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer;
-  text-decoration:none;display:flex;align-items:center;gap:6px;
-  box-shadow:0 2px 8px rgba(0,0,0,.35);font-family:'Fredoka',sans-serif;
-  transition:background .2s;}
-#home-btn:hover{background:#1d6ef5;}
-</style>
 <style>
 /* Layout: a sky header with Beep the robot, an island map (9 lessons + word cards + grown-ups notes),
    and a lesson player: picture scenes read aloud, then a game, then a sticker. */
@@ -47,7 +38,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
 .sky .sub{font-family:var(--display);font-weight:600;color:#17426b;margin-top:6px;font-size:1.05rem}
 .sky .beep-wrap{flex:none;animation:bob 3s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-8px)}}
-.toolbar{position:fixed;top:12px;right:12px;z-index:9999;display:flex;gap:8px}
+.toolbar{position:fixed;top:calc(var(--site-bar) + 12px);right:12px;z-index:9999;display:flex;gap:8px}
 .tbtn{background:#fff;border:3px solid var(--ink);border-radius:999px;padding:6px 14px;font-family:var(--display);font-weight:600;font-size:15px;box-shadow:0 3px 0 var(--ink)}
 .tbtn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
 .tbtn.off{opacity:.55}
@@ -257,10 +248,10 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
 }
 #print-area{display:none}
 </style>
+<link rel="stylesheet" href="../site/nav.css">
 </head>
 <body>
-<a id="home-btn" href="../index.html">🏠 Home</a>
-
+<script src="../site/nav.js"></script>
 <div class="toolbar">
   <button class="tbtn" id="mapBtn" hidden>🗺️ Map</button>
   <button class="tbtn" id="voiceBtn" aria-pressed="true">🔊 Read to me</button>

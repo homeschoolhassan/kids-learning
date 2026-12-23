@@ -1,0 +1,10 @@
+{
+  "name": "Kids Learning",
+  "short_name": "Learning",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#bfe6fa",
+  "theme_color": "#16325c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

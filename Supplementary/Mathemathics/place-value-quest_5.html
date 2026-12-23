@@ -16,7 +16,7 @@
   --text:       #EEF3FF;
   --muted:      #7A9DC0;
   --dim:        #3A5070;
-  --gold:       #FFCB47;
+  --gold:       #FFCB47;--gold-ink:var(--gold);
   --gold-bg:    rgba(255,203,71,.12);
   --gold-glow:  0 0 22px rgba(255,203,71,.35);
   --green:      #52D473;
@@ -37,12 +37,12 @@
   --shadow: 0 6px 24px rgba(0,0,0,.45);
 }
 @media(prefers-color-scheme:light){:root:not([data-theme="dark"]){
-  --bg:#ECF2FF;--surface:#FFFFFF;--card:#F3F8FF;--cardhi:#E4EFFF;
+  --bg:#ECF2FF;--gold-ink:#6b4500;--purple:#6d4bd8;--blue:#1f62c4;--green:#1b7a37;--teal:#0a7672;--orange:#b04c08;--red:#c93030;--surface:#FFFFFF;--card:#F3F8FF;--cardhi:#E4EFFF;
   --border:#BFCFE8;--text:#0D1B2E;--muted:#4A6880;--dim:#C0D0E0;
   --shadow:0 6px 24px rgba(0,40,100,.1);
 }}
 :root[data-theme="light"]{
-  --bg:#ECF2FF;--surface:#FFFFFF;--card:#F3F8FF;--cardhi:#E4EFFF;
+  --bg:#ECF2FF;--gold-ink:#6b4500;--purple:#6d4bd8;--blue:#1f62c4;--green:#1b7a37;--teal:#0a7672;--orange:#b04c08;--red:#c93030;--surface:#FFFFFF;--card:#F3F8FF;--cardhi:#E4EFFF;
   --border:#BFCFE8;--text:#0D1B2E;--muted:#4A6880;--dim:#C0D0E0;
   --shadow:0 6px 24px rgba(0,40,100,.1);
 }
@@ -66,7 +66,7 @@ input{font-family:inherit}
 
 /* ── HEADER ── */
 #hdr{
-  position:sticky;top:0;z-index:50;
+  position:sticky;top:var(--site-bar);z-index:50;
   background:var(--surface);border-bottom:2px solid var(--border);
   box-shadow:var(--shadow);
 }
@@ -75,7 +75,7 @@ input{font-family:inherit}
   display:flex;align-items:center;gap:8px;min-height:60px;flex-wrap:wrap;
 }
 #logo{
-  font-size:1.35rem;font-weight:900;color:var(--gold);
+  font-size:1.35rem;font-weight:900;color:var(--gold-ink);
   text-shadow:var(--gold-glow);letter-spacing:-.3px;white-space:nowrap;
   margin-right:4px;
 }
@@ -86,6 +86,9 @@ nav{display:flex;gap:4px;flex-wrap:wrap;padding:8px 0}
 }
 .nb:hover{background:var(--cardhi);color:var(--text)}
 .nb.on{background:var(--gold);color:#0D1B2E}
+
+#logo{padding-top:8px}
+@media(max-width:640px){#hdr{position:static}#hdr-inner{gap:0}nav{flex-wrap:nowrap;overflow-x:auto;width:100%}}
 
 /* ── MAIN ── */
 main{max-width:880px;margin:0 auto;padding:24px 16px;width:100%}
@@ -106,7 +109,7 @@ h2{font-size:clamp(1.15rem,3vw,1.45rem);font-weight:800;text-wrap:balance;line-h
 h3{font-size:1.05rem;font-weight:700}
 .eyebrow{
   font-size:.78rem;font-weight:800;letter-spacing:.12em;
-  text-transform:uppercase;color:var(--gold);margin-bottom:6px
+  text-transform:uppercase;color:var(--gold-ink);margin-bottom:6px
 }
 .sub{color:var(--muted);font-weight:600;margin-bottom:22px;font-size:.95rem}
 p.body{color:var(--muted);line-height:1.7}
@@ -122,7 +125,7 @@ p.body{color:var(--muted);line-height:1.7}
 .btn-gold:hover{box-shadow:0 6px 22px rgba(255,203,71,.45);transform:translateY(-1px)}
 .btn-ghost{background:var(--card);color:var(--text);border:2px solid var(--border)}
 .btn-ghost:hover{background:var(--cardhi)}
-.btn-teal{background:var(--teal);color:#0D1B2E}
+.btn-teal{background:#2DD4CF;color:#0D1B2E}
 .btn-teal:hover{box-shadow:0 4px 18px rgba(45,212,207,.4);transform:translateY(-1px)}
 .btn-purple{background:var(--purple);color:#fff}
 .btn-sm{padding:9px 16px;font-size:.88rem}
@@ -161,7 +164,7 @@ p.body{color:var(--muted);line-height:1.7}
 }
 .nd-comma{opacity:.45;font-weight:700}
 .nd-hl{
-  color:var(--gold);
+  color:var(--gold-ink);
   text-shadow:0 0 22px rgba(255,203,71,.55);
   position:relative;
 }
@@ -194,7 +197,7 @@ p.body{color:var(--muted);line-height:1.7}
 .pc-box.g-m{border-color:var(--teal);background:var(--teal-bg)}
 .pc-box.g-t{border-color:var(--blue);background:var(--blue-bg)}
 .pc-box.g-o{border-color:var(--green);background:var(--green-bg)}
-.pc-box.hl{border-color:var(--gold);background:var(--gold-bg);color:var(--gold)}
+.pc-box.hl{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
 .pc-sep{
   width:16px;height:52px;display:flex;align-items:center;justify-content:center;
   font-size:1.4rem;font-weight:900;color:var(--muted);opacity:.5;
@@ -245,7 +248,7 @@ p.body{color:var(--muted);line-height:1.7}
   border-radius:var(--r);border:2px solid var(--border);margin-top:14px;
 }
 .reveal-txt{
-  font-size:1.3rem;font-weight:800;color:var(--gold);margin-top:14px;
+  font-size:1.3rem;font-weight:800;color:var(--gold-ink);margin-top:14px;
   display:none;animation:fadeUp .35s ease;text-wrap:balance;
 }
 .reveal-txt.show{display:block}
@@ -312,11 +315,11 @@ p.body{color:var(--muted);line-height:1.7}
 .db-h{background:var(--purple-bg);border:2px solid var(--purple);color:var(--purple)}
 .db-th{background:var(--teal-bg);border:2px solid var(--teal);color:var(--teal)}
 .db-m{background:var(--red-bg);border:2px solid var(--red);color:var(--red)}
-.db-b{background:var(--gold-bg);border:2px solid var(--gold);color:var(--gold)}
+.db-b{background:var(--gold-bg);border:2px solid var(--gold);color:var(--gold-ink)}
 
 .ex-num{
   font-size:clamp(1.6rem,5vw,2.8rem);font-weight:900;
-  font-variant-numeric:tabular-nums;text-align:center;padding:12px;color:var(--gold);
+  font-variant-numeric:tabular-nums;text-align:center;padding:12px;color:var(--gold-ink);
 }
 .ex-row{
   background:var(--surface);border-radius:var(--r);padding:16px 18px;
@@ -349,7 +352,7 @@ p.body{color:var(--muted);line-height:1.7}
 .fcc{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
 .mt8{margin-top:8px}.mt12{margin-top:12px}.mt16{margin-top:16px}.mt20{margin-top:20px}
 .mb8{margin-bottom:8px}.mb12{margin-bottom:12px}.mb16{margin-bottom:16px}
-.tc{text-align:center}.g{color:var(--gold)}.muted{color:var(--muted)}.fw8{font-weight:800}
+.tc{text-align:center}.g{color:var(--gold-ink)}.muted{color:var(--muted)}.fw8{font-weight:800}
 .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 
 /* ── RESPONSIVE ── */
@@ -387,7 +390,7 @@ p.body{color:var(--muted);line-height:1.7}
 }
 .cc-slot.filled .cc-slot-hint{display:none}
 .cc-slot.filled::after{
-  content:',';font-size:2rem;font-weight:900;color:var(--gold);
+  content:',';font-size:2rem;font-weight:900;color:var(--gold-ink);
   line-height:1;position:absolute;bottom:6px;left:50%;transform:translateX(-50%);
 }
 .cc-slot.drop-active{background:var(--gold-bg)}
@@ -401,7 +404,7 @@ p.body{color:var(--muted);line-height:1.7}
   text-align:center;line-height:1.2;white-space:nowrap;
   user-select:none;
 }
-.cc-lzone:hover{border-color:var(--gold);background:var(--gold-bg);color:var(--gold)}
+.cc-lzone:hover{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink)}
 .cc-lzone.filled{border-style:solid;border-color:var(--teal);background:var(--teal-bg);color:var(--teal)}
 .cc-lzone.drop-active{border-color:var(--gold);background:var(--gold-bg)}
 .cc-lsep{display:inline-flex;align-items:center;justify-content:center;font-size:.9rem;color:var(--dim);font-weight:700;flex-shrink:0}
@@ -417,7 +420,7 @@ p.body{color:var(--muted);line-height:1.7}
   cursor:pointer;transition:all .15s;user-select:none;
 }
 .cc-ptool:hover:not(.used){border-color:var(--gold);background:var(--cardhi)}
-.cc-ptool.sel{border-color:var(--gold);background:var(--gold-bg);color:var(--gold);box-shadow:var(--gold-glow)}
+.cc-ptool.sel{border-color:var(--gold);background:var(--gold-bg);color:var(--gold-ink);box-shadow:var(--gold-glow)}
 .cc-ptool.used{opacity:.35;cursor:default;border-color:var(--dim)}
 
 .drag-ghost{
@@ -427,8 +430,10 @@ p.body{color:var(--muted);line-height:1.7}
   opacity:.9;transform:translate(-50%,-50%);display:none;
 }
 </style>
+<link rel="stylesheet" href="../../site/nav.css">
 </head>
 <body>
+<script src="../../site/nav.js"></script>
 
 <!-- Confetti canvas -->
 <canvas id="cfx"></canvas>
@@ -469,9 +474,9 @@ p.body{color:var(--muted);line-height:1.7}
   <!-- 1. What is place value -->
   <div class="card">
     <h2 style="margin-bottom:12px">🏠 What is Place Value?</h2>
-    <p class="body">Every digit in a number has a <strong style="color:var(--gold)">place</strong>. Its place tells you <em>what it is worth</em>. The same digit can mean different things depending on where it sits!</p>
+    <p class="body">Every digit in a number has a <strong style="color:var(--gold-ink)">place</strong>. Its place tells you <em>what it is worth</em>. The same digit can mean different things depending on where it sits!</p>
     <div style="margin-top:20px;text-align:center">
-      <div style="font-size:.9rem;font-weight:700;color:var(--muted);margin-bottom:10px">Look at the number <span style="color:var(--gold)">345</span>:</div>
+      <div style="font-size:.9rem;font-weight:700;color:var(--muted);margin-bottom:10px">Look at the number <span style="color:var(--gold-ink)">345</span>:</div>
       <div style="display:inline-flex;gap:14px;align-items:flex-start;justify-content:center;flex-wrap:wrap">
         <div style="text-align:center">
           <div class="dblock db-h">3</div>
@@ -488,7 +493,7 @@ p.body{color:var(--muted);line-height:1.7}
           <div style="font-size:.8rem;font-weight:800;color:var(--green);margin-top:5px">Ones<br><span style="font-size:.95rem">= 5</span></div>
         </div>
         <div style="font-size:2rem;font-weight:900;color:var(--muted);padding-top:4px">=</div>
-        <div style="font-size:2.4rem;font-weight:900;color:var(--gold);padding-top:2px">345</div>
+        <div style="font-size:2.4rem;font-weight:900;color:var(--gold-ink);padding-top:2px">345</div>
       </div>
     </div>
   </div>
@@ -496,7 +501,7 @@ p.body{color:var(--muted);line-height:1.7}
   <!-- 2. Groups of three -->
   <div class="card">
     <h2 style="margin-bottom:12px">👥 Numbers Live in Groups of Three</h2>
-    <p class="body">Big numbers are split into <strong style="color:var(--gold)">groups of 3 digits</strong>, each group has its own name. Colour shows which group each digit belongs to!</p>
+    <p class="body">Big numbers are split into <strong style="color:var(--gold-ink)">groups of 3 digits</strong>, each group has its own name. Colour shows which group each digit belongs to!</p>
     <div class="lc-wrap mt16" id="learn-chart"></div>
   </div>
 
@@ -509,14 +514,14 @@ p.body{color:var(--muted);line-height:1.7}
         <div style="font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:4px">Hard to read:</div>
         <div style="font-size:2.2rem;font-weight:900;color:var(--muted);font-variant-numeric:tabular-nums">4582917</div>
       </div>
-      <div style="font-size:2rem;color:var(--gold)">→</div>
+      <div style="font-size:2rem;color:var(--gold-ink)">→</div>
       <div style="text-align:center">
         <div style="font-size:.8rem;font-weight:700;color:var(--green);margin-bottom:4px">Easy to read:</div>
-        <div style="font-size:2.2rem;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums">4,582,917</div>
+        <div style="font-size:2.2rem;font-weight:900;color:var(--gold-ink);font-variant-numeric:tabular-nums">4,582,917</div>
       </div>
     </div>
     <div style="margin-top:14px;background:var(--surface);border-radius:var(--r);padding:12px 16px;font-size:.92rem;font-weight:700;color:var(--muted)">
-      📍 <span style="color:var(--gold)">4</span> million &nbsp;|&nbsp; <span style="color:var(--teal)">582</span> thousand &nbsp;|&nbsp; <span style="color:var(--green)">917</span> ones
+      📍 <span style="color:var(--gold-ink)">4</span> million &nbsp;|&nbsp; <span style="color:var(--teal)">582</span> thousand &nbsp;|&nbsp; <span style="color:var(--green)">917</span> ones
     </div>
   </div>
 
@@ -535,10 +540,10 @@ p.body{color:var(--muted);line-height:1.7}
       <div style="background:var(--surface);border-radius:var(--r);padding:14px 16px;border:1.5px solid var(--border)">
         <div style="font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--teal);margin-bottom:6px">Step-by-step: 7,345,291</div>
         <div style="font-size:.95rem;font-weight:700;color:var(--muted);line-height:2">
-          1️⃣ &nbsp;<strong style="color:var(--red)">7</strong> → "seven" → +million → <strong style="color:var(--gold)">seven million</strong><br>
-          2️⃣ &nbsp;<strong style="color:var(--teal)">345</strong> → "three hundred forty-five" → +thousand → <strong style="color:var(--gold)">three hundred forty-five thousand</strong><br>
+          1️⃣ &nbsp;<strong style="color:var(--red)">7</strong> → "seven" → +million → <strong style="color:var(--gold-ink)">seven million</strong><br>
+          2️⃣ &nbsp;<strong style="color:var(--teal)">345</strong> → "three hundred forty-five" → +thousand → <strong style="color:var(--gold-ink)">three hundred forty-five thousand</strong><br>
           3️⃣ &nbsp;<strong style="color:var(--green)">291</strong> → "two hundred ninety-one" → (no "ones"!)<br>
-          ✅ &nbsp;"<strong style="color:var(--gold)">seven million three hundred forty-five thousand two hundred ninety-one</strong>"
+          ✅ &nbsp;"<strong style="color:var(--gold-ink)">seven million three hundred forty-five thousand two hundred ninety-one</strong>"
         </div>
       </div>
     </div>
@@ -572,7 +577,7 @@ p.body{color:var(--muted);line-height:1.7}
   </div>
 
   <div class="card" id="pvc-card">
-    <div class="tc muted" style="font-size:.88rem;font-weight:700;margin-bottom:4px">Which place is the <span style="color:var(--gold)">golden digit</span> in?</div>
+    <div class="tc muted" style="font-size:.88rem;font-weight:700;margin-bottom:4px">Which place is the <span style="color:var(--gold-ink)">golden digit</span> in?</div>
     <div class="numdisp" id="pvc-num">–</div>
     <div class="pc-wrap"><div class="pc-grid" id="pvc-chart"></div></div>
 
@@ -1462,7 +1467,7 @@ function renderLevel(){
   var acc=totalQ>0?Math.round(totalC/totalQ*100):0;
   var html3='';
   html3+='<div class="fc" style="gap:24px;flex-wrap:wrap;margin-bottom:12px">';
-  html3+='<div style="text-align:center"><div style="font-size:2rem;font-weight:900;color:var(--gold)">'+S.pvcPts+S.rncPts+'</div><div class="muted" style="font-size:.82rem;font-weight:700">Total Points</div></div>';
+  html3+='<div style="text-align:center"><div style="font-size:2rem;font-weight:900;color:var(--gold-ink)">'+S.pvcPts+S.rncPts+'</div><div class="muted" style="font-size:.82rem;font-weight:700">Total Points</div></div>';
   html3+='<div style="text-align:center"><div style="font-size:2rem;font-weight:900;color:var(--teal)">'+totalQ+'</div><div class="muted" style="font-size:.82rem;font-weight:700">Questions Answered</div></div>';
   html3+='<div style="text-align:center"><div style="font-size:2rem;font-weight:900;color:var(--green)">'+acc+'%</div><div class="muted" style="font-size:.82rem;font-weight:700">Accuracy</div></div>';
   html3+='<div style="text-align:center"><div style="font-size:2rem;font-weight:900;color:var(--purple)">'+Math.max(S.pvcBest,S.rncBest)+'</div><div class="muted" style="font-size:.82rem;font-weight:700">Best Streak</div></div>';
@@ -1479,7 +1484,7 @@ function renderLevel(){
   BADGES.forEach(function(b){
     var earned=S.badges.indexOf(b.id)>=0;
     var style=earned
-      ?'border-color:var(--gold);color:var(--gold);background:var(--gold-bg)'
+      ?'border-color:var(--gold);color:var(--gold-ink);background:var(--gold-bg)'
       :'border-color:var(--dim);color:var(--dim)';
     bhtml+='<span class="badge" style="'+style+'">'+(earned?b.emoji:'🔒')+' '+b.label+'</span>';
   });
