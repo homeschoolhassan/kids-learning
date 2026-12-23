@@ -57,7 +57,7 @@
       });
       box.classList.add('kl-opts');
       msg.textContent = '';
-      if (!G1.canSpeak || q.querySelector('.g1-quiet')) return;
+      if (q.querySelector('.g1-quiet')) return;
       var hear = G1.button('🔊 Read it to me', function () { G1.say([q.querySelector('legend').textContent].concat([].slice.call(box.children))); }, null, 'g1-quiet');
       q.insertBefore(hear, box);
     });
@@ -84,7 +84,6 @@
 
   /* ---------- reading aloud ---------- */
   var speaking = null;
-  G1.canSpeak = !!window.speechSynthesis;
   /* How a voice should say what is only clear to the eye: letter sounds, signs and pictures. */
   var SOUND = {
     a: 'ah', b: 'buh', c: 'kuh', d: 'duh', e: 'eh', f: 'fuh', g: 'guh', h: 'huh', i: 'ih', j: 'juh', k: 'kuh', l: 'luh', m: 'muh', n: 'nuh', o: 'aw',
@@ -121,35 +120,24 @@
     });
     return out;
   }
-  var queue = [];
-  function voice(text, lang) {
-    var u = new SpeechSynthesisUtterance(text);
-    u.lang = lang || 'en-CA';
-    u.rate = 0.9;
-    queue.push(u); /* some browsers forget a voice line that nothing points to, and then it never ends */
-    return u;
-  }
+  /* The voice itself is window.Voice, from site/voice.js. It loads after the page does. */
   function hush() {
-    window.speechSynthesis.cancel();
-    queue = [];
+    if (window.Voice) Voice.stop();
     [].forEach.call(document.querySelectorAll('.g1-said'), function (e) { e.classList.remove('g1-said'); });
   }
   G1.hush = hush;
   /* Reads a list aloud, one thing after another. Things on the page light up while they are read.
      French words get a French voice: those the lessons teach, and anything inside « ». */
   G1.say = function (list, onend) {
-    if (!G1.canSpeak) return;
     hush();
-    var lines = G1.lines(list);
-    lines.forEach(function (line, i) {
-      var u = voice(line.text, line.lang);
-      u.onstart = function () { if (line.on) line.on.classList.add('g1-said'); };
-      u.onend = u.onerror = function () {
-        if (line.on) line.on.classList.remove('g1-said');
-        if (onend && i === lines.length - 1) onend();
+    if (!window.Voice) { if (onend) onend(); return; }
+    Voice.say(G1.lines(list).map(function (line) {
+      return {
+        text: line.text, lang: line.lang,
+        onstart: function () { if (line.on) line.on.classList.add('g1-said'); },
+        onend: function () { if (line.on) line.on.classList.remove('g1-said'); }
       };
-      window.speechSynthesis.speak(u);
-    });
+    }), { onend: onend });
   };
   /* What G1.say reads for a list, line by line: { text, lang, on, raw }. raw is the text as the page shows it. */
   G1.lines = function (list) {
@@ -195,11 +183,10 @@
   /* For children who can't read yet: read every question aloud. Remembered for all the subjects. */
   G1.reading = function (on) {
     if (on !== undefined) write('g1read', on ? '1' : '');
-    return G1.canSpeak && !!read('g1read');
+    return !!read('g1read');
   };
   /* The two reading buttons above a question. things(): what to read. */
   G1.reader = function (parent, things) {
-    if (!G1.canSpeak) return;
     function hear() { G1.say(things()); }
     G1.button('🔊 Read it to me', hear, parent, 'g1-quiet');
     var always = G1.button('', function () { if (G1.reading(!G1.reading())) hear(); else hush(); [].forEach.call(document.querySelectorAll('.g1-always'), label); }, parent, 'g1-quiet g1-always');
@@ -359,7 +346,7 @@
     var h = decodeURIComponent(location.hash).slice(1), i = h.indexOf('='), what = i < 0 ? h : h.slice(0, i), id = i < 0 ? '' : h.slice(i + 1);
     var card = what === 'lesson' && cardOf(id), extra = what === 'more' && extras.filter(function (x) { return x.key === id; })[0];
     if (view === 'home') homeY = window.scrollY;
-    if (G1.canSpeak) stopReading();
+    stopReading();
     var popup = document.querySelector('#gov .gov-x');
     if (popup) popup.click();
     app.textContent = '';
@@ -406,7 +393,7 @@
   var STEPS = [['learn', 'Learn'], ['play', 'Play'], ['check', 'Check'], ['practise', 'Practise']];
 
   function step(card, n) {
-    if (G1.canSpeak) stopReading();
+    stopReading();
     card.parentNode.dataset.g1step = STEPS[n][0];
     [].forEach.call(card.querySelectorAll('.g1-steps button'), function (b, i) { if (i === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
     var foot = card.querySelector('.g1-foot'), i = cards.indexOf(card);
@@ -476,13 +463,12 @@
       startCheck(card);
       var button = card.querySelector('.g1-top .g1-read');
       if (!button) return;
-      if (!G1.canSpeak) { button.hidden = true; return; }
       button.onclick = function () { readCard(card, button); };
     });
     app = el('div', '');
     app.id = 'g1-app';
     document.body.insertBefore(app, document.body.querySelector('header'));
-    if (G1.canSpeak) window.addEventListener('pagehide', stopReading);
+    window.addEventListener('pagehide', stopReading);
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     /* Day or night follows the choice made on the site's home page, then the device. */
     var theme = read('portal-theme');
