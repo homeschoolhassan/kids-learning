@@ -372,6 +372,7 @@
     var theme = read('portal-theme');
     if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
     else document.documentElement.removeAttribute('data-theme');
+    G1.keepOldScores();
     go();
     window.addEventListener('popstate', go);
     /* A link inside the older pages can open a lesson too; keep the address in step. */

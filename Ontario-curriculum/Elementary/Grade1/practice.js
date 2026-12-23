@@ -75,13 +75,20 @@
     });
   };
 
+  /* Questions worded alike ("What is 3 + 4?", "What is 5 + 2?") share one of 8 families, so a quiz doesn't fill up with them. */
+  function family(text) {
+    var words = text.replace(/[“"][^”"]*[”"]/g, '').replace(/[^A-Za-z ]/g, ' ').trim().split(/\s+/).slice(0, 4).join(' '), n = 0;
+    for (var i = 0; i < words.length; i++) n = (n * 31 + words.charCodeAt(i)) % 9973;
+    return n % 8;
+  }
+
   /* Every question for some strands at one level: the lessons' own, then the extra quiz questions. */
   function strandPool(strand, level) {
     var pool = [];
     Object.keys(G1.data).forEach(function (id) { if (!strand || G1.data[id].strand === strand) pool = pool.concat(G1.questions(id, level)); });
-    (G1.bank || []).forEach(function (r, i) {
+    (G1.bank || []).forEach(function (r) {
       if (r[6] !== level || (strand && r[5] !== strand)) return;
-      var q = { q: r[0], a: r[1], h: r[3], why: r[4], k: 'extra-' + r[5] + i % 8 }, tf = /^(True|False)$/.test(r[1]);
+      var q = { q: r[0], a: r[1], h: r[3], why: r[4], k: 'extra-' + r[5] + family(r[0]) }, tf = /^(True|False)$/.test(r[1]);
       if (tf) q.o = ['True', 'False'];
       else if (r[2]) q.o = shuffle([r[1]].concat(pick(r[2], level)));
       else if (level === 1 && /^\d+$/.test(r[1])) q.o = ask('', +r[1], near(+r[1], 1), 3).o; /* easy: choose the number instead of typing it */
@@ -97,6 +104,38 @@
     try { localStorage.setItem(key, JSON.stringify(s)); } catch (e) { /* private mode: just don't save */ }
   }
   G1.stars = function (key) { var s = read(key); return (s[1] || 0) + (s[2] || 0) + (s[3] || 0); };
+
+  /* Best scores from the quizzes these pages had before. A percentage at a known level becomes stars.
+     Points can't: the old quizzes gave them for speed and streaks too, so those are shown as they are. */
+  var BEFORE = {
+    math: function (star) {
+      var old = read('quiz_g1_best');
+      Object.keys(old).forEach(function (k) {
+        var p = k.split('_'), level = ['easy', 'medium', 'hard'].indexOf(p[0]) + 1;
+        if (level && old[k]) star(level, /^[B-F]$/.test(p[1]) ? p[1].toLowerCase() : 'all', old[k].pct);
+      });
+    },
+    lang: function (star) {
+      var old = read('language1_quiz').best || {};
+      [1, 2, 3].forEach(function (l) { if (old[l]) star(l, 'all', old[l].pct); });
+    },
+    arts: function () { var n = +read('arts1_quiz_best').pct; return n ? n + '%' : ''; },
+    hpe: function () { return points([read('hpe1_quiz_best')]); },
+    ss: function () { var old = read('ss1_quiz_best'); return points(Object.keys(old).map(function (k) { return old[k]; })); },
+    sci: function () {
+      var all = [];
+      ['easy', 'medium', 'hard', 'all'].forEach(function (d) { ['all', 'a', 'b', 'c', 'd', 'e'].forEach(function (s) { all.push(read('g1sci_quiz_best_' + d + '_' + s)); }); });
+      return points(all);
+    }
+  };
+  function points(list) { var n = Math.max.apply(null, [0].concat(list.map(Number).filter(isFinite))); return n ? n + ' points' : ''; }
+  var before = '';
+  G1.keepOldScores = function () {
+    if (BEFORE[G1.subject]) before = BEFORE[G1.subject](function (level, strand, percent) {
+      if (percent > 0) save('g1prac_' + G1.subject + '-quiz-' + strand, level, starsFor(percent / 100));
+    }) || '';
+  };
+  function starsFor(part) { return part >= 0.9 ? 3 : part >= 0.6 ? 2 : 1; }
 
   function levels(box, key, words, start) {
     var s = read(key), row = el('div', 'g1-levels', null, box);
@@ -173,7 +212,7 @@
     }
 
     function finish() {
-      var part = right / list.length, n = part >= 0.9 ? 3 : part >= 0.6 ? 2 : 1;
+      var part = right / list.length, n = starsFor(part);
       save(o.key, o.level, n);
       box.textContent = '';
       var end = el('div', 'kl-center', null, box);
@@ -214,6 +253,7 @@
       seg('How many questions?', [[5, '5'], [10, '10'], [20, '20'], [30, '30']], size, function (x) { size = x; });
       el('h2', '', 'Tap a level to start', box);
       levels(box, key(), function (l) { return ['', 'A gentle start', 'A bit more thinking', 'A real challenge'][l]; }, start);
+      if (before) el('p', 'kl-soft', 'Your best score in the earlier quiz: ' + before, box);
     }
     function start(level) { run(box, { level: level, list: choose(strandPool(strand, level), size), key: key(), again: start, menu: menu }); }
     menu();
