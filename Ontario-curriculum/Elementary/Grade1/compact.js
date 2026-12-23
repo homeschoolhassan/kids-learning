@@ -89,22 +89,41 @@
   var SOUND = {
     a: 'ah', b: 'buh', c: 'kuh', d: 'duh', e: 'eh', f: 'fuh', g: 'guh', h: 'huh', i: 'ih', j: 'juh', k: 'kuh', l: 'luh', m: 'muh', n: 'nuh', o: 'aw',
     p: 'puh', r: 'ruh', s: 'suh', t: 'tuh', u: 'uh', v: 'vuh', w: 'wuh', x: 'ks', y: 'yuh', z: 'zuh', sh: 'shuh', ch: 'chuh', th: 'thuh',
-    'ā': 'ay', 'ē': 'ee', 'ī': 'eye', 'ō': 'oh', 'ū': 'you', oi: 'oy'
+    'ā': 'ay', 'ē': 'ee', 'ī': 'eye', 'ō': 'oh', 'ū': 'you', oi: 'oy', 'ĕ': 'eh'
   };
   var SHAPE = { '🔴': ' red ', '🔵': ' blue ', '🟢': ' green ', '🔺': ' triangle ', '⭐': ' star ', '★': ' star ', '🌟': ' star ', '♥': ' heart ', '□': ' square ', '🌸': ' flower ', '🍭': ' lollipop ' };
+  /* Pictures that stand alone on a card. A clock is left out on purpose: its name is the answer. */
+  var PICTURE = { '🍌': 'banana', '🐶': 'dog', '🐱': 'cat', '🐟': 'fish', '🌙': 'moon', '🍎': 'apple', '🚗': 'car', '🍇': 'grapes', '🦷': 'tooth' };
   function sayable(text) {
-    text = text.replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ', '; }).replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
-      .replace(/→/g, ', then ').replace(/_+/g, ' blank ')
-      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d_?])/g, ' minus ').replace(/ \+ /g, ' plus ').replace(/ = \?/g, ' equals what?').replace(/ = /g, ' equals ')
-      .replace(/ \?(?= )/g, ' what').replace(/, \?$/, ', what?').replace(/(\d)¢/g, '$1 cents')
-      .replace(/🔴|🔵|🟢|🔺|⭐|★|🌟|♥|□|🌸|🍭/gu, function (x) { return SHAPE[x]; });
-    /* A picture next to words only repeats them. On its own it is the answer, and voices know the names of pictures. */
-    if (/[\p{L}\d]/u.test(text)) text = text.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}]/gu, '');
-    return text.replace(/([?!.…:,])\s*\./g, '$1').trim();
+    text = text.replace(/\.\.\.+/g, '…').replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ' '; })
+      .replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
+      .replace(/\b[A-Z]{2,}\b/g, function (w) { return /^(ABC?D?|AAB|TV|OK)$/.test(w) ? w : w.toLowerCase(); }) /* a voice may spell out words in capitals */
+      .replace(/^>$/, 'greater than').replace(/^<$/, 'less than').replace(/^=$/, 'equals')
+      .replace(/> means/g, 'This sign means').replace(/< means/g, 'This sign means').replace(/(^|[.,] )= means/g, '$1This sign means')
+      .replace(/→/g, ', then ').replace(/_+|□/g, ' blank ')
+      .replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/ [−-] (?=[\d?]| *blank)/g, ' minus ').replace(/ \+ /g, ' plus ').replace(/ ÷ /g, ' divided by ')
+      .replace(/ = \?/g, ' equals what?').replace(/([\d?]|blank *) = /g, '$1 equals ').replace(/ = (?=[\d]| *blank)/g, ' equals ').replace(/ = /g, ' means ').replace(/ ≠ /g, ' does not mean ').replace(/ · /g, '. ')
+      .replace(/ \?(?= )/g, ' what').replace(/, \?$/, ', what?').replace(/(\d)¢/g, '$1 cents').replace(/\b(\d+):00\b/g, "$1 o'clock").replace(/°C/g, ' degrees').replace(/~(?=\d)/g, 'about ')
+      .replace(/and\/or/g, 'or').replace(/ \/ /g, ', or ').replace(/([^\W\d]) ?\/ ?(?=\p{L})/gu, '$1 or ').replace(/ & /g, ' and ').replace(/([a-z])\+([a-z])/g, '$1 plus $2')
+      .replace(/🔴|🔵|🟢|🔺|⭐|★|🌟|♥|🌸|🍭/gu, function (x) { return SHAPE[x]; });
+    /* A picture next to words only repeats them. */
+    var bare = !/[\p{L}\d]/u.test(text);
+    return text.replace(/[\u{1F000}-\u{1FAFF}\u{2190}-\u{21FF}\u{2300}-\u{23FF}\u{25A0}-\u{2BFF}\u{3030}\u{FE0F}\u{200D}]/gu, function (x) { return bare && PICTURE[x] ? ' ' + PICTURE[x] + ' ' : ''; })
+      .replace(/\s+/g, ' ').replace(/ ([?!.…:,])/g, '$1').replace(/([?!.…:,])\.(?!\.)/g, '$1').trim();
+  }
+  /* One line at a time: sentences apart, and sounds to blend ("/c/ /a/ /t/") apart from the words around them. */
+  function sentences(text) {
+    var out = [];
+    text.replace(/([.!?…]["”’)]*) +(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').forEach(function (s) {
+      var sounds = s.match(/\/[^\s\/]+\//g) || [];
+      if (sounds.length > 1 || sounds[0] === s.trim()) s.split(/(\/[^\s\/]+\/)/).forEach(function (x) { out.push(x.replace(/^[\s,.]+$/, '').replace(/^\s*,/, '')); });
+      else out.push(s);
+    });
+    return out;
   }
   var queue = [];
   function voice(text, lang) {
-    var u = new SpeechSynthesisUtterance(sayable(text));
+    var u = new SpeechSynthesisUtterance(text);
     u.lang = lang || 'en-CA';
     u.rate = 0.9;
     queue.push(u); /* some browsers forget a voice line that nothing points to, and then it never ends */
@@ -115,30 +134,50 @@
     queue = [];
     [].forEach.call(document.querySelectorAll('.g1-said'), function (e) { e.classList.remove('g1-said'); });
   }
-  G1.speak = function (text, lang, onend) {
-    if (!G1.canSpeak) return;
-    hush();
-    var u = voice(text, lang);
-    if (onend) u.onend = onend;
-    window.speechSynthesis.speak(u);
-  };
+  G1.hush = hush;
   /* Reads a list aloud, one thing after another. Things on the page light up while they are read.
      French words get a French voice: those the lessons teach, and anything inside « ». */
-  G1.say = function (list) {
+  G1.say = function (list, onend) {
     if (!G1.canSpeak) return;
     hush();
+    var lines = G1.lines(list);
+    lines.forEach(function (line, i) {
+      var u = voice(line.text, line.lang);
+      u.onstart = function () { if (line.on) line.on.classList.add('g1-said'); };
+      u.onend = u.onerror = function () {
+        if (line.on) line.on.classList.remove('g1-said');
+        if (onend && i === lines.length - 1) onend();
+      };
+      window.speechSynthesis.speak(u);
+    });
+  };
+  /* What G1.say reads for a list, line by line: { text, lang, on, raw }. raw is the text as the page shows it. */
+  G1.lines = function (list) {
+    var out = [];
     list.forEach(function (x) {
       var on = x.nodeType ? x : null, text = on ? on.textContent : x;
       (isFrench(text, on) ? [text] : text.split(/(«[^»]*»)/)).forEach(function (part) {
-        if (!/[^\s.?]/.test(sayable(part))) return;
-        var french = part[0] === '«' || isFrench(part, on), u = voice(part.replace(/[«»]/g, ''), french ? 'fr-CA' : 'en-CA');
-        if (on) {
-          u.onstart = function () { on.classList.add('g1-said'); };
-          u.onend = u.onerror = function () { on.classList.remove('g1-said'); };
-        }
-        window.speechSynthesis.speak(u);
+        var lang = part[0] === '«' || isFrench(part, on) ? 'fr-CA' : 'en-CA';
+        sentences(part.replace(/[«»]/g, '')).forEach(function (s) {
+          var said = sayable(s);
+          if (/[\p{L}\d]/u.test(said)) out.push({ text: said, lang: lang, on: on, raw: s.trim() });
+        });
       });
     });
+    return out;
+  };
+  /* The same for a French text: speakers and choices ("content / contente") apart, and an English aside in English. */
+  G1.french = function (text) {
+    var out = [];
+    text.split(/(\([^)]*\?\)|[«»]| \/ |(?:^| )– )/).forEach(function (part) {
+      var aside = /^\((Who|What|Smaller|Where|How|Why)/.test(part);
+      if (part === ' / ') return;
+      sentences(part.replace(/[«»()]/g, '')).forEach(function (s) {
+        var said = sayable(s.replace(/_+/g, '…').replace(/ — /g, ', ').replace(/(\d) \$ ?/g, '$1 dollars. ')).replace(/^[\s.,?!…]+/, '');
+        if (/[\p{L}\d]/u.test(said)) out.push({ text: said, lang: aside ? 'en-CA' : 'fr-CA', on: null, raw: s.trim() });
+      });
+    });
+    return out;
   };
   /* A few words, such as "table", are the same in both languages: choices go by the ones beside them. */
   var french = null;
@@ -178,7 +217,7 @@
     if (was === button) return;
     speaking = button;
     button.textContent = '⏹ Stop';
-    G1.speak([].map.call(card.querySelectorAll('.g1-idea,.g1-learn li,.g1-try'), function (e) { return e.textContent; }).join(' '), 'en-CA', function () { if (speaking === button) stopReading(); });
+    G1.say([].slice.call(card.querySelectorAll('.g1-idea,.g1-learn li,.g1-try')), function () { if (speaking === button) stopReading(); });
   }
 
   /* ---------- the page ----------

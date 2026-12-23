@@ -3533,13 +3533,16 @@ Built around <i>The Ontario Curriculum, Grades 1–8: Language (2023)</i>. All w
  /* read aloud */
  var synth=('speechSynthesis' in window)?window.speechSynthesis:null;var speakingBtn=null;
  if(!synth){[].forEach.call(document.querySelectorAll('[data-speak]'),function(b){b.hidden=true;});}
- function stopSpeak(){if(synth&&speakingBtn){try{synth.cancel();}catch(e){}speakingBtn.classList.remove('on');speakingBtn.textContent='🔊 Read it to me';speakingBtn=null;}}
+ function stopSpeak(){if(synth&&speakingBtn){G1.hush();speakingBtn.classList.remove('on');speakingBtn.textContent='🔊 Read it to me';speakingBtn=null;}}
  function toggleSpeak(btn){
   if(!synth)return;if(speakingBtn===btn){stopSpeak();return;}stopSpeak();
-  var body=btn.closest('.blk').querySelector('.blk-body');var clone=body.cloneNode(true);
-  [].forEach.call(clone.querySelectorAll('textarea,.ta,.gridwrap,.drawbox'),function(n){n.remove();});
-  var txt=clone.innerText||clone.textContent||'';
-  try{var u=new SpeechSynthesisUtterance(txt);u.rate=0.9;u.lang='en-CA';u.onend=function(){stopSpeak();};synth.speak(u);speakingBtn=btn;btn.classList.add('on');btn.textContent='⏹ Stop reading';}catch(e){}
+  speakingBtn=btn;btn.classList.add('on');btn.textContent='⏹ Stop reading';
+  G1.say(blockLines(btn),function(){if(speakingBtn===btn)stopSpeak();});
+ }
+ /* the paragraphs, headings and list items of a block, without the boxes to write in */
+ function blockLines(btn){
+  var each='p,li,h4,h5,td,th,b.co-t';
+  return [].filter.call(btn.closest('.blk').querySelector('.blk-body').querySelectorAll(each),function(n){return !n.querySelector(each)&&!n.closest('.ta,.gridwrap,.drawbox');});
  }
  /* start */
  showStrand(load(K.strand,'start'),false);

@@ -111,7 +111,7 @@
         if (picked) picked[0].classList.remove('on');
         picked = [x, p];
         x.classList.add('on');
-        if (d.say || G1.reading()) G1.speak(p[0], d.say);
+        if (d.say || G1.reading()) G1.say([x]);
         say('Now tap its match.');
       }, a);
       if (Array.from(p[0]).length < 3) x.classList.add('pic'); /* a lone picture, such as a clock, needs to be big */
