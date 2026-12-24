@@ -1,0 +1,629 @@
+== g3-grid-maps | 3 | Mathematics | Shape, measurement and money | Maps with squares
+Captain Ada has buried her treasure on Turtle Island. She draws a map, so that she can find it again. On the map are a beach, a swamp, a tall palm tree and a cave. She puts an X on the spot. But when she comes back a year later, she has a problem. "Somewhere near the tree" is not good enough. She digs nine holes and finds nothing but crabs!
+
+What she needs is a grid. A grid is made of lines that go up and down and lines that go across. Together, they cut the map into squares. Along the bottom, she writes the letters A, B, C, D and E. Up the side, she writes the numbers 1, 2, 3, 4 and 5.
+
+Now each square has a name of its own. To find square C4, put one finger on the letter C. Move it up until you are beside the 4. The tree is in C4. The cave is in A5. The treasure is in D2. No other square on the map is called D2, so there can be no mistake.
+
+People have agreed to say the letter first and then the number. If everyone does it in the same way, no one gets lost.
+
+You can use a grid to tell someone how to move, too. To get from the tree in C4 to the treasure in D2, go one square to the right and two squares down. Is there another way? You could go down two squares first and then one to the right. You will end up in the same place. The path is different, but the end is the same.
+
+A map can tell you which way is north as well. North is most often at the top of the page. Then south is at the bottom, east is on the right, and west is on the left.
+
+You will see grids like this on maps of cities, zoos and parks. At the side, there may be a list that says, "Lions, B3." There is a game with hidden ships that uses a grid, too. A chessboard has letters and numbers for every square, so players can write down each move.
+
+Draw a map of your room on a grid. Hide something small. Then give the map to a friend, and say only a letter and a number. How many holes will they have to dig?
+* grid = lines that cross to make squares
+* treasure = gold, jewels or other things of great value
+* island = land with water all around it
+* buried = put under the ground
+* square = a shape with four equal sides and four square corners
+* north = the direction toward the top of most maps
+* different = not the same
+? Why does Captain Ada need a grid? | To tell exactly where the treasure is | To make the map pretty | To keep the crabs away | "Somewhere near the tree" is not good enough.
+? How do you find square C4? | Find C, and move up to 4 | Find 4, and count four letters | Start at the X | The letter comes first, and then the number.
+? How do you get from C4 to D2? | One right and two down | Two right and one down | One left and two up | C to D is one square, and 4 to 2 is two squares.
+? Which direction is most often at the top of a map? | North | East | South | East is on the right.
+? Who else uses squares with letters and numbers? | Chess players | Bakers | Swimmers | They can write down each move.
+& Draw a small grid map of your kitchen. What is in each square? | The door is in A1, the table is in C3, and the fridge is in E5. The cookies are in E4!
+
+== g3-area | 3 | Mathematics | Shape, measurement and money | Area with tiles
+Gabriel wants to cover the top of his desk with stickers. How many will he need? He could guess, or he could find the area.
+
+Area is how much space a flat shape covers. To measure it, we use squares, because they fit together with no gaps between them. If you used circles, there would be little holes everywhere.
+
+Gabriel's stickers are squares, and they are all the same size. He lays them down in neat rows. No gaps! No overlaps! There are 8 stickers in the first row. He can fit 5 rows. He could count every sticker, but he knows a faster way. 5 rows of 8 are 5 × 8, or 40. The area of his desk is 40 stickers.
+
+His friend Ivy does the same thing on her desk. She tells him, "My desk is 10 stickers." Is her desk smaller? No! It is the very same kind of desk. Her stickers are bigger, so she needs fewer of them. That is why people agreed to use squares of a standard size. One is the square centimetre. It is a square that is one centimetre long on each side, about as big as the nail on your little finger. For bigger things, such as a floor, we use the square metre.
+
+Do not mix up area with perimeter. The perimeter is the distance around the edge. If you put a frame around a picture, you need the perimeter. If you paint the whole picture, you need the area.
+
+Two shapes can have the same area and look very different. Take 12 square tiles. You can make a rectangle with 3 rows of 4. You can make one with 2 rows of 6, or one long row of 12. Each one covers 12 tiles. But if you walk around the edge of each, you will find that the long, thin one has the longest perimeter.
+
+What about shapes with odd edges, such as a leaf? Lay it on squared paper, and trace around it. Count all the whole squares. Then match up the parts of squares, two at a time, to make whole ones. Your answer will be an estimate, but it will be a good one.
+
+Find the area of this page in sticky notes. Then find the area of your hand in dried beans. Which one was easier to measure? Why?
+* area = how much space a flat shape covers
+* measure = to find the size of something
+* tiles = flat pieces used to cover floors or walls
+* centimetre = a small unit for measuring length
+* rectangle = a shape with four sides and four square corners
+* perimeter = the distance around the edge of a shape
+* stickers = pictures that stick to things
+? What is area? | How much space a flat shape covers | How far it is around the edge | How heavy a shape is | We measure it with squares.
+? Why do we use squares and not circles? | Squares leave no gaps | Squares are prettier | Circles are too small | There would be little holes between circles.
+? What is the area of 5 rows of 8 stickers? | 40 stickers | 13 stickers | 26 stickers | 5 × 8 is 40.
+? Why did Ivy need fewer stickers for the same kind of desk? | Her stickers were bigger | Her desk was smaller | She left big gaps | That is why we use squares of a standard size.
+? Which job needs the area? | Painting a whole wall | Putting a fence around a yard | Walking around a pond | Paint covers all of the space inside the edges.
+& Use 16 squares to make two different rectangles. How are they alike, and how are they different? | One has 4 rows of 4, and the other has 2 rows of 8. They have the same area, but the second one has a longer perimeter.
+
+== g3-kilometres | 3 | Mathematics | Shape, measurement and money | Kilometres
+"Are we there yet?" asks Simon. The car has just turned out of the driveway. "Not yet," says his mother. "It is 80 kilometres to the lake." Simon sighs. How far is that?
+
+You know that a centimetre is about as wide as your little finger. A metre is about as long as one very big step. But if you had to measure the way to the lake in steps, you would be busy for a long time. For long distances, we use kilometres.
+
+A kilometre is 1000 metres. The word part kilo means one thousand. We write km for short. If you walk at a steady speed, it takes about 12 to 15 minutes to go one kilometre. For many children, that is about 2000 steps.
+
+Here are some other ways to picture it. A long city bus is about 12 metres. You would need more than 80 of them, end to end, to make one kilometre. If you ran around a big running track two and a half times, that would be one kilometre as well.
+
+Look for kilometres on the road. A sign that says "Barrie 40" means that it is 40 kilometres to Barrie. A sign with a big number, such as 50, tells drivers how fast they may go. It means 50 kilometres in one hour.
+
+Now Simon can think about his trip. On the highway, the car goes about 80 kilometres in one hour. So it will take about one hour to get to the lake. After half an hour, they should be halfway, which is 40 kilometres. He watches the signs. 60, 50, 40. "Halfway!" he shouts.
+
+You have to choose a unit that fits what you want to measure. Use centimetres for a pencil. Use metres for a room. Use kilometres for the way to the next town. You could give the length of a pencil in kilometres, but it would be a silly number.
+
+What about really long distances? It is about 4500 kilometres from Vancouver to Halifax in a straight line, and it is much farther by road. It is about 384,000 kilometres to the moon.
+
+"How many minutes to the moon?" asks Simon. His mother turns up the music. "Look," she says. "I can see the lake!"
+* kilometre = one thousand metres
+* distances = how far it is from one place to another
+* highway = a wide main road between cities
+* steady = going on at the same speed without stopping
+* minutes = parts of an hour, with sixty in each hour
+* pencil = a tool for writing and drawing
+* thousand = ten hundreds
+? How many metres are in a kilometre? | 1000 | 100 | 10 | Kilo means one thousand.
+? About how long does it take to walk one kilometre? | 12 to 15 minutes | 1 or 2 minutes | 2 or 3 hours | For many children, it is about 2000 steps.
+? What does "50" on a big speed sign mean? | Drivers may go 50 kilometres in one hour | It is 50 metres to the next town | There are 50 cars on the road | It tells drivers how fast they may go.
+? What is the best unit for the length of a room? | Metres | Kilometres | Litres | Centimetres would work, but the number would be large.
+? The lake is 80 kilometres away. How far is halfway? | 40 kilometres | 20 kilometres | 60 kilometres | Half of 80 is 40.
+& What place is about one kilometre from your home? How could you find out? | The library may be one kilometre away. I could walk there and see if it takes about 12 to 15 minutes, or look at a map.
+
+== g3-grams | 3 | Mathematics | Shape, measurement and money | Grams and kilograms
+In one hand, hold a paper clip. In the other hand, hold a bag of sugar. Which one is heavier? That was too easy! But how much heavier is it? To answer that, we need to measure.
+
+We measure how heavy small things are in grams. A large paper clip is about 1 gram. So is a raisin. A nickel is about 4 grams, and an egg is about 50 grams. A small apple may be 150 grams.
+
+If you tried to weigh yourself in grams, the number would be huge. For heavier things, we use kilograms. One kilogram is 1000 grams. A litre of milk is about 1 kilogram. A cat may be 4 kilograms, and a big dog may be 30. For short, we write g for grams and kg for kilograms.
+
+A scientist would say that grams and kilograms measure mass. Mass is how much stuff there is in something. In everyday life, most people just say weight.
+
+To find the mass of something, you can use a balance scale. It works like a seesaw. Put an orange on one side. On the other side, add small weights until the two sides are level. Then add up the weights. If you used 100 g, 50 g and 20 g, the orange is 170 grams. You can also use a kitchen scale, which shows you the number.
+
+Do big things always have more mass? No! A beach ball is much bigger than a baseball, but it is lighter, because it is full of air. So do not trust your eyes. Pick things up, and feel them.
+
+Here is an old riddle. "Which is heavier, a kilogram of feathers or a kilogram of stones?" Many people shout, "Stones!" But a kilogram is a kilogram. They are just the same. The feathers would only take up a lot more room.
+
+Look at the food in your kitchen. Most of the boxes and cans have a number with g or kg after it. A box of pasta may say 500 g. How many of those boxes would make one kilogram? Two, because 500 and 500 make 1000.
+
+Find five things, and put them in order from the lightest to the heaviest. Make your guess first. Then use a scale to check. Did your hands tell you the truth?
+* gram = a unit for measuring how heavy small things are
+* kilogram = one thousand grams
+* heavier = having more weight
+* weigh = to find out how heavy something is
+* balance = to be steady, with both sides level
+* feathers = the light parts that cover a bird
+* lightest = having the least weight
+? How many grams are in a kilogram? | 1000 | 100 | 10 | Kilo means one thousand.
+? Which of these is about 1 gram? | A large paper clip | An egg | A cat | An egg is about 50 grams.
+? Which is heavier, a kilogram of feathers or a kilogram of stones? | They are the same | The stones | The feathers | The feathers would only take up more room.
+? Why is a beach ball lighter than a baseball? | It is full of air | It is smaller | It is made of stone | Big things do not always have more mass.
+? How many 500 g boxes make one kilogram? | 2 | 5 | 10 | 500 and 500 make 1000.
+& Would you use grams or kilograms for a mouse, a horse and a letter? | I would use grams for the mouse and the letter, and kilograms for the horse.
+
+== g3-litres | 3 | Mathematics | Shape, measurement and money | Litres and millilitres
+Anika and her brother are having an argument over lemonade. Her glass is tall and thin. His glass is short and wide. "You have more!" says Anika. "No, you have more!" says her brother. Who is right?
+
+You cannot tell just by looking. The tall glass seems to have more, because the lemonade comes up higher. But the short glass has more room from side to side. The only way to be sure is to measure.
+
+How much something can hold is called its capacity. We measure it in litres and millilitres. A carton of milk often holds 1 litre. A pail may hold 10 litres, and a bathtub may hold more than 150.
+
+For small amounts, we use millilitres. One litre is 1000 millilitres. A teaspoon holds 5 millilitres. A juice box holds about 200. A large glass holds about 250, so four of those glasses make one litre. We write L for litres and mL for millilitres.
+
+Now let us help Anika. She gets a measuring cup with lines on the side. She pours in her lemonade and sets the cup on a flat table. Then she bends down until her eyes are level with the top of the liquid. If you look from above, you may read the wrong line. It says 240 mL. She pours it back and measures her brother's. It says 240 mL, too. They have been arguing about nothing!
+
+Why does it matter? Think of medicine. If the label says 5 mL, you must have just 5 mL. A bit more could make you ill, and a bit less might not help. That is why a grown-up uses a special spoon or cup. Cooks need to measure as well. Too much milk will turn your pancakes into soup.
+
+You can guess if you know a few sizes by heart. Think, "It is about two juice boxes, so it is about 400 millilitres." Then measure it to see how close you were.
+
+Here is something to try in the bath or at the sink. Find three empty containers with different shapes. Which one do you think holds the most? Put them in order. Then fill each one with a small cup, and count how many cups it takes. Was the tallest one the winner? Anika could tell you that it might not be!
+* litre = a unit for measuring how much liquid there is
+* capacity = how much something can hold
+* liquid = something that flows, such as water or milk
+* carton = a box made of heavy paper or plastic
+* medicine = something used to make a sick person better
+* amounts = how much there is of things
+* glass = something to drink from
+? How many millilitres are in a litre? | 1000 | 100 | 250 | Four glasses of 250 mL make one litre.
+? What is capacity? | How much something can hold | How tall something is | How heavy something is | We measure it in litres and millilitres.
+? Why did Anika think that her brother had more? | His glass was a different shape | He drank some of hers | His lemonade was a different colour | You cannot always tell just by looking.
+? How should you read a measuring cup? | With your eyes level with the liquid | From high above | With your eyes closed | If you look from above, you may read the wrong line.
+? Which holds about 5 millilitres? | A teaspoon | A pail | A bathtub | A pail may hold 10 litres.
+& What would you measure in litres, and what would you measure in millilitres? | I would measure a fish tank in litres, and a dose of cough syrup in millilitres.
+
+== g3-time-minute | 3 | Mathematics | Shape, measurement and money | Telling time to the minute
+The train leaves at 8:47. Not at a quarter to nine, and not at ten to nine. If Farah gets there at 8:48, she will be standing on an empty platform. Sometimes, one minute matters a great deal.
+
+A clock with hands is called an analog clock. The short hand is the hour hand. The long hand is the minute hand. Around the edge are 60 small marks, one for each minute in an hour.
+
+Farah looks at the big clock on the wall. The short hand is between 8 and 9, so it is after eight, but it is not nine yet. She always reads the hour that has just passed. Now she looks at the long hand. It is a little past the 8. She counts by fives from the top. 5, 10, 15, 20, 25, 30, 35, 40. That gets her to the 8. Then she counts the small marks, one at a time. 41, 42. It is 8:42. She has five minutes to go.
+
+It is easy to mix up the hands. If you read the long hand as the hour, you will be very late or very early! Just remember that hour is the shorter word, and it goes with the shorter hand.
+
+A digital clock shows only numbers. It is quick to read. But a clock with hands lets you see how much of the hour has gone by and how much is left. You can see that 8:42 is not far from the top.
+
+What do a.m. and p.m. mean? There are 24 hours in a day, but the clock has only 12, so it goes around twice. From midnight until noon is a.m. From noon until midnight is p.m. You eat breakfast at 7:30 a.m. You may be in bed at 8:30 p.m.
+
+We can say the same time in more than one way. 8:42 is forty-two minutes past eight. It is also eighteen minutes to nine, because 42 and 18 make 60.
+
+At 8:47, just as the clock says, the train pulls out. Farah waves from the window. A man is running along the platform with one shoe on. What time do you think he thought it was?
+* minute = one of the sixty parts of an hour
+* clock = a thing that shows the time
+* hour = sixty minutes
+* midnight = twelve o'clock at night
+* noon = twelve o'clock in the middle of the day
+* breakfast = the first meal of the day
+* platform = the place where you stand to wait for a train
+? How many minutes are in an hour? | 60 | 24 | 12 | There are 60 small marks around the clock.
+? Which hand shows the hour? | The short one | The long one | Both together | The long hand shows the minutes.
+? The short hand is between 8 and 9. What is the hour? | 8 | 9 | 10 | Read the hour that has just passed.
+? When is p.m.? | From noon until midnight | From midnight until noon | Only at night | You may be in bed at 8:30 p.m.
+? What is another way to say 8:42? | Eighteen minutes to nine | Eighteen minutes past eight | Forty-two minutes to nine | 42 and 18 make 60.
+& What time do you wake up, eat lunch and go to bed? Write each time with a.m. or p.m. | I wake up at 7:15 a.m., I eat lunch at 12:20 p.m., and I go to bed at 8:35 p.m.
+
+== g3-how-long | 3 | Mathematics | Shape, measurement and money | How long did it take?
+Gus put a cake in the oven at 3:20. He took it out at 4:05. The recipe said to bake it for 35 minutes. When he opened the oven door, the cake was as black as a boot. How long had it been in there?
+
+The time from the start of something to its end is called elapsed time. You can work it out with a number line. Draw a line, and write 3:20 at one end and 4:05 at the other. Then jump from one to the other in easy steps.
+
+From 3:20, jump to the next hour, 4:00. That is 40 minutes, because 20 and 40 make 60. From 4:00, jump to 4:05. That is 5 minutes. Put the jumps together. 40 + 5 = 45. The cake was in the oven for 45 minutes. That is 10 minutes too long!
+
+Watch out for a mistake that many people make. You cannot take away 320 from 405 as if they were plain numbers. You would get 85, and that is wrong. An hour has 60 minutes, not 100.
+
+Sometimes you know the start and how long something takes, and you need the end. A film begins at 2:15, and it is 1 hour and 30 minutes long. Add the hour first. That makes it 3:15. Then add 30 minutes. It ends at 3:45.
+
+At other times, you know the end, and you have to work back. Gus's soccer game is at 10:00. It takes him 20 minutes to get there and 15 minutes to get ready. When must he start to get ready? 20 and 15 make 35 minutes. Count back 35 minutes from 10:00. That is 9:25.
+
+Longer things are measured in other units. The time from one birthday to the next is 1 year. That is 12 months, or about 52 weeks. School holidays may last for some weeks. A hiccup lasts less than a second.
+
+Have you noticed that time does not always feel the same? Ten minutes of play goes by in a flash. Ten minutes at the dentist seems to take all day. The clock does not agree. It ticks at the same speed no matter what.
+
+The next day, Gus made another cake. This time, he set a timer. He put the cake in at 3:20. At what time did the timer ring?
+* elapsed = gone by, when you speak of time
+* recipe = directions for making food
+* oven = the hot box in which food is baked
+* second = a very short time, one sixtieth of a minute
+* months = the twelve parts of a year
+* another = one more
+* begins = starts
+? What is elapsed time? | The time from the start to the end | The time on the clock now | The time when you wake up | You can find it with a number line.
+? How long was the cake in the oven? | 45 minutes | 35 minutes | 85 minutes | 40 minutes to 4:00, and 5 more.
+? Why can you not just take 320 from 405? | An hour has 60 minutes, not 100 | The numbers are too large | You should always add | You would get 85, and that is wrong.
+? A film begins at 2:15 and lasts 1 hour and 30 minutes. When does it end? | 3:45 | 3:15 | 2:45 | Add the hour, and then add 30 minutes.
+? The next cake goes in at 3:20 for 35 minutes. When is it done? | 3:55 | 4:05 | 3:45 | 20 and 35 make 55.
+& Tell what time you started and ended something today. How long did it take? | I started to read at 4:10 and stopped at 4:50. It took 40 minutes.
+
+== g3-thermometer | 3 | Mathematics | Shape, measurement and money | Reading a thermometer
+On Monday morning, Talia looked out of the window and saw blue sky and bright sun. She ran outside in a T-shirt. One second later, she ran back in. "It is freezing!" she cried. Her eyes had told her one thing, but her skin told her another. She should have looked at the thermometer.
+
+A thermometer measures temperature, which is how hot or cold something is. In Canada, we measure it in degrees Celsius. We write a tiny circle and a letter C, as in 20 °C.
+
+There are some temperatures that are good to know by heart. Water freezes at 0 degrees. Water boils at 100 degrees. A nice room is about 20 degrees. The inside of your body is about 37 degrees. If it goes up to 39, you have a fever.
+
+Many thermometers have a thin tube with red liquid in it. When it gets warmer, the liquid takes up more room, so it climbs up the tube. When it gets colder, it takes up less room, so it goes down. To read it, look at the number beside the top of the red line. Check the scale first. Each small line may stand for 1 degree, or it may stand for 2.
+
+What happens when it is colder than zero? The numbers keep going down, below the 0. We call them negative numbers, and we write a short line in front of them. We say, "Minus five," or, "Five below zero." Here is the tricky part. The farther down you go, the colder it is. So minus 20 is much colder than minus 5, even though 20 looks like a bigger number.
+
+On Monday, Talia's thermometer said minus 8. By noon on Tuesday, it said 3 degrees. How much warmer was it? From minus 8 up to 0 is 8 degrees. From 0 up to 3 is 3 more. That makes 11 degrees.
+
+Wind can make you feel even colder than the number shows. This is called the wind chill. On a day with a strong wind, bare skin can freeze in minutes. So check the wind as well.
+
+Now Talia looks at the thermometer every day, and writes the number on a chart. Today it says 24. She puts on her T-shirt and opens the door. "That is more like it!" she says.
+* thermometer = a tool that measures how hot or cold it is
+* temperature = how hot or cold something is
+* degrees = the units on a thermometer
+* freezes = turns to ice
+* below = lower than
+* colder = having less heat
+* fever = when your body is hotter than it should be
+? What does a thermometer measure? | Temperature | Time | Weight | It tells how hot or cold something is.
+? At what temperature does water freeze? | 0 degrees | 20 degrees | 100 degrees | Water boils at 100 degrees.
+? Why does the red liquid go up when it is warm? | It takes up more room | It is trying to get out | Someone pours in more | When it is cold, it takes up less room.
+? Which is the coldest? | Minus 20 | Minus 5 | 0 | The farther down you go below zero, the colder it is.
+? How much warmer is 3 degrees than minus 8? | 11 degrees | 5 degrees | 8 degrees | 8 degrees up to zero, and 3 more.
+& What would you wear at minus 15, at 10 and at 30 degrees? | At minus 15, I would wear a snowsuit, a hat and mittens. At 10, I would wear a jacket. At 30, I would wear a T-shirt and a sun hat.
+
+== g3-skip-coins | 3 | Mathematics | Shape, measurement and money | Skip counting coins
+Crash! Omar's piggy bank has fallen off the shelf, and coins are rolling all over the floor. There are quarters under the bed and dimes behind the door. "Now I have to count them all," he groans. "It will take until bedtime."
+
+It does not have to take that long, if he does it in the right way. First, he sorts the coins into piles. He puts all the toonies together, then the loonies, the quarters, the dimes and the nickels. If you count a mixed-up pile, you have to stop and think at every coin.
+
+Next, he counts each pile by skip counting. That means to count in jumps of the same size. For the toonies, he counts by twos. 2, 4, 6. That is 6 dollars. For the loonies, he counts by ones. 1, 2, 3, 4. That makes 4 dollars.
+
+The quarters go up by twenty-fives. 25, 50, 75, 100. Four quarters make one dollar, so he puts them in little stacks of four. He has two full stacks, and three quarters are left over. That is 2 dollars and 75 cents.
+
+The dimes go up by tens. 10, 20, 30, 40, 50, 60. That is 60 cents. The nickels go up by fives. 5, 10, 15. That is 15 cents.
+
+Now he puts it all together. The dollars are easy. 6 and 4 and 2 make 12 dollars. Then he adds the cents. 75 and 60 make 135, and 15 more make 150. That is 1 dollar and 50 cents. So he has $13.50 in all.
+
+Here is another good tip. Start with the coins that are worth the most, and end with the ones that are worth the least. It is easier to add a little to a big number than a big number to a little one. Suppose that you have a loonie, a quarter, a dime and a nickel. Say, "1 dollar, 1.25, 1.35, 1.40."
+
+You can make the same amount in many ways. To pay 50 cents, you could use two quarters, or five dimes, or ten nickels. Can you find some more?
+
+Omar puts the coins into a jar with a lid. "This one will not break," he says. He puts it on the shelf and lets go. It is a good thing that the jar is made of plastic!
+* coins = round pieces of metal used as money
+* quarters = coins worth twenty-five cents
+* dimes = coins worth ten cents
+* nickels = coins worth five cents
+* dollars = the money used in Canada
+* count = to say numbers in order
+* plastic = a light material made in factories
+? Why does Omar sort the coins first? | So that he can count each pile in jumps | So that they look clean | So that he can hide them | In a mixed-up pile, you have to stop and think at every coin.
+? How do you skip count dimes? | By tens | By fives | By twenty-fives | 10, 20, 30, 40, and so on.
+? How many quarters make one dollar? | Four | Two | Ten | 25, 50, 75, 100.
+? How much are three toonies worth? | 6 dollars | 3 dollars | 5 dollars | 2, 4, 6.
+? Which coins is it best to start with? | The ones worth the most | The smallest ones | The shiny ones | It is easier to add a little to a big number.
+& Find three ways to make 75 cents. | Three quarters; two quarters, two dimes and a nickel; or seven dimes and a nickel.
+
+== g3-forces | 3 | Science | Matter, energy and structures | Forces
+Push a door, and it opens. Pull a drawer, and it slides out. Kick a ball, and it flies across the field. Squeeze some clay, and it changes shape. All day long, you are using forces.
+
+A force is a push or a pull. You cannot see a force, but you can see what it does. A force can make something start to move. It can make it speed up, slow down or stop. It can make it change direction, or bend it out of shape.
+
+Think of a hockey game. The puck is sitting still on the ice. A player hits it, and that push makes it move. Another player taps it, and it goes off in a new direction. The goalie sticks out a glove, and the puck stops. Each time that the puck changed what it was doing, there was a force.
+
+The stronger the force, the bigger the change. If you tap a toy car, it rolls slowly. If you give it a hard push, it goes faster and farther. It matters how heavy the thing is as well. Try to push an empty wagon, and then try to push it with your cousin inside. The full wagon needs a much bigger push.
+
+Some forces work only when things touch, such as when your foot kicks a ball. When things rub together, there is a force called friction, which slows them down. Other forces can work without touching. A magnet can pull a paper clip across a gap. Gravity pulls you back to the ground when you jump.
+
+Sometimes there are forces, but nothing moves. In a game of tug-of-war, two teams pull on a rope. If both teams pull just as hard, the rope stays where it is. We say that the forces are balanced. Then one player slips. Now one side is pulling harder than the other. The forces are not balanced any more, and everybody ends up in the mud!
+
+You are using balanced forces right now. Gravity is pulling you down, and your chair is pushing you up. If the chair stopped pushing, you would be on the floor.
+
+Look for forces as you get ready for bed. How many pushes can you find? How many pulls? Brushing your teeth has both of them.
+* force = a push or a pull
+* direction = the way that something is going
+* squeeze = to press hard
+* balanced = equal on both sides
+* gravity = the force that pulls things toward the Earth
+* magnet = something that pulls on iron and steel
+* rope = a thick, strong string
+? What is a force? | A push or a pull | A kind of ball | A fast car | You cannot see it, but you can see what it does.
+? What can a force do to something that is moving? | Speed it up, slow it down or turn it | Make it vanish | Change its name | The goalie's glove made the puck stop.
+? Why is a full wagon harder to push? | It is heavier | It has more wheels | It is painted | A heavier thing needs a bigger push.
+? Which force can work without touching? | The pull of a magnet | A kick | A tap with a stick | Gravity works without touching, too.
+? What happens in tug-of-war when the forces are balanced? | The rope stays where it is | The rope breaks | Both teams fall down | Both teams are pulling just as hard.
+& Name a push and a pull that you used today. What did each one do? | I pulled up my zipper, and it closed my coat. I pushed a chair, and it slid under the table.
+
+== g3-magnetic-poles | 3 | Science | Matter, energy and structures | Magnetic poles
+Lena has two toy trains with magnets on the ends. She rolls one up to the other. Click! They snap together. Then she turns one of them around and tries again. This time, the first train rolls away as if it were afraid. She tries to push them together, but something pushes back. She can feel it, but there is nothing to see. What is going on?
+
+Every magnet has two ends, called poles. One is the north pole, and the other is the south pole. The pull of a magnet is strongest at its poles.
+
+There is a simple rule. Poles that are different pull together, or attract. Poles that are the same push apart, or repel. So a north pole and a south pole will snap together. Two north poles will push each other away, and so will two south poles.
+
+What if you broke a magnet in half? You might think that you would have one piece that is all north and one that is all south. But that is not what happens. Each piece turns into a new magnet with a north pole and a south pole of its own!
+
+Our Earth is a giant magnet as well. Deep inside it is a lot of hot iron that moves. It gives the Earth two magnetic poles, one in the far north and one in the far south. That is how a compass works. The needle of a compass is a tiny magnet that can spin. It lines up with the Earth's magnetic poles, so one end points to the north. For hundreds of years, sailors used a compass to find their way across the sea when they could see no land.
+
+Some animals may be able to feel the Earth's magnetism. Scientists think that it helps robins and sea turtles to find their way on long trips.
+
+You can make a compass. Ask a grown-up to help you. Rub a needle with one end of a magnet about thirty times, always in the same direction. Then lay it on a small piece of cork, and float it in a bowl of water. It will turn slowly until it points north and south. Move the bowl around. The needle will turn back again.
+
+Keep strong magnets away from phones and bank cards. Never put a small magnet in your mouth, because it is very dangerous to swallow one.
+* magnet = something that pulls on iron and steel
+* poles = the two ends of a magnet, where it is strongest
+* attract = to pull closer
+* repel = to push away
+* compass = a tool that shows which way is north
+* needle = a thin, pointed piece of metal
+* sailors = people who work on ships
+? What do two north poles do? | Push apart | Pull together | Nothing at all | Poles that are the same repel.
+? Where is a magnet's pull the strongest? | At its poles | In the middle | On one side only | The poles are at the two ends.
+? What do you get if you break a magnet in half? | Two magnets, each with two poles | One north piece and one south piece | Two pieces that do not work | Each piece has a north pole and a south pole.
+? Why does a compass needle point north? | It lines up with the Earth's magnetic poles | The wind blows it | It follows the sun | The Earth is like a giant magnet.
+? Why is it dangerous to play with small magnets near your mouth? | You could swallow one | They taste bad | They could make you spin | A magnet that is swallowed can hurt you badly.
+& You are lost in the woods with a compass and a map. How could they help? | The compass shows me which way is north. Then I can turn the map to match, and see which way to walk.
+
+== g3-springs | 3 | Science | Matter, energy and structures | Springs and elastics
+Stretch a rubber band between two fingers, and let one end go. Snap! It jumps back to its old shape. Now do the same thing with a piece of string. Nothing happens. The string just hangs there. What does the rubber band have that the string does not?
+
+The rubber band is elastic. That means that when you stretch it or squash it, it tries to go back to the shape that it had before. As it does, it pushes or pulls. That is a force.
+
+When you stretch a rubber band, you use energy. The energy does not vanish. It is stored in the band, waiting. When you let go, the energy comes out as movement. That is how a slingshot can throw a stone, and how a toy plane with a twisted rubber band can fly across the room.
+
+A spring works the same way. Most springs are made of metal wire that has been wound around and around. You can press a spring, and it will push back. You can pull a spring, and it will pull back. The more you squash or stretch it, the harder it pushes or pulls.
+
+You will find springs in many places. There may be a tiny one in your pen. It lets the point pop in and out. There are springs in some beds and sofas, and in many trampolines. A car has big, strong springs near its wheels, so that you do not feel every bump in the road. A clothes peg has one that holds it shut.
+
+We can even use a spring to measure. In a spring scale, a hook hangs from a spring. If you put a bag of apples on the hook, it pulls the spring down. The heavier the bag is, the more the spring stretches. A pointer shows the number.
+
+But there is a limit. If you pull a spring too far, it will stay stretched and never go back. A rubber band will break. Old rubber bands get dry and snap easily, so keep them away from your eyes, and never shoot them at anyone.
+
+Your body has something like this, too. Behind your ankle is a strong cord that joins your muscle to your heel. It stretches a little and springs back as you run and jump. So the next time you leap over a puddle, thank your built-in springs!
+* elastic = able to go back to its shape after being stretched
+* spring = a piece of wire wound around that goes back to its shape
+* stretch = to pull something so that it gets longer
+* energy = the power to do things
+* stored = kept for later
+* rubber = a stretchy material used for tires and balls
+* metal = a hard, shiny material such as iron
+? What does elastic mean? | It goes back to its old shape | It never moves | It is made of metal | A rubber band is elastic, but a string is not.
+? Where does the energy go when you stretch a rubber band? | It is stored in the band | It vanishes | It goes into the floor | It comes out as movement when you let go.
+? What does a spring do when you press it? | Pushes back | Melts | Stays flat | The more you squash it, the harder it pushes.
+? How does a spring scale show that a bag is heavy? | The spring stretches more | The hook breaks | The spring gets shorter | The bag pulls the spring down.
+? What happens if you pull a spring too far? | It stays stretched | It gets stronger | It turns into string | There is a limit to how far it can go.
+& Find three things at home that have springs or elastic. What does each one do? | My socks have elastic, so they stay up. My pen has a spring that pops the point out. The clothes pegs have springs that hold them shut.
+
+== g3-strong-shapes | 3 | Science | Matter, energy and structures | Strong shapes
+Here is a challenge. Stand two cups on a table, a little way apart. Lay a sheet of paper across them like a bridge. Now put a small toy in the middle. The paper sags, and the toy falls. Can you make the paper stronger without adding anything to it?
+
+Yes, you can! Fold it back and forth, like a fan. Put it across the cups again. Now it can hold the toy, and maybe ten more. You did not change the paper. You changed only its shape. Shape can make things strong.
+
+If you look at the end of the folded paper, you will see a row of triangles. The triangle is one of the strongest shapes there is. Try this. Make a square out of four straws, and join the corners with tape. Push on one corner, and the square leans over and goes flat. Now make a triangle out of three straws. Push as hard as you like. It keeps its shape. The three sides hold one another in place.
+
+Builders know this. Look at a tall crane, a tower for power lines, or the roof of a barn. You will see triangles everywhere. If you want to make your square stronger, add one more straw from corner to corner. Now you have two triangles, and it will not lean.
+
+Another strong shape is the arch. An arch is curved like a rainbow. When something heavy sits on top, the push spreads out along the curve and goes down into the ground at each side. The Romans built bridges with stone arches two thousand years ago, and people still walk over some of them today.
+
+An egg is strong for the same reason. Its shell is very thin, but the curved ends spread out the push. That is why a hen can sit on her eggs without breaking them.
+
+What about a tube? Roll up a sheet of paper, and tape it. Stand it on its end, and lay a book on top. It holds! The stems of many plants are tubes, and so are the long bones of a bird.
+
+Cut open a cardboard box, and look at the edge. In between the flat sheets is a wavy one. It is full of tiny arches and gaps. It makes the box strong, but still light. Who knew that a cardboard box was so clever?
+* triangle = a shape with three sides
+* arch = a curved shape like a rainbow
+* bridge = something built to cross over water or a road
+* cardboard = thick, stiff paper used for boxes
+* builders = people who make houses and other buildings
+* tower = a tall, narrow building
+* stronger = able to hold more or do more
+? How can you make a sheet of paper hold more? | Fold it like a fan | Paint it | Make it wet | You change only its shape.
+? Why is a triangle strong? | Its three sides hold one another in place | It has no corners | It is heavier than a square | A square made of straws leans over and goes flat.
+? How can you stop a square of straws from leaning? | Add a straw from corner to corner | Take away a side | Use longer straws | Then it is made of two triangles.
+? How does an arch hold up something heavy? | The push spreads out along the curve | It bends down flat | It bounces it back up | The push goes down into the ground at each side.
+? What is inside many cardboard boxes? | A wavy sheet between flat ones | A layer of sand | A stone arch | It makes the box strong but light.
+& Go for a walk, and look for triangles and arches in buildings. Where did you find them? | The roof of our house is a triangle. The door of the church has an arch at the top.
+
+== g3-bridges | 3 | Science | Matter, energy and structures | Bridges
+A log lies across a stream. A squirrel runs over it, and then a boy walks across with his arms held out. That log may be the oldest kind of bridge in the world. It is called a beam bridge.
+
+A beam bridge is just a flat piece that rests on something at each end. It is easy to build, but it cannot be too long. If it is, it will sag in the middle. To make it longer, builders add legs, called piers, to hold it up. Many of the bridges that you drive over on the highway are beam bridges.
+
+What if the water is deep, or a ship has to get through? Then you may need something else. An arch bridge has a curved part under it or over it. The push of the cars and trucks goes along the curve and into the ground at each side. Stone arches can last for thousands of years.
+
+For the very longest bridges, builders use cables. A suspension bridge has two tall towers. Thick steel cables hang from the tops of the towers in a long curve, and thin cables hang down from them to hold up the road. The Lions Gate Bridge in Vancouver was built in this way. It is long enough, and high enough, to let big ships pass underneath.
+
+There is another famous bridge in Canada. The Confederation Bridge joins Prince Edward Island to New Brunswick. It is almost 13 kilometres long! It takes about 12 minutes to drive over it. In winter, the sea around it is full of ice, so each pier has a cone-shaped shield that helps to break up the ice.
+
+A bridge has to hold itself up as well as the cars. It has to stand up to wind, ice and even earthquakes. In 1907, a huge bridge near Quebec City fell down while it was being built, and seventy-five workers died. The people who planned it had made mistakes about how heavy it would be. Since then, engineers have learned to check their work again and again.
+
+Can you build a bridge? Use straws, tape and string. Put two chairs half a metre apart, and see if your bridge can hold a cup with coins in it. Add one coin at a time. When it breaks, look closely at where it broke. That is what engineers do, and it tells you how to make the next one better.
+* bridge = something built to cross over water or a road
+* beam = a long, strong piece that holds things up
+* cables = thick, strong ropes made of metal
+* towers = tall, narrow buildings
+* engineers = people who plan and build things such as bridges
+* famous = known by many people
+* earthquakes = times when the ground shakes hard
+? What is a beam bridge? | A flat piece that rests on something at each end | A bridge that hangs from cables | A bridge shaped like a rainbow | A log across a stream is one kind.
+? What are piers? | Legs that hold up a bridge | Ropes on a ship | Rooms in a tower | They help a bridge to be longer.
+? What holds up the road on a suspension bridge? | Cables | Ice | Logs | The cables hang from tall towers.
+? Why do the piers of the Confederation Bridge have cone-shaped shields? | To help break up the ice | To make shade for fish | To stop the wind | In winter, the sea around it is full of ice.
+? What can you learn when a model bridge breaks? | Where it needs to be stronger | That bridges are not useful | How much string costs | Look closely at where it broke.
+& What kind of bridge would you build over a deep valley? Why? | I would build an arch or a suspension bridge, because it would be too hard to put tall piers in the middle.
+
+== g3-tall-buildings | 3 | Science | Matter, energy and structures | Tall buildings
+Look up, and keep looking up. The CN Tower in Toronto is more than 553 metres tall. If you could stack one hundred giraffes on top of one another, they would only just reach the top. When it was finished, in 1976, it was the tallest tower in the world.
+
+How do you build something so tall without it falling over? It begins under the ground. Every tall building needs a foundation, which is the part that holds it up from below. Workers dig a deep hole, and they fill it with concrete and steel. Sometimes, they go all the way down to solid rock. The taller the building, the stronger the foundation has to be.
+
+Long ago, walls had to be very thick at the bottom to hold up all the weight above them. So buildings could not go up very high. Then, in the late 1800s, people learned to make a frame out of steel beams. The frame does the hard work, like the skeleton in your body. The walls just hang on it, like skin, so they can be made of glass.
+
+There was another problem. Who would want to walk up forty floors? Elevators had been around for a while, but people were afraid that the rope would break. In the 1850s, a man named Elisha Otis showed a brake that would catch the elevator if the rope was cut. Now tall buildings made sense.
+
+What about the wind? High up, it blows very hard. A tall building is made to sway a little, like a tree. If it were too stiff, it could crack. You would hardly ever feel it. Some buildings have a huge weight near the top that swings the other way and keeps them steady.
+
+The shape matters, too. Many towers are wide at the bottom and narrow at the top. This makes them harder to tip over. You can test this. Build one tower of blocks that is wide at the base, and one that is thin all the way up. Then blow on them, or shake the table. Which one falls first?
+
+Today, the tallest building in the world is the Burj Khalifa in Dubai. It is more than 828 metres high. Someone, somewhere, is planning one that will be even taller. How would you like to be the person who washes the windows?
+* tower = a tall, narrow building
+* building = something with walls and a roof
+* foundation = the strong part under a building that holds it up
+* concrete = a mix of sand, stones and cement that gets very hard
+* skeleton = all the bones in a body
+* elevator = a small room that carries people up and down
+* steady = not shaking or moving
+? What does a foundation do? | Holds up the building from below | Keeps the rain out | Lets in light | The taller the building, the stronger it has to be.
+? What does a steel frame do for a building? | It works like a skeleton | It works like a blanket | It makes the building heavier at the top | The walls just hang on it, like skin.
+? What did Elisha Otis show people? | A brake to make elevators safe | A way to make glass | How to climb forty floors | It would catch the elevator if the rope was cut.
+? Why is a tall building made to sway a little? | It could crack if it were too stiff | So that people can have fun | To scare the birds away | It moves in the wind like a tree.
+? Which tower is the hardest to tip over? | One that is wide at the bottom | One that is thin all the way up | One that is wide at the top | A wide base makes it steady.
+& Build the tallest tower you can with paper and tape. What helped it to stand up? | I made the bottom wide and rolled the paper into tubes. When I used flat paper, it bent and fell.
+
+== g3-bird-nests | 3 | Science | Matter, energy and structures | Bird nests as buildings
+Imagine that you have to build a house. You have no hammer, no nails and no hands. You have to carry everything in your mouth. The house must be strong enough to stand up to a storm, and soft enough for a baby. Oh, and you have only a week or so. Could you do it? A robin can.
+
+A robin starts with twigs and dry grass. She makes a cup shape, and then she lines it with mud. She sits in it and turns around and around, pressing with her chest, until the inside is smooth and round. When the mud is dry, it is hard, like a clay bowl. Last, she adds soft grass for the eggs to lie on. It may take her hundreds of trips.
+
+A nest is a structure, just like a house or a bridge. A structure has to hold a load. The load is the eggs, the chicks and the parent. It has to stay up when the wind blows, too. So birds choose their materials and their spot with care.
+
+Different birds have different plans. The Baltimore oriole weaves a bag that hangs from the end of a thin branch. A squirrel or a cat is too heavy to climb out that far. The barn swallow sticks little balls of mud to a wall, one at a time, as if it were laying bricks. A chimney swift glues twigs together with its own spit!
+
+Bald eagles build the biggest nests in Canada. They use sticks, and they add more to the same nest each year. After many years, a nest may be more than two metres wide, and it may weigh as much as a car.
+
+Some birds do not build at all. The killdeer lays its eggs on bare stones. The eggs have spots, so they look like stones, and it is hard to see them. A cowbird lays its eggs in the nest of another bird, and lets that bird do all the work!
+
+If you find a nest in the spring, stay back and do not touch it. In Canada, it is against the law to harm the nests or eggs of most wild birds. In the winter, you can look up into the bare trees and spot the old nests. Try to make one out of grass, twigs and mud. Then put in three small stones and give it a gentle shake. Would your eggs be safe?
+* nest = a place that a bird makes for its eggs
+* twigs = small, thin branches
+* structure = something that has been built
+* chimney = a tall pipe that lets smoke out of a building
+* materials = the things that something is made of
+* branch = a part that grows out from the trunk of a tree
+* weigh = to have a certain heaviness
+? What does a robin use to make its nest hard? | Mud | Spit | Stones | When it dries, it is like a clay bowl.
+? What is a load? | The weight that a structure has to hold | A song that a bird sings | A pile of worms | In a nest, it is the eggs, the chicks and the parent.
+? Why does an oriole hang its nest from a thin branch? | Heavy animals cannot climb out that far | It likes to swing | There is more mud there | A squirrel or a cat would be too heavy.
+? How does an eagle's nest get so big? | The eagle adds sticks every year | Many birds build it together | It grows like a tree | It may weigh as much as a car.
+? How are the killdeer's eggs kept safe? | They look like stones | They are in a deep hole | They are very hard | They have spots, so they are hard to see.
+& If you were a bird, where would you build your nest, and what would you use? | I would build it under a bridge, so that the rain could not reach it. I would use mud and grass, like a swallow.
+
+== g3-stability | 3 | Science | Matter, energy and structures | Balance and stability
+Stand up, and put your feet close together. Ask someone to give your shoulder a gentle push. You wobble! Now put your feet wide apart, and bend your knees a little. Ask for another push. This time, you hardly move. What changed?
+
+You have just made yourself more stable. Something is stable if it is hard to tip over. There are two things that matter the most.
+
+The first is the base, which is the part that touches the ground. A wide base is more stable than a narrow one. That is why a camera sits on three legs that spread out, and why a baby learning to walk keeps its feet far apart.
+
+The second is where the weight is. If most of the weight is down low, a thing is more stable. A racing car is low and wide, so it can go around corners fast. A tall truck that did the same thing could roll over. When you stand in a canoe, you lift your weight up high, and the canoe may tip. That is why you should sit down.
+
+Every object has a balance point. It is called the centre of gravity. If you put your finger under a ruler, right in the middle, the ruler will stay up. Move your finger to one side, and it falls. As long as the centre of gravity is above the base, a thing will stay up. When it goes past the edge of the base, over it goes!
+
+A tightrope walker often holds a long pole. The pole bends down at the ends, so it brings some of the weight lower. It also gives the walker more time to fix a wobble.
+
+You can see this at home. Take two empty plastic bottles. Fill one of them about one third full with water. Give each of them a little push at the top. The empty one falls over easily. The one with water in the bottom rocks and then stands up again. Now fill it right to the top. Is it still as hard to tip?
+
+Look at the things around you. Why does a floor lamp have a heavy base? Why is it a bad idea to put big, heavy books on the top shelf of a tall bookcase? Next time you are on a bus that starts to move, you will know just how to stand.
+* stable = hard to tip over
+* base = the bottom part that something stands on
+* narrow = not wide
+* weight = how heavy something is
+* balance = to be steady without falling
+* wobble = to move from side to side in a shaky way
+* bottles = containers for liquids, with narrow necks
+? What does stable mean? | Hard to tip over | Easy to push | Very tall | A wide base helps to make a thing stable.
+? Where should most of the weight be to make something stable? | Down low | Up high | Off to one side | A racing car is low and wide.
+? Why should you sit down in a canoe? | It keeps your weight low | It is good manners | You can see more fish | If you stand up, the canoe may tip.
+? When does a thing fall over? | When its centre of gravity goes past the edge of its base | When its base is too wide | When it is too heavy at the bottom | As long as the centre is above the base, it stays up.
+? Why does a floor lamp have a heavy base? | So that it does not tip | So that it gives more light | So that it is easy to carry | The weight is down low.
+& How should you stand on a moving bus? Why? | I should keep my feet wide apart, bend my knees and hold on. That gives me a wide base and keeps my weight low.
+
+== g3-stretchy | 3 | Science | Matter, energy and structures | Materials that stretch
+Pull on your sleeve. Does it stretch? Now pull on the leg of your jeans. Does that stretch? What about a shoelace, a leaf, a balloon, or a slice of cheese? Some materials stretch a lot, some stretch a little, and some do not stretch at all. They tear or snap.
+
+A material is what something is made of. When people make things, they have to pick a material that will do the job. A trampoline has to give when you land on it. A seat belt has to be strong and give only a little. If your seat belt stretched like a rubber band, it would not keep you safe!
+
+A scientist named Mr. Lopez tests materials for a sports company. Today, he is looking for a cloth for a new swimsuit. He has four kinds, and he wants to know which one stretches the most and still goes back to its shape.
+
+To make the test fair, he changes only one thing, the kind of cloth. Everything else has to stay the same. He cuts one strip from each cloth, and all the strips are 20 centimetres long and 2 centimetres wide. He clips the top of each one to a bar and hangs the same weight from the bottom. Then he measures how long each strip is.
+
+The cotton is now 21 centimetres. The wool is 23. The nylon is 22. The last one, which has spandex in it, is 34! Then he takes off the weights and measures again. The spandex goes back to 20. The wool stays at 22. It has been pulled out of shape.
+
+Which one should he choose? The one with spandex, of course. But what if he needed cloth for a backpack? Then he would not want one that stretches. A heavy book would make it sag to the ground.
+
+Some materials change when they get cold or old. Chewing gum is soft and stretchy when it is warm, but if you put it in the freezer, it snaps.
+
+Do your own test. Cut strips from an old sock, a plastic bag, a paper towel and a balloon. Make them all the same size. How will you make it a fair test? Write down your guess before you start. Good scientists do not hide it when their guess is wrong. That is when they learn the most.
+* material = what something is made of
+* stretch = to get longer when pulled
+* cloth = material used for making clothes
+* cotton = soft cloth made from a plant
+* measures = finds the size of something
+* fair = equal and right for all
+* balloon = a thin rubber bag filled with air
+? Why should a seat belt not stretch very much? | It would not keep you safe | It would be too hot | It would look odd | It has to be strong and give only a little.
+? How does Mr. Lopez make his test fair? | He changes only the kind of cloth | He uses a new weight each time | He tests only the best cloth | Everything else stays the same.
+? Which cloth stretched the most? | The one with spandex | The cotton | The wool | It went from 20 to 34 centimetres.
+? What happened to the wool when the weight came off? | It stayed a little longer than before | It went back to 20 centimetres | It broke in half | It had been pulled out of shape.
+? Why would he not use stretchy cloth for a backpack? | Heavy books would make it sag | It would be too strong | It costs nothing | The job tells you which material to pick.
+& What material would you choose for a tent, and what must it be able to do? | I would choose nylon. It is light and strong, it does not stretch much, and it can be coated to keep out the rain.
+
+== g3-earthquake-homes | 3 | Science | Matter, energy and structures | Earthquake-safe homes
+The dishes rattle. The lamp swings. For ten seconds, the whole house shakes as if a giant had picked it up. Then it stops. It was an earthquake.
+
+The outside of the Earth is a hard crust, and it is broken into huge pieces called plates. The plates move, but they move very slowly, only about as fast as your fingernails grow. Sometimes two plates get stuck. The push builds up and up until they slip. Then the ground shakes.
+
+Most earthquakes are so small that nobody feels them. A big one can knock down buildings, and that is what hurts people the most. We cannot stop earthquakes, and we cannot tell just when one will come. But we can make buildings that stand up to them.
+
+Heavy walls of brick or stone can crack and fall when the ground moves from side to side. So builders use materials that can bend a little, such as wood and steel. They put slanted beams, called braces, across the frame. The braces make triangles, and triangles are strong. They also bolt the house to its base, so that it cannot slide off.
+
+For some big buildings, engineers do something even more clever. They put the building on thick pads of rubber and steel. When the ground jerks, the pads bend and soak up some of the shaking. The building on top just rocks gently, like a boat.
+
+In Japan, where there are many earthquakes, there are wooden towers that are more than a thousand years old. They have a tall pole in the middle, and each floor can move a little by itself. When the ground shakes, the tower wiggles like a snake, and it does not fall.
+
+In Canada, the biggest risk is on the coast of British Columbia, but there can be earthquakes in Ontario and Quebec, too. If you ever feel one, remember three words. Drop, cover, hold on! Drop to the ground, get under a strong table, and hold on to it until the shaking stops.
+
+You can test a house of your own. Put some jelly in a flat pan, and let it set. Build a house of toothpicks and marshmallows on top. Now wiggle the pan. How could you make your house safer?
+* earthquake = a time when the ground shakes hard
+* crust = the hard outside part of the Earth
+* builders = people who make houses and other buildings
+* slanted = leaning to one side
+* rubber = a stretchy material used for tires and balls
+* engineers = people who plan and build things such as bridges
+* coast = the land beside the sea
+? What makes most earthquakes happen? | Plates in the Earth's crust slip | Strong winds blow | Heavy trucks drive by | The push builds up until the plates move.
+? Why are heavy brick walls a problem? | They can crack and fall | They bend too easily | They cost very little | Wood and steel can bend a little.
+? What do braces do? | Make strong triangles in the frame | Keep the house warm | Hold up the lamps | They are slanted beams.
+? What do pads of rubber and steel do? | Soak up some of the shaking | Stop the earthquake | Lift the building into the air | The building rocks gently, like a boat.
+? What should you do in an earthquake? | Drop, cover and hold on | Run outside right away | Stand beside a window | Get under a strong table until the shaking stops.
+& How would you make a toothpick house safer on wiggly jelly? | I would make the base wide, keep the house low, and add toothpicks from corner to corner to make triangles.
+
+== g3-tents-igloos | 3 | Science | Matter, energy and structures | Tents and igloos
+A snail carries its house on its back. People cannot do that, but some have come very close. If your family had to move many times a year to follow the animals that you hunt, what kind of home would you need?
+
+On the prairies, First Nations people such as the Blackfoot and the Cree lived in tipis. A tipi is a tall cone. The frame is made of long poles that are tied together near the top. Long ago, the cover was made of buffalo hides that had been sewn together. When it was time to move, a family could take it all down in less than an hour.
+
+The shape is very clever. The wind slides around a cone and does not push it flat. The base is wide, so it is hard to tip over. At the top is a hole with two flaps. People moved the flaps to let out the smoke from the fire and to keep out the rain.
+
+In the Arctic, there are no trees for poles. But there is a lot of snow! When Inuit hunters travelled in winter, they built an igloo. They cut blocks from hard, packed snow, and they laid them in a circle that went up and around, leaning in a bit more each time. A person who had learned the skill well could build one in about an hour.
+
+An igloo is a dome. Like an arch, a dome spreads out the weight, so it is very strong. A grown person can stand on top of a good one!
+
+But how can a house of snow be warm? Packed snow is full of tiny pockets of air, and air holds in heat, like the fluff in your winter coat. The heat of people's bodies and a small lamp can make it much warmer inside than it is outside. The bed is on a high shelf, because warm air rises.
+
+Today, most First Nations people and Inuit live in houses like yours. But many still put up tipis for special days, and some hunters still know how to build an igloo. Knowing how can save a life in a storm.
+
+What do a tipi and an igloo have in common? Each one was made from what the land gave, and each one fits the weather around it. What could you build with only the things that are outside your door?
+* igloo = a round house made of blocks of snow
+* poles = long, thin pieces of wood or metal
+* dome = a round roof shaped like half a ball
+* buffalo = a very large, wild animal with a shaggy coat
+* hunters = people who catch wild animals for food
+* shelf = a flat place to put things
+* weather = what it is like outside, such as sunny or rainy
+? Why was a tipi a good home for people who moved often? | It could be taken down quickly | It was made of heavy stone | It had many rooms | A family could do it in less than an hour.
+? How does the shape of a tipi help in the wind? | The wind slides around it | The wind lifts it up | The wind makes it spin | A cone also has a wide base.
+? Why did Inuit hunters build with snow? | There were no trees for poles | Snow is easy to paint | They wanted a cold house | There was a lot of hard, packed snow.
+? What keeps an igloo warm? | Tiny pockets of air in the snow | A big window | A stone floor | Air holds in heat, like the fluff in a winter coat.
+? Why is the bed in an igloo on a high shelf? | Warm air rises | To keep it away from bears | So that children cannot reach it | It is warmer up high.
+& How are a tipi and an igloo alike, and how are they different? | Both can be built quickly with what the land gives. A tipi is a cone with poles, and an igloo is a dome made of snow.
+
+== g3-crane | 3 | Science | Matter, energy and structures | How a crane lifts
+High above the street, a long yellow arm swings slowly across the sky. A bundle of steel beams hangs from it on a thin cable. The beams weigh as much as a truck, but the crane lifts them as if they were straws. How does it do that?
+
+Many cranes at building sites are tower cranes. The tall part is called the mast. It is made of steel bars that cross each other in triangles, so it is strong but not too heavy. Across the top is the long arm, called the jib. The operator, who runs the crane, sits in a tiny cab near the top. It can take ten minutes just to climb up the ladder to work!
+
+Why does the crane not tip over when it picks up something so heavy? Think of a seesaw. If one person sits at one end, it goes down. But if somebody sits at the other end, it can balance. On the short end of the arm, behind the cab, are big blocks of concrete. They are the counterweight. They balance the load at the other end. The bottom of the mast is also held down by a huge block of concrete in the ground.
+
+Now for the lifting. The cable goes over a wheel with a groove in it. This is called a pulley. With just one pulley, you can pull down on a rope to make something go up. If the cable goes around more than one pulley, it is even better. The load is shared by more parts of the cable, so the motor does not have to pull as hard. But it has to pull in a longer length of cable. You never get something for nothing!
+
+People have used cranes for a very long time. The ancient Greeks and Romans had them. They did not have motors, so men or animals walked inside a big wheel to turn it.
+
+Here is a puzzle. How does a tower crane get so tall? Often, it builds itself! It lifts up a new piece of its own mast, a special frame holds the top part up, and the piece slides into the gap.
+
+You can feel how a pulley helps. Tie a string to a small pail, and pass it over a smooth bar. Pull down, and the pail goes up. It is often easier to pull down than to lift up, because you can use your own weight. Now all you need is a yellow hat.
+* crane = a tall machine that lifts heavy things
+* pulley = a wheel with a groove for a rope
+* cable = a thick, strong rope made of metal
+* balance = to be steady without falling
+* load = something heavy that is carried or lifted
+* motor = a machine that makes things move
+* ladder = two poles with steps between them for climbing
+? Why is the mast made of bars that cross in triangles? | It is strong but not too heavy | It looks nice from below | It keeps the operator warm | Triangles are strong shapes.
+? What does the counterweight do? | Balances the load | Lifts the load | Turns on the lights | It works like a person on the other end of a seesaw.
+? What is a pulley? | A wheel with a groove for a rope | A heavy block | A long yellow arm | It lets you pull down to make something go up.
+? What happens when the cable goes around more pulleys? | The motor does not have to pull as hard | The load gets heavier | The cable gets shorter by itself | It has to pull in a longer length of cable.
+? How did cranes work long ago, with no motors? | People or animals turned a big wheel | They used the wind from birds | They did not lift anything | They walked inside the wheel.
+& Where have you seen something lifted? What kind of machine was used? | I saw a tow truck lift a car. It had an arm, a hook and a cable that a motor pulled in.
