@@ -43,7 +43,7 @@
           if (b.hasAttribute('data-ok')) {
             b.classList.add('right');
             [].forEach.call(box.children, function (x) { x.disabled = true; });
-            msg.textContent = missed ? '✓ You got it!' : '⭐ Right the first time!';
+            msg.textContent = (missed ? '✓ You got it!' : '⭐ Right the first time!') + (q.dataset.why ? ' ' + q.dataset.why : '');
             done++;
             if (!missed) firstTry++;
             if (done === questions.length) finish();
@@ -94,6 +94,7 @@
   /* Pictures that stand alone on a card. A clock is left out on purpose: its name is the answer. */
   var PICTURE = { '🍌': 'banana', '🐶': 'dog', '🐱': 'cat', '🐟': 'fish', '🌙': 'moon', '🍎': 'apple', '🚗': 'car', '🍇': 'grapes', '🦷': 'tooth' };
   function sayable(text) {
+    if (G1.course) text = G1.course.sayable(text);
     text = text.replace(/\.\.\.+/g, '…').replace(/\/([^\s\/]+)\//g, function (all, s) { return ' ' + (SOUND[s] || s) + ' '; })
       .replace(/[●▇]|(\p{Extended_Pictographic})\uFE0F?(\s*\1\uFE0F?)+/gu, '') /* things to count: saying each one gives the answer away */
       .replace(/[\p{L}\d]+/gu, function (w) { return !/^\p{Lu}{2,}$/u.test(w) || /^(ABC?D?|AAB|TV|OK)$/.test(w) ? w : w.toLowerCase(); }) /* a voice may spell out words in capitals */
@@ -113,7 +114,10 @@
   /* One line at a time: sentences apart, and sounds to blend ("/c/ /a/ /t/") apart from the words around them. */
   function sentences(text) {
     var out = [];
+    /* "St. Lawrence" is not the end of a sentence. Grade 1 keeps its old lines, which are recorded that way. */
+    if (G1.course) text = text.replace(/\b(Ste?|Mrs?|Ms|Dr)\. (?=\p{Lu})/gu, '$1.\u00a0');
     text.replace(/([.!?…]["”’)]*) +(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').forEach(function (s) {
+      s = s.replace(/\u00a0/g, ' ');
       var sounds = s.match(/\/[^\s\/]+\//g) || [];
       if (sounds.length > 1 || sounds[0] === s.trim()) s.split(/(\/[^\s\/]+\/)/).forEach(function (x) { out.push(x.replace(/^[\s,.]+$/, '').replace(/^\s*,/, '')); });
       else out.push(s);
@@ -131,6 +135,7 @@
   G1.say = function (list, onend) {
     hush();
     if (!window.Voice) { if (onend) onend(); return; }
+    if (G1.course) Voice.topic(G1.topic ? 'lesson-' + G1.subject + '-' + G1.topic : null);
     Voice.say(G1.lines(list).map(function (line) {
       return {
         text: line.text, lang: line.lang,
@@ -175,12 +180,12 @@
   /* A few words, such as "table", are the same in both languages: choices go by the ones beside them. */
   var french = null;
   function isFrench(text, on) {
-    if (G1.subject !== 'fr') return false;
+    if (!/fr$/.test(G1.subject)) return false;
     if (!french) {
       french = {};
       Object.keys(G1.data).forEach(function (id) {
-        G1.data[id].pairs.forEach(function (p) { french[p[0]] = true; });
-        G1.data[id].check.forEach(function (c) { if (/in French\?$/.test(c[0])) c.slice(1).forEach(function (x) { french[x] = true; }); });
+        (G1.data[id].words || G1.data[id].pairs).forEach(function (p) { french[p[0]] = true; });
+        G1.data[id].check.concat((G1.data[id].extra || []).map(function (x) { return [x.q, x.a].concat(x.others); })).forEach(function (c) { if (/in French\?$/.test(c[0])) c.slice(1).forEach(function (x) { french[x] = true; }); });
       });
     }
     return on ? [].every.call(on.parentNode.children, function (e) { return french[e.textContent]; }) : !!french[text];
@@ -250,14 +255,29 @@
   G1.open = function (id) { location.hash = 'lesson=' + id; };
 
   function strandName(strand) {
+    if (G1.course) return G1.course.strands[strand];
     var t = tabOf(strand), s = t.querySelector('.tab-en') || t;
     return s.textContent.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]/gu, '').replace(/^\s*(Strand )?[A-F]\d?\s*[·:]\s*|^\s*Strand [A-F]:\s*/, '').replace(/ & /g, ' and ').trim();
   }
   function titleOf(card) {
+    if (G1.course) return G1.data[idOf(card)].title;
     var b = find(page.lesson, idOf(card)), en = b.querySelector('.ln-en');
     var c = (en || b).cloneNode(true);
     [].forEach.call(c.querySelectorAll('[class*="num"]'), function (n) { n.remove(); });
     return c.textContent.replace(/^\s*\d+(?!D )\s*[.·]?\s*/, '').replace(/^[\s\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}]+/u, '').split(' — ')[0].trim();
+  }
+
+  /* The French under a title. */
+  function frenchOf(card) {
+    if (G1.course) return G1.data[idOf(card)].french;
+    var fr = find(page.lesson, idOf(card)).querySelector('[lang="fr"]');
+    return fr && fr.textContent;
+  }
+  /* Shows a lesson's own part of the page. */
+  function reveal(card) {
+    if (G1.course) { cards.forEach(function (c) { c.parentNode.hidden = c !== card; }); return; }
+    tabOf(strandOf(card)).click();
+    find(page.lesson, idOf(card)).click();
   }
 
   /* ---------- course home ---------- */
@@ -272,8 +292,8 @@
     el('span', 'kl-num', isDone(card) ? '✓' : String(n), x);
     var t = el('span', '', null, x);
     el('strong', '', titleOf(card), t);
-    var fr = find(page.lesson, idOf(card)).querySelector('[lang="fr"]');
-    if (fr) el('small', '', fr.textContent, t).lang = 'fr';
+    var fr = frenchOf(card);
+    if (fr) el('small', '', fr, t).lang = 'fr';
     if (isDone(card)) el('small', '', 'Done', t);
   }
   function drawHome() {
@@ -282,7 +302,7 @@
     [''].concat(strands).forEach(function (s) { stars += G1.stars('g1prac_' + G1.subject + '-quiz-' + (s || 'all')); });
     var hero = el('header', 'kl-hero', null, app);
     el('h1', '', page.name, hero);
-    el('p', '', ABOUT[G1.subject], hero);
+    el('p', '', G1.course ? G1.course.about : ABOUT[G1.subject], hero);
     var row = el('div', 'g1-herorow', null, hero);
     a('#lesson=' + idOf(now), (done || read('g1last_' + G1.subject) ? 'Carry on: ' : 'Start: ') + titleOf(now), row, 'kl-btn');
     a('#quiz', 'Take a quiz', row, 'g1-ghost');
@@ -307,6 +327,7 @@
     });
     var more = el('details', 'kl-more', null, main);
     el('summary', '', 'For grown-ups', more);
+    if (G1.course) { G1.course.grownUps(more, strands, lessonsIn, titleOf, idOf); return; }
     el('p', 'kl-soft', 'Word lists, skill checklists and planning notes. The full-length version of each lesson is at the bottom of that lesson, under “Want more?”.', more);
     var groups = {};
     extras.forEach(function (x) { (groups[x.group] = groups[x.group] || []).push(x); });
@@ -357,12 +378,12 @@
     app.textContent = '';
     var title = page.name;
     if (card) {
-      var mates = lessonsIn(strandOf(card)), fr = find(page.lesson, id).querySelector('[lang="fr"]');
+      var mates = lessonsIn(strandOf(card));
       view = 'lesson';
       title = titleOf(card);
-      drawTop(strandName(strandOf(card)) + ', lesson ' + (mates.indexOf(card) + 1) + ' of ' + mates.length, title, fr && fr.textContent);
-      tabOf(strandOf(card)).click();
-      find(page.lesson, id).click();
+      drawTop(strandName(strandOf(card)) + ', lesson ' + (mates.indexOf(card) + 1) + ' of ' + mates.length, title, frenchOf(card));
+      reveal(card);
+      G1.topic = id;
       write('g1last_' + G1.subject, id);
       step(card, 0);
     } else if (extra) {
@@ -388,7 +409,7 @@
     }
     document.documentElement.dataset.g1view = view;
     if (G1.subject === 'fr') document.body.classList.toggle('child-mode', view !== 'more');
-    document.title = (view === 'home' ? 'Grade 1 ' : title + ' · Grade 1 ') + page.name;
+    document.title = (view === 'home' ? '' : title + ' · ') + (G1.course ? G1.course.grade : 'Grade 1') + ' ' + page.name;
     window.scrollTo({ top: view === 'home' ? homeY : 0, behavior: 'instant' });
     var head = app.querySelector('h1');
     if (view !== 'home') head.focus({ preventScroll: true });
@@ -452,8 +473,9 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    if (G1.course) G1.course.build();
     cards = [].slice.call(document.querySelectorAll('.g1'));
-    page = PAGE[G1.subject];
+    page = G1.course || PAGE[G1.subject];
     if (G1.subject === 'fr') {
       G1.data = {};
       cards.sort(function (x, y) { return idOf(x)[2] < idOf(y)[2] ? -1 : idOf(x)[2] > idOf(y)[2] ? 1 : idOf(x).slice(3) - idOf(y).slice(3); });
@@ -462,7 +484,7 @@
       if (ctrls && play) play.insertBefore(ctrls, play.firstChild);
     }
     cards.forEach(function (c) { if (strands.indexOf(strandOf(c)) < 0) strands.push(strandOf(c)); });
-    findExtras();
+    if (!G1.course) findExtras();
     cards.forEach(function (card) {
       dress(card);
       startCheck(card);
@@ -472,7 +494,7 @@
     });
     app = el('div', '');
     app.id = 'g1-app';
-    document.body.insertBefore(app, document.body.querySelector('header'));
+    document.body.insertBefore(app, document.body.querySelector(G1.course ? 'main' : 'header'));
     window.addEventListener('pagehide', stopReading);
     if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
     /* Day or night follows the choice made on the site's home page, then the device. */

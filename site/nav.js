@@ -14,7 +14,7 @@
 (() => {
 if (window.KL) return;
 
-const G1 = 'Ontario-curriculum/Elementary/Grade1/';
+const G1 = 'Ontario-curriculum/Elementary/Grade1/', G3 = 'Ontario-curriculum/Elementary/Grade3/';
 const SUBJECTS = [
   { id: 'grade-1', name: 'Grade 1', color: '#c8402f',
     about: 'All seven Ontario curriculum subjects, taught lesson by lesson.',
@@ -27,7 +27,19 @@ const SUBJECTS = [
       { id: 'g1-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G1 + 'health-physical-education-grade1-guide.html', about: 'Moving, playing and staying healthy' },
       { id: 'g1-french', color: '#c8402f', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
     ],
-    later: ['Kindergarten', 'Grades 2 to 8', 'High school'] },
+    later: ['Kindergarten', 'High school'] },
+  { id: 'grade-3', name: 'Grade 3', color: '#0d6f8f',
+    about: 'The Ontario curriculum for Grade 3, taught lesson by lesson.',
+    courses: [
+      { id: 'g3-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G3 + 'language.html', about: 'Reading, writing, word building and grammar' },
+      { id: 'g3-math', color: '#0b7f78', name: 'Mathematics', icon: '3×4', path: G3 + 'mathematics.html', about: 'Numbers to 1000, times tables, fractions and data' },
+      { id: 'g3-science', color: '#2f7a3a', name: 'Science', icon: 'leaf', path: G3 + 'science.html', about: 'Plants, forces, strong structures and soils' },
+      { id: 'g3-social', color: '#5a4fc4', name: 'Social Studies', icon: 'globe', path: G3 + 'social-studies.html', about: 'Canada from 1780 to 1850, and Ontario today' },
+      { id: 'g3-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G3 + 'arts.html', about: 'Dance, drama, music and visual arts' },
+      { id: 'g3-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G3 + 'health.html', about: 'Moving well, staying safe and feeling good' },
+      { id: 'g3-french', color: '#c8402f', name: 'French', icon: 'é', path: G3 + 'french.html', about: 'A head start on the French of Grade 4' },
+    ],
+    later: ['Grades 4 to 8'] },
   { id: 'math', name: 'Math Games', color: '#1c67c4',
     about: 'Extra practice with numbers, as games.',
     courses: [

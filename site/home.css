@@ -31,7 +31,7 @@ main:focus { outline: none; }
 .orb { position: absolute; width: clamp(56px, 9vw, 110px); aspect-ratio: 1; border-radius: 50%; background: var(--orb); left: 6%; top: 28px; }
 .cloud { position: absolute; overflow: visible; fill: var(--cloud); opacity: .9; width: clamp(90px, 14vw, 190px); }
 .cloud.a { right: 5%; top: 34px; } .cloud.b { left: 20%; top: 130px; width: clamp(60px, 9vw, 120px); }
-.street { position: relative; } .village { position: relative; z-index: 0; display: grid; grid-template-columns: repeat(7, 1fr); padding: clamp(28px, 4vw, 56px) max(8px, calc(50% - 680px)) 0; }
+.street { position: relative; } .village { position: relative; z-index: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: clamp(28px, 4vw, 56px) max(8px, calc(50% - 680px)) 0; }
 .hills { position: absolute; left: 0; bottom: 0; width: 100%; height: 100%; }
 .village li { position: relative; }
 .village a { position: relative; z-index: 1; display: block; text-decoration: none; color: var(--ink); text-align: center; padding: 0 4px 18px; border-radius: 16px; }
@@ -41,7 +41,7 @@ main:focus { outline: none; }
 .sign { position: relative; display: inline-block; background: #fff; color: #16243f; font: 600 clamp(16px, 1.500vw, 20px)/1.1 Fredoka, Nunito, sans-serif; padding: 11px 14px; border-radius: 12px; box-shadow: 0 4px 0 var(--path-edge); margin-top: 12px; }
 @media (max-width: 860px) {
   .street { background: linear-gradient(transparent 200px, var(--grass) 200px); } .hills { top: 60px; bottom: auto; height: 220px; }
-  .village { grid-template-columns: repeat(4, 1fr); }
+  .village { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); }
   .village li:first-child { grid-column: span 2; } .village li:first-child .bld { max-width: 250px; }
   .village li:first-child a, .village li:nth-child(n) a { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; }
 }

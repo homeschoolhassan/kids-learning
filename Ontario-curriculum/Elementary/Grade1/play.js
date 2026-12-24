@@ -556,6 +556,9 @@
     draw();
   }];
 
+  /* The other grades add to these, in ../lessons/. */
+  G1.ACT = ACT; G1.HOW = HOW; G1.LAB = LAB; G1.slider = slider; G1.wrong = wrong;
+
   function slider(box, label, min, max, value, onchange) {
     var l = el('label', 'g1-slide', label, box), s = el('input', '', null, l);
     s.type = 'range'; s.min = min; s.max = max; s.step = 1; s.value = value;

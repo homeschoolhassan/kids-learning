@@ -13,6 +13,16 @@ return {
   <path d="M84 196v-46a16 16 0 0 1 32 0v46z" fill="#5b3140"/><path d="M88 196v-46a12 12 0 0 1 12-12v58z" fill="#7d4757"/><circle cx="96" cy="170" r="2" fill="#ffd24a"/>
   <g class="w"><path d="M24 128h15v26H24zM44 128h15v26H44zM141 128h15v26h-15zM161 128h15v26h-15z"/></g>
   <path d="M22 156h39v5H22zM139 156h39v5h-39z" fill="#fff3dc"/>`),
+'grade-3': wrap(`${tree(20, 170, 15)}
+  <path d="M30 104h140v92H30z" fill="#1f8fb0"/><path d="M128 104h42v92h-42z" fill="#146c88"/>
+  <path d="M24 98h152v9H24z" fill="#fff3dc"/>
+  <path d="M62 48h76v148H62z" fill="#38aecf"/><path d="M116 48h22v148h-22z" fill="#2492b3"/>
+  <path d="M54 48 100 14l46 34z" fill="#f2a03d"/><path d="M100 14l46 34h-30z" fill="#cf7f20"/>
+  <path d="M98 0h4v18h-4z" fill="#12485c"/><path d="M102 1c9-4 14 4 25 0v13c-11 4-16-4-25 0z" fill="#ffd24a"/>
+  <circle cx="100" cy="74" r="19" fill="#fff3dc"/><text x="100" y="84" font-size="28" font-family="Fredoka,Nunito,sans-serif" font-weight="600" text-anchor="middle" fill="#12485c">3</text>
+  <path d="M62 102h76v5H62z" fill="#fff3dc"/>
+  <g class="w"><path d="M38 118h16v22H38zM38 152h16v22H38zM146 118h16v22h-16zM146 152h16v22h-16zM72 116h14v22H72zM93 116h14v22H93zM114 116h14v22h-14z"/></g>
+  <path d="M82 196v-36a18 18 0 0 1 36 0v36z" fill="#12485c"/><path d="M86 196v-36a14 14 0 0 1 14-14v50z" fill="#1c6580"/><circle cx="96" cy="174" r="2" fill="#ffd24a"/>`),
 'math': wrap(`${tree(28, 168, 17)}
   <path d="M46 138h112v58H46z" fill="#2f7fe0"/><path d="M128 138h30v58h-30z" fill="#1f63b8"/>
   <path d="M58 84h92v54H58z" fill="#ffd24a"/><path d="M124 84h26v54h-26z" fill="#e6b02a"/>
