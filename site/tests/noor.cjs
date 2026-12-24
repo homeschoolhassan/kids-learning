@@ -38,6 +38,9 @@ const SIZES = { ipad: [1180, 688], tall: [820, 1030], phone: [390, 660], small: 
   const problems = [], kinds = new Set();
   const press = (p, s) => p.evaluate(s => { const e = [...document.querySelectorAll('.stage2 ' + s)].find(e => e.offsetParent && getComputedStyle(e).visibility !== 'hidden' && !e.disabled); if (e) e.click(); return !!e; }, s);
   const slot = p => p.evaluate(() => document.querySelector('.dots')?.getAttribute('aria-valuenow'));
+  /* Next must not work by a tap before a game is done, and the way back must be there */
+  async function next(p) { await p.waitForSelector('.stage2 .go:not(.later)', { timeout: 20000 }).catch(() => {}); if (!await p.locator('.stage2 .go:not(.later)').count()) await hold(p); else await press(p, '.go'); }
+  async function hold(p) { const r = await p.locator('.stage2 .go').boundingBox(); if (!r) return; await p.locator('.stage2 .go').scrollIntoViewIfNeeded(); const q = await p.locator('.stage2 .go').boundingBox(); await p.mouse.move(q.x + q.width / 2, q.y + q.height / 2); await p.mouse.down(); await p.waitForTimeout(1100); await p.mouse.up(); }
   async function solve(p, step) {
     for (let k = 0; k < 40; k++) {
       let kind = ''; for (let i = 0; i < 60 && !kind; i++) { kind = await kindOf(p); if (!kind) await p.waitForTimeout(50); }
@@ -59,16 +62,16 @@ const SIZES = { ipad: [1180, 688], tall: [820, 1030], phone: [390, 660], small: 
           if (i % 2) { const a = await b.boundingBox(), z = await p.locator('.build').boundingBox(); await p.mouse.move(a.x + a.width / 2, a.y + a.height / 2); await p.mouse.down(); await p.mouse.move(z.x + z.width / 2, z.y + z.height / 2, { steps: 5 }); await p.mouse.up(); } else await b.press('Enter'); }
         await p.waitForSelector('.foot:not(.wait) .go', { timeout: 9000 }).catch(() => { throw Error(`${step} ${kind}: the word was not finished`); });
         if (!shot.has(p.size + kind + '-done')) await snap(p, kind + '-done');
-        await press(p, '.go');
-      } else if (kind === 'slide') { const r = await p.locator('.slide2').boundingBox(), y = r.y + r.height / 2; await p.mouse.move(r.x + r.width - 12, y); await p.mouse.down(); await p.mouse.move(r.x + 6, y, { steps: 30 }); await p.mouse.up(); await p.waitForSelector('.foot:not(.wait) .go', { timeout: 5000 }); await press(p, '.go'); }
-      else if (kind === 'ring') { const r = await p.locator('.ring').boundingBox(); await p.mouse.move(r.x + r.width / 2, r.y + r.height / 2); await p.mouse.down(); await p.waitForSelector('.foot:not(.wait) .go', { timeout: 9000 }); await p.mouse.up(); await press(p, '.go'); }
-      else if (kind === 'echo') { await p.waitForTimeout(80); if (!solve.rec) { solve.rec = 1; await p.click('.recb'); await p.waitForTimeout(700); await press(p, '.recb'); await p.waitForSelector('.pillb:not([hidden]) >> text=Me'); } await press(p, '.go'); }
-      else if (kind === 'tapread') { while (await press(p, '.tapw.hint')); await press(p, '.go'); }
+        await next(p);
+      } else if (kind === 'slide') { const r = await p.locator('.slide2').boundingBox(), y = r.y + r.height / 2; await p.mouse.move(r.x + r.width - 12, y); await p.mouse.down(); await p.mouse.move(r.x + 6, y, { steps: 30 }); await p.mouse.up(); await p.waitForSelector('.foot:not(.wait) .go', { timeout: 5000 }); await next(p); }
+      else if (kind === 'ring') { const r = await p.locator('.ring').boundingBox(); await p.mouse.move(r.x + r.width / 2, r.y + r.height / 2); await p.mouse.down(); await p.waitForSelector('.foot:not(.wait) .go', { timeout: 9000 }); await p.mouse.up(); await next(p); }
+      else if (kind === 'echo') { await p.waitForTimeout(80); if (!solve.rec) { solve.rec = 1; await p.click('.recb'); await p.waitForTimeout(700); await press(p, '.recb'); await p.waitForSelector('.pillb:not([hidden]) >> text=Me'); } if (await p.locator('.go.later').count()) await hold(p); else await next(p); }
+      else if (kind === 'tapread') { while (await press(p, '.tapw.hint')); await next(p); }
       else if (kind === 'order') { while (await stay()) { const n = await p.locator('.tile2[data-t]:not(:disabled)').count(); if (!n) break; for (let i = 0; i < n; i++) await p.evaluate(i => document.querySelectorAll('.tile2[data-t]:not(:disabled)')[i]?.click(), i); } }
       else if (kind === 'spot') { while (await press(p, '.w[data-ok]:not(.done)')); }
       else if (await p.locator('.stage2 [data-ok]').count()) await press(p, '[data-ok]');
-      else await press(p, '.go');
-      while (await stay()) { await p.waitForTimeout(60); if (kind === 'learn') await press(p, '.go'); }
+      else await next(p);
+      while (await stay()) { await p.waitForTimeout(60); if (kind === 'learn') await next(p); }
       assert.notStrictEqual(await slot(p), at, `${step} ${kind}: stuck`);
     }
     throw Error(step + ': never ended');
@@ -106,7 +109,16 @@ const SIZES = { ipad: [1180, 688], tall: [820, 1030], phone: [390, 660], small: 
     const p = await open('ipad'); await p.click('.choice2 >> nth=2'); await solve(p, 'check'); await p.click('.cta'); await p.waitForFunction(() => location.hash === '#step/r1'); await p.context().close();
     console.log('starting: new, and further on, work');
   }
-  /* 4. Every step, on screens of every size */
+  /* 4. Next cannot be pressed by mistake */
+  if (!ONLY.length || ONLY.includes('next')) {
+    const p = await open('ipad', { v: 2, started: true, units: {}, settings: { voiceOn: false } }, '#step/l1'); await p.waitForSelector('.go.later');
+    for (let i = 0; i < 5; i++) await press(p, '.go'); assert.strictEqual(await slot(p), '0', 'tapping Next early does nothing');
+    await p.waitForSelector('.go:not(.later)'); await press(p, '.go'); await p.waitForSelector('canvas[data-ready]'); assert.strictEqual(await slot(p), '1');
+    await p.waitForTimeout(1500); await p.click('.go'); assert.strictEqual(await slot(p), '1', 'a tap does not skip drawing'); await snap(p, 'later');
+    await hold(p); await p.waitForTimeout(100); assert.strictEqual(await slot(p), '2', 'holding skips'); await p.click('.prev'); assert.strictEqual(await slot(p), '1', 'the back arrow goes back');
+    console.log('Next: early taps do nothing, holding skips, and back works'); await p.context().close();
+  }
+  /* 5. Every step, on screens of every size */
   const ids = await (async () => { const p = await open('ipad'); const l = await p.evaluate(async () => (await import('./js/path.js')).UNITS.map(u => u.id)); await p.context().close(); return l; })();
   const list = ONLY.length ? ids.filter(i => ONLY.includes(i)) : ids.filter(i => !/^r(7|8|9[0-3])|^r(9[5689]|1$|100|101)/.test(i)), names = Object.keys(SIZES);
   const done = { units: Object.fromEntries(ids.map(i => [i, { days: [], tries: 1, right: 1, skipped: true }])), started: true, v: 2, settings: { voiceOn: false } };

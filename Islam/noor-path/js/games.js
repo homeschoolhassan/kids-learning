@@ -34,10 +34,30 @@ export const nameOf = c => (LETTER_NAME[c] || c).replace(/ \(.*/, '');
 function ask(box, line, repeat, extra) {
   const head = el('div', { class: 'ask' }, btn('friend', 'Hear it again', HILAL + ICON.spk, () => repeat()), el('p', { text: text(line) }), extra);
   box.append(head);
-  repeat();
+  head.said = repeat();
   return head;
 }
-const nextBtn = turn => btn('go', 'Next', ICON.next, () => { fx('tap'); turn.next(); });
+// Next is easy to press by mistake. So it stays small and pale until the game is done, and then a tap works.
+// Before that, only pressing and holding it for a second skips the game.
+export function nextBtn(go, label = 'Next') {
+  const HOLD = 1000, born = Date.now(), press = typeof go === 'function' ? go : () => go.next();
+  let ready = false, timer = 0;
+  const b = el('button', { class: 'go later', type: 'button', 'aria-label': label + '. Press and hold to skip', html: ICON.next + '<small>Hold to skip</small>' });
+  const cancel = () => { clearTimeout(timer); timer = 0; b.classList.remove('holding'); };
+  const start = e => { if (ready || timer) return; e.preventDefault(); b.classList.add('holding'); timer = setTimeout(() => { cancel(); if (b.isConnected) { fx('tap'); press(); } }, HOLD); };
+  b.addEventListener('pointerdown', start);
+  ['pointerup', 'pointercancel', 'pointerleave', 'blur'].forEach(e => b.addEventListener(e, () => { if (timer) { cancel(); again(b, 'no'); } }));
+  b.addEventListener('contextmenu', e => e.preventDefault());
+  b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { if (ready ? e.repeat : true) e.preventDefault(); if (!ready && !e.repeat) start(e); } });
+  b.addEventListener('keyup', cancel);
+  b.addEventListener('click', () => { if (ready) { fx('tap'); press(); } });
+  // A finger that is still tapping must not land on it, so it wakes up a moment later.
+  b.ready = (after = 0) => { if (!b.waking) b.waking = setTimeout(() => { ready = true; cancel(); b.classList.remove('later'); b.setAttribute('aria-label', label); }, Math.max(after, 1200 - (Date.now() - born))); return b; };
+  // Ready once he has finished speaking. When the child stops him to do something else, a little later.
+  b.after = done => { Promise.resolve(done).then(ok => ok ? b.ready() : setTimeout(b.ready, 6000)); return b; };
+  b.rest = () => { clearTimeout(b.waking); b.waking = 0; ready = false; b.classList.add('later'); b.setAttribute('aria-label', label + '. Press and hold to skip'); return b; };
+  return b;
+}
 const foot = (...x) => el('div', { class: 'foot' }, ...x);
 
 // ---------- words and ayat that light up ----------
@@ -73,11 +93,11 @@ const others = (c, pool, n = 2) => { const near = (LOOKS.find(g => g.includes(c)
 
 export const meet = c => (box, turn) => {
   const [pic, w, en] = PICTURES[c], hello = () => say('this_is', { ar: c }, { wait: 250 }, { ar: w });
-  ask(box, 'this_is', hello, el('b', { class: 'big', text: nameOf(c) }));
+  const head = ask(box, 'this_is', hello, el('b', { class: 'big', text: nameOf(c) }));
   box.append(el('div', { class: 'meet' },
     el('button', { class: 'bigletter', type: 'button', 'aria-label': nameOf(c), onclick: e => { again(e.currentTarget, 'hop'); say({ ar: c }); } }, glyph(c), el('small', { text: nameOf(c) })),
     el('button', { class: 'bigpic', type: 'button', 'aria-label': en, onclick: e => { again(e.currentTarget, 'hop'); say({ ar: w }); } }, el('span', { class: 'pic', text: pic }), el('span', { class: 'plain-ar', lang: 'ar', dir: 'rtl', text: w }), el('small', { text: en }))),
-    foot(nextBtn(turn)));
+    foot(nextBtn(turn).after(head.said)));
 };
 
 // Hear it, tap it. Used for letters and for short sounds.
@@ -212,7 +232,7 @@ export const build = (ref, level = 1) => withWords([ref], ([t], box, turn) => {
     if (level) say({ ar: baseOf(units[i].b) });
   }
   async function finish() {
-    over = true; turn.score(true); w.classList.remove('empty'); w.classList.add('whole'); tray.classList.add('gone'); after.classList.remove('wait');
+    over = true; turn.score(true); w.classList.remove('empty'); w.classList.add('whole'); tray.classList.add('gone'); after.classList.remove('wait'); after.querySelector('.go').ready(700);
     await wait(350); if (dead) return;
     if (await say(listen(ref, w, .75), { wait: 200 }, listen(ref, w)) && level) say('you_built');
   }
@@ -248,7 +268,7 @@ export const slide = ref => withWords([ref], ([t], box, turn) => {
     if (over) return;
     const r = card.getBoundingClientRect(); knob.style.left = Math.max(6, Math.min(94, (x - r.left) / r.width * 100)) + '%';
     while (to + 1 < w.spans.length) { const b = w.spans[to + 1].getBoundingClientRect(); if (x > b.left + b.width * .6) break; to++; w.spans[to].classList.add('lit'); if (to % 2) fx('tap'); }
-    if (to === w.spans.length - 1) { over = true; w.classList.add('whole'); after.classList.remove('wait'); fx('good'); wait(500).then(() => { w.spans.forEach(s => s.classList.remove('lit')); say(listen(ref, w)); }); }
+    if (to === w.spans.length - 1) { over = true; w.classList.add('whole'); after.classList.remove('wait'); after.querySelector('.go').ready(700); fx('good'); wait(500).then(() => { w.spans.forEach(s => s.classList.remove('lit')); say(listen(ref, w)); }); }
   }
   card.addEventListener('pointerdown', e => { e.preventDefault(); card.setPointerCapture(e.pointerId); on = true; hush(); const b = w.spans[0].getBoundingClientRect(); if (to < 0 && e.clientX < b.left - b.width * 2) { again(w.spans[0], 'hold'); on = false; return; } move(e.clientX); });
   card.addEventListener('pointermove', e => { if (on) move(e.clientX); });
@@ -288,21 +308,21 @@ export const tapIn = (ref, kind, letter) => withWords([ref], ([t], box, turn) =>
 
 // One letter's four shapes, each shown in place.
 export const shapes = c => (box, turn) => {
-  ask(box, 'shapes', () => say('shapes', { ar: c }));
-  box.append(el('div', { class: 'shapes2', dir: 'rtl' }, ...['alone', 'start', 'middle', 'end'].map((p, i) => el('button', { type: 'button', class: 'shape2', style: { 'animation-delay': i * .25 + 's' }, onclick: e => { again(e.currentTarget, 'hop'); say({ ar: c }); } }, glyph(shapeOf(c, p)), el('small', { text: { alone: 'alone', start: 'start', middle: 'middle', end: 'end' }[p] })))), foot(nextBtn(turn)));
+  const head = ask(box, 'shapes', () => say('shapes', { ar: c }));
+  box.append(el('div', { class: 'shapes2', dir: 'rtl' }, ...['alone', 'start', 'middle', 'end'].map((p, i) => el('button', { type: 'button', class: 'shape2', style: { 'animation-delay': i * .25 + 's' }, onclick: e => { again(e.currentTarget, 'hop'); say({ ar: c }); } }, glyph(shapeOf(c, p)), el('small', { text: { alone: 'alone', start: 'start', middle: 'middle', end: 'end' }[p] })))), foot(nextBtn(turn).after(head.said)));
 };
 export const meetSounds = (list, line) => (box, turn) => {
   const lit = t => els.forEach((e, i) => e.classList.toggle('lit', list[i] === t));
-  const all = async () => { if (!await say(line)) return; for (const t of list) { lit(t); if (!await sayOn(t)) return; await wait(150); } lit(null); };
+  const all = async () => { if (!await say(line)) return false; for (const t of list) { lit(t); if (!await sayOn(t)) return false; await wait(150); } lit(null); return true; };
   const sayOn = async t => { const p = say({ ar: t }); return p; };
   const els = list.map(t => el('button', { class: 'tile2', type: 'button', onclick: () => { lit(t); say({ ar: t }); } }, glyph(t)));
-  ask(box, line, all); box.append(el('div', { class: 'tiles2', dir: 'rtl' }, ...els), foot(nextBtn(turn)));
+  const head = ask(box, line, all); box.append(el('div', { class: 'tiles2', dir: 'rtl' }, ...els), foot(nextBtn(turn).after(head.said)));
 };
 // A sign shown in real words before the games about it
 export const showSign = (line, kind, refs) => withWords(refs, (ts, box, turn) => {
   const ws = ts.map((t, i) => { const w = word(t); w.spans.forEach((s, k) => TARGET[kind](w.units[k]) && s.classList.add('right')); known([w], ...refs[i]); return w; });
-  ask(box, line, async () => { if (!await say(line)) return; for (let i = 0; i < ws.length; i++) if (!await say(listen(refs[i], ws[i]), { wait: 250 })) return; });
-  box.append(el('div', { class: 'tiles2 col' }, ...ws.map((w, i) => el('button', { class: 'tile2 wide', type: 'button', onclick: () => say(listen(refs[i], w)) }, w))), foot(nextBtn(turn)));
+  const head = ask(box, line, async () => { if (!await say(line)) return false; for (let i = 0; i < ws.length; i++) if (!await say(listen(refs[i], ws[i]), { wait: 250 })) return false; return true; });
+  box.append(el('div', { class: 'tiles2 col' }, ...ws.map((w, i) => el('button', { class: 'tile2 wide', type: 'button', onclick: () => say(listen(refs[i], w)) }, w))), foot(nextBtn(turn).after(head.said)));
 });
 
 // The end of an ayah: what is written, and what we say when we stop
@@ -327,14 +347,15 @@ const ayahBox = (words, v, cls = '') => el('div', { class: 'ayah2 ' + cls, dir: 
 export const follow = (c, v) => withAyah(c, v, (a, _, box, turn) => {
   const ws = a.w.map(x => word(x.t)); known(ws, c, v);
   const play = rate => say(...(rate ? [] : ['follow']), { ref: [c, v, 1, ws.length], rate, at: light(ws) });
-  ask(box, 'follow', () => play()); box.append(ayahBox(ws, v), foot(btn('mini turtle', 'Slower', '🐢', () => play(.7)), nextBtn(turn)));
+  const go = nextBtn(turn), hear = rate => { const p = play(rate); go.after(p); return p; };
+  ask(box, 'follow', () => hear()); box.append(ayahBox(ws, v), foot(btn('mini turtle', 'Slower', '🐢', () => hear(.7)), go));
 });
 export const tapRead = (c, v) => withAyah(c, v, (a, _, box, turn) => {
   let at = 0; const go = nextBtn(turn); go.classList.add('wait'); const ws = a.w.map(x => word(x.t)); known(ws, c, v);
   ask(box, 'tap_read', () => say('tap_read'));
   ws.forEach((w, i) => { w.classList.add('tapw'); w.setAttribute('role', 'button'); w.tabIndex = 0; const hit = () => {
     if (i > at) { again(ws[at], 'hold'); return; }
-    if (i === at) { at++; w.classList.remove('hint'); w.classList.add('done'); ws[at]?.classList.add('hint'); if (at === ws.length) { go.classList.remove('wait'); turn.score(true); fx('good'); } }
+    if (i === at) { at++; w.classList.remove('hint'); w.classList.add('done'); ws[at]?.classList.add('hint'); if (at === ws.length) { go.classList.remove('wait'); go.ready(900); turn.score(true); fx('good'); } }
     say(listen([c, v, i + 1], w));
   }; w.addEventListener('click', hit); w.addEventListener('keydown', e => { if (e.key === 'Enter') hit(); }); });
   ws[0].classList.add('hint'); box.append(ayahBox(ws, v), foot(go));
@@ -358,29 +379,29 @@ export const order = (c, v) => withAyah(c, v, (a, _, box, turn) => {
 // Record, then hear both. The app never judges the reading: the child compares, and a grown-up can check it under Parents.
 export const echo = (c, v, range) => withAyah(c, v, (a, _, box, turn) => {
   const [from, to] = range || [1, a.w.length], ws = a.w.slice(from - 1, to).map(x => word(x.t)); known(ws, c, v, from);
-  const husary = { ref: [c, v, from, to], at: light(ws, from) }, player = new Audio(); let url = '', on = false, dead = false, t0 = 0;
+  const husary = { ref: [c, v, from, to], at: light(ws, from) }, player = new Audio(), go = nextBtn(turn); let url = '', on = false, dead = false, t0 = 0;
   ask(box, 'echo', () => say('echo'));
-  const mine = btn('pillb', 'My reading', ICON.mic + ' Me', () => { hush(); player.currentTime = 0; player.play().catch(() => {}); }), his = btn('pillb', 'Husary', ICON.spk + ' Husary', () => { player.pause(); say(husary); });
+  const mine = btn('pillb', 'My reading', ICON.mic + ' Me', () => { hush(); player.currentTime = 0; player.play().catch(() => {}); }), his = btn('pillb', 'Husary', ICON.spk + ' Husary', () => { player.pause(); const p = say(husary); if (!canRecord()) go.after(p); });
   mine.hidden = true;
   const rec = btn('recb', 'Record', ICON.mic, async () => {
     if (!on) {
       hush(); player.pause();
-      try { await startRec(); } catch { toast('Please allow the microphone to record.'); return; }
+      try { await startRec(); } catch { toast('Please allow the microphone to record.'); go.ready(); return; }
       if (dead) { stopRec(); return; }
       on = true; t0 = Date.now(); rec.classList.add('on'); rec.innerHTML = ICON.stop; return;
     }
     on = false; rec.classList.remove('on'); rec.innerHTML = ICON.mic; const blob = await stopRec();
-    if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); player.src = url; mine.hidden = false; turn.score(true);
+    if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); player.src = url; mine.hidden = false; turn.score(true); go.ready(1500);
     if (!range) store.addRecording({ c, v, date: store.today(), time: Date.now(), secs: Math.round((Date.now() - t0) / 1000), blob, status: 'new' }).catch(() => {});
     if (dead || !await say('echo_done')) return;
     player.onended = () => { player.onended = null; if (!dead) say(husary); }; player.play().catch(() => {});
   });
-  box.append(ayahBox(ws, range ? 0 : v), el('div', { class: 'echo' }, his, canRecord() ? rec : null, mine), foot(nextBtn(turn)));
+  box.append(ayahBox(ws, range ? 0 : v), el('div', { class: 'echo' }, his, canRecord() ? rec : null, mine), foot(go));
   return () => { dead = true; player.pause(); if (on) stopRec(); if (url) URL.revokeObjectURL(url); };
 });
 export const readAlone = (c, list) => (box, turn) => {
-  let gone = false; ask(box, 'read_alone', () => say('read_alone')); const all = el('div', { class: 'stack' }); box.append(all, foot(nextBtn(turn)));
-  audio.getSurah(c).then(s => { if (!gone) list.forEach(v => { const ws = s.v[v - 1].w.map(x => word(x.t)), row = ayahBox(ws, v, 'check'); known(ws, c, v); row.setAttribute('role', 'button'); row.tabIndex = 0; row.addEventListener('click', () => say({ ref: [c, v, 1, ws.length], at: light(ws) })); all.append(row); }); });
+  let gone = false; ask(box, 'read_alone', () => say('read_alone')); const all = el('div', { class: 'stack' }), go = nextBtn(turn); box.append(all, foot(go));
+  audio.getSurah(c).then(s => { if (gone) return; go.ready(Math.min(15000, 700 * list.reduce((n, v) => n + s.v[v - 1].w.length, 0))); list.forEach(v => { const ws = s.v[v - 1].w.map(x => word(x.t)), row = ayahBox(ws, v, 'check'); known(ws, c, v); row.setAttribute('role', 'button'); row.tabIndex = 0; row.addEventListener('click', () => say({ ref: [c, v, 1, ws.length], at: light(ws) })); all.append(row); }); });
   return () => { gone = true; };
 };
 
@@ -391,15 +412,15 @@ const phrase = (x, a, color) => { const out = []; for (let k = x[2]; k <= lastWo
 const letterRow = (r, color) => r.letters ? el('div', { class: 'rowl r-bg-' + color, dir: 'rtl' }, ...[...r.letters].map(c => el('button', { type: 'button', 'aria-label': nameOf(c), onclick: () => say({ ar: c }) }, glyph(c)))) : null;
 
 export const learnRule = (r, list) => (box, turn) => {
-  let i = 0, gone = false; const card = el('button', { class: 'build phrase', type: 'button', 'aria-label': 'Hear it again' }), dots = el('div', { class: 'dots2' }), go = btn('go', 'Next', ICON.next, () => { fx('tap'); if (++i < list.length) show(true); else turn.next(); });
+  let i = 0, gone = false; const card = el('button', { class: 'build phrase', type: 'button', 'aria-label': 'Hear it again' }), dots = el('div', { class: 'dots2' }), go = nextBtn(() => { if (++i < list.length) show(true); else turn.next(); });
   let ws = [], ref;
-  const hear = rate => say({ ref, rate, at: light(ws, list[i][2]) });
-  ask(box, r.say, async () => { if (await say(r.say)) hear(); });
+  const hear = rate => { const p = say({ ref, rate, at: light(ws, list[i][2]) }); go.after(p); return p; };
+  ask(box, r.say, async () => await say(r.say) && hear());
   async function show(speak) {
     const x = list[i], a = (await audio.getSurah(x[0])).v[x[1] - 1]; if (gone) return;
     ws = phrase(x, a, r.color); ref = [x[0], x[1], x[2], lastWord(x)]; await known(ws, x[0], x[1], x[2]); if (gone) return;
     card.replaceChildren(...ws.flatMap(w => [w, ' '])); again(card, 'in2'); dots.innerHTML = list.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('');
-    if (speak) hear();
+    if (speak) { go.rest(); hear(); }
   }
   card.addEventListener('click', () => hear());
   box.append(card, letterRow(r, r.color) || '', dots, foot(btn('mini turtle', 'Slower', '🐢', () => hear(.7)), go)); show(false);
@@ -415,7 +436,7 @@ export const holdRule = (r, x) => withAyah(x[0], x[1], (a, _, box, turn) => {
   function end(full) {
     if (!t0) return; cancelAnimationFrame(raf); t0 = 0; ring.classList.remove('on');
     if (!full) { ring.style.setProperty('--f', 0); num.textContent = '0'; say('hold_more'); return; }
-    done++; fx('good'); after.classList.remove('wait'); say({ ref: [x[0], x[1], x[2], lastWord(x)], at: light(ws, x[2]) });
+    done++; fx('good'); after.classList.remove('wait'); after.querySelector('.go').ready(700); say({ ref: [x[0], x[1], x[2], lastWord(x)], at: light(ws, x[2]) });
     setTimeout(() => { if (done < 2) { ring.style.setProperty('--f', 0); num.textContent = '0'; } }, 1500);
   }
   ring.addEventListener('pointerdown', start); ['pointerup', 'pointercancel', 'pointerleave'].forEach(e => ring.addEventListener(e, () => end(false)));
