@@ -546,4 +546,52 @@ c What comes first? | Know the problem | Test it | Paint it
 3 A traffic light changes: green, yellow, red. What comes after red? | Green | Yellow | Blue | Nothing
 3 Two boats both float. How can you choose the best one? | See which one holds more | Pick the red one | Pick the first one | Ask the loudest person
 g Say "What will you change?" and not "Let me fix it."
+
+# a3 | New tools change our lives | A2.2
+! Code and new machines can help us, and they can cause problems too.
+- Long ago, people washed clothes by hand. Now a machine with **code** inside does it.
+- **New technology** is a new tool or machine. Some robots clean floors. Some cars can help to steer.
+- New tools can **help**: they save time, keep us safe and let us talk to people far away.
+- They can also cause **problems**: they break, they cost money, they use power, and they make garbage when they are thrown out.
+- So ask: Who does it help? What could go wrong?
+~ table:Tool,It helps,A problem;video call,see Grandma far away,needs power;robot vacuum,cleans the floor,can get stuck;tablet,learn and read,too much sitting
+w technology : tools and machines that people make to solve problems
+w robot : a machine that follows code to do a job
+? Pick one machine at home. How did people do that job before? What is better now? What is not?
+> sort | Is it a help or a problem? | Help: A map on a phone shows the way; A hearing aid helps a child to hear; A machine finds sickness early | Problem: Old phones pile up as garbage; A game keeps you up too late; The door won't open when the power is out
+c What does code do in a machine? | Tells it what to do | Keeps it clean | Makes it heavy
+c How can a video call help a family? | They can see each other from far away | They can share a snack | They never have to visit
+c What can happen when we throw out old tablets? | They make garbage | They grow back | They turn into soil
+1 Which one has code inside? | A robot vacuum | A broom
+1 Which one is newer? | A tablet | A pencil
+2 The power goes out. Which one still works? | A paper book | A plugged-in lamp | A video call
+2 How can a crossing signal that beeps help? | A person who can't see knows when to cross | Cars can go faster | It makes the road shorter
+3 A robot can bring food to tables. What is one problem it might cause? | A person may lose a job | The food will always be cold | People will stop being hungry | The tables will move
+3 You have a tablet that still works, but you want a new one. What is best for Earth? | Keep using the old one | Throw it in the garbage | Buy two new ones | Bury it in the yard
+3 What should people ask before they use a new machine? | Is it safe, and who does it help? | Is it my favourite colour? | Is it the biggest one? | Does my friend have one?
+g There is no right answer about screens and robots here. Let your child argue both sides, and then say what they think and why.
+
+# a4 | Science at work, near you | A3.1, A3.2, A3.3, A1.5
+! People use science every day, at home, at work and all around the world.
+- A **baker** heats dough and it changes. A **plumber** moves water through pipes. A **farmer** cares for soil and animals.
+- Science helps to solve real problems. A ramp lets a wheelchair go where steps can't.
+- Science works with other subjects. You need **math** to measure, **art** to draw a plan and **words** to tell what you found.
+- Good ideas come from many people. First Nations and Inuit built **canoes** and **kayaks** that are light and strong. People still use them today.
+~ show:👩🏽‍🌾👨🏿‍🍳👩🏻‍⚕️👷🏾‍♀️
+= The hall is dark at night. How can we solve it? | Ask: Who has the problem, and when? | Use science: light, power and a switch. | Use math: How long is the hall? | Make a plan, try it and tell others.
+w problem : something that needs to be fixed or worked out
+w community : the people who live or work together in a place
+? Walk down your street. Find three ways that science helps people. Draw one and label it.
+> match | How does each person use science? | A baker = Heats dough so that it changes; A nurse = Checks how fast your heart beats; A plumber = Moves water through pipes; A pilot = Watches the wind and the clouds; A gardener = Gives plants water and light
+c How does a ramp help people? | A wheelchair can roll up it | It makes stairs taller | It keeps the rain off
+c You tested three paper planes. How can you tell others what you found? | Draw a chart and label it | Hide the planes | Say nothing
+c Which subject helps you to measure for a birdhouse? | Math | Music | French
+1 Who uses science at work? | A farmer | Nobody
+1 What does a doctor listen to? | Your heart | Your shoes
+2 Which one is a real problem that science can help with? | Dirty drinking water | A song you don't like | Losing at a game
+2 Who first built kayaks? | Inuit | Pilots | Bakers
+3 Your class wants to save water. Which plan uses science and math? | Measure the water from a drip in one hour | Paint a blue poster | Tell the tap to stop | Choose a class colour
+3 Why is it good when many kinds of people work on a problem? | They bring different ideas | They all think the same thing | It takes no time at all | Nobody has to test anything
+3 Why should a chart have labels? | So that others can understand it | So that it looks longer | So that it uses more ink | So that nobody can read it
+g When you fix or cook something, say the science out loud: "I am heating this, so it will get soft."
 `);

@@ -480,6 +480,30 @@ c Which means more than one cat? | cats | cat's | the cat's bowl
 3 Which has the marks in the right place? | Mom asked, "Are you ready?" | "Mom asked, Are you ready?" | Mom "asked," Are you ready? | Mom asked, Are you "ready?"
 g Signs in shops often use an apostrophe for plurals: "Apple's 99¢". Hunt for the mistakes together.
 
+# b23 | Read aloud smoothly | B2.5
+! Good reading aloud sounds like talking.
+- Read the words **right**. Then read them **smoothly**, not one at a time.
+- **Stop** at a period. Take a **tiny rest** at a comma.
+- Go **up** at the end of many questions. Sound **excited** at an exclamation mark.
+- Change your **voice** for each person who talks in the story.
+- Read it again. The second time is always easier!
+" The Box That Hummed | "Do you hear that?" asked Zed. | A big brown box sat on the step. It hummed, it shook, and then it went hop, hop, hop. | "Don't open it!" said Ama. | Zed opened it. Out jumped a toy frog, still singing.
+w smoothly : without stopping in the wrong places
+w expression : feeling in your voice
+? Read "The Box That Hummed" three times. Read it to a pet, a toy or a person. What got better?
+> match | What should your voice do? | A period = Stop; A comma = Take a tiny rest; A question mark = Sound like you are asking; An exclamation mark = Sound excited; A new person talks = Change your voice
+c What do you do when you see a period? | Stop for a moment | Read faster | Skip the next word
+c How should "Watch out!" sound? | Loud and excited | Slow and sleepy | Like a question
+c You read a page and it was bumpy. What helps? | Read it again | Close the book | Skip to the end
+1 Which mark tells you to take a tiny rest? | , | !
+1 Which one is a question? | Where is it? | There it is.
+2 Which way sounds like talking? | The big dog … ran home. | The … big … dog … ran … home. | The big … dog ran … home.
+2 "I am so tired," said the giant. How should you read it? | Low and slow | High and fast | Like a robot
+3 You read a word, but the sentence makes no sense. What should you do? | Go back and look at the word again | Keep going and forget it | Read louder | Start another book
+3 What is wrong with reading as fast as you can? | You may not understand it | Your book will wear out | You will run out of commas | Nobody reads fast
+3 Where would you rest? When the rain stopped, we ran out to play. | After "stopped" | After "the" | After "ran" | After "out"
+g Take turns: you read a sentence, and your child reads it back the same way. Two or three minutes a day is plenty.
+
 # c1 | Kinds of texts | C1.1, C1.2
 ! Writers choose a kind of text to fit their reason for writing.
 - **Stories** entertain. They have characters and a problem.
@@ -563,7 +587,7 @@ c Which is the main idea? | Beavers are great builders. | The door is under wate
 1 What do beavers cut trees with? | Teeth | Tails
 1 What is the passage about? | Beavers | Bears
 2 Why is the door under the water? | To keep other animals out | To get clean | To see fish
-2 Which would NOT fit in this passage? | My cat likes milk. | Beavers carry sticks in their mouths. | A dam can be very long.
+2 Which sentence is about something else? | My cat likes milk. | Beavers carry sticks in their mouths. | A dam can be very long.
 3 Which title fits best? | Nature's Builders | My Day at the Pond | Trees | Fun with Mud
 3 Bees make honey. Bees help flowers. Bees feed many animals. What is the main idea? | Bees are helpful. | Honey is sweet. | Flowers are pretty. | Animals are hungry.
 g "Mostly about" is the best phrase for this. "Is it mostly about teeth, or mostly about building?"
@@ -612,6 +636,30 @@ c Which one is a simile? | as light as a feather | a light feather | feathers fl
 3 Which line would fit next to "The cat sat in the sun" and rhyme? | and dreamed that she could run | and dreamed about a mouse | and dreamed of fish | and then she slept
 3 Which one is NOT a simile? | The dog is brown. | The dog is as big as a bear. | He runs like the wind. | Her hands are as cold as ice.
 g Read poems aloud twice. The second time, clap or tap the beat.
+
+# c7 | Who is telling the story? | C1.6
+! A story sounds different when someone else tells it.
+- The person who tells the story is the **narrator**.
+- Sometimes the narrator is **in** the story. Look for **I**, **me**, **my** and **we**. This is **first person**.
+- Sometimes the narrator is **outside** the story. Look for **he**, **she** and **they**. This is **third person**.
+- Each one sees things in their own way. That is their **point of view**.
+" Two sides of one story | The dog says: "I saved the family! A stranger came to the door, and I barked until he ran away." | The mail carrier says: "I had a letter for the house, but the dog scared me." | Same day. Same door. Two points of view!
+= "We ran to the lake. My feet were cold." Who is telling it? | Look for clue words: we and my. | The narrator is in the story. | It is first person.
+w narrator : the person who tells the story
+w point of view : how someone sees what happens
+? Tell the story of The Three Little Pigs as the wolf. What would he say?
+> sort | Who is telling it? | First person: I lost my tooth.; We made a fort.; My cat hid from me. | Third person: She lost her tooth.; They made a fort.; His cat hid from him.
+c Which word shows that the narrator is in the story? | I | She | They
+c "Omar opened the box. He smiled." What is it? | Third person | First person | A poem
+c Who is the narrator? | The person who tells the story | The person who draws the pictures | The person who buys the book
+1 Which one is first person? | I love soup. | He loves soup.
+1 Which one is third person? | She ran home. | I ran home.
+2 Change it to first person: "Mia fed her fish." | I fed my fish. | She fed her fish. | They fed the fish.
+2 A bird tells the story of the day a cat came. How does the bird feel? | Afraid | Bored | Hungry for cats
+3 The ant says, "The leaf was as big as a house." Why? | The ant is very small | The leaf is made of brick | The ant lives in a house | The leaf grew that day
+3 "I didn't push her. I was trying to catch her!" What should you do next? | Listen to the girl's side too | Decide right away | Stop reading | Laugh at them both
+3 How would "Cinderella" change if a stepsister told it? | She might say that Cinderella was unfair | The shoe would be blue | It would have no ending | It would be a fact book
+g After any story, choose one character and ask, "What would they say happened?"
 
 # d1 | Get ideas and plan | D1.1, D1.2
 ! Before you write, choose a topic and plan it.
@@ -669,6 +717,7 @@ L write:d3;Write a story about an animal with a funny problem.;I told who and wh
 c What makes a story exciting? | A problem | A list | The date
 c Which is the best beginning? | "Help!" shouted a tiny voice. | This is a story. | The end.
 c Which word shows that something quick happened? | Suddenly | Slowly | Usually
+3 Your story has a problem but no ending. What should you add? | How the problem was fixed | A new title | The name of a colour | Another problem
 g Write it down for your child sometimes while they tell it. Their ideas run faster than their pencil.
 
 # d4 | Say what you think | D1.1, D2.1
@@ -712,6 +761,31 @@ c What is missing? "I like pizza" | An end mark | A capital | A name
 3 How many mistakes? "on monday i ran" Type the number. | 4 > On, Monday, I and the period
 3 A friend shares a story. What is the most helpful? | "I love the dragon! What did its cave look like?" | "It's good." | "You spelled it wrong." | "Mine is longer."
 g Pick one kind of mistake each time. A page full of red marks stops a young writer.
+
+# d6 | Find facts in more than one place | D1.3, D1.4, D2.6
+! Look in three places, take short notes, and put them in order.
+- A **source** is where you find facts. It can be a book, a website, a video or a person who knows.
+- Use **three** sources. One may be old, or it may have left something out.
+- Write **short notes** in your own words. Don't copy whole sentences.
+- Say **where** you found each fact.
+- Then **sort** your notes. Put the ones that belong together side by side.
+~ table:Where I looked,What I found;a book,owls hunt at night;a video,owls turn their heads far;Uncle Joe,an owl lives in his barn
+= "The snowy owl has thick feathers on its feet to keep them warm." Make a short note. | What is it about? Feet. | What is the big fact? Feathers keep them warm. | Note: feathers on feet, warm.
+w source : where you find a fact
+w note : a few words to help you remember
+? Choose an animal. Find one fact in a book, one online with a grown-up and one from a person. Tell where each came from.
+> sort | Where does each note go? | What owls eat: mice; big bugs; small birds | Where owls live: in a barn; in a hole in a tree; in the woods | What owls look like: big eyes; soft feathers; sharp claws
+c What is a source? | A place where you find facts | A kind of sauce | The end of a story
+c How many sources should you try to use? | Three or more | None | Just the first one
+c Which is a good short note? | hunts at night | The owl is a bird that hunts when it is night. | I like owls.
+1 Who could you ask about bees? | A beekeeper | A baby
+1 Which one is a source? | A fact book | A blank page
+2 Two books say different things. What can you do? | Look in another source | Pick the prettier book | Make up a new fact
+2 Which note belongs with "What whales eat"? | tiny shrimp | very long tail | live in the sea
+3 Why should you use your own words? | It shows that you understand, and it is fair to the writer | It makes the page look longer | It hides where you found it | It means you don't need any facts
+3 A website wants to sell you owl food. Why should you check its facts? | It may say things just to sell more | Websites are never right | Owls don't use websites | It has too many pictures
+3 You have notes on food, homes and babies. What should you do before you write? | Put notes that go together in groups | Throw half of them away | Mix them all up | Write the last one first
+g Sticky notes work well. Write one fact on each, and let your child move them into groups on a table.
 
 # a1 | Smart with media | A2.1, A2.2, A2.3
 ! Ads, videos, games and websites are made by people who want something.
