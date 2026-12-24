@@ -82,5 +82,4 @@ export const LINES = {
   spot: 'Find the words with this rule.',
 
   practice: 'Pick a game!',
-  quran_intro: 'Tap a word to read it slowly. Tap the ayah number to hear Husary.',
 };
