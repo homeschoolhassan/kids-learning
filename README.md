@@ -16,7 +16,9 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `site/family-pages.js`, `site/family.css` | Today's classes, who is learning, and the parents' pages |
 | `site/sync.js`, `functions/api/family.js` | Keeps a family's devices in step, if a parent turns it on |
 | `site/qr.js` | Draws the square that another device scans to join |
-| `Ontario-curriculum/` | Grade 1 subjects |
+| `Ontario-curriculum/Elementary/Grade1/` | Grade 1 subjects, and the lesson screens that every grade uses |
+| `Ontario-curriculum/Elementary/Grade3/` | Grade 3 subjects, one file of plain-text lessons each |
+| `Ontario-curriculum/Elementary/lessons/` | Turns those lesson files into pages: pictures, hands-on tools and number questions |
 | `Supplementary/` | Math games and English |
 | `Islam/` | Islamic Studies (`studies/`), Iqra Path and Noor Path |
 | `Islam/Arabic/Quran Reader/kids.js`, `kids.css` | Iqra Path's simple version for a child who can't read yet. A parent can switch to the full course |
@@ -29,6 +31,12 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 3. Add the two lines described there to the new page.
 
 Anything a page fixes to the top of the screen should use `top: var(--site-bar, 0px)`.
+
+## Grade 2 and up
+
+Each subject's lessons are plain lines in a file such as `Grade3/math.js`. The top of `lessons/course.js` explains every kind of line, and `lessons/pics.js` lists the pictures. Never change a lesson's id (`b1`, `c3`): progress is saved under it. When the number of lessons changes, change it in `LESSONS` in `site/family.js` too.
+
+`node site/tests/lessons.cjs` goes through every lesson, activity, question and quiz in a browser. Add an address, a folder for screenshots and a course id to check one course.
 
 ## Text that is read aloud
 

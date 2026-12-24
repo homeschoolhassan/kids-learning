@@ -28,3 +28,4 @@
 .g1-ticks{list-style:none;margin:0;padding:0;text-align:left}.g1-ticks label{display:flex;gap:10px;align-items:center;min-height:44px}.g1-ticks input{width:24px;height:24px;flex:none}
 @media(prefers-reduced-motion:reduce){.g1-track span,.g1-jar i{transition:none}}
 @media(max-width:600px){.g1-tiles{grid-template-columns:repeat(8,1fr)}.g1-example,.g1-text{padding:14px 16px}.g1-show{font-size:42px}}
+.g1-words+.g1-learn{margin-top:18px}.g1-text+.g1-learn{margin-top:14px}

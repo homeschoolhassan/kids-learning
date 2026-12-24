@@ -112,7 +112,7 @@
         ul = null;
         if (x[0] === '~') G1.pic(x[1], card);
         if (x[0] === '=') example(card, parts(x[1]));
-        if (x[0] === '"') { var box = el('article', 'g1-text', null, card), p = parts(x[1]); el('h3', 'g1-h g1-readme', p[0], box); p.slice(1).forEach(function (t) { rich('p', 'g1-readme', t, box); }); }
+        if (x[0] === '"') { var box = el('article', 'g1-text', null, card), p = parts(x[1]);  el('h3', 'g1-h g1-readme', p[0], box); p.slice(1).forEach(function (t) { rich('p', 'g1-readme', t, box); }); if (fr) [].forEach.call(box.children, function (e) { e.lang = 'fr'; }); }
       });
       if (!fr && d.words.length) words(card, d, false);
       if (d.together) { el('h3', 'g1-h', '🤝 Try it together', card); rich('p', 'g1-try', d.together, card); }
