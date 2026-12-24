@@ -57,17 +57,31 @@ async function sign(s) {
 }
 const stop = async () => [G.follow(112, 1), G.stopPick([112, 1, 4], 'ahad', 'ahadun'), G.stopPick([114, 1, 4], 'an-naas', 'an-naasi'), G.stopPick([113, 1, 4], 'al-falaq', 'al-falaqi'), G.stopPick([110, 3, 7], 'tawwaabaa', 'tawwaaban'), G.stopPick([105, 1, 7], 'al-feel', 'al-feeli'), G.echo(112, 1)];
 
-/* A surah is read a few ayat at a time, about ten words in one go. */
-export async function chunk(c) {
-  const s = await audio.getSurah(c), done = store.state().readDone, out = []; let size = 0;
-  let from = s.v.find(v => !done[`${c}:${v.n}`])?.n; const whole = !from; from ||= 1;
-  for (let n = from; n <= s.v.length; n++) { size += s.v[n - 1].w.length; if (out.length && size > 10) break; out.push(n); }
-  return { ayat: out, last: out.at(-1) === s.v.length, whole, count: s.v.length };
+/* A surah or a page is read in small parts. A long ayah is cut where the mushaf has a stopping mark, or after about a line. */
+const STOP = /[ۖۗۚۛۘ]/;
+export function cut(w) {
+  const out = []; let from = 1;
+  w.forEach((x, i) => { const n = i + 2 - from, left = w.length - i - 1; if (left && left > 2 && ((STOP.test(x.t) && n >= 4) || n >= 12)) { out.push([from, i + 1]); from = i + 2; } });
+  return [...out, [from, w.length]];
 }
-async function surah(s, ayat) {
-  const data = await audio.getSurah(s.c), out = [];
-  for (const n of ayat) { const k = data.v[n - 1].w.length; out.push(G.follow(s.c, n), k > 1 && G.tapRead(s.c, n), k > 2 && k < 16 && G.order(s.c, n), G.echo(s.c, n)); }
-  if (ayat.length > 1) out.push(G.readAlone(s.c, ayat));
+const SIZE = { surahs: 10, amma: 20 };
+export async function chunk(u) {
+  const s = await audio.getSurah(u.c), st = store.state(), done = st.readDone, all = [];
+  for (let v = u.from || 1; v <= (u.to || s.v.length); v++) { const w = s.v[v - 1].w; for (const [from, to] of cut(w)) all.push({ v, from, to, end: to === w.length, whole: from === 1 && to === w.length }); }
+  let at = (st.at ||= {})[u.id];
+  if (at === undefined) { at = isLit(u.id) ? 0 : all.findIndex(p => !done[`${u.c}:${p.v}`]); if (at < 0) at = 0; }
+  if (!all[at]) at = 0;
+  const most = SIZE[u.stage.id] || 34, list = []; let size = 0, i = at;
+  for (; i < all.length; i++) { size += all[i].to - all[i].from + 1; if (list.length && (size > most || list.length > 4)) break; list.push(all[i]); }
+  return { list, at, next: i, last: i >= all.length, of: all.length, ayat: list.filter(p => p.end).map(p => p.v) };
+}
+async function surah(s, part) {
+  const out = [], short = s.kind === 'read';
+  part.list.forEach((p, i) => {
+    const k = p.to - p.from + 1, r = p.whole ? null : [p.from, p.to], sort = k > 2 && k < 16 && G.order(s.c, p.v, r), tap = k > 1 && G.tapRead(s.c, p.v, r);
+    out.push(G.follow(s.c, p.v, r), ...(short ? [i % 2 ? sort || tap : tap] : [tap, sort]), G.echo(s.c, p.v, r, true));
+  });
+  if (part.list.length > 1) out.push(G.readAlone(s.c, part.list));
   return out.filter(Boolean);
 }
 async function rule(s) {
@@ -86,7 +100,7 @@ async function rule(s) {
   const e = show[1] || show[0]; out.push(G.echo(e[0], e[1], [e[2], e[5] || e[2]]));
   return out;
 }
-export const roundsFor = async (s, ayat) => ({ letters, join, sign, stop, surah, rule })[s.kind](s, ayat);
+export const roundsFor = async (s, part) => ({ letters, join, sign, stop, surah, read: surah, rule })[s.kind](s, part);
 
 /* Six quick questions about everything before a stage */
 export async function checkFor(stage) {
