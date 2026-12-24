@@ -1,0 +1,35 @@
+# Temporary: runs the speech model for Noor Path's highlighter on GitHub's machines. Never merged.
+name: Quran timings
+on:
+  push:
+    branches: [claude/quran-times]
+    paths: [.github/quran/emit.py]
+permissions:
+  contents: write
+jobs:
+  emit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q numpy transformers && pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          python .github/quran/emit.py ${{ matrix.part }} 20
+      - uses: actions/upload-artifact@v4
+        with: { name: 'p-${{ matrix.part }}', path: 'part-*.npz' }
+  collect:
+    needs: emit
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: p-*, merge-multiple: true, path: .quran }
+      - run: |
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          ls -la .quran; git add .quran && git commit -qm "What the model heard" && git push -q
