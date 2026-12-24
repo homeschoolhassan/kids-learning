@@ -46,6 +46,8 @@
     }
   };
 
+  G1.FROM = FROM; G1.askOf = ask;
+
   /* Maths lessons where fresh numbers are better than a fixed list. */
   function near(a, n) { var o = []; [1, -1, 2, -2, 10, 3, 5].forEach(function (k) { if (a + k >= 0) o.push(a + k); }); return o.slice(0, n + 2); }
   var MAKE = {
@@ -64,11 +66,18 @@
   /* All questions for one lesson at one level (1 easy, 2 medium, 3 hard). */
   G1.questions = function (id, level) {
     var d = G1.data[id], out = FROM[d.kind](d, level);
-    (d.check || []).forEach(function (c) { out.push(ask(c[0], c[1], c.slice(2), level + 1)); });
+    (d.check || []).forEach(function (c) { var q = ask(c[0], c[1], c.slice(2), level + 1); q.why = c.why; q.pic = c.pic; out.push(q); });
+    (d.extra || []).forEach(function (x) {
+      if (x.level !== level) return;
+      var q = { q: x.q, a: x.a, why: x.why, pic: x.pic };
+      if (x.others.length) q.o = ask('', x.a, x.others, x.others.length + 1).o;
+      out.push(q);
+    });
+    if (d.make) out = d.make[level].concat(out);
     if (G1.subject === 'math' && MAKE[id]) for (var i = 0; i < 12; i++) out.push(MAKE[id](level));
     var seen = {};
     return out.filter(function (q) {
-      var t = q.q + '|' + q.a;
+      var t = q.q + '|' + q.a + (q.pic || '');
       if (seen[t]) return false;
       q.k = id;
       return (seen[t] = true);
@@ -167,6 +176,8 @@
       var text = el('p', 'g1-pq', null, box);
       q.q.split('\n').forEach(function (line, i, all) { el('span', i === all.length - 1 && all.length > 1 ? (Array.from(line).length < 3 ? 'huge' : 'big') : '', line, text); });
       text.tabIndex = -1;
+      if (q.pic) G1.pic(q.pic, box);
+      G1.topic = q.k;
       if (at) text.focus({ preventScroll: true });
       var tools = el('div', 'g1-tools', null, box);
       var things = function () { return q.q.split('\n').concat(q.o ? [].slice.call(area.children) : []); };
@@ -229,7 +240,7 @@
     }
   }
   function tidy(t) { return String(t).trim().toLowerCase().replace(/[.!?“”"]/g, '').replace(/’/g, "'").replace(/\s+/g, ' '); }
-  function choose(pool, n) { return window.G1pick(pool, n, function (q) { return q.k; }, function (q) { return q.q + '|' + q.a; }); }
+  function choose(pool, n) { return window.G1pick(pool, n, function (q) { return q.k; }, function (q) { return q.q + '|' + q.a + (q.pic || ''); }); }
 
   /* Practice for one lesson, inside box. key: where the stars are saved. */
   G1.practice = function (box, id, key, after) {
