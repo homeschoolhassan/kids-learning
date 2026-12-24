@@ -20,10 +20,15 @@ export const topics = readdirSync(here)
   .filter((f) => f.endsWith(".txt") && f !== "plan.txt")
   .sort()
   .flatMap((f) => parseTopics(read(f)).map((t) => ({ ...t, pack: f.slice(0, -4) })));
+/* A topic goes on the site once its recordings are listed in site/voice/topics.txt. The recordings of the
+   first files are in site/voice itself. */
+const first = "g1-a g1-b g2-a g2-b g3-a g3-b g4-a g4-b g4-french".split(" "),
+  recorded = new Set(read("../../../../../site/voice/topics.txt").split("\n").map((row) => row.split(" ")[0])),
+  live = topics.filter((t) => first.includes(t.pack) || recorded.has(t.id));
 /* Take subjects in turn, so a child reading in order meets all of them. */
-const queues = Map.groupBy(topics, (t) => `${t.grade} ${t.subject}`);
+const queues = Map.groupBy(live, (t) => `${t.grade} ${t.subject}`);
 export const order = [];
-while (order.length < topics.length)
+while (order.length < live.length)
   for (const q of queues.values()) if (q.length) order.push(q.shift());
 
 if (process.argv[1]?.endsWith("make.mjs")) {
@@ -51,6 +56,6 @@ if (process.argv[1]?.endsWith("make.mjs")) {
       new URL("index.json", here),
       `{"planned":${plan.length},"topics":[\n${order.map(row).join(",\n")}\n]}\n`,
     );
-    console.log(topics.length, "topics ready of", plan.length, "planned");
+    console.log(live.length, "topics on the site,", topics.length, "written,", plan.length, "planned");
   }
 }
