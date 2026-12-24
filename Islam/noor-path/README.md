@@ -38,7 +38,7 @@ The app never judges a child's reading. The child records, then hears both readi
 
 `data/t/NNN.json` says when Husary recites each word and letter of surah NNN, by ayah, as `[start, end, [[letter, time], ...], word]` in milliseconds. The word number is there only where he repeats a phrase. The times were measured from the recording with a speech model (wav2vec2-large-xlsr-53-arabic, forced alignment), and pauses were found from the loudness. Letters that were not heard clearly light together with the one before them, and where a word's letters are left out only the word lights up.
 
-`timed` in `data/index.json` lists the surahs that have such a file. In every other surah the whole ayah lights up, because its word times have not been checked against the recording. Add a surah to the list when you add its file.
+`timed` in `data/index.json` lists the surahs that have such a file. In every other surah the whole ayah lights up, because its word times have not been checked against the recording. The same goes for a single ayah that is not in its surah's file. Add a surah to the list when you add its file.
 
 `js/portions.js` cuts the juz before Juz Amma into lanterns. A long ayah is read in parts, cut at the mushaf's own pause marks where there are any.
 
