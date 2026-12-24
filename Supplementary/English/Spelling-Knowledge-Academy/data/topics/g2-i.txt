@@ -1,0 +1,463 @@
+== g2-many-sides | 2 | Mathematics | Shape, measurement and money | Shapes with many sides
+Bzz! A bee is building. She makes a small room out of wax, and then one next to it. Each room has six sides, and they fit together with no gaps at all. The bee does not know it, but she is good at math. She is making hexagons.
+
+A flat shape with straight sides is called a polygon. All of the sides have to join up, so that nothing can get out. A circle is not one, because it has no straight sides.
+
+Polygons get their names from how many sides they have. Three sides make a triangle. Four sides make a quadrilateral. That is a big word, but it just means "four sides". Squares are in that group, and so are rectangles. Five sides make a pentagon. Six make a hexagon, and eight make an octagon. Think of an octopus, with its eight arms!
+
+Now count the corners. The place where two sides meet is called a vertex. A triangle has three. A pentagon has five. Do you see the rule? A polygon always has the same number of sides and corners.
+
+The sides do not have to be the same length. A long, thin shape with six sides is a hexagon, too, even if it looks like a boot!
+
+Where can you find them? A stop sign is an octagon. The black patches on some soccer balls are pentagons. A lot of pencils have six sides, so that they do not roll off your desk. A slice of pizza is almost a triangle.
+
+You can make them with sticks and bits of clay, or with an elastic band on a board with pegs. How many sides can you make?
+
+What if a shape had a hundred sides? From far away, it would look just like a circle.
+
+The bee does not stop to count. She has a thousand more rooms to make. "Six," she buzzes. "Six is best."
+* polygon = a flat shape with straight sides that join up
+* pentagon = a shape with five sides
+* hexagon = a shape with six sides
+* octagon = a shape with eight sides
+* vertex = the point where two sides meet
+* triangle = a shape with three sides
+* straight = not bent or curved
+? How many sides does a hexagon have? | Six | Five | Eight | A bee makes rooms with this shape.
+? Why is a circle not a polygon? | It has no straight sides | It is too small | It has too many corners | A polygon has straight sides that join.
+? What shape is a stop sign? | An octagon | A triangle | A pentagon | It has eight sides, like the arms of an octopus.
+? A shape has seven sides. How many corners does it have? | Seven | Six | Fourteen | It always has the same number of both.
+? Why do a lot of pencils have six sides? | So that they do not roll | So that they write better | So that bees like them | They stay on your desk.
+& Go on a shape hunt. What polygons can you find at home? | A rug that is a rectangle, a floor tile that is a hexagon, and a yield sign on my toy road.
+
+== g2-cut-shapes | 2 | Mathematics | Shape, measurement and money | Cutting shapes into shapes
+Take a square of paper. Fold it from one corner to the other. Cut along the fold. Snip! What do you have now? Two triangles!
+
+If you cut a shape into parts, you get new shapes. This is called decomposing. If you put shapes together to make a new one, it is called composing. You can go back and forth all day.
+
+What else can you do with a square? Cut it down the middle, and you get two rectangles. Cut it down and across, and you get four small squares. Cut it from corner to corner both ways, and you get four triangles.
+
+Now take two of the triangles. Slide them around. Can you make a bigger triangle? Can you make a shape like a kite? You have not lost any paper. The new shape takes up just as much space as the old one, even if it looks bigger.
+
+Take a hexagon. You can cut it into six triangles, just like a pie. Or you can cut it into two shapes that look like boats. Those are called trapezoids.
+
+There is a very old puzzle from China called a tangram. It is a square that has been cut into seven parts. There are five triangles, one small square, and one slanted shape called a parallelogram. With just those seven, you can make a cat, a swan, a house, or a man running. You have to use all of them, and they can't overlap.
+
+Why is this useful? People who lay tiles do it. So do people who make quilts, and people who build things. If you need to know how big an odd shape is, you can cut it into shapes that you know.
+
+Dina has made a fox out of her tangram. It has two pointy ears and a long tail. "Can you turn it back into a square?" asks her brother.
+
+She slides the parts around. She turns one over. Ten minutes go by. "No," she says. "He likes being a fox."
+* fold = to bend one part over another
+* triangles = shapes with three sides
+* rectangles = shapes with four sides and four square corners
+* trapezoids = shapes with four sides that can look like boats
+* tangram = a puzzle with seven flat shapes
+* overlap = to lie partly on top of something
+* quilts = warm covers made of pieces of cloth
+? What do you get if you cut a square from corner to corner? | Two triangles | Two circles | Two hexagons | Fold it first, and then snip.
+? What does decomposing mean here? | Cutting a shape into parts | Painting a shape | Making a shape bigger | Composing is putting them together.
+? How many parts are in a tangram? | Seven | Four | Ten | There are five triangles in it.
+? What happens to the space it takes up when you move the parts? | It stays the same | It gets bigger | It gets smaller | You have not lost any paper.
+? Who cuts and joins shapes in their work? | A person who lays tiles | A person who drives a bus | A person who sings songs | So do people who make quilts.
+& Cut a square into any four parts. What can you make out of them? | I made a boat with a sail, and there was one small bit left over, so it is a fish.
+
+== g2-centimetres | 2 | Mathematics | Shape, measurement and money | Centimetres
+"My worm is longer than yours!" says Theo. "No, mine is longer!" says Jas. The worms will not stay still, so it is hard to tell.
+
+"Use a ruler," says Miss Oak. She gives them each one. It has twelve inches on one edge. On the other edge, there are smaller spaces, with numbers up to 30. Those are centimetres.
+
+A centimetre is a unit that we use to measure how long small things are. We write it as cm. It is about as wide as the tip of your little finger. A new crayon is about 9 cm long. A paper clip is about 3 cm long.
+
+There are 100 centimetres in one metre. You can hear it in the name! "Cent" means a hundred, just as there are a hundred cents in a dollar.
+
+Here is how to use a ruler. Lay it flat next to the thing. Put the zero at one end of it. Watch out! On some rulers, the zero is not right at the edge. Then look at the number at the other end. That is how long it is.
+
+What if it ends between two numbers? Say which one it is closest to. "It is about 7 cm."
+
+What if you do not start at zero? If a string goes from 2 to 9, it is not 9 cm long. Count the spaces in between. It is 7 cm.
+
+What about something that is not straight, such as a worm? Lay a string along all of its bends. Then pull the string tight, and measure that.
+
+It is good to guess first. This is called an estimate. "I think that my shoe is 20 cm." Then measure it. The more you do it, the closer you will get.
+
+Theo puts his string on the ruler. "11 cm!" he says. Jas pulls hers tight. "11 cm!" she says.
+
+They look at each other. Then they look down. The worms have gone.
+* centimetre = a unit for measuring small lengths
+* ruler = a tool for measuring how long something is
+* measure = to find out how big something is
+* estimate = a careful guess
+* unit = an amount that we use for measuring
+* metre = a length of one hundred centimetres
+* string = a long, thin piece of thread
+? What is about as wide as the tip of your little finger? | One centimetre | One metre | Thirty centimetres | We write it as 1 cm.
+? How many centimetres are in one metre? | 100 | 10 | 30 | "Cent" means a hundred.
+? Where should one end of the thing go on the ruler? | At the zero | At the 30 | At the edge | The zero may not be right at the edge.
+? A string goes from 2 to 9 on a ruler. How long is it? | 7 cm | 9 cm | 11 cm | Count the spaces in between.
+? How can you measure a bent worm? | Lay a string along it | Pull it until it is straight | Ask it to lie down | Then measure the string.
+& Guess how long three things are. Then measure them. How close did you get? | I said that my spoon was 10 cm, but it was 17. My eraser was 5, and I got that right.
+
+== g2-metres | 2 | Mathematics | Shape, measurement and money | Metres
+"How long is the hall?" asks Mr. Dube. Aya gets out her ruler. She puts it on the floor. She moves it along. She moves it again. "One, two, three." After a while, she is on her knees by the gym door, and she has lost count.
+
+"There must be a longer ruler," she says. There is! It is called a metre stick.
+
+A metre is 100 centimetres. We write it as m. It is about as wide as a door, or as high as a kitchen counter. If you take one giant step, that may be about a metre, too.
+
+We use metres for big things, such as rooms, pools and trees. A school bus is about 12 metres long. A giraffe can be more than 5 metres tall. The CN Tower in Toronto is 553 metres high! To fall into a pool is one thing. A pool that is 25 metres long takes a lot of kicking.
+
+Would you use metres to measure a bug? No! You would use centimetres. Would you use centimetres for a road? You could, but the number would be huge. For very long ways, we use kilometres. One kilometre is 1000 metres. You can walk that in about 15 minutes.
+
+Pick a tool that fits the job. A metre stick is good for a table. A long tape is good for a room. There is a wheel on a stick that clicks each time it has gone one metre. That is good for a field.
+
+If you have no tool, use your body. Find out what part of you is about one metre. It may be from your nose to the tip of your fingers when you hold your arm out. Then you will always have a metre with you!
+
+Aya lays the stick down, end to end. Mark, move, mark, move. "24 metres," she says.
+
+Then she looks at the time. "Can I run down it?" she asks. "No," says Mr. Dube. "But you may take 24 giant steps."
+* metre = a length of one hundred centimetres
+* giant = very big
+* kilometre = a length of one thousand metres
+* counter = a flat top in a kitchen where you make food
+* giraffe = a very tall animal with a long neck
+* tower = a tall, thin building
+* measure = to find out how big something is
+? What is about one metre? | The width of a door | The length of a bug | The height of a tree | A giant step may be close to it, too.
+? Which would you measure in metres? | A school bus | A paper clip | A ladybug | It is about 12 metres long.
+? How many metres are in a kilometre? | 1000 | 100 | 10 | You can walk it in about 15 minutes.
+? Why was Aya's ruler a bad tool for the hall? | It was too short for the job | It had too many numbers on it | It was made of the wrong wood | She lost count of how many times she moved it.
+? How long is the hall? | 24 metres | 24 centimetres | 12 metres | It took 24 giant steps.
+& Find something that is about one metre and something that is much longer. What are they? | My little brother is about one metre. The fence is about 10 of him.
+
+== g2-around-edge | 2 | Mathematics | Shape, measurement and money | Around the edge
+An ant is out for a walk. She walks along the top edge of a book. She turns the corner. She walks down the side, along the bottom, and up the other side, until she is back where she began. How far has she gone?
+
+The way around the outside of a shape is called the perimeter. "Peri" means around, and "meter" means to measure. To find it, you measure each side, and then you add them all up.
+
+The top of the book is 20 cm. The side is 15 cm. The bottom is 20 cm, and the other side is 15 cm. 20 and 15 and 20 and 15 make 70. The ant has walked 70 cm! That is a long way for such short legs.
+
+In a rectangle, the sides that face each other are the same length. So you only have to measure two of them. In a square, all four sides are the same. You just measure one! If one side of a square is 5 cm, the perimeter is 5 and 5 and 5 and 5. That is 20 cm.
+
+Why do we need to know this? If you want to put a fence around a garden, you need to know how much fence to buy. You need the perimeter to put a ribbon around a card or a frame around a picture, too.
+
+What about a shape with no straight sides, like a leaf or a puddle? Lay a string all around it. Then measure the string.
+
+Two shapes can have the same perimeter and not look alike at all. One can be long and thin, and one can be short and fat. Try it with a loop of string that is 24 cm long. You can make a square with sides of 6. You can make a rectangle that is 10 by 2.
+
+The ant sits down. "I will take the short way back," she says. So she goes right across the cover.
+
+It is a book about anteaters. She begins to run.
+* perimeter = the length all the way around a shape
+* edge = the line where something ends
+* outside = the outer part of something
+* fence = a wall made of wood or wire around a yard
+* ribbon = a thin band of cloth used to tie things
+* rectangle = a shape with four sides and four square corners
+* garden = a place where people grow plants
+? What is the perimeter? | The way around a shape | The middle of a shape | The top of a shape | The ant walked all the way around.
+? How far did the ant walk around the book? | 70 cm | 35 cm | 20 cm | 20 and 15 and 20 and 15.
+? A square has sides of 5 cm. What is its perimeter? | 20 cm | 10 cm | 25 cm | There are four sides of 5.
+? When would you need to know the perimeter? | When you put up a fence | When you fill a cup | When you weigh a cat | You need to know how much to buy.
+? Which shape has the same perimeter as a square with sides of 6? | A rectangle that is 10 by 2 | A rectangle that is 6 by 2 | A square with sides of 5 | Both are 24 all the way around.
+& Find a rectangle at home. Measure it with your hands or a ruler. What is the perimeter? | My tray is 3 hands by 2 hands. 3 and 2 and 3 and 2 make 10 hands.
+
+== g2-calendar | 2 | Mathematics | Shape, measurement and money | A calendar
+"How long until my birthday?" asks Emi. It is the third time that she has asked since breakfast. Papa gives her a calendar and a red pen. "You tell me," he says.
+
+A calendar is a chart that shows the days, weeks and months of a year. There are 7 days in a week. The names of the days go across the top. Each box is one day.
+
+There are 12 months in a year. Most have 30 or 31 days. February is the short one. It has 28, but once every four years it has 29. That is called a leap year. In all, a year has 365 days, or 366 in a leap year.
+
+How can you tell which months are long? Make a fist. Say the months as you go across your knuckles and the dips in between. January is on a knuckle, so it has 31. February is in a dip. March is on a knuckle. Every knuckle has 31! When you get to the end, start again on the first knuckle.
+
+Emi finds the day. Today is Tuesday, May 5. Her birthday is on May 23. She puts a big, red star on it. What day of the week is that? She looks up to the top. It is a Saturday!
+
+To go one week on, just go down one row. From May 5, one week later is May 12, and two weeks later is May 19. Then it is four more days. So it is two weeks and four days. 14 and 4 make 18. "18 days!" says Emi.
+
+Not everyone uses just this calendar. Muslims, Jews, Hindus, and people in China have other ones for their special days. A lot of them follow the moon. That is why Eid and Lunar New Year move around.
+
+Each night, Emi puts an X on the day that is done. 17, 16, 15.
+
+"How long until your birthday, Papa?" she asks. Papa looks at the calendar. "Let us not count that one," he says.
+* calendar = a chart of the days and months of a year
+* months = the twelve parts of a year
+* week = seven days
+* knuckles = the bumps where your fingers bend
+* leap = the name for a year that has one more day
+* birthday = the day that you were born
+* year = the time from one birthday to the next
+? How many days are in a week? | 7 | 12 | 30 | Their names go across the top.
+? Which month is the shortest? | February | January | May | It has 28 or 29 days.
+? What is one week after May 5? | May 12 | May 6 | May 15 | Go down one row.
+? How many days are there from May 5 to May 23? | 18 | 23 | 28 | Two weeks and four days.
+? Why does Eid move around on this calendar? | It follows the moon | People forget the day | It is always on a Friday | So does Lunar New Year.
+& How many weeks are there until a day that you are waiting for? | It is 3 weeks and 2 days until we go to see my aunt. I have put a car on that box.
+
+== g2-minutes-hours | 2 | Mathematics | Shape, measurement and money | Minutes and hours
+"Just one more minute," says Dad. He is on the phone. Lulu knows how long a minute is. She can count to sixty. "58, 59, 60. Dad!" "Just one more minute," says Dad.
+
+Some things take a second, like a blink. Some take a minute, like putting on your boots. Some take an hour, like a long bath. Some take a day, a week or a year.
+
+There are 60 seconds in a minute. There are 60 minutes in an hour. There are 24 hours in a day.
+
+Look at a clock. The short hand shows the hours. It is slow. The long hand shows the minutes. It goes all the way around once in an hour. Each time it goes from one big number to the next, 5 minutes have gone by. So when the long hand is at 3, it is 15 minutes after the hour. You can count it by fives. 5, 10, 15.
+
+On a digital clock, there are just numbers. In 4:20, the 4 is the hour, and the 20 is the minutes.
+
+How long does a thing take? Say that a film starts at 2:00, and it ends at 3:30. From 2:00 to 3:00 is one hour. From 3:00 to 3:30 is half an hour. So it is an hour and a half.
+
+Which is longer, 90 minutes or one hour? One hour is just 60, so 90 minutes is longer.
+
+Time can feel odd. Ten minutes in a line feels like a day. An hour with your best friend is gone in a wink! But the clock does not care. It goes at the same speed for everyone.
+
+Try this. Shut your eyes, and put up your hand when you think that one minute has gone by. Most people put it up too soon.
+
+At last, Dad puts down the phone. "I am all yours," he says. Lulu looks at the clock. "That was 23 minutes," she says. "You owe me 22."
+* minute = sixty seconds
+* hour = sixty minutes
+* second = a very short time
+* clock = something that shows the time
+* digital = showing the time with numbers and no hands
+* longer = taking more time
+* blink = to shut and open your eyes fast
+? How many minutes are in an hour? | 60 | 24 | 100 | There are 60 seconds in a minute, too.
+? Which hand shows the minutes? | The long one | The short one | Both of them | It goes around once in an hour.
+? What takes about one minute? | Putting on your boots | A night of sleep | A blink | A blink takes less than a second.
+? A film starts at 2:00 and ends at 3:30. How long is it? | An hour and a half | Two hours and a half | Half an hour | One hour, and then 30 minutes more.
+? Which is longer than one hour? | 90 minutes | 50 minutes | 60 seconds | One hour is just 60 minutes.
+& Name one thing that takes you a second, one that takes a minute, and one that takes an hour. | A sneeze takes a second. Brushing my hair takes a minute. Eating my peas takes an hour.
+
+== g2-one-dollar | 2 | Mathematics | Shape, measurement and money | Making one dollar
+Amal has a pocket full of coins. They jingle when he walks. "I am rich," he says. He puts them all on the table. "How much is it?" asks his sister.
+
+He sorts them first. The biggest silver one with a caribou is a quarter. It is worth 25 cents. The one with the beaver is a nickel. It is worth 5 cents. The smallest one, with a ship on it, is a dime. It is worth 10 cents. That is odd. The dime is smaller than the nickel, but it is worth more! You can't go by size.
+
+One dollar is the same as 100 cents. In Canada, it is a gold coin with a loon on it, so people call it a loonie. The two dollar coin has a polar bear. That one is a toonie.
+
+How many ways can you make one dollar? You could use 4 quarters. 25, 50, 75, 100. You could use 10 dimes, or 20 nickels. You could mix them up. 3 quarters, 2 dimes and 1 nickel is 75, and 20, and 5. That makes 100!
+
+When you count coins, start with the ones that are worth the most. Say the total as you go. Two quarters, three dimes and a nickel would be 25, 50, 60, 70, 80, 85. That is 85 cents. How much more do you need to make a dollar? 15 cents. That is a dime and a nickel.
+
+There used to be a one-cent coin, a penny. Canada stopped giving them out in 2013, because each one cost more to make than it was worth. So when people pay with cash, the price is rounded to the closest 5 cents.
+
+Amal counts his. "25, 50, 60, 70, 75, 80." He turns out his pocket. There is one more dime, a button, and half of a cracker.
+
+"90 cents," he says. "And a cracker." "I will give you a dime for the cracker," says his sister. Now he has a dollar.
+* dollar = one hundred cents
+* quarter = a coin that is worth 25 cents
+* dime = a coin that is worth 10 cents
+* nickel = a coin that is worth 5 cents
+* caribou = a large deer that lives in the north
+* pocket = a small bag sewn into your clothes
+* cracker = a thin, crisp food
+? How many cents make a dollar? | 100 | 25 | 10 | A loonie is worth 100 cents.
+? How many quarters make a dollar? | 4 | 10 | 20 | 25, 50, 75, 100.
+? Which coin is the smallest but not worth the least? | The dime | The nickel | The quarter | It is worth 10 cents.
+? What animal is on the one dollar coin? | A loon | A bear | A beaver | So people call it a loonie.
+? You have 85 cents. How much more do you need to make a dollar? | 15 cents | 25 cents | 5 cents | A dime and a nickel would do it.
+& Find four ways to make 50 cents. | Two quarters. Five dimes. Ten nickels. One quarter, two dimes and a nickel.
+
+== g2-saving-up | 2 | Mathematics | Shape, measurement and money | Needs, wants and saving up
+In the shop window, there is a kite. It is shaped like a dragon, and it has a long, red tail. It costs 20 dollars. Yan has 4.
+
+"Can you buy it for me?" he asks. Mama looks at the kite. She looks at the list in her hand. Milk, rice, soap, and new boots for Yan, because his toes are at the end of his old ones.
+
+"Those are needs," she says. A need is something that you must have to live and be well. Food, water, a home, clothes and medicine are needs. "The kite is a want." A want is something that would be nice to have. It is not bad to want things! But the needs come first.
+
+"You could save up," says Mama. To save is to keep your money for later, and not spend it now. Yan gets 2 dollars each week for helping. He needs 16 more. How many weeks is that? He counts by twos. It is 8 weeks! "That is for ever!" he says.
+
+At home, he gets a jar. He draws a kite on it. That is his goal. He puts in his 4 dollars. The next week, he puts in 2 more. Then he rakes the lawn for Mrs. Hill, and she gives him 3. He sells some of his old toy cars.
+
+It is hard to save. One day, there is a stand with ice cream. Yan has the money in his hand. If he buys it, he will have a treat now, but he will have to wait longer for the kite. That is a choice. Only he can make it.
+
+Some people split their money in three. Some is to spend, some is to save, and some is to share with a person who needs it.
+
+After five weeks, the jar is full. Yan runs to the shop. The kite is still there!
+
+It flies very well. But do you know what he likes the most? He likes to say, "I got it all by myself."
+* need = something that you must have to live
+* want = something that would be nice to have
+* save = to keep money for later
+* spend = to use money to buy things
+* goal = something that you try to reach
+* choice = when you can pick one thing or another
+* money = coins and bills that we use to buy things
+? Which one is a need? | Boots that fit | A dragon kite | An ice cream | A need helps you to live and be well.
+? What does it mean to save? | To keep money for later | To buy something right now | To give all of your money away | Yan put his money in a jar.
+? How much more money did Yan need at first? | 16 dollars | 20 dollars | 4 dollars | It costs 20, and he had 4.
+? Why did it take less than 8 weeks? | He did more jobs and sold some things | The shop made the kite cost less | His mom put the rest in the jar | He raked a lawn and sold toy cars.
+? What did he like the most? | That he got it by himself | That the tail was red | That it was free | He worked for it.
+& What would you like to save up for? What could you do to get there? | I would like a big set of paints. I could water the neighbour's plants and not buy gum.
+
+== g2-following-map | 2 | Mathematics | Shape, measurement and money | Following a map
+"You are the captain today," says Grandma. She gives Sol a map of the park. "Take us to the duck pond."
+
+Sol turns the map around and around. Which way is up? He looks for something that he can see. There is a tall clock on a post. He finds a tiny clock on the map. "We are here!" he says. He turns the map until the clock and the gate line up with the real ones.
+
+That is the first trick. Find out where you are. The second is to turn the map so that it matches what you see.
+
+This map has lines on it, like a net. The lines make squares. Down the side are numbers, and along the top are letters. It is called a grid. The clock is in square A1. The pond is in square C3. So Sol has to go two squares over and two squares down.
+
+He tells the way, step by step. "Go straight to the big oak. Turn left. Go past the swings. Turn right at the bridge." Words such as left, right, past, next to, and between help to tell where things are.
+
+Left and right can mix you up. If you turn around, they swap sides! Here is a tip. Hold up your hands with your thumbs out. The hand that makes a proper letter L is your left.
+
+"Look at the scale," says Grandma. "One square is 50 steps." So how far is the pond? If they go two squares over and two down, that is 4 squares. 50 and 50 and 50 and 50 make 200 steps.
+
+They pass the swings. They turn at the bridge. Sol looks up from the map. There is the pond! The sun is on it, and six ducks are swimming in a line.
+
+"Well done, Captain," says Grandma. "Now, can you find us a bench?"
+
+Sol looks. "B3," he says. There is one there. But a goose is on it, and she does not have a map.
+* captain = the person in charge of a ship or a team
+* grid = lines that cross to make squares
+* between = in the middle of two things
+* scale = the part of a map that shows how far things are
+* straight = not bent or curved
+* bridge = something built to cross over water or a road
+* bench = a long seat
+? What is the first thing to do with a map? | Find out where you are | Fold it up small | Colour in the pond | Sol found the clock.
+? What do the lines on Sol's map make? | A grid | A pond | A bridge | They make squares, like a net.
+? Where is the pond on the map? | C3 | A1 | B3 | It is two over and two down from the clock.
+? How many steps is it to the pond? | 200 | 50 | 100 | There are 4 squares of 50 steps.
+? What was on the bench at B3? | A goose | A duck | A clock | She did not have a map!
+& Tell someone how to get from your bed to the front door. Use left, right and past. | Go out of my room and turn left. Go past the bathroom. Turn right at the shoes. Try not to step on the cat.
+
+== g2-treasure-hunt | 2 | Mathematics | Shape, measurement and money | A treasure hunt with directions
+Under her plate, Rumi finds a note. It says, "Go to the back door. Take 10 steps to the north. Look under something blue."
+
+It is a treasure hunt!
+
+Rumi has a compass. The needle spins, and then it stops. It points north. Now she can follow the directions. She holds it flat, and she takes ten steps. There is a blue pail. Under it is note number two. "Turn right. Take 6 steps. Look up."
+
+When you face north and turn right, you face east. One more right turn, and you face south. Then west. And one more brings you back to north! A turn like that is called a quarter turn. Four quarter turns make a whole one. Two of them make a half turn, and then you face the way you came.
+
+She turns to the east. 1, 2, 3, 4, 5, 6. She looks up. In the branches of the apple tree, there is a paper bird. She opens its wings. "Make a half turn. Go back 6 steps. Then take 4 steps to the left."
+
+Hmm. This one is hard. Rumi draws it on the back of the note. She makes a dot for the door. She draws a line up for 10 steps, and a line to the right for 6. Then she goes back along it for 6. Now she is at the pail, and she is facing west. Left of west is south. So she takes 4 steps to the south.
+
+How far is she from the door now? She went 10 steps north, and she came 4 steps back. She is 6 steps away.
+
+There is a flat stone here. It wobbles. Under it is a small tin box. Her heart goes thump. She lifts the lid. Inside are four gold coins. They are made of chocolate. There is one more note.
+
+"Well done! Now it is your turn to hide something for me. Love, Papa."
+
+Rumi eats a coin. She looks at the garden. She looks at Papa's left boot. She begins to smile.
+* treasure = gold or other things that are worth a lot
+* compass = a tool that shows which way is north
+* directions = words that tell you how to get somewhere
+* quarter = one of four equal parts
+* whole = all of something
+* north = the way that a compass needle points
+* chocolate = a sweet, brown food made from cocoa
+? What does a compass needle point to? | North | East | The treasure | Hold it flat, and let it stop.
+? You face north and turn right. Which way do you face? | East | West | South | It is a quarter turn.
+? How many quarter turns make a whole turn? | Four | Two | Three | Then you face the same way again.
+? How far from the door was the treasure? | 6 steps | 10 steps | 20 steps | She went 10 north, and then 4 back.
+? What was the treasure? | Chocolate coins | A paper bird | A blue pail | There was a note from Papa, too.
+& Write three clues for a treasure hunt in your home. Where will it end? | Go to the fridge. Turn left and take 5 steps. Look inside something that rings. It ends in the bell on my bike.
+
+== g2-heavy-pumpkin | 2 | Mathematics | Shape, measurement and money | How heavy is a pumpkin?
+At the fall fair, there is a pumpkin as big as a sofa. "Guess how heavy it is!" says the sign. "Win a pie!"
+
+"It is as heavy as me," says Hal. "It is as heavy as a horse!" says Bess. Who is closer?
+
+When we talk about how heavy a thing is, we are talking about its mass. We measure small things in grams. A gram is very light. A paper clip is about one gram. So is a raisin. We write it as g.
+
+For big things, we use kilograms. One kilogram is 1000 grams. We write it as kg. A big bag of flour may be 2 kg. A litre of milk is about 1 kg. A child in Grade 2 may be about 25 kg.
+
+You can find out how heavy a thing is with a scale. There are kitchen scales for food, big ones for people, and huge ones for trucks! You can also use a balance. Put the pumpkin on one side, and put known weights on the other until it is level.
+
+Is a big thing always heavier than a small one? No! A beach ball is big, but it is light. A rock the size of your fist is small, but it is heavy. You can't tell just by looking. You have to pick it up, or weigh it.
+
+You can guess better if you know a few things well. Hold a litre of milk in one hand. That is 1 kg. Now pick up a melon with the other. Is it heavier or lighter?
+
+A pumpkin that you can carry home may be about 5 kg. But some people grow giant ones. The biggest in the world have been more than 1000 kg!
+
+They bring a truck with a hook, and they lift the pumpkin onto the scale. The numbers go up and up. "412 kilograms!" says the man.
+
+Hal is 26 kg. That is about sixteen Hals! Bess was wrong, too, but she was closer. She gets the pie.
+
+"How heavy is it?" asks Hal. "It is getting lighter," says Bess.
+* pumpkin = a big, round, orange fruit
+* mass = how much there is of something, which we feel as heaviness
+* gram = a unit for measuring how heavy small things are
+* kilogram = a unit that is the same as one thousand grams
+* scale = a tool that shows how heavy something is
+* weigh = to find out how heavy something is
+* heavier = weighing more
+? How many grams are in a kilogram? | 1000 | 100 | 10 | A kilogram is much heavier than a gram.
+? What is about one gram? | A paper clip | A bag of flour | A child | A raisin is close, too.
+? Which would you weigh in kilograms? | A dog | A raisin | A feather | Use grams for very light things.
+? Is a big thing always heavier than a small one? | No | Yes | Only at a fair | Think of a beach ball and a rock.
+? Why is the pie getting lighter? | Bess is eating it | It is on a scale | It is made of air | There is less of it with each bite!
+& Find two things at home. Which one is heavier? How can you tell? | The can of beans is heavier than the box of tea, even though the box is bigger. My arm went down with the beans.
+
+== g2-cup-litre | 2 | Mathematics | Shape, measurement and money | A cup and a litre
+Three glasses stand in a row. One is tall and thin. One is short and fat. One looks like a boot. "Which one holds the most juice?" asks Aunt Vi.
+
+"The tall one," says Olu right away. "Are you sure?" asks Aunt Vi. "How could you find out?"
+
+How much a thing can hold is called its capacity. You can't always tell by looking. A tall glass may be so thin that it holds less than a short, fat one.
+
+Olu fills the tall one with water. Then he pours it into the fat one. It is not full! There is still room. So the fat one holds more. He pours the fat one into the boot. It spills over. The fat one wins!
+
+To measure how much, we use a litre. We write it as L. A big carton of milk is often one or two litres. For smaller amounts, we use millilitres, or mL. There are 1000 of them in one litre. A small spoon holds about 5 mL. A cup for baking holds 250 mL. So how many of those cups make a litre? 250 and 250 is 500. Two 500s make 1000. It takes four cups.
+
+When you use a measuring cup, put it on a flat table. Bend down, so that your eyes are level with the line. If you look from above, you will get it wrong.
+
+How much does a bath hold? It may be about 150 litres! A bucket is about 10. An elephant can suck up around 8 litres in its trunk at one time.
+
+You need the right tool here, too. Would you fill a pool with a spoon? You could, but you would be very old when it was done.
+
+Olu gets a jug that says 1 L. He fills it up, and he pours it out into cups. One, two, three, four. "It works!" he says.
+
+Aunt Vi picks up the glass that looks like a boot. "What shall we do with this one?" she asks. "That one," says Olu, "is for one very odd foot."
+* capacity = how much something can hold
+* litre = a unit for measuring how much liquid there is
+* millilitres = very small parts of a litre
+* measuring = finding out how much there is
+* pours = makes a liquid flow out
+* trunk = the long nose of an elephant
+* bucket = a pail with a handle
+? What is capacity? | How much a thing can hold | How tall a thing is | How heavy a thing is | You can fill it to find out.
+? Which glass held the most? | The short, fat one | The tall, thin one | The boot | Olu poured water from one to the other.
+? How many cups of 250 mL make a litre? | Four | Two | Ten | 4 of them make 1000 mL.
+? How should you look at a measuring cup? | With your eyes level with the line | From high above it | With one hand over your eyes | Put it on a flat table first.
+? What would you measure in litres? | Water in a bath | The length of a rug | Milk on a small spoon | A small spoon holds just 5 mL.
+& Find three cups or jars. Guess which one holds the most. Then test it with water. | I guessed the blue mug, but the jam jar held more. The egg cup held just two sips.
+
+== g2-half-hours | 2 | Mathematics | Shape, measurement and money | Halves of an hour
+The old clock on the wall says "Bong!" when it is a new hour. In between, it says one small "Ting!" That is for the half hour.
+
+An hour has 60 minutes. If you cut it in half, each half is 30 minutes. So half an hour is 30 minutes.
+
+Look at the clock. When it is 7 o'clock, the long hand points right up to 12. It starts to go around. When it gets to 6, it has gone halfway. Now it is half past 7. We can write it as 7:30, and we can say "seven thirty". They all mean the same.
+
+But look at the short hand. Where has it gone? It is not on 7 any more. It is halfway between 7 and 8. The short hand moves all the time, just very slowly. A lot of people get that wrong when they draw a clock. They leave it sitting on the 7.
+
+You can break an hour up in more ways. A quarter of an hour is 15 minutes. Two quarters make a half, so 15 and 15 is 30.
+
+What will half an hour from now be? If it is 2:00, it will be 2:30. If it is 2:30, it will be 3:00. The hour has changed! And what was it half an hour ago? If it is 9:00 now, it was 8:30.
+
+How many half hours are there in 2 hours? There are 2 in each hour, so there are 4. If a cartoon takes half an hour, you could see 4 of them in that time. But your eyes would turn square!
+
+Here is Ben's day. He gets up at 7:30. He eats at 8:00. School starts at 9:00. How long is it from when he gets up to when school starts? Count it in half hours. 8:00, 8:30, 9:00. That is 3 of them, or an hour and a half.
+
+Bong, bong, bong, bong, bong, bong, bong, bong. That is 8 o'clock. "Bed!" says Dad.
+
+"I will go," says Ben, "when it says Ting."
+* half = one of two equal parts
+* hour = sixty minutes
+* thirty = the number that is three tens
+* halfway = in the middle between two things
+* clock = something that shows the time
+* past = after
+* quarter = one of four equal parts
+? How many minutes are in half an hour? | 30 | 60 | 15 | Half of 60 is 30.
+? Where does the long hand point at half past 7? | To 6 | To 12 | To 7 | It has gone halfway around.
+? Where is the short hand at half past 7? | Between 7 and 8 | Right on the 7 | Right on the 12 | It moves all the time.
+? What time is half an hour after 2:30? | 3:00 | 2:00 | 3:30 | The hour has changed.
+? What time will it be when the clock says "Ting"? | 8:30 | 8:00 | 9:00 | Ben wants half an hour more!
+& What do you do at half past seven in the morning and at night? | In the morning, I am looking for my socks. At night, I am in the bath with a boat.

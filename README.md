@@ -45,7 +45,7 @@ Every page can call `Voice.say('…')`. A line with a recording in `site/voice/`
 
 ## Islamic Studies
 
-The lessons are plain lines in `Islam/studies/lessons.js`, explained at its top. Verses, hadith and duas are never typed by hand: add them to `Islam/studies/sources.py`, which copies them from their sources into `sources.js` and stops if a text doesn't match. Check everything with `node site/tests/studies.cjs`.
+The lessons are plain lines in `Islam/studies/lessons.js`, explained at its top. Verses, hadith and duas are never typed by hand: add them to `Islam/studies/sources.py`, which copies them from their sources into `sources.js` and stops if a text doesn't match. Below a lesson's `+` are the cards and questions only older children get; each child's choice of level is saved with their progress. After adding a lesson, change the total in `site/family.js`. Check everything with `node site/tests/studies.cjs`.
 
 ## Children and the timetable
 

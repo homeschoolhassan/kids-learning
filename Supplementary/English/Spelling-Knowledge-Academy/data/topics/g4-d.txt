@@ -1,0 +1,856 @@
+== g4-kinds-nouns | 4 | Language | Words and writing | Kinds of nouns
+"I am looking for a flock of pigeons, some courage, and a man called Mr. Pettigrew," said the woman at the door. Ruben let her in. It is not every day that somebody gives you four kinds of nouns in one sentence.
+
+You know that a noun names a person, a place, a thing or an idea. But nouns come in several kinds, and each kind behaves in its own way.
+
+A common noun is a general name, such as "man", "city" or "river". A proper noun is the name of one particular person, place or thing, and it always takes a capital letter. "Mr. Pettigrew", "Winnipeg" and "the Red River" are proper nouns. The word "man" could be anyone. "Mr. Pettigrew" is that one, with the hat.
+
+A concrete noun names something that you can see, hear, smell, taste or touch. "Pigeon", "bread" and "thunder" are concrete. An abstract noun names something that you can't touch at all, such as "courage", "freedom", "luck" or "time". You can't put courage in a bucket. But you can certainly run out of it.
+
+A collective noun is one word for a whole group. We say a "flock" of birds, a "herd" of cows, a "team" of players and a "bunch" of grapes. Some are delightful. There is a "parliament" of owls, a "murder" of crows, and a "pride" of lions.
+
+One word can belong to more than one kind. "Pigeon" is both common and concrete. "Winnipeg" is both proper and concrete. "Love" is common and abstract.
+
+Why should a writer care? Because nouns make pictures. If you write "the thing was on the stuff", the reader sees nothing. If you write "the pigeon was on the porridge", they see it all, and they want to know more. When a sentence feels weak, look for a stronger noun before you reach for an adjective.
+
+"Have you lost the pigeons?" asked Ruben. "No," said the woman. "Mr. Pettigrew has. That is why I need the courage."
+
+Behind her, on every branch and roof and wire in the street, something cooed.
+* noun = a word that names a person, place, thing or idea
+* common = shared by many, not special to one
+* proper = belonging to one particular person or place
+* concrete = able to be seen or touched
+* abstract = being an idea and not a thing that you can touch
+* collective = naming a whole group
+* parliament = a group that makes laws, or a group of owls
+? Which of these is an abstract noun? | Courage | Bread | Pigeon | You can't touch it.
+? Which is a proper noun? | Winnipeg | River | City | It names one particular place.
+? What is a "murder" of crows? | A group of crows | A crow that is ill | A crow's nest | It is a collective noun.
+? Which is a stronger sentence? | "The pigeon was on the porridge." | "The thing was on the stuff." | "It was there." | Good nouns make pictures.
+? Why did the woman need courage? | She had to tell Mr. Pettigrew's news | She had to deal with the lost pigeons | She was afraid of Ruben and his house | Mr. Pettigrew had lost them.
+& Invent a collective noun for something at your school. | A "tangle" of headphones, a "drip" of raincoats, and a "groan" of tests.
+
+== g4-verb-tenses | 4 | Language | Words and writing | Verb tenses
+Yesterday, Beatriz walked to the lake. Today, she walks to the lake. Tomorrow, she will walk to the lake. It is the same girl, the same lake and the same pair of boots. Only the verb has changed, and it has carried her through time.
+
+A verb tells you what someone does or is. The tense of a verb tells you when. There are three main ones. The past tense is for what has already happened. The present tense is for what happens now, or what happens regularly. The future tense is for what has not happened yet, and we usually make it with "will".
+
+With many verbs, the past tense is easy. You add "ed". Jump becomes jumped, and bake becomes baked. But some of the most common verbs in English are irregular, and they do not follow the rule. Go becomes went. Think becomes thought. Catch becomes caught. Is becomes was. Small children often say "I goed", and it makes perfect sense. It is just not what we say.
+
+There are finer shades as well. "She was walking to the lake when it began to snow" shows an action that was still going on. "She has walked to the lake every day this week" links the past with now.
+
+The most common mistake is to change tense in the middle for no reason. Read this. "Beatriz opened the gate and sees a fox. It looked at her, and she freezes." The reader is thrown back and forth like a ball. Choose one tense, and stay with it. "Beatriz opened the gate and saw a fox. It looked at her, and she froze." Now we are standing there with her.
+
+Which one should you choose? Most stories are told in the past tense. Some writers pick the present, because it feels as if things are happening before your eyes. Reports about how things work are usually in the present, too. "Foxes hunt at night."
+
+When you edit, circle all of the verbs. Do they agree about when it is?
+
+The next day, Beatriz went back. The fox was not there. She waited until her toes were numb. Then she wrote on a scrap of paper, "I will come tomorrow," and left it under a stone, just in case it could read.
+* tense = the form of a verb that tells when
+* irregular = not following the usual rule
+* present = happening now
+* future = the time that has not happened yet
+* regularly = again and again, at set times
+* action = something that is done
+* numb = not able to feel anything
+? What does the tense of a verb tell you? | When something happens | Who does it | Where it happens | Past, present or future.
+? What is the past tense of "catch"? | Caught | Catched | Catches | It is irregular.
+? Which one is in the future tense? | "She will walk." | "She walked." | "She walks." | We usually make it with "will".
+? What is wrong with "She opened the gate and sees a fox"? | It changes tense in the middle | It has no verb in it | It has too many nouns | "Opened" is past, and "sees" is present.
+? What tense is best for "Foxes hunt at night"? | Present | Past | Future | It happens regularly.
+& Write one sentence about your day in the past, the present and the future. | I missed the bus. I am running. I will say that it was the bus's fault.
+
+== g4-agreement | 4 | Language | Words and writing | Subject and verb agree
+"The dogs barks." Something is wrong there. Can you hear it? Say it aloud. It is like a chair with one short leg.
+
+Every sentence has a subject, which is who or what it is about, and a verb, which tells what the subject does or is. The two have to agree. That means that they have to match in number. A singular subject is one person or thing. A plural subject is more than one.
+
+In the present tense, there is an odd little rule. When the subject is singular, the verb often takes an "s". When it is plural, the verb does not. "The dog barks." "The dogs bark." It is as if there is just one "s" to go around, and they have to share it!
+
+The words "I" and "you" do not take the "s". We say "I bark" and "you bark", although I hope that you do not do it often. The verb "to be" is a law to itself. "I am, you are, she is, they are."
+
+Now for the tricky ones. When two subjects are joined by "and", they make a plural. "Salma and her brother run a lemonade stand." With "or", look at the subject that is closest to the verb. "Either the twins or Salma has the key."
+
+Watch out for words that come in between. "The box of old records is heavy." What is heavy? The box is, not the records. So the verb has to match "box". Cover up the words in the middle with your thumb, and you will hear it at once.
+
+"Everyone", "someone", "nobody" and "each" sound like a crowd, but they are singular. "Everyone is here." "Each of the kittens has a name."
+
+A team is made of many people, but in Canada, we usually treat it as one thing. "The team is winning."
+
+Your ear is a good judge, most of the time. Read your work aloud, slowly. If you trip, stop, and find the subject. Ask, "One, or more than one?"
+
+Salma looked at the sign that her brother had painted. "Our lemons is fresh," it said, in letters as tall as a cat.
+
+She did not say anything. She took the brush. "Our lemon is fresh," said the sign, a minute later. After all, they had only one left.
+* subject = who or what a sentence is about
+* agree = to match
+* singular = only one
+* plural = more than one
+* tricky = hard to get right
+* usually = most of the time
+* closest = the most near
+? Which sentence is correct? | "The dogs bark." | "The dogs barks." | "The dog bark." | A plural subject has no "s" on its verb.
+? What does it mean for a subject and verb to agree? | They match in number | They have the same letters | They are both long | One, or more than one?
+? Why do we say "The box of old records is heavy", and not "are heavy"? | The subject is "box" | The records are old | The box is closed | Cover up the words in the middle with your thumb.
+? Which word is singular? | Everyone | They | Dogs | "Everyone is here."
+? How did Salma fix the sign? | She changed "lemons" to "lemon" | She changed "is" to "are" | She painted over the whole thing | They had only one left.
+& Write a sentence with the subject "Each of my socks". What verb did you use? | "Each of my socks has a hole." I used "has", because "each" means one at a time.
+
+== g4-adv-adj | 4 | Language | Words and writing | Adverbs and adjectives
+Chef Lorenzo tasted the soup. "This soup is nice," he said. The whole kitchen waited. He tasted it again. "No. It is a golden, smoky, stubborn soup, and it warms you slowly from the knees up." The cooks sighed with joy. Now they knew what they had made.
+
+The words that made the difference were adjectives and adverbs. They are describing words, and each has its own job.
+
+An adjective describes a noun or a pronoun. It answers the questions "What kind?", "Which one?" and "How many?" There are "golden" soup, "that" spoon and "three" cooks.
+
+An adverb describes a verb, an adjective or another adverb. It answers "How?", "When?", "Where?" and "How much?" He stirred "gently". He tasted it "again". The pot was "very" hot. Many adverbs end in "ly", but not all of them do. "Soon", "never", "here" and "too" are adverbs as well. And "friendly" ends in "ly", but it is an adjective!
+
+People often mix them up. "He sings beautiful" is not right, because "sings" is a verb and needs an adverb. "He sings beautifully." The words "good" and "well" cause a lot of trouble. "Good" is an adjective. "Well" is most often an adverb. So it is "a good cook" who "cooks well". When you are talking about your health, you can say, "I am well."
+
+You can use them to compare, too. One soup is hot, another is hotter, and the last is the hottest. With long words, use "more" and "most". It is "more delicious", never "deliciouser".
+
+They are like salt, though. A pinch brings out the taste. A cupful ruins the pot. If you write, "The big, huge, enormous dog ran quickly and fast," you have said two things five times. It is often better to choose a stronger noun or verb. "The mastiff bolted" needs no help at all.
+
+That evening, the smallest cook, Ines, made her very first soup. She carried it to Lorenzo with both hands. He tasted it. He was silent for a long time.
+
+"It is a brave soup," he said at last. She waited. "It is extremely, wonderfully, unforgettably salty."
+
+He finished the bowl anyway.
+* adjective = a word that describes a noun
+* adverb = a word that tells how, when, where or how much
+* describes = tells what something is like
+* gently = in a soft and careful way
+* stubborn = not willing to change or give in
+* delicious = very good to taste
+* extremely = very, very
+? What does an adjective describe? | A noun or pronoun | A verb | A comma | It tells what kind, which one or how many.
+? Which sentence is correct? | "He sings beautifully." | "He sings beautiful." | "He beautiful sings." | A verb needs an adverb.
+? Which word is an adjective, even though it ends in "ly"? | Friendly | Gently | Slowly | A friendly dog.
+? Fill the gap. "She is a good cook, and she cooks" what? | Well | Good | Gooder | "Well" is the adverb.
+? Why is "The mastiff bolted" a strong sentence? | The noun and verb do the work | It is very long | It has six adjectives | It needs no help at all.
+& Describe your last meal with two adjectives and one adverb. | It was a crunchy, lonely piece of toast, and I ate it slowly, because I was looking for the jam.
+
+== g4-prepositions | 4 | Language | Words and writing | Prepositions
+Where is the mouse? It could be on the box, under the box, behind the box, beside the box, between the boxes, or inside the box. It could be running around it, climbing over it or going through it. The mouse is just the same, and so is the box. One little word changes everything.
+
+These little words are prepositions. A preposition shows how a noun or a pronoun is linked to the rest of the sentence. Many tell you about place, such as "above", "below", "near" and "against". Some tell you about time, such as "before", "after", "during" and "until". Others do different jobs, such as "with", "about", "for" and "without".
+
+A preposition does not like to be alone. It nearly always has a noun or pronoun after it, which is called its object. Together, they make a prepositional phrase. "Under the stairs", "after lunch" and "with my cousin" are all phrases of that kind. In "The mouse with the torn ear hid behind the stove", there are two. Can you find them?
+
+You can use the phrases to add details without a new sentence. "The mouse slept." That is fine, but it is thin. "The mouse slept in a teacup, on a shelf, above the snoring cat." Now we can see it, and we are a bit worried.
+
+You can move them around as well. "In the middle of the night, the mouse woke up" is a stronger start than "The mouse woke up in the middle of the night." When a long phrase comes first, we usually put a comma after it.
+
+Prepositions are among the hardest words to learn in a new language, because there is often no reason for them. In English, you are "in" a car but "on" a bus. You are "at" school but "in" class. You wait "for" a friend and listen "to" music. You simply have to get used to them.
+
+At one minute past midnight, there was a tiny crash. The cat opened one eye. The teacup was in pieces on the floor, next to its tail. It looked up at the shelf. It looked behind the stove. It looked between the pots.
+
+It did not think to look on top of its own head.
+* preposition = a word that shows how a noun is linked to the rest of a sentence
+* phrase = a small group of words that belong together
+* beside = next to
+* during = while something is happening
+* against = touching or leaning on
+* object = the noun that comes after a preposition
+* above = higher than
+? What does a preposition often tell you? | Where or when | How many | Who is speaking | "Under", "after" and "beside" are prepositions.
+? Which one is a prepositional phrase? | "Behind the stove" | "The mouse slept" | "Very quickly" | It starts with a preposition and ends with a noun.
+? How many prepositional phrases are in "The mouse with the torn ear hid behind the stove"? | Two | One | None | "With the torn ear" and "behind the stove".
+? Why are prepositions hard to learn in a new language? | There is often no reason for them | They are very long words | They are hard to spell | You are "in" a car but "on" a bus.
+? Where was the mouse at the end? | On the cat's head | In the teacup | Behind the stove | The cat did not think to look there.
+& Choose an object in the room. Describe where it is with four prepositional phrases. | My shoe is under the bed, beside a book, behind a box, and without its brother.
+
+== g4-conjunctions | 4 | Language | Words and writing | Conjunctions
+Imagine a train with no couplings, which are the hooks that hold the cars together. The engine would puff off by itself, and all of the cars would be left behind. In a sentence, the hooks are called conjunctions.
+
+A conjunction is a word that joins words, phrases or whole ideas. The seven most common are easy to remember, because their first letters spell FANBOYS. They are "for", "and", "nor", "but", "or", "yet" and "so".
+
+Each one joins in a different way. "And" adds. "But" and "yet" show a surprise or a difference. "Or" gives a choice. "So" shows a result. "For" gives a reason, although it sounds a bit old-fashioned. "Nor" adds a second "not". "He did not eat, nor did he sleep."
+
+See how the meaning changes. "Hiro missed the train, and he laughed." "Hiro missed the train, but he laughed." "Hiro missed the train, so he laughed." The first one just tells us. The second one is a surprise. The third one makes us wonder what is on that train!
+
+There is a second family. They include "because", "although", "when", "if", "while", "unless", "since" and "until". They join a main idea to one that leans on it and can't stand by itself. "Because it was snowing" is not a whole sentence. It leaves you waiting. "Because it was snowing, the train was late" is complete.
+
+You can put the leaning part first or last. If it is first, use a comma. "Although he was tired, Hiro walked home." If it is last, you usually do not need one. "Hiro walked home although he was tired."
+
+Conjunctions help you when your writing sounds like a list. "I went to the station. It was cold. I had no gloves. I bought a hot chestnut. I held it." Try this. "It was cold at the station, and I had no gloves, so I bought a hot chestnut and held it until my fingers came back."
+
+Hiro stood on the platform as the last red light went around the bend. He had missed it. But his sister had missed it, too. She was sitting on her suitcase at the other end, and she had not gone after all.
+
+So he laughed.
+* conjunction = a word that joins words or ideas
+* join = to put together
+* although = even if it is true that
+* unless = except if
+* result = what happens because of something
+* complete = whole, with nothing missing
+* platform = the place where you stand to get on a train
+? What does a conjunction do? | Joins words or ideas | Describes a noun | Ends a sentence | It is like the hook between train cars.
+? What does "FANBOYS" help you to remember? | Seven conjunctions | Seven train stations | The days of the week | For, and, nor, but, or, yet, so.
+? Which word shows a result? | So | But | Or | "It rained, so we got wet."
+? Which of these is not a complete sentence? | "Because it was snowing" | "It was snowing" | "The train was late" | It leaves you waiting for more.
+? Why did Hiro laugh? | His sister had not left | He had caught the train | He had found his gloves | She was at the other end of the platform.
+& Join these with a conjunction in two different ways. "The dog barked. The baby slept." | "The dog barked, but the baby slept." "The dog barked until the baby slept." In the second one, the dog is helping.
+
+== g4-compound-sentences | 4 | Language | Words and writing | Compound sentences
+Two brothers lived in two small houses, one on each side of a stream. Each house was perfectly good. It had a door, a roof and a stove. But in the winter, it got lonely. So the brothers built a bridge.
+
+Sentences can do that, too. A simple sentence has one complete idea, with a subject and a verb. "The stream froze." It can stand alone, like a house. A compound sentence is made of two complete ideas joined together. "The stream froze, and the bridge creaked." Each half could stand alone, but they are stronger as neighbours.
+
+The usual bridge is a comma and a conjunction, such as "and", "but", "or" or "so". You need both parts. If you put just a comma, you have a mistake that is known as a comma splice. "The stream froze, the bridge creaked" is a bridge with no boards. If you put nothing at all, it is a run-on. "The stream froze the bridge creaked" makes the reader fall in!
+
+There is another way. You can use a semicolon, which looks like a dot on top of a comma. "The stream froze; the bridge creaked." It says that the two ideas are so close that they do not need a word between them. Use it now and then, not on every page.
+
+Be careful. Not every "and" makes a compound sentence. "Tobias chopped wood and carried it inside" has one subject who does two things. "Tobias chopped wood, and Emil carried it inside" has two subjects and two verbs. That is compound. Here is a test. Cover the conjunction. Is there a whole sentence on each side?
+
+Good writing mixes the two. Short ones are quick and strong. Longer ones flow. If all of your sentences are short, it sounds like a hammer. If they are all long, your reader will need a rest.
+
+One night, a flood came, and it took the bridge. In the morning, Emil stood on his side, and Tobias stood on his. The water was too loud for them to hear each other.
+
+Emil held up a hammer. Tobias held up a board. They did not need a word between them.
+* compound = made of two or more parts
+* sentence = a group of words that tells a complete idea
+* semicolon = a mark that joins two close ideas
+* comma = a mark that shows a short pause
+* complete = whole, with nothing missing
+* neighbours = people who live near each other
+* flood = a lot of water on land that is most often dry
+? What is a compound sentence? | Two complete ideas joined together | A sentence with just one word in it | A very long question | Each half could stand alone.
+? What is the usual way to join them? | A comma and a conjunction | Just a comma | Nothing at all | You need both parts.
+? Which one is a compound sentence? | "Tobias chopped wood, and Emil carried it." | "Tobias chopped wood and carried it inside." | "Tobias and Emil chopped wood." | There are two subjects and two verbs.
+? What is wrong with "The stream froze the bridge creaked"? | It is a run-on | It is too short | It has no verb | There is nothing to join the two ideas.
+? In the last line, what is the brothers' silence like? | A semicolon | A question mark | A run-on sentence | They did not need a word between them.
+& Write two simple sentences about your street. Then build a bridge between them. | The street light is broken, so the moon has to do all of the work.
+
+== g4-commas | 4 | Language | Words and writing | Commas
+"Let's eat Grandpa!" wrote Milly on the birthday invitation. Her grandfather read it at breakfast, and he put down his spoon. "I would rather that you did not," he said.
+
+Milly had left out one tiny mark. "Let's eat, Grandpa!" is a friendly thing to say. Commas save lives.
+
+A comma tells the reader to take a small pause, and it keeps apart the things that should not run together. Here are its main jobs.
+
+First, it goes between the items in a list of three or more. "We need plates, candles, and a very long table." Some people leave out the last comma, the one before "and". Both ways are used in Canada. Just choose one and stick to it.
+
+Second, it goes around the name of a person that you are talking to. "Grandpa, sit down." "Sit down, Grandpa." If the name is in the middle, it needs two. "I think, Grandpa, that you should sit down."
+
+Third, it goes after an opening word or phrase. "Yes, there is cake." "After the cake, we will dance." Fourth, it goes before a conjunction that joins two complete sentences. "Grandpa danced, but his knees did not."
+
+Fifth, it goes between the words that someone speaks and the rest of the sentence. "It is lovely," he said. Commas also go in dates and places, such as "March 3, 2015" and "Regina, Saskatchewan".
+
+Sixth, a pair of commas can wrap up extra information, as if in soft brackets. "My aunt, who plays the tuba, lives upstairs." You could lift out the part in the middle, and the sentence would still work. You would just not be warned about the tuba.
+
+Do not scatter them like pepper. "The, dog ran, home" has two, and it needs none. Never put one between a subject and its verb. If you are not sure, ask which of the jobs the comma is doing. If it has no job, send it home.
+
+Milly wrote the card again. She put in the comma, and she made it extra large. At the party, there was a banner over the door. "NO ONE IS EATING GRANDPA," it said.
+
+"You could have just said 'Happy Birthday'," said Grandpa. But he looked very pleased.
+* comma = a mark that shows a short pause
+* pause = a short stop
+* items = the things in a list
+* invitation = a note that asks someone to come
+* banner = a long sign that hangs up
+* extra = more than is needed
+* information = facts about something
+? What does "Let's eat, Grandpa!" mean? | You are talking to Grandpa | You want to eat Grandpa | Grandpa is the food | The comma saves him.
+? Where do commas go in a list? | Between the items | After every word | At the very end | "Plates, candles, and a table."
+? Which sentence is correct? | "Yes, there is cake." | "Yes there, is cake." | "Yes there is, cake." | Use a comma after an opening word.
+? What can a pair of commas wrap up? | Extra information | A whole paragraph | The subject and verb | You could lift it out, and the sentence would still work.
+? What should you do with a comma that has no job? | Take it out | Make it larger | Add another one | Do not scatter them like pepper.
+& Write a sentence that changes its meaning when you add a comma. | "I love cooking my family and my cat" is very bad news. "I love cooking, my family, and my cat" is much better.
+
+== g4-quotation-marks | 4 | Language | Words and writing | Quotation marks
+Look out said the mouse to the owl I am right behind you said the owl who said that asked the mouse.
+
+It is hard to know who is talking, is it not? Now try it again. "Look out!" said the mouse to the owl. "I am right behind you," said the owl. "Who said that?" asked the mouse.
+
+The little marks that look like tadpoles are quotation marks. They show exactly which words came out of someone's mouth. They always work in pairs, like a pair of hands that hold the words.
+
+There are a few rules to learn. Begin the spoken words with a capital letter. Put the punctuation at the end of the speech inside the marks. "I am tired," said the owl. The comma goes inside. So does the question mark in "Are you sure?"
+
+If you say who is speaking first, put a comma before you open the marks. The owl said, "I have not eaten since Tuesday." If you break a sentence in the middle, you need a comma on each side. "I think," said the mouse, "that I hear my mother."
+
+Each time a new person speaks, start a new line. That is how your reader can follow a long talk without a "he said" every time.
+
+You use the marks only for the exact words. "The owl said that he was hungry" needs none, because it reports what he said without quoting it. That is called indirect speech.
+
+They have other uses. Put them around the title of a poem, a song or a short story. Use them if you copy a sentence from a book into your report, and say where you found it. If you borrow someone's words and do not mark them, it looks as if you are claiming them as your own.
+
+Do you always have to write "said"? It is a good, quiet word that nobody notices. "Whispered" and "shouted" are fine when they matter. But if everyone in your story "exclaims", "chuckles" and "retorts", it gets very tiring.
+
+"You are not really going to eat me," said the mouse. "Why not?" asked the owl.
+
+"Because we are in the middle of a lesson."
+
+The owl thought about it. "After the lesson, then," he said.
+* quotation = the exact words that someone said or wrote
+* exactly = in just that way, with no change
+* punctuation = marks such as commas and periods
+* indirect = not in the exact words
+* capital = a large letter such as A or B
+* speech = spoken words
+* borrow = to use something that belongs to someone else
+? What do quotation marks show? | The exact words that someone said | The most important words on a page | The end of a story | They always work in pairs.
+? Which one is correct? | "I am tired," said the owl. | "I am tired", said the owl. | I am tired, "said the owl." | The comma goes inside.
+? What should you do when a new person speaks? | Start a new line | Use bigger letters | Write "the end" | Then the reader can follow the talk.
+? Which one needs no quotation marks? | The owl said that he was hungry. | I am hungry, said the owl. | Are you hungry? asked the owl. | It is indirect speech.
+? Why did the owl not eat the mouse right away? | They were in the middle of a lesson | He had eaten on Tuesday | He was afraid of its mother | "After the lesson, then."
+& Write four lines of talk between two objects in your kitchen. | "You are full of holes," said the spoon. "So is your story," said the strainer. "At least I can hold soup." "At least I can let go."
+
+== g4-paragraph-order | 4 | Language | Words and writing | Paragraph order
+Someone had dropped Anton's report in the hall, and the pages had come apart. His friend Leila picked them up and gave them back in any order. He read it to the class just as it was.
+
+"In conclusion," he began, "that is why nobody lives there now." The class stared at him. "Next, they built a school."
+
+Each paragraph was good. Each had one main idea and enough details. But the order had gone, and so the sense had gone with it. Paragraphs are like rooms in a house. If you walk in the front door and find yourself in the bath, something is wrong.
+
+How do you decide on the order? It depends on what you are writing.
+
+If you are telling what happened, use time order. Begin with what came first. If you are describing a place, use space order. Move from the gate to the door, or from the floor to the ceiling, so that your reader's eyes can travel with you.
+
+If you are giving reasons, use the order of importance. Many writers save the strongest reason until last, because it is the one that we remember. If you are explaining a problem, begin with what is wrong, then tell why it happened, and then offer a way to fix it.
+
+Whatever you choose, the first paragraph should open the door. It tells the reader what the topic is and makes them want to come in. The last one should close it gently. It reminds them of the main idea, and it gives them something to think about. It should not bring in a whole new subject.
+
+Between the paragraphs, you need doorways. These are linking words, such as "at first", "meanwhile", "for example", "on the other hand" and "as a result". They tell us how one idea leads to the next.
+
+A good trick is to write each main idea on its own card. Lay them on the floor, and move them around until the path feels right. It is much easier to move a card than to move a page.
+
+Anton gathered up his report. He numbered the pages, in pen. Then he started again from the front door. "In 1902," he read, "there was a town here called Lost Horse."
+
+This time, everybody came in.
+* paragraph = a group of sentences about one idea
+* order = the way that things are placed, one after another
+* conclusion = the end part, where you sum up
+* linking = joining one thing to another
+* importance = how much something matters
+* describing = telling what something is like
+* meanwhile = at the same time
+? What was wrong with Anton's report? | The pages were in the wrong order | The facts in it were not true | There were not enough details | They had been dropped in the hall.
+? Which order is best for telling what happened? | Time order | Space order | Order of importance | Begin with what came first.
+? What should the last paragraph do? | Remind us of the main idea | Bring in a whole new subject | Ask for more pages | It closes the door gently.
+? What do words such as "as a result" do? | Link one idea to the next | Make the report shorter | Tell us who wrote it | They are like doorways.
+? Why do many writers save the strongest reason for last? | We remember it best | It is the longest one | It is a secret | It is the last thing that we hear.
+& How would you order three paragraphs about your bedroom? Why? | I would go from the door to the window, and end with what is under the bed, since that is the most dangerous part.
+
+== g4-roots | 4 | Language | Words and writing | Greek and Latin roots
+"I have found a word with twelve letters," said Farouk, "and I already know what it means, even though I have never seen it before."
+
+"That is not possible," said his brother. "Thermophobia," said Farouk. It was printed in an old book of medicine. "It is a fear of heat."
+
+How did he do it? He knew the roots.
+
+A root is the part of a word that holds its main meaning. Many English words are built from roots that came from Greek and Latin, two languages that were spoken long ago in Greece and Rome. When scientists needed names for new things, they went back to the same old box of parts.
+
+Here are a few that you can use at once. From Greek, "tele" means far, "phone" means sound, "graph" means write, "photo" means light, and "scope" means look. So a telephone brings sound from far away. A photograph is written with light! A telescope lets you look at things that are far off. "Bio" means life, and "logy" means the study of something. Biology is the study of life.
+
+From Latin, "port" means carry. You can export, import and transport things, and something portable can be carried. "Aqua" means water, as in aquarium. "Spect" means look, as in spectator and inspect. "Dict" means say, as in dictate and predict. To predict is to say what will happen before it does. "Rupt" means break. A volcano erupts, and you interrupt when you break into a conversation.
+
+Once you know a dozen or so roots, you hold the keys to hundreds of words. It helps with spelling, too. If you know that "sign" is inside "signal", you will not forget the silent "g".
+
+Now and then, a root will fool you. A "carpet" has nothing to do with cars or pets. So make a good guess, and then check it in a dictionary.
+
+"Thermo" is heat, as in thermometer. "Phobia" is fear. That was all that Farouk had needed.
+
+"Do another one," said his brother. Farouk grinned. "You have biblioportosis," he said. "It means that you carry too many books."
+
+"You made that up." "I did," said Farouk. "But you knew what it meant."
+* root = the part of a word that holds its main meaning
+* telescope = a tool for looking at things that are far away
+* biology = the study of living things
+* portable = easy to carry
+* spectator = a person who watches
+* predict = to say what will happen before it does
+* erupts = breaks out with force, as a volcano does
+? What does the root "port" mean? | Carry | Look | Water | Something portable can be carried.
+? What does "photograph" mean, if you look at its roots? | Written with light | Sound from far away | The study of life | "Photo" is light, and "graph" is write.
+? Which root means "look"? | Spect | Dict | Rupt | A spectator watches.
+? Why did scientists use Greek and Latin roots? | To name new things | To keep their work a secret | To make words shorter | They went back to the same old box of parts.
+? Why should you still check a word in a dictionary? | A root may fool you | Roots are never right | Dictionaries are lighter | A carpet has no cars or pets in it.
+& Use the roots in the passage to invent a word. What does it mean? | A "teleaquascope". It is for looking at water from far away, so that you can see if your brother has finished his bath.
+
+== g4-multiple-meaning | 4 | Language | Words and writing | Words with more than one meaning
+A bat flew over the bat that lay near the bank by the bank. Did you follow that? A small animal with wings flew over a wooden stick, and the stick lay near a place that keeps money, which is beside a river. English is a very busy language, and many of its words have two jobs or more.
+
+Words with more than one meaning are all around us. A "ring" can be on your finger, or it can be the sound of a bell. You can "light" a candle that is "light" to carry and gives a warm "light". The word "set" has so many meanings that it fills pages and pages of a large dictionary. "Run" may have even more. You run a race, a tap runs, a nose runs, and someone runs a shop.
+
+Some of these words came from two different places and just happened to end up with the same spelling. Others began with one meaning, and then it stretched. The "mouth" of a river is not a real mouth, but you can see how somebody thought of it. The same goes for the "foot" of a mountain and the "eye" of a needle.
+
+Some pairs are spelled the same but sound different. You shed a "tear" when you "tear" your favourite shirt. The "wind" makes you "wind" your scarf around your neck. A "minute" thing is tiny, and it can take a "minute" to find.
+
+How do you know which meaning is right? You look at the context. That is the rest of the sentence and what is going on around it. "He sat on the bank and watched the ducks" can't be about money, unless it is a very strange bank. If you are still not sure, look the word up. A dictionary numbers the meanings, so try each one in the sentence until it fits.
+
+Jokes love these words. Why did the teacher wear sunglasses? Because the class was so bright!
+
+Sol's grandmother was learning English. She read the sign at the pool. "Wet floor," it said. She looked at the floor, and she looked at the bucket next to it.
+
+"In this country," she said, "they ask you to do everything."
+* meaning = what a word stands for
+* context = the words around a word that help you to understand it
+* bank = the side of a river, or a place that keeps money
+* minute = sixty seconds, or very small
+* wind = moving air, or to wrap around
+* tear = a drop from your eye, or to rip
+* stretched = pulled to make longer
+? How do you know which meaning of a word is right? | Look at the context | Pick the first one in the dictionary | Choose the shortest | The rest of the sentence will help you.
+? In "He sat on the bank and watched the ducks", what is the bank? | The side of a river | A place for money | A kind of chair | Ducks are the clue.
+? Which pair is spelled the same but sounds different? | "Tear" and "tear" | "Bat" and "bat" | "Ring" and "ring" | You shed a tear when you tear your shirt.
+? Why is the sunglasses joke funny? | "Bright" has two meanings | The teacher had lost his glasses | It was raining | It can mean clever or full of light.
+? What did Sol's grandmother think the sign was telling her to do? | Make the floor wet | Watch her step | Go for a swim | "Wet" can describe a floor or be an action.
+& Make up a sentence that uses one word in two ways. | I saw a saw in the shed. Or, the duck had to duck.
+
+== g4-metaphors | 4 | Language | Words and writing | Metaphors
+In the morning, the subway is a river, and Nasir is a leaf. He does not decide to go up the stairs. He is carried.
+
+There is no water in the subway, and Nasir is a ten-year-old boy with a lunch bag. But you know just how it felt. That is the work of a metaphor.
+
+A metaphor says that one thing is another thing, so that you can see it in a new way. It does not use "like" or "as". If you write, "The crowd was like a river," that is a simile. If you write, "The crowd was a river," that is a metaphor. A simile holds two things side by side. A metaphor pushes them together until they click.
+
+You use them more than you think. Do you "spend" time, and "waste" it, as though it were money? Have you ever been "boiling" mad? Is your friend a "night owl"? Do you have a "branch" of a library near you? Those metaphors are so old that we no longer notice them. We call them dead metaphors, which is, of course, a metaphor.
+
+To make a fresh one, start with the thing that you want to describe. Say that it is an old car. What does it do? It coughs, it shakes, and it will not start on cold days. What else is like that? Perhaps a grumpy old man who needs his coffee. "The car was a grumpy old man." Then you can stretch it out. "It coughed twice, complained about its knees, and went back to sleep." When you keep going with the same idea, it is called an extended metaphor.
+
+Try not to mix them. "He was a lion in the storm who sailed through the test on wings" has a cat, a boat and a bird in it. The poor reader does not know where to look.
+
+A metaphor should be true in the way that matters. Ask what the two things share. If the answer is "nothing much", try again.
+
+At the ninth stop, the doors opened, and the river poured out. For a moment, the car was empty, and it rocked softly.
+
+"Now," thought Nasir, "it is a cradle." And because he was a leaf no longer, he sat down.
+* metaphor = a comparison that says one thing is another
+* simile = a comparison that uses "like" or "as"
+* complained = said that something was wrong or bad
+* describe = to tell what something is like
+* extended = made longer
+* crowd = a lot of people in one place
+* cradle = a small bed that rocks a baby
+? Which of these is a metaphor? | "The crowd was a river." | "The crowd was like a river." | "The crowd was very big." | It says that one thing is another.
+? What is a dead metaphor? | One so old that we no longer notice it | One about ghosts | One that has been crossed out | We "spend" time as though it were money.
+? What is an extended metaphor? | One that keeps going with the same idea | One that is only two words long | One that uses "like" or "as" | The car coughed and complained about its knees.
+? What is wrong with "a lion who sailed on wings"? | It mixes too many pictures | It is far too short | It has no verb | There is a cat, a boat and a bird.
+? What was the empty subway car like at the end? | A cradle | A lion | A river | It rocked softly.
+& Finish this, and then stretch it out. "My brain is a" what? | My brain is a kitchen drawer. There is something useful in there, but you will have to move a lot of string to get to it.
+
+== g4-personification | 4 | Language | Words and writing | Personification
+The old house did not want them to go in. Its door stuck. Its steps groaned. One window had lost its glass, and it seemed to wink. "It is only a house," said Pilar. The chimney coughed.
+
+A house does not want anything. It has no wishes, no throat and no eyelids. But when a writer gives human feelings and actions to something that is not human, the thing comes alive. That is personification. You can see the word "person" at the front of it.
+
+Poets love it. The sun smiles, the wind whispers, and the waves clap their hands. Death may knock on the door, and Spring may dance across the fields in green shoes. Advertisers love it as well. Have you ever seen a talking candy, or a car with a friendly face?
+
+We do it in daily life, too. "My computer hates me," we say. "This jar refuses to open." "The last cookie is calling my name." People have always tried to understand the world by imagining that it is a bit like us. In many old stories, the sky, the rivers and the thunder are persons whom you can talk to.
+
+It does a job in your writing. It tells us the mood. Look at the same rain in two ways. "The rain tapped on the window and asked to come in." "The rain beat on the glass with its fists." In the first, the rain is a friend. In the second, you had better hide. The weather is the same. The verb has changed everything.
+
+So choose the verb with care. That is where the magic lives. Ask yourself, "If this thing were a person, what would it be like today? Is it shy, proud, sleepy or rude? What would it do?"
+
+It is not quite the same as a story in which a rabbit wears a jacket and drinks tea. When an animal or object is a full character who talks and acts like a human all the way through, we often call it anthropomorphism. That is a long word, but it has "anthropo" in it, which is Greek for human.
+
+Pilar put her hand on the door. It was warm from the sun. "We are only here to fix you," she said.
+
+And the house, very slowly, let them in.
+* personification = giving human actions or feelings to something that is not human
+* human = having to do with people
+* mood = the feeling that a piece of writing gives you
+* imagining = making a picture in your mind
+* groaned = made a long, low sound of pain
+* refuses = says no to doing something
+* character = a person or animal in a story
+? What is personification? | Giving human actions to something that is not human | Drawing a picture of a famous person | Comparing two people with "like" | You can see "person" at the front of it.
+? Which sentence uses it? | "The wind whispered my name." | "The wind was strong." | "The wind blew from the north." | Wind can't really whisper.
+? What mood does "The rain beat on the glass with its fists" give? | Angry | Sleepy | Friendly | You had better hide!
+? Where does the magic live, says the passage? | In the verb | In the comma | In the title | Tapping is not the same as beating.
+? Why might the house have let them in? | Pilar was kind to it | It had fallen down | The window was open | "We are only here to fix you."
+& Choose something in your room. If it were a person today, what would it be doing? | My alarm clock is standing on the shelf with its arms folded. It has told me twice, and it will not tell me again.
+
+== g4-alliteration | 4 | Language | Words and writing | Alliteration
+Six slippery snails slid slowly seaward. Say it three times, fast. By the second time, the snails will be in a pile, and your tongue will be in a knot.
+
+When words that are close together start with the same sound, it is called alliteration. It is the sound that matters, not the letter. "Kind cats" alliterate, because "k" and hard "c" sound alike. "City cats" do not, because "city" begins with an "s" sound. "Phone" and "fish" make a pair, too.
+
+Tongue twisters are made of it. "Peter Piper picked a peck of pickled peppers" has been tripping people up for more than two hundred years. Actors and news readers still use lines like that to warm up their mouths.
+
+It is good for more than jokes, though. Our ears enjoy patterns, and we remember what we enjoy. That is why it is in so many names, such as Donald Duck, Coca-Cola and the Boston Bruins. It is in old sayings as well. "Practice makes perfect." "Good as gold." More than a thousand years ago, poets in England used it instead of rhyme to hold their long poems together. "Beowulf", the tale of a hero and a monster, was built in that way.
+
+You can choose a sound to suit the subject. Soft sounds, such as "s", "l" and "m", can be calm or sneaky. "The silver sea slept." Hard sounds, such as "b", "d", "k" and "t", are like a drum. "Down dropped the dreadful door." Read those two lines aloud. Can you feel the difference in your mouth?
+
+As with any spice, it is easy to use too much. In a poem or a headline, three in a row may sing. In a science report, "Big blue butterflies bravely bother bees" will only make people wonder if you are all right. Never choose the wrong word just because it starts with the right letter.
+
+Wendell's sister wanted a name for her new bakery. They sat on the floor with a dictionary. "Bella's Best Buns," said Wendell. "Too plain." "Crisp, Crusty Creations." "Too hard to say."
+
+The timer rang. She opened the oven, and she peered in. There was a silence.
+
+"Bella's Burnt Bagels," said Wendell. She threw a tea towel at him. But it is on the sign to this day, and there is always a line.
+* alliteration = the same starting sound in words that are close together
+* tongue = the part of your mouth that helps you to taste and talk
+* sneaky = doing something in a secret way
+* dreadful = very bad
+* bakery = a place that makes and sells bread and cakes
+* sound = something that you hear
+* pickled = kept in vinegar or salt water
+? What is alliteration? | The same starting sound in nearby words | Words that rhyme at the end of a line | A word that is spelled backwards | Six slippery snails.
+? Which pair alliterates? | "Phone" and "fish" | "City" and "cat" | "Gem" and "goat" | It is the sound that matters, not the letter.
+? What did poets in England use it for long ago? | To hold long poems together | To sell bagels | To teach spelling | They used it instead of rhyme.
+? What do hard sounds such as "b" and "d" feel like? | A drum | A whisper | A sleepy sea | "Down dropped the dreadful door."
+? Why did the name "Bella's Burnt Bagels" work? | It is funny and easy to remember | It tells people that the food is bad | It is the shortest name that they could find | There is always a line!
+& Write a line of alliteration about your name. | Noisy Noor never needs a nap at noon.
+
+== g4-instructions | 4 | Language | Words and writing | Writing instructions
+"Put the peanut butter on the bread," read Ms. Adeyemi. She picked up the jar, with its lid still on, and she set it on top of the loaf. "Like this?"
+
+"No!" shouted the class. They had each written instructions for a sandwich, and their teacher was doing just what they said, and nothing more.
+
+"Open the jar," read the next one. Ms. Adeyemi looked for a hammer.
+
+Instructions tell someone how to do something, step by step. You find them in recipes, games, science experiments and boxes of furniture. They seem easy to write, until someone follows them.
+
+The trouble is that you already know how to do it. You skip things without noticing. The reader can't see inside your head. They have only your words. So try to imagine a person who has never seen a sandwich in their life.
+
+Start with a title that says what we are making. "How to Make a Peanut Butter Sandwich" is clear. Next, list everything that is needed, so that nobody has to run to the shop with butter on their hands. Then give the steps in order, and number them.
+
+Begin each step with a strong verb. "Unscrew the lid." "Spread the butter." "Cut the sandwich in half." Verbs that give an order like that are called imperative verbs. Keep each step short, with just one or two actions. Be exact. "Some" and "a bit" are not very helpful. "Two spoonfuls" is. Tell us how we will know that it is right. "Stir until it is smooth."
+
+Put any warning before the step, and not after it. "Then lift the lid. Careful, the steam is hot!" is a little late. A drawing can help as well, if words are not enough.
+
+The most important part is the test. Give your instructions to a friend, and then sit on your hands. Do not help them. Do not say, "What I meant was." Watch where they stop or go wrong. That is where your words need fixing.
+
+The last page was Theo's. It had fourteen steps. Ms. Adeyemi read each one, and she did it. She unscrewed. She dipped. She spread it from edge to edge. She put the slices together with the butter on the inside, and she held up a perfect sandwich.
+
+"Step fifteen," said Theo. "Give it to Theo."
+* instructions = words that tell you how to do something
+* imperative = giving an order
+* exact = correct in every detail
+* experiments = tests to find out if something is true
+* warning = something that tells you about danger
+* spread = to cover a surface with a thin layer
+* recipes = lists of steps for making food
+? Why did Ms. Adeyemi put the jar on the bread? | She did just what the words said | She did not like peanut butter | She could not open the jar | No one had told her to open it.
+? What kind of word should begin each step? | A verb | A noun | A number word | "Spread the butter."
+? Where should a warning go? | Before the step | After the step | At the end of the page | If it comes after, it is too late.
+? How do you test your instructions? | Watch a friend follow them, and do not help | Read them one more time to yourself | Ask a friend if they look neat | Fix the places where they stop.
+? What was clever about Theo's last step? | He got the sandwich | He saved the bread | He had left out the lid | "Give it to Theo."
+& Write five steps for brushing your teeth, for someone who has never done it. | Unscrew the cap. Squeeze a blob as big as a pea on the bristles. Scrub each tooth for a while. Spit. Do not swallow the blob, no matter how minty it is.
+
+== g4-narrative | 4 | Language | Words and writing | Narrative writing
+Before you read any more, answer this. Which would you rather hear about? One, a boy goes to the shop, buys bread, and comes home. Two, a boy goes to the shop with the last five dollars in the house, and the wind takes it.
+
+You picked the second one. So does everyone. It has trouble in it, and trouble is what makes a story go.
+
+A narrative is a piece of writing that tells a story, whether it is true or made up. It needs a character, a setting, a problem, and a way through. It is often drawn as a mountain. At the foot, we meet the character and find out where we are. Then something goes wrong. As we climb, it gets worse, or at least more interesting. At the peak, which is known as the climax, everything hangs by a thread. Then we come down the other side, and things are settled, for better or for worse.
+
+Know what your character wants. It does not have to be large. A girl who wants to return a library book can hold us to the last page, if there is a goose in her way. Then ask, "What is stopping her?" and, "What will she do about it?" If someone else fixes the problem for her, it is not really her story.
+
+Show us, instead of telling us. "Kai was scared" tells. "Kai counted the coins again, although he knew that they had not changed" shows. Use the senses. What can your character hear and smell? Let people talk, for it lets us get to know them.
+
+Start close to the trouble. We do not need to know what Kai had for breakfast, unless the breakfast matters. And slow down for the important moment. A year can go by in one line, and three seconds can take a page.
+
+At the end, something should be different. Perhaps the problem is solved. Perhaps the character has just seen it in a new way.
+
+The five dollars blew over the wall and into the yard with the big dog. Kai looked at it. He looked at the dog. It had one paw on the money.
+
+He thought of going home. Then he sat down on the wall, and he began, very quietly, to tell it a story.
+* narrative = a piece of writing that tells a story
+* setting = the time and place of a story
+* climax = the most exciting part of a story
+* character = a person or animal in a story
+* problem = something that is hard or wrong
+* senses = sight, hearing, smell, taste and touch
+* settled = decided or made calm
+? What makes a story go? | Trouble | A long title | A happy ending | The wind takes the last five dollars.
+? What is the climax? | The most exciting point | The first line | The name of the writer | It is the peak of the mountain.
+? Which one shows, instead of telling? | "Kai counted the coins again." | "Kai was scared." | "Kai was a nice boy." | It lets us see how he feels.
+? Why should the character solve the problem? | If not, it is not really their story | If not, it will be too long | If not, there can be no setting | Ask, "What will she do about it?"
+? Where should you slow down? | At the important moment | At breakfast | At the title | Three seconds can take a page.
+& What does Kai do next? Tell it in five sentences. | He tells the dog about a bone that rolled down a hill. The dog tips its head. At the best part, it lifts its paw to scratch. Kai does not grab. He finishes the story, and then he says, "May I?"
+
+== g4-research-report | 4 | Language | Words and writing | A research report
+Ngozi had to write a report on something that lives in the sea. "I will do fish," she told the librarian. The librarian looked at the shelves behind her. There were four of them, from the floor to the ceiling. "Which fish?" she asked.
+
+A research report tells what you have found out about a topic. It is made of facts, not of opinions or invented stories. Good ones begin long before you write a sentence.
+
+First, choose a topic that is the right size. "Fish" is far too big. "The left fin of the clownfish" may be too small. "How clownfish live with sea anemones" is just about right.
+
+Next, write down three or four questions. How does it stay safe? What does it eat? Why do the anemones not sting it? The questions will tell you what to look for, so that you do not copy out every fact in the ocean.
+
+Then look for answers in at least three good sources, such as books, encyclopedias, and websites run by museums or universities. Make notes in your own words, and just jot down key ideas. Beside each note, write where you found it. You will thank yourself later.
+
+If you copy someone's sentences and pretend that they are yours, it is called plagiarism. It is a kind of stealing. You can use a short quotation, if you put it in quotation marks and name the writer.
+
+Now sort your notes. Put all of the ones that answer the same question together. Each pile will make one section, with its own heading. Write an introduction that tells the reader what is coming, and a conclusion that reminds them of the main points.
+
+At the end, list your sources. That list is called a bibliography. It shows that you did not make it up, and it lets a curious reader find out more.
+
+Then check it. Are the facts right? Does each paragraph stay on one idea?
+
+Ngozi read hers aloud to the librarian. It was called "The Fish That Lives in a Stinging House". In the last line, she had written, "Scientists are still finding out how it does it."
+
+"Is that a good way to end?" she asked. "I still have a question."
+
+"That," said the librarian, "is how you know that it is finished."
+* research = careful study to find facts
+* report = writing that gives facts about a topic
+* topic = what a piece of writing is about
+* plagiarism = using someone else's words as if they were yours
+* bibliography = a list of the sources that you used
+* encyclopedias = books or websites with facts on many subjects
+* introduction = the part at the start
+? What was wrong with Ngozi's first topic? | It was too big | It was too small | It was not in the sea | Which fish?
+? What should you write before you look for facts? | Some questions | The conclusion | A cover page | They tell you what to look for.
+? What is plagiarism? | Copying someone's words as if they were your own | Writing down where you found a fact | Making a list of your sources | It is a kind of stealing.
+? What does a bibliography show? | Where your facts came from | How long you worked | What the hard words mean | A reader can use it to find out more.
+? Why did the librarian think that the report was finished? | Ngozi had learned enough to ask a new question | Ngozi had filled every page in the book | It was time for the library to close | Good research leads to more questions.
+& Pick a topic that is the right size, and write three questions about it. | How do snowy owls hunt in the light? What do they eat? Why do some of them fly south in some winters and not in others?
+
+== g4-news-story | 4 | Language | Words and writing | Writing a news story
+GOAT ELECTED TO COUNCIL. Would you stop to read that? Of course you would. A good headline is a hook in a river of words.
+
+Reporters write news stories to tell people what has happened. Their readers are in a hurry, so there is no time for "Once upon a time". The news comes first.
+
+The opening paragraph is called the lead. In one or two sentences, it answers the five W's. Who? What? When? Where? Why? You can add "How?" as well. "A goat named Gerald got 212 votes for town council in Little Falls on Monday, after someone wrote his name on the ballot as a joke." If you read no further, you still know the main facts.
+
+After that come the details, from the most important to the least. This is called the inverted pyramid, because it is wide at the top and narrow at the bottom. An editor who has run out of space can cut from the end, and nothing vital will be lost.
+
+A reporter goes and finds out. She talks to people who were there, and she writes down their exact words. "He has a very calm face," said one voter. "I liked that." She checks each fact with more than one person. She spells every name correctly, for people mind about that very much.
+
+A news story is fair. If there is a disagreement, it gives both sides. It leaves out the writer's own opinion. You should not be able to tell whether the reporter likes goats. If she wants to say what she thinks, she can write a column or an editorial, and it will be marked as one.
+
+She uses short paragraphs and strong verbs, and she writes in the third person. It is "The mayor said", and not "I heard the mayor say".
+
+Most of all, it has to be true. A wrong story can hurt someone, and it is hard to catch it once it has got out. When reporters do make a mistake, they should print a correction.
+
+"One last question," said the reporter. She held out her microphone. "What will you do first for the people of Little Falls?"
+
+Gerald looked at the microphone for a while. Then he ate it. It was on the front page by six.
+* reporter = a person who finds and writes the news
+* headline = the title of a news story
+* editor = a person who checks and fixes writing
+* council = a group of people chosen to run a town
+* ballot = a paper used for voting
+* pyramid = a shape with a wide bottom and a point on top
+* correction = a change that fixes a mistake
+? What is the lead of a news story? | The first paragraph | The picture | The writer's name | It answers the five W's.
+? What is the inverted pyramid? | The most important facts come first | The best part is kept for the end | Each line is longer than the last | It is wide at the top.
+? What should a reporter leave out? | Her own opinion | The names of people | The time and place | A news story is fair.
+? Why does she check a fact with more than one person? | To be sure that it is true | To make the story longer | To make new friends | A wrong story can hurt someone.
+? What did Gerald do with the microphone? | He ate it | He spoke into it | He gave it back | It was on the front page.
+& Write a headline and a lead about something small that happened today. | TOAST FALLS, LANDS FACE DOWN. A slice of toast fell off a kitchen table in Hamilton at 7:40 this morning after it was hit by the elbow of a boy who was reading.
+
+== g4-script | 4 | Language | Words and writing | Writing a script
+(A kitchen. It is night. A REFRIGERATOR hums. A small MOTH flies in and lands on it.)
+
+MOTH: Excuse me. Are you the moon?
+
+REFRIGERATOR: (After a pause) Sometimes.
+
+That is the start of a script. A script is the written form of a play, a film, a radio show or a video. You do not read it as you would read a story. It is a plan for the people who will bring it to life.
+
+There is no narrator to explain, "The moth felt lonely." Everything has to come out in what the characters say and do. So a script has two main parts, which are dialogue and stage directions.
+
+Dialogue is the talk. You do not need quotation marks, or "he said". You write the character's name, often in capital letters, then a colon, and then the words. Each person should sound like themselves. A refrigerator that has stood in the same spot for twenty years will not speak like a moth who was born on Thursday.
+
+Stage directions tell the actors and the crew what to do. They are often in brackets, and they are in the present tense. "(She opens the door. Light pours out.)" Keep them short. You can say that someone whispers, but you do not need to tell the actor how to lift every finger.
+
+A play is divided into scenes. When the time or place changes, you begin a new scene. At the front, list the characters and describe the setting.
+
+Remember what is possible on a stage. In a film, you can blow up a bridge. In a classroom, you may have two chairs and a sheet. That is no bad thing. With a good line, a chair can become a ship.
+
+When you have a draft, get some people to read it aloud. You will hear at once what works. If the actors trip over a line, it is the line that needs to change, not the actors. Cut what you do not need. If a look can say it, take out the words.
+
+MOTH: Why do you only shine when someone opens you?
+
+REFRIGERATOR: (Quietly) I have often wondered that.
+
+(The MOTH walks a little closer to the handle. It pushes. Nothing moves. It pushes again.)
+* script = the written words of a play, film or show
+* dialogue = the words that characters say to each other
+* stage = the place where actors perform
+* directions = words that tell people what to do
+* scenes = parts of a play that happen in one time and place
+* narrator = the person who tells a story
+* actors = people who play parts in a show
+? What is a script? | The written plan for a play or film | A story with a narrator | A ticket for a show | Actors bring it to life.
+? What is dialogue? | The words that characters say | The lights on the stage | The name of the play | You do not need quotation marks.
+? What do stage directions tell you? | What the actors and crew should do | What the play costs | What the audience will think | They are often in brackets.
+? When do you begin a new scene? | When the time or place changes | When someone sneezes | After every line | A play is divided into scenes.
+? Why does the moth push the handle? | It wants to help the refrigerator to shine | It wants to eat what is inside | It is afraid of the dark kitchen | "Why do you only shine when someone opens you?"
+& Write four lines of script between two things that never meet. | SUN: Who is that behind you? EARTH: No one. MOON: (Waving) Tell him that I said hello! EARTH: It is no one.
+
+== g4-editing | 4 | Language | Words and writing | Editing
+"It is done," said Raj. He dropped his story on his grandfather's desk. It had taken him forty minutes. His grandfather, who had written books for forty years, picked up a pencil. "Good," he said. "Now we can begin."
+
+Hardly anyone gets it right the first time. The first try is called a draft. Its only job is to exist. After that comes the real work, and it has several stages.
+
+First is revising. The word means "seeing again". You are not hunting for spelling mistakes yet. You are asking big questions. Does it make sense? Is anything missing? Is there a part where a reader might fall asleep? Would it be better if it began on page two? You may move whole paragraphs around, or cut a sentence that you love because it is in the way.
+
+Next is editing the sentences. Can you find a stronger verb? Have you said the same thing twice? Do all of your sentences start with "Then"? Take out words that do no work, such as "very", "really" and "just".
+
+Last of all is proofreading. This is the time for the small things, such as spelling, capitals and punctuation. If you do it too soon, you may polish a sentence that you are about to throw away.
+
+It is hard to see your own mistakes. Your brain knows what you meant, and it shows you that, instead of what is there. So play tricks on it. Leave the page alone for a day. Read it aloud. Put your finger under each word. Start with the last sentence and work backwards. Print it in a different size.
+
+Get someone else to read it, too. Ask them, "Where did you get lost? What do you want to know more about?" When it is your turn to help, say what works before you say what does not, and talk about the writing, not the writer.
+
+Raj came back after an hour. There were arrows and circles all over the page. His first paragraph was gone. His face fell.
+
+"Is it that bad?" he asked. His grandfather pulled open a drawer. It was full of paper, and the paper was covered with red. "This is page one of my first book," he said. "It is the ninth one."
+
+He gave Raj the pencil.
+* editing = fixing and changing writing to make it better
+* draft = an early try at a piece of writing
+* revising = looking again and making big changes
+* proofreading = checking for small mistakes
+* polish = to make smooth and shiny, or to make better
+* mistakes = things that are wrong
+* arrows = signs that point the way
+? What is the only job of a first draft? | To exist | To be perfect | To be short | Hardly anyone gets it right the first time.
+? What does "revising" mean? | Seeing again | Writing fast | Spelling well | You ask big questions about the whole piece.
+? Why should proofreading come last? | You might fix a sentence that you later cut | You will be too tired to do it well | Spelling does not really matter | Do not polish what you may throw away.
+? Why is it hard to see your own mistakes? | Your brain shows you what you meant | Your eyes are too weak to see them | Your pencil is the wrong colour | Try reading it aloud.
+? What did the drawer show Raj? | Even good writers make many changes | His grandfather was a bad speller | Red pencils are the best | It was the ninth page one!
+& Take one sentence that you wrote this week. Make it shorter and stronger. | "I was really very tired and I just wanted to go to bed" became "I fell asleep in my boots."
+
+== g4-thesaurus | 4 | Language | Words and writing | Using a thesaurus
+In Beckett's story, the giant was big. His house was big, too. He had a big dog, a big spoon and a big problem. "It is a good story," said his friend Amal, "but I think that you have used up the word 'big'."
+
+What Beckett needed was a thesaurus. It sounds like a dinosaur, but it is a book, or a website, that lists words with similar meanings. The name comes from a Greek word for a treasure or a storehouse. The best-known one in English was made by Peter Mark Roget, a doctor who loved lists. It came out in 1852, when he was seventy-three years old.
+
+A dictionary starts with a word and gives you its meaning. A thesaurus starts with a meaning and gives you more words. Look up "big", and you may find "large", "huge", "vast", "massive", "enormous" and "towering". These are synonyms. Many of the entries give antonyms as well, which are words with the opposite meaning.
+
+But take care! Synonyms are cousins, and not twins. A desert can be "vast", but a spoon can't. "Vast" is for open space. "Towering" is for height. "Slim" and "scrawny" both mean thin, but only one of them is kind. "Curious" and "nosy" describe the same child, as seen by two different neighbours. The feeling that a word carries is called its connotation.
+
+If you choose a word that you do not know, look it up in a dictionary first. A boy once wanted a better word for "old", so he wrote a card to his "ancient aunt". She has not forgotten it.
+
+Do not swap every word, either. If you change "The dog sat on the mat" to "The canine reclined upon the rug", you have not made it better. You have put a top hat on it. Plain words are often best. Use a thesaurus when a word is tired, or when you have used it too many times. Use it when a word is almost right, and you can feel that the perfect one is close by.
+
+Beckett rubbed out four of the five. The giant had a towering house, a hulking dog, and a spoon like a shovel. He stopped at the last one.
+
+"What about the problem?" asked Amal. Beckett thought for a while.
+
+"The problem," he said, "was small. That was why he could not find it."
+* thesaurus = a book that lists words with similar meanings
+* synonyms = words that mean almost the same thing
+* antonyms = words that mean the opposite
+* similar = almost the same
+* connotation = the feeling that a word carries
+* enormous = very, very big
+* scrawny = thin in a way that does not look healthy
+? What does a thesaurus give you? | Words with similar meanings | The history of dinosaurs | A map of the world | It is like a storehouse of words.
+? What is an antonym? | A word with the opposite meaning | A word that sounds the same | A very old word | "Big" and "small" are antonyms.
+? Why are synonyms "cousins, and not twins"? | They are not exactly the same | They come from the same town | They are never used together | A desert can be vast, but a spoon can't.
+? Which word is the kindest way to say "thin"? | Slim | Scrawny | Bony | Its connotation is better.
+? When should you use a thesaurus? | When a word is tired or not quite right | For every word in the sentence | Only when you write to your aunt | Plain words are often best.
+& Find three synonyms for "walk". What is different about each one? | "March" is walking with a drum in your head. "Stroll" is walking with an ice cream. "Trudge" is walking home after you have dropped it.
+
+== g4-free-verse | 4 | Language | Words and writing | Free verse
+My grandfather's hands
+know the names of all his tools.
+They no longer know mine,
+but when I put my hand in his,
+they close.
+
+That is a poem. It does not rhyme. It has no steady beat. The lines are not the same length. It is called free verse.
+
+In some kinds of poetry, there are rules about how many beats or syllables are in each line, and which lines have to rhyme. Free verse lets go of all that. It follows the shape of thought and the sound of someone talking. Walt Whitman, in the United States, made it famous in the 1800s. Today, it is the way that a great many poets write.
+
+So is it just a sentence that has been chopped up? No. If there is no rhyme to lean on, every other choice matters more.
+
+Look at where the lines end. The break makes you stop for a tiny moment, and the last word rings a little. In the poem above, "they close" has a line to itself. If it were hidden in the middle of a sentence, you might run right past it. A stanza is a group of lines, a bit like a paragraph, and the white space around it is a kind of silence.
+
+Look at the details. The poem does not say, "My grandfather is forgetting things, and it makes me sad." It shows you two hands. A small, exact picture can carry a very large feeling.
+
+Listen as well. Free verse still has music. It may use repeated words, soft or hard sounds, or a line that moves like water. Read it aloud. If you can take out a word, and nothing is lost, take it out.
+
+You do not need a grand subject. Try a bus stop, a cracked cup, or the smell of your cousin's coat. Write down what you saw, heard and touched, in plain words. Then play with the breaks. Put one word on a line of its own. What happens?
+
+Ilse's class put their poems on the wall. Hers was the shortest. People walked past the long ones, and then they came to hers, and they stood still.
+
+After the bell
+the swings
+go on
+without us.
+* verse = writing in the form of a poem
+* poetry = poems
+* rhyme = when words end with the same sound
+* stanza = a group of lines in a poem
+* silence = when there is no sound
+* syllables = the beats in a word
+* details = small pieces of information
+? What does free verse not have? | A set rhyme or beat | Words | Lines | It lets go of those rules.
+? What does a line break do? | Makes you stop for a tiny moment | Tells you that the poem is over | Shows that a new person is talking | The last word rings a little.
+? What does the first poem show instead of saying "I am sad"? | Two hands | A broken tool | A swing | A small picture can carry a large feeling.
+? What is a stanza? | A group of lines | A kind of rhyme | The title | It is a bit like a paragraph.
+? What are the swings doing in Ilse's poem? | Still moving after the children have gone | Breaking in the wind and rain | Waiting to be painted | They go on without us.
+& Write four short lines about something that you saw today. Put one word on its own line. | The bus left / a puddle / shaking / with sky.
+
+== g4-letters-editor | 4 | Language | Words and writing | Letters to the editor
+Dear Editor,
+
+There is a crossing on Maple Road where the light turns green for nine seconds. I timed it. It takes my great-grandmother twenty-two seconds to cross. For the other thirteen, she is in the road with the trucks.
+
+Those were the first lines of a letter by Samira Osei, who was ten. The newspaper printed it on a Wednesday.
+
+A letter to the editor is a short letter that a reader sends to a newspaper, a magazine or a news website. In it, you can say what you think about something that has happened, or about something that ought to change. It is one of the oldest ways for ordinary people to speak to a whole town at once.
+
+How do you write one that will be printed and read? Say right away what it is about. If you are answering an article, give its title and its date. "In your story of June 4, you said that children do not care about buses."
+
+State your opinion in one clear sentence. Then back it up with two or three good reasons. Use facts and numbers when you can. Samira stood at the crossing with a watch, and that made her letter strong. A short story about a real person helps, too.
+
+Think about what the other side will say, and answer it politely. "Some drivers may have to wait a few seconds longer. I think that my great-grandmother is worth it."
+
+End by asking for something. Who should do what? "I ask the city to give us thirty seconds."
+
+Be brief. Many papers want no more than two or three hundred words. Be polite, even if you are angry. Never insult anyone, or say a thing that you can't prove. The editor may shorten your letter. You will also need to give your name, and a grown-up should help you to send it. Newspapers usually check who wrote a letter, but they should not print your address.
+
+After it was printed, eleven other people wrote in. One was a man with a new hip. One was a bus driver. A woman from the city came with a clipboard, and she stood on the corner for a whole afternoon.
+
+It was five weeks before the light was changed. Samira and her great-grandmother went to see. They took their time.
+
+There were six seconds left over, and the old woman used them to wave at the trucks.
+* editor = a person who decides what goes in a newspaper
+* opinion = what someone thinks or feels about something
+* ordinary = usual, not special
+* politely = in a way that shows good manners
+* brief = short
+* insult = to say something rude about someone
+* reasons = things that tell why
+? How long did the light stay green at first? | Nine seconds | Twenty-two seconds | Thirty seconds | She timed it.
+? What made Samira's letter strong? | She had facts and a real story | She used a lot of long words | She was rude to the drivers | She stood there with a watch.
+? How should a letter to the editor end? | By asking for something | By telling a joke | By saying sorry | Who should do what?
+? Why should you answer what the other side may say? | It shows that you have thought about them | It makes the letter much longer | It proves that you are wrong | Do it politely.
+? How long did it take her great-grandmother to cross in the end? | Twenty-four seconds | Nine seconds | Thirty-six seconds | Thirty take away the six left over is twenty-four.
+& What would you like to change where you live? Write the first two sentences of your letter. | "The library on our street shuts at five, and my mother gets home at half past. I would like someone to do that math."
+
+== g4-spelling-patterns | 4 | Language | Words and writing | Spelling patterns
+"English spelling makes no sense," said Bruno. He pushed his list across the table. "Look at that. 'Though', 'through', 'cough' and 'rough'. They all have the same ending, and not one of them rhymes!"
+
+"True," said his aunt, who taught spelling for a living. "Those are the bandits. But most words are not bandits. Most of them belong to families, and families have habits."
+
+A spelling pattern is a rule that works for a whole group of words. Learn one pattern, and you can spell fifty words. Here are some that will earn their keep.
+
+When a short word ends in one vowel and one consonant, double the last letter before you add "ed" or "ing". So "hop" becomes "hopping", and "stop" becomes "stopped". When a word ends in a silent "e", drop it. "Hope" becomes "hoping". That one letter is the difference between a girl who is hoping and a girl who is hopping!
+
+When a word ends in a consonant and "y", change the "y" to "i" before you add an ending. "Cry" becomes "cried", and "happy" becomes "happiness". But keep the "y" before "ing", as in "crying". If there is a vowel before the "y", leave it alone. "Play" becomes "played".
+
+You may have heard "i before e, except after c". It works for "believe", "field" and "receive". It does not work for "weird", "their" or "science", so do not trust it too far.
+
+The letter "q" nearly always has a "u" beside it. "Ck" comes at the end of a short word with a short vowel, such as "duck", but never at the start. In Canada, we write "colour" and "centre", but "organize" is most often spelled with a "z".
+
+As for the bandits, you have to catch them one at a time. Look at the word. Say it in a silly way that matches its letters, such as "Wed-nes-day". Cover it, write it, and check it. Do it again tomorrow. Your hand will learn it, even when your head complains.
+
+Bruno took back his list. "So why does 'cough' end like that?" he asked.
+
+"Long ago, people did say those letters," said his aunt. "It was a sound at the back of the throat. The sound has gone, but the letters stayed on."
+
+Bruno looked at the word again. "Like when Uncle Pete moved out and left his boots," he said.
+* pattern = something that repeats in the same way
+* consonant = a letter that is not a, e, i, o or u
+* vowel = one of the letters a, e, i, o or u
+* silent = making no sound
+* double = to make two of something
+* bandits = robbers who live outside the law
+* habits = things that you do again and again
+? What is the "ing" form of "hop"? | Hopping | Hoping | Hopeing | Double the last letter.
+? What happens to the "y" in "happy" when you add "ness"? | It turns into "i" | It is doubled | It stays the same | "Happiness".
+? Why does "play" become "played" and not "plaied"? | There is a vowel before the "y" | It is a very short word | It is a bandit | Leave the "y" alone.
+? Which word breaks "i before e, except after c"? | Weird | Field | Receive | Do not trust the rule too far.
+? What is Uncle Pete's pair of boots like? | The letters that stayed after the sound had gone | The silent "e" that you have to drop | The "u" that always goes with "q" | He moved out and left them.
+& Pick a word that you always spell wrong. Invent a silly way to say it, so that you will remember. | I say "fri-end" in two parts, because a friend is with you to the end.
