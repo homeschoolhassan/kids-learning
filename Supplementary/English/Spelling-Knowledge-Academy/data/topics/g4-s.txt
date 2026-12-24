@@ -1,0 +1,759 @@
+== g4-fr-sami | 4 | French | French | Je m'appelle Sami
+Bonjour ! Je m'appelle Sami. J'ai neuf ans. Je suis un garçon. J'habite à Montréal avec ma famille.
+
+J'ai les cheveux noirs et les yeux bruns. Je suis petit, mais je suis rapide ! Je porte des lunettes rouges.
+
+J'ai une sœur et un frère. Ma sœur s'appelle Nour. Elle a douze ans. Mon frère s'appelle Adam. Il a deux ans. Il est très drôle.
+
+Je parle français à l'école et arabe à la maison. J'apprends aussi l'anglais.
+
+J'aime le soccer, les livres et la pizza. Je n'aime pas le bruit. Quand Adam crie, je vais dans ma chambre et je lis.
+
+Mon meilleur ami s'appelle Théo. Il est grand. Moi, je suis petit. Nous sommes toujours ensemble.
+
+Un jour, une nouvelle fille arrive dans la classe. Elle est timide. Elle ne parle pas. Je dis : « Bonjour ! Je m'appelle Sami. Et toi ? »
+
+Elle sourit. « Je m'appelle Sami aussi, dit-elle. Samira, mais on dit Sami. »
+
+Maintenant, il y a deux Sami dans la classe. Quand le professeur dit : « Sami ! », nous disons ensemble : « Oui ? »
+* cheveux = hair
+* yeux = eyes
+* lunettes = glasses
+* rapide = fast
+* drôle = funny
+* timide = shy
+* ensemble = together
+? How old is Sami? | Nine | Twelve | Two | "J'ai neuf ans" means I am nine years old.
+? What does Sami wear? | Red glasses | A black hat | A red shirt | "Des lunettes rouges" are red glasses.
+? What does Sami do when Adam shouts? | Goes to his room and reads | Shouts back at him | Plays soccer with him | "Je vais dans ma chambre et je lis."
+? What is the new girl like at first? | Shy | Funny | Loud | "Elle est timide" means she is shy.
+? Why do two children answer at the end? | They are both called Sami | They are both late | They are both in trouble | Samira is called Sami for short.
+& Write three sentences about yourself in French. | "Je m'appelle Zoé. J'ai neuf ans. J'aime les chats."
+
+== g4-fr-nombres | 4 | French | French | Les nombres
+Un, deux, trois ! Aujourd'hui, nous comptons.
+
+Dans ma classe, il y a vingt élèves. Il y a onze filles et neuf garçons. Il y a une porte et quatre fenêtres.
+
+Je compte de un à dix : un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix.
+
+Après dix, il y a onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf et vingt.
+
+Dix-sept, c'est dix et sept. C'est facile !
+
+Le professeur demande : « Combien font deux et trois ? » Je dis : « Cinq ! » Il demande : « Combien font dix et cinq ? » Mon amie Lina dit : « Quinze ! »
+
+Après l'école, je monte l'escalier. Je compte les marches. Une, deux, trois, quatre ! Il y a seize marches.
+
+Ma grand-mère compte aussi. Elle a six pommes. Elle me donne une pomme. Combien de pommes reste-t-il ? Il reste cinq pommes.
+
+Le soir, je suis dans mon lit. Je ne dors pas. Mon père dit : « Compte les moutons. » Je compte : un mouton, deux moutons, trois moutons.
+
+À dix-neuf, je dors. Je ne sais pas si le mouton numéro vingt est content.
+* vingt = twenty
+* combien = how many, or how much
+* douze = twelve
+* facile = easy
+* marches = steps on a staircase
+* moutons = sheep
+* pommes = apples
+? How many students are in the class? | Twenty | Eleven | Nine | "Vingt élèves" are twenty students.
+? How do you say 17 in French? | Dix-sept | Seize | Sept | It is ten and seven.
+? What is "dix et cinq"? | Quinze | Cinq | Onze | Ten and five make fifteen.
+? How many apples does the grandmother have left? | Five | Six | One | "Il reste cinq pommes."
+? What does the child count to fall asleep? | Sheep | Steps | Windows | "Compte les moutons" means count the sheep.
+& Count something in your home in French. How far did you get? | "Un, deux, trois, quatre, cinq, six, sept chaussettes !" Seven socks, and none of them match.
+
+== g4-fr-ecole | 4 | French | French | Mon école
+Voici mon école. Elle est grande et vieille. Elle a une porte verte.
+
+J'arrive à huit heures et demie. Je dis bonjour à mes amis dans la cour. La cloche sonne. Nous entrons.
+
+Ma classe est au premier étage. Mon professeur s'appelle madame Roy. Elle est gentille, mais elle est stricte. Elle dit : « Écoutez ! Ouvrez vos livres ! »
+
+Le matin, nous faisons des maths et du français. J'aime les maths. Mon ami Omar préfère le français.
+
+À midi, nous mangeons à la cafétéria. J'ai un sandwich et une pomme. Omar a du riz. Après, nous jouons dehors.
+
+L'après-midi, nous avons sciences et musique. Dans la classe de musique, je joue du tambour. Boum, boum !
+
+La bibliothèque est ma place préférée. C'est calme. Il y a beaucoup de livres et un vieux fauteuil bleu.
+
+À trois heures et demie, la cloche sonne encore. L'école est finie.
+
+Un jour, je suis arrivé très tôt. L'école était vide. Il n'y avait pas de bruit. Mais madame Roy était là, dans le fauteuil bleu, avec un livre.
+
+« Chut ! a-t-elle dit. C'est aussi ma place préférée. »
+* école = school
+* cloche = bell
+* cour = school yard
+* bibliothèque = library
+* livres = books
+* fauteuil = armchair
+* vide = empty
+? What colour is the school door? | Green | Blue | Red | "Une porte verte" is a green door.
+? What does Omar like best? | French | Math | Music | "Mon ami Omar préfère le français."
+? What happens at noon? | They eat | They go home | They have music | "À midi, nous mangeons."
+? What does the child play in music class? | The drum | The piano | The flute | "Je joue du tambour" means I play the drum.
+? Why did Madame Roy say "Chut"? | She was enjoying the quiet | She was cross about the noise | She was looking for a lost book | It is her favourite place, too.
+& What is your favourite place at school or at home? Say it in French. | "Ma place préférée est le jardin."
+
+== g4-fr-sac | 4 | French | French | Dans mon sac
+Qu'est-ce qu'il y a dans mon sac ? Regardons !
+
+Il y a un cahier bleu et un livre de maths. Il y a une trousse. Dans la trousse, il y a trois crayons, un stylo noir, une gomme et une règle.
+
+Il y a aussi des ciseaux et de la colle. Voici ma boîte à lunch. Dans la boîte, il y a un sandwich, des raisins et une bouteille d'eau.
+
+Mon sac est lourd ! Pourquoi ? Je regarde encore.
+
+Il y a une chaussette. Une seule. Il y a un vieux dessin. Il y a une banane. Oh non ! La banane est noire et molle. Elle est là depuis lundi.
+
+Ma mère dit : « Vide ton sac, s'il te plaît ! » Je mets tout sur la table. Il y a un caillou, deux billes et une cuillère.
+
+« C'est ma cuillère ! dit ma mère. Je la cherche depuis une semaine. »
+
+Je nettoie le sac. Je jette la banane. Je garde le caillou, parce qu'il est beau.
+
+Maintenant, mon sac est léger. Je suis content.
+
+Le matin, je suis prêt pour l'école. Je prends mon sac. Il est très, très léger.
+
+Oh non ! Mes livres sont encore sur la table !
+* cahier = notebook
+* crayons = pencils
+* ciseaux = scissors
+* lourd = heavy
+* léger = light, not heavy
+* chaussette = sock
+* cuillère = spoon
+? What colour is the notebook? | Blue | Black | Green | "Un cahier bleu" is a blue notebook.
+? What is in the pencil case? | Pencils, a pen, an eraser and a ruler | Grapes, a sandwich and some water | A stone, two marbles and a spoon | "Dans la trousse, il y a trois crayons."
+? What was wrong with the banana? | It was black and soft | It was green and hard | It was too small | It had been there since Monday.
+? What had the mother been looking for? | A spoon | A sock | A book | "C'est ma cuillère !"
+? Why was the bag so light in the morning? | The books were still on the table | The bag had a big hole in it | The mother had carried it for him | "Mes livres sont encore sur la table !"
+& What is in your bag? Name three things in French. | "Dans mon sac, il y a un livre, une pomme et une chaussette."
+
+== g4-fr-jours | 4 | French | French | Les jours de la semaine
+Il y a sept jours dans la semaine : lundi, mardi, mercredi, jeudi, vendredi, samedi et dimanche.
+
+Le lundi, je vais à la piscine. Je nage avec ma sœur. L'eau est froide !
+
+Le mardi, j'ai une leçon de piano. Mon professeur dit : « Encore une fois ! »
+
+Le mercredi, je vais à la bibliothèque. Je prends trois livres.
+
+Le jeudi, mon grand-père vient à la maison. Il prépare une grande soupe. Toute la famille mange ensemble.
+
+Le vendredi, l'école est finie pour la semaine. Le soir, nous regardons un film.
+
+Le samedi, je joue au hockey à huit heures du matin. J'ai sommeil, mais j'aime ça.
+
+Le dimanche, je ne fais rien. Je reste au lit. Je lis. Je dessine. C'est mon jour préféré.
+
+En français, les jours n'ont pas de majuscule. On écrit « lundi », pas « Lundi ».
+
+Ma petite sœur Alice apprend les jours. Elle demande : « Aujourd'hui, c'est quel jour ? » Je dis : « Aujourd'hui, c'est mercredi. »
+
+« Et demain, c'est dimanche ? » « Non, Alice. Demain, c'est jeudi. »
+
+Alice réfléchit. « Alors, dit-elle, demain, il y a de la soupe ! »
+* semaine = week
+* lundi = Monday
+* mercredi = Wednesday
+* jeudi = Thursday
+* samedi = Saturday
+* dimanche = Sunday
+* piscine = swimming pool
+? How many days are in "une semaine"? | Seven | Five | Ten | "Il y a sept jours dans la semaine."
+? What happens on Monday? | Swimming | Piano | Hockey | "Je vais à la piscine."
+? Which day is hockey? | Saturday | Sunday | Thursday | "Le samedi, je joue au hockey."
+? How are the days written in French? | With a small letter | With a capital letter | With a number | "On écrit lundi, pas Lundi."
+? How did Alice know that there would be soup? | Grandfather makes it on Thursdays | She could smell it in the kitchen | Her sister had told her a secret | "Le jeudi, mon grand-père vient."
+& What do you do on your favourite day? Say it in French. | "Le samedi, je joue dehors avec mon frère."
+
+== g4-fr-saisons | 4 | French | French | Les saisons
+Au Canada, il y a quatre saisons : le printemps, l'été, l'automne et l'hiver.
+
+Au printemps, la neige fond. Il y a de l'eau partout. Les fleurs poussent et les oiseaux chantent. Je porte des bottes de pluie. Je saute dans la boue !
+
+En été, il fait chaud. Je nage dans le lac. Je mange de la crème glacée. Les jours sont longs. Le soir, je vois des lucioles dans le jardin.
+
+En automne, les feuilles changent de couleur. Elles sont rouges, jaunes et orange. Le vent souffle. Je fais un grand tas de feuilles et je saute dedans.
+
+En hiver, il fait froid. La neige tombe. Je porte un manteau, une tuque et des mitaines. Je patine et je bois du chocolat chaud.
+
+Ma grand-mère vient de la Côte d'Ivoire. Là-bas, il n'y a pas d'hiver. Il y a la saison des pluies et la saison sèche.
+
+« Quelle saison préfères-tu ? » me demande-t-elle. « L'hiver ! » dis-je.
+
+Elle met deux manteaux, trois chandails et ma tuque. Elle regarde la neige par la fenêtre.
+
+« Moi, dit-elle, je préfère le chocolat chaud. »
+* saisons = seasons
+* printemps = spring
+* été = summer
+* hiver = winter
+* neige = snow
+* feuilles = leaves
+* manteau = coat
+? What happens to the snow in spring? | It melts | It falls | It turns red | "La neige fond" means the snow melts.
+? What does the child do in summer? | Swims in the lake | Skates on the ice | Jumps in the leaves | "Je nage dans le lac."
+? What colours are the leaves in autumn? | Red, yellow and orange | Green, blue and white | Black, grey and brown | "Elles sont rouges, jaunes et orange."
+? What seasons does Côte d'Ivoire have? | A rainy one and a dry one | A cold one and a snowy one | The same four as Canada | "La saison des pluies et la saison sèche."
+? How does the grandmother feel about winter? | She would rather stay inside | She loves to skate | She wants more snow | She prefers the hot chocolate.
+& Which season do you like best? Tell why in French. | "J'aime l'été parce qu'il fait chaud."
+
+== g4-fr-temps | 4 | French | French | Le temps
+Quel temps fait-il aujourd'hui ? Je regarde par la fenêtre.
+
+Lundi, il fait soleil. Le ciel est bleu. Je porte un chapeau et je joue dehors.
+
+Mardi, il pleut. Il y a des nuages gris. Je prends mon parapluie. Ploc, ploc, ploc !
+
+Mercredi, il vente. Le vent est très fort. Mon chapeau s'envole ! Je cours, je cours. Le chapeau va plus vite que moi.
+
+Jeudi, il y a un orage. Je vois un éclair et j'entends le tonnerre. Boum ! Mon chien se cache sous le lit. Moi aussi.
+
+Vendredi, il y a du brouillard. Je ne vois pas la maison du voisin. Je ne vois pas l'arbre. Où est l'école ?
+
+Samedi, il neige. Tout est blanc. Il fait moins dix degrés.
+
+À la télévision, un homme dit : « Demain, il va faire beau et chaud. » Mon père rit. « Il a dit ça hier », dit-il.
+
+Dimanche matin, j'ouvre la porte. Je porte un manteau. J'ai un parapluie, un chapeau, des bottes et des lunettes de soleil.
+
+« Où vas-tu ? » demande mon père.
+
+« Au parc, dis-je. Je suis prêt pour tout. »
+* pleut = is raining
+* neige = is snowing, or snow
+* vent = wind
+* parapluie = umbrella
+* orage = thunderstorm
+* brouillard = fog
+* soleil = sun
+? What is the weather on Monday? | Sunny | Rainy | Foggy | "Il fait soleil."
+? What happens to the hat? | The wind blows it away | The dog hides it | The rain ruins it | "Mon chapeau s'envole !"
+? Where does the dog hide in the storm? | Under the bed | Behind the door | In the park | "Mon chien se cache sous le lit."
+? What does "Il neige" mean? | It is snowing | It is raining | It is windy | "Tout est blanc" means all is white.
+? Why does the child take so many things on Sunday? | The weather keeps changing | The park is very far away | The father has asked for them | "Je suis prêt pour tout" means I am ready for anything.
+& Look out of the window. What is the weather like? Answer in French. | "Aujourd'hui, il fait froid et il vente."
+
+== g4-fr-chat | 4 | French | French | Mon chat
+J'ai un chat. Il s'appelle Biscuit. Il est gros et orange. Il a les yeux verts et une longue queue.
+
+Biscuit a six ans. Il dort beaucoup. Il dort sur mon lit, sur la chaise, sur mon livre et dans l'évier.
+
+Le matin, il a faim. Il monte sur ma tête et il dit : « Miaou ! » Il est cinq heures. Je n'aime pas ça.
+
+Il mange du poisson et du poulet. Il boit de l'eau. Il n'aime pas la pluie et il déteste le chat du voisin.
+
+Biscuit aime jouer. Il court après une petite balle. Il attrape mes lacets. Il saute dans les boîtes. Si la boîte est trop petite, il entre quand même.
+
+Un soir, Biscuit n'est pas là. Je cherche sous le lit. Je cherche dans le placard. Je crie : « Biscuit ! Biscuit ! » Je suis triste.
+
+Mon père cherche dehors. Ma mère cherche dans la cave. Il n'est nulle part.
+
+Je m'assois à la table. Je pleure un peu. Puis j'entends un petit bruit. Ronron, ronron.
+
+J'ouvre le tiroir des serviettes. Deux yeux verts me regardent.
+
+« Miaou », dit Biscuit. Il veut que je ferme le tiroir.
+* chat = cat
+* queue = tail
+* faim = hunger
+* poisson = fish
+* boîte = box
+* tiroir = drawer
+* triste = sad
+? What does Biscuit look like? | Big and orange with green eyes | Small and black with blue eyes | White and thin with a short tail | "Il est gros et orange."
+? What does Biscuit do at five in the morning? | Climbs on the child's head | Chases a small ball | Goes outside in the rain | "Il monte sur ma tête."
+? What does he do if a box is too small? | He gets in anyway | He walks away | He eats it | "Il entre quand même."
+? Where was Biscuit hiding? | In a drawer | Under the bed | In the cellar | "J'ouvre le tiroir des serviettes."
+? What did Biscuit want at the end? | To be left alone | To be fed | To be carried | He wants the drawer to be closed.
+& Describe an animal in French. What colour is it? What does it like? | "Mon chien est brun. Il aime les bâtons."
+
+== g4-fr-fruits | 4 | French | French | J'aime les fruits
+J'aime les fruits ! J'aime les pommes, les bananes, les fraises et les raisins.
+
+La pomme est rouge ou verte. Elle est croquante. La banane est jaune et douce. La fraise est rouge et petite. Le citron est jaune, mais il est très acide. Aïe !
+
+Mon frère n'aime pas les bananes. Il préfère les oranges. Ma mère adore les mangues. Mon père aime les bleuets. Au Québec, on dit « bleuets ». En France, on dit « myrtilles ».
+
+Aujourd'hui, nous faisons une salade de fruits. Il faut deux pommes, une banane, dix fraises, une orange et une mangue.
+
+D'abord, je lave les fruits. Ensuite, ma mère coupe la mangue. Je coupe la banane avec un petit couteau. Mon frère enlève la peau de l'orange.
+
+Puis nous mélangeons tout dans un grand bol. J'ajoute un peu de jus de citron.
+
+« Où sont les fraises ? » demande ma mère. Il y a trois fraises dans le bol. Où sont les sept autres ?
+
+Je regarde mon frère. Mon frère regarde le plafond. Il a du rouge sur la bouche.
+
+« Je ne sais pas, dit-il. Peut-être que c'est le chat. »
+
+Nous n'avons pas de chat.
+* pommes = apples
+* fraises = strawberries
+* raisins = grapes
+* citron = lemon
+* bleuets = blueberries
+* couteau = knife
+* bol = bowl
+? What is a lemon like in the story? | Yellow and very sour | Red and small | Green and sweet | "Il est très acide."
+? What does the father like? | Blueberries | Mangoes | Oranges | "Mon père aime les bleuets."
+? What does the child do first? | Washes the fruit | Cuts the mango | Mixes it all | "D'abord, je lave les fruits."
+? How many strawberries are missing? | Seven | Three | Ten | There were ten, and three are in the bowl.
+? How do we know who ate them? | The brother has red on his mouth | The cat is hiding under the table | The mother saw it happen | "Il a du rouge sur la bouche."
+& Which fruits do you like, and which do you not like? Answer in French. | "J'aime les fraises. Je n'aime pas les citrons."
+
+== g4-fr-marche | 4 | French | French | Au marché
+Le samedi matin, je vais au marché avec mon grand-père. Il prend un grand panier.
+
+Au marché, il y a beaucoup de monde. Il y a des légumes, des fruits, du pain, du fromage et des fleurs. Ça sent bon !
+
+« Bonjour, monsieur ! dit la marchande. Vous désirez ? »
+
+« Bonjour, madame, dit mon grand-père. Je voudrais un kilo de tomates, s'il vous plaît. C'est combien ? »
+
+« Quatre dollars. »
+
+« Quatre dollars ! C'est cher ! » dit mon grand-père. La marchande rit. Il dit ça chaque semaine. « Trois dollars pour vous », dit-elle.
+
+Ensuite, nous achetons des carottes, un pain rond et six œufs. Je porte les œufs. Je marche très lentement.
+
+Un homme vend du fromage. « Goûte, mon petit ! » dit-il. Le fromage est bleu et il sent très fort. Je goûte. Oh là là ! Je bois toute ma bouteille d'eau.
+
+À la fin, il reste deux dollars. Mon grand-père me donne l'argent. « Achète ce que tu veux », dit-il.
+
+Je regarde les bonbons. Je regarde les fleurs. Je choisis une petite fleur jaune pour ma grand-mère.
+
+La marchande me donne la fleur. Puis elle me donne aussi un bonbon. « Ça, dit-elle, c'est gratuit. »
+* marché = market
+* panier = basket
+* pain = bread
+* fromage = cheese
+* œufs = eggs
+* cher = expensive
+* gratuit = free
+? When do they go to the market? | Saturday morning | Sunday evening | Friday at noon | "Le samedi matin."
+? How much does the grandfather pay for the tomatoes? | Three dollars | Four dollars | Two dollars | "Trois dollars pour vous."
+? Why does the child walk slowly? | He is carrying the eggs | He is very tired | He is looking at the candy | "Je porte les œufs."
+? What was the blue cheese like? | It had a very strong smell | It was sweet like candy | It had no taste at all | "Il sent très fort."
+? Why do you think the seller gave a free candy? | The child had chosen a gift for someone else | The child had paid too much for the flower | The child had asked for it very politely | He chose a flower for his grandmother.
+& Ask for something at a market in French. Do not forget the polite words. | "Bonjour, madame. Je voudrais trois pommes, s'il vous plaît."
+
+== g4-fr-maison | 4 | French | French | Ma maison
+Voici ma maison. Elle est petite et blanche. Le toit est rouge. Il y a un arbre devant la maison et un jardin derrière.
+
+J'habite ici avec ma mère, mon oncle, mes deux sœurs et un poisson.
+
+En bas, il y a la cuisine et le salon. La cuisine est jaune. C'est la pièce la plus chaude. Mon oncle prépare le souper et il chante.
+
+Dans le salon, il y a un grand canapé vert, une lampe et une télévision. Le canapé est vieux, mais il est très confortable.
+
+En haut, il y a trois chambres et une salle de bain. Le matin, tout le monde veut la salle de bain. « Dépêche-toi ! » crie ma sœur. « J'arrive ! » dit mon autre sœur. Elle n'arrive jamais.
+
+Il y a aussi une cave. Elle est sombre. Il y a des boîtes et des araignées. Je n'y vais pas seule.
+
+L'escalier fait du bruit. Crac ! Je connais chaque marche. La quatrième est la pire.
+
+La nuit, j'entends la maison. Le toit craque. Le robinet fait ploc. Mon oncle ronfle.
+
+Une fois, j'ai dormi chez une amie. Sa maison est neuve et grande. Il n'y a pas un bruit.
+
+Je n'ai pas dormi du tout.
+* maison = house
+* toit = roof
+* cuisine = kitchen
+* salon = living room
+* marche = a step on a staircase
+* cave = basement
+* araignées = spiders
+? What colour is the roof? | Red | White | Green | "Le toit est rouge."
+? Who sings while making supper? | The uncle | The mother | The sister | "Mon oncle prépare le souper et il chante."
+? Which room is the warmest? | The kitchen | The bathroom | The basement | "C'est la pièce la plus chaude."
+? What is in the basement? | Boxes and spiders | A green couch and a lamp | A fish and a television | "Il y a des boîtes et des araignées."
+? Why could the child not sleep at the friend's house? | It was too quiet | It was too cold | It was too small | She is used to the noises of home.
+& Describe one room of your home in French. | "Ma cuisine est petite. Il y a une table et quatre chaises."
+
+== g4-fr-chambre | 4 | French | French | Ma chambre
+Entre ! C'est ma chambre. Attention, il y a un livre par terre.
+
+Mon lit est à côté de la fenêtre. Il a une couverture bleue. Sur le lit, il y a deux oreillers et un ours en peluche. Il s'appelle Monsieur Poil. J'ai dix ans, mais il reste là.
+
+Devant la fenêtre, il y a mon bureau. Sur le bureau, il y a une lampe, des crayons et une plante. La plante n'est pas en forme.
+
+Mes vêtements sont dans l'armoire. Bon, il y a aussi des vêtements sur la chaise, sous le lit et derrière la porte.
+
+Sur le mur, j'ai une carte du monde et une photo de mes cousins au Sénégal.
+
+Ma mère entre. Elle regarde à gauche. Elle regarde à droite. « C'est une chambre ou une jungle ? » demande-t-elle. « Range, s'il te plaît ! »
+
+Je range. Je mets les livres sur l'étagère. Je mets les chaussettes dans le tiroir. Je passe le balai.
+
+Sous le lit, je trouve un dollar, ma flûte et une moitié de biscuit.
+
+Après une heure, la chambre est propre. Je peux voir le plancher. Il est brun ! Je ne savais pas.
+
+Ma mère arrive avec un verre d'eau. « Bravo ! » dit-elle. Le verre d'eau n'est pas pour moi. Il est pour la plante.
+* chambre = bedroom
+* lit = bed
+* fenêtre = window
+* bureau = desk
+* balai = broom
+* propre = clean
+* plancher = floor
+? Where is the bed? | Beside the window | Behind the door | Under the shelf | "Mon lit est à côté de la fenêtre."
+? Who is Monsieur Poil? | A teddy bear | A cousin | A plant | "Un ours en peluche."
+? What does the mother compare the room to? | A jungle | A school | A market | "C'est une chambre ou une jungle ?"
+? What is found under the bed? | A dollar, a flute and half a cookie | A map, a photo and a lamp | A book, a pencil and a pillow | "Sous le lit, je trouve un dollar."
+? Why does the mother bring water? | The plant needs it | The child is thirsty | The floor is still dirty | "Il est pour la plante."
+& Where are three things in your room? Use sur, sous or devant. | "Mon chat est sous le lit. Mon livre est sur la chaise."
+
+== g4-fr-anniversaire | 4 | French | French | Mon anniversaire
+Aujourd'hui, c'est le douze mars. C'est mon anniversaire ! J'ai dix ans.
+
+Le matin, mon père me réveille. Il chante « Bonne fête ! » très fort et très mal. Ma mère fait des crêpes. Il y a une bougie sur ma crêpe.
+
+À l'école, mes amis chantent aussi. Mon professeur me donne une carte. Tout le monde a écrit son nom.
+
+À trois heures, la fête commence à la maison. J'ai invité six amis. Il y a des ballons rouges et de la musique. Nous jouons à cache-cache. Omar se cache dans le bain. Personne ne le trouve.
+
+Puis ma mère apporte le gâteau. C'est un gâteau au chocolat avec dix bougies. Je ferme les yeux. Je fais un vœu. Je souffle !
+
+Neuf bougies s'éteignent. La dixième reste allumée. Je souffle encore. Tout le monde rit.
+
+J'ouvre mes cadeaux. Il y a un livre, un jeu, une lampe de poche et une paire de chaussettes de ma tante. « Merci beaucoup ! » dis-je.
+
+Le soir, tout le monde part. La maison est calme. Je suis fatiguée, mais très contente.
+
+Je vais dans la salle de bain pour me brosser les dents. « Est-ce que la fête est finie ? » demande une voix.
+
+C'est Omar. Il est encore dans le bain.
+* anniversaire = birthday
+* bougie = candle
+* gâteau = cake
+* cadeaux = presents
+* carte = card
+* fatiguée = tired
+* chaussettes = socks
+? When is the birthday? | March 12 | May 2 | March 10 | "Le douze mars."
+? What does the mother make for breakfast? | Crêpes | Eggs | Cake | "Ma mère fait des crêpes."
+? How many candles are on the cake? | Ten | Nine | Six | "Un gâteau au chocolat avec dix bougies."
+? What did the aunt give? | Socks | A flashlight | A book | "Une paire de chaussettes de ma tante."
+? Why was Omar still there? | Nobody had found him in the game | He had fallen asleep on the couch | He wanted some more of the cake | He had hidden in the bathtub.
+& When is your birthday? How old will you be? Answer in French. | "Mon anniversaire est le six juin. Je vais avoir dix ans."
+
+== g4-fr-dejeuner | 4 | French | French | Le petit déjeuner
+Il est sept heures du matin. J'ai faim ! Je descends à la cuisine.
+
+Au Québec, le premier repas s'appelle « le déjeuner ». En France, on dit « le petit déjeuner ». C'est la même chose : on mange le matin.
+
+Sur la table, il y a du pain, du beurre, de la confiture, du miel et des œufs. Il y a du lait et du jus d'orange.
+
+Je mange deux tranches de pain avec de la confiture de fraises. Ma sœur mange des céréales. Elle met d'abord le lait, puis les céréales. C'est bizarre.
+
+Ma mère boit un café. Elle ne parle pas avant le café. Mon père coupe une banane pour le bébé. Le bébé met la banane dans ses cheveux.
+
+Chez mon ami Minh, le matin, on mange une soupe avec des nouilles. Chez mon amie Fatou, on mange de la bouillie de mil. Chaque famille a ses habitudes.
+
+Aujourd'hui, c'est moi qui prépare le pain grillé. J'attends. Je regarde par la fenêtre. Il y a un écureuil dans l'arbre. Il est drôle. Il mange aussi son déjeuner.
+
+Ça sent le brûlé ! Oh non ! Le pain est noir.
+
+Mon père regarde le pain. Il regarde la fumée. « C'est très croquant », dit-il gentiment.
+
+Il en mange une petite bouchée. Il donne le reste à l'écureuil. L'écureuil n'en veut pas.
+* pain = bread
+* beurre = butter
+* confiture = jam
+* miel = honey
+* lait = milk
+* repas = meal
+* noir = black
+? What time is it? | Seven in the morning | Seven in the evening | Six in the morning | "Il est sept heures du matin."
+? What does the sister do that is odd? | She puts the milk in first | She drinks coffee | She eats soup | "Elle met d'abord le lait."
+? What does Minh's family eat in the morning? | Noodle soup | Toast and jam | Bananas | "Une soupe avec des nouilles."
+? Why did the toast burn? | The child was watching a squirrel | The baby had turned up the heat | The father had forgotten about it | "Je regarde par la fenêtre."
+? How did the father show that he was kind? | He tried a bite of the burnt toast | He made a whole new breakfast | He gave the squirrel some jam | "C'est très croquant", he said gently.
+& What do you eat in the morning? Answer in French. | "Le matin, je mange du pain et je bois du lait."
+
+== g4-fr-vetements | 4 | French | French | Les vêtements
+Qu'est-ce que je porte aujourd'hui ? J'ouvre mon armoire.
+
+J'ai un pantalon bleu, une jupe verte, trois chandails, une robe rouge et beaucoup de chaussettes. J'ai aussi un vieux chapeau de paille. Il est à moi depuis l'été.
+
+Il fait froid dehors. Alors je mets un pantalon, un chandail de laine et des bottes. Je mets mon manteau, ma tuque, mon foulard et mes mitaines.
+
+Il me manque une mitaine. Où est-elle ? Je cherche partout. Mon frère dit : « Mets une chaussette sur ta main ! » C'est une bonne idée. Personne ne va le voir.
+
+Pour l'école, mon frère aime porter la même chose chaque jour : un chandail jaune avec un dinosaure. Ma mère lave le chandail la nuit.
+
+Pour l'Aïd, je porte une belle robe brodée. Elle vient du Maroc. Ma grand-mère l'a cousue. Quand je tourne, la robe tourne aussi.
+
+J'arrive à l'école. Il fait chaud dans la classe. J'enlève mon manteau, ma tuque et mon foulard. J'enlève ma mitaine et ma chaussette.
+
+Mon amie Jade me regarde. Elle ne dit rien. Elle enlève ses mitaines. Une est rouge. L'autre est une chaussette bleue avec des étoiles.
+
+Nous rions pendant dix minutes. Le lendemain, toute la classe veut porter des chaussettes sur les mains.
+* pantalon = pants
+* robe = dress
+* chapeau = hat
+* manteau = coat
+* bottes = boots
+* foulard = scarf
+* laine = wool
+? What does the child put on because it is cold? | A wool sweater and boots | A straw hat and a skirt | A red dress and socks | "Un chandail de laine et des bottes."
+? What was missing? | A mitten | A boot | A scarf | "Il me manque une mitaine."
+? What does the brother wear each day? | A yellow sweater with a dinosaur | A blue sock with some stars on it | A green skirt with a wool scarf | "Un chandail jaune avec un dinosaure."
+? Who sewed the special dress? | The grandmother | The mother | Jade | "Ma grand-mère l'a cousue."
+? Why did the two friends laugh? | They had both used a sock as a mitten | They had both worn the same red dress | They had both forgotten their coats | Jade had a sock on her hand, too.
+& What are you wearing today? Answer in French. | "Je porte un pantalon noir et un chandail rouge."
+
+== g4-fr-ami | 4 | French | French | Mon ami
+Mon meilleur ami s'appelle Mateo. Il a neuf ans. Il habite dans ma rue, au numéro quinze. Moi, j'habite au numéro douze.
+
+Mateo est grand et mince. Il a les cheveux longs. Il est drôle et généreux, mais il n'est pas patient. Il n'aime pas attendre l'autobus.
+
+Nous sommes différents. J'aime dessiner. Il aime courir. Je parle beaucoup. Il écoute bien. J'ai peur des chiens. Il a deux chiens !
+
+Après l'école, nous jouons dans la ruelle. Nous construisons une cabane avec des boîtes et une vieille couverture. Dans la cabane, il y a un code secret. Le code est « spaghetti ».
+
+Parfois, nous nous disputons. Un jour, il a cassé mon crayon vert, mon préféré. J'étais fâché. Je suis rentré chez moi. Je n'ai pas parlé à Mateo pendant deux jours. C'était long.
+
+Le troisième jour, il y avait une enveloppe à ma porte. Dans l'enveloppe, il y avait quatre crayons verts : vert clair, vert foncé, vert pomme et vert bouteille.
+
+Il y avait aussi un petit mot : « Je suis désolé. Je ne savais pas quel vert. »
+
+J'ai couru au numéro quinze. J'ai frappé à la porte.
+
+« Qui est là ? » a demandé une voix. « Spaghetti », ai-je dit.
+
+La porte s'est ouverte très vite. Il n'aime pas attendre.
+* ami = friend
+* rue = street
+* peur = fear
+* chiens = dogs
+* fâché = angry
+* désolé = sorry
+* cabane = small hut or fort
+? Where does Mateo live? | At number fifteen | At number twelve | At number nine | "Au numéro quinze."
+? What is Mateo not good at? | Waiting | Running | Listening | "Il n'est pas patient."
+? What did Mateo break? | A green pencil | A cardboard box | An old blanket | "Il a cassé mon crayon vert."
+? Why did he send four pencils? | He did not know which green was right | He had broken four of them that day | They were cheaper to buy in a pack | "Je ne savais pas quel vert."
+? What did saying "Spaghetti" show? | They were friends again | They were hungry | They were still angry | It is their secret code.
+& Describe a friend in French with three words. | "Mon amie est drôle, gentille et rapide."
+
+== g4-fr-corps | 4 | French | French | Le corps
+Touche ta tête ! Touche ton nez ! Touche tes genoux ! Aujourd'hui, nous apprenons le corps.
+
+Sur la tête, il y a les cheveux. Sur le visage, il y a deux yeux, un nez, une bouche et deux oreilles. Dans la bouche, il y a les dents et la langue.
+
+J'ai deux bras et deux jambes. Au bout du bras, il y a la main. Chaque main a cinq doigts. Au bout de la jambe, il y a le pied. Chaque pied a cinq orteils.
+
+Je vois avec mes yeux. J'entends avec mes oreilles. Je sens avec mon nez. Je goûte avec ma langue. Je touche avec mes mains.
+
+Quand je suis malade, je dis : « J'ai mal à la tête » ou « J'ai mal au ventre ».
+
+Ce matin, mon frère Félix ne veut pas aller à l'école. Il a un examen. Il reste au lit.
+
+« J'ai mal à la tête », dit-il. Maman touche sa tête. « Elle n'est pas chaude », dit-elle.
+
+« J'ai mal au ventre. » « Il y a des crêpes », dit maman.
+
+« J'ai mal au pied. » « Quel pied ? » « Le gauche ! » dit Félix. Il montre le pied droit.
+
+Maman sourit. « Et ton appétit, demande-t-elle, il a mal aussi ? »
+
+Félix réfléchit. « Non, dit-il. Mon appétit va très bien. »
+* tête = head
+* bouche = mouth
+* oreilles = ears
+* main = hand
+* pied = foot
+* genoux = knees
+* ventre = belly
+? What do we hear with? | Les oreilles | Les yeux | Les mains | "J'entends avec mes oreilles."
+? How many "orteils" are on each foot? | Five | Two | Ten | "Chaque pied a cinq orteils."
+? What does "J'ai mal au ventre" mean? | My belly hurts | My head hurts | My foot hurts | Le ventre is the belly.
+? Why did Félix want to stay in bed? | He had a test | He had a fever | He had no crêpes | "Il a un examen."
+? How did his mother know that he was fine? | He pointed to the wrong foot | He had eaten all of the crêpes | He had got up and gone to school | He said left, and he showed the right.
+& Write three commands with parts of the body, and make someone do them. | "Touche ton nez ! Ferme les yeux ! Lève la main !"
+
+== g4-fr-parc | 4 | French | French | Au parc
+Il fait beau. Allons au parc ! Ma mère prend une couverture et un sac. Je prends mon ballon. Mon petit frère Noé prend un bâton. Il prend toujours un bâton.
+
+Le parc est près de la maison. Nous marchons pendant cinq minutes. Il y a de grands arbres, un étang et une aire de jeux.
+
+Je monte sur la balançoire. Je vais haut, très haut ! Je vois le toit de l'école. Noé préfère la glissoire. Il monte, il descend, il monte, il descend.
+
+Sur l'étang, il y a des canards. Il y a une pancarte : « Ne donnez pas de pain aux canards. » Le pain est mauvais pour eux.
+
+À midi, nous faisons un pique-nique sur l'herbe. Nous mangeons du pain, du fromage, des tomates et des raisins. Une fourmi mange aussi. Puis dix fourmis. Puis cent fourmis.
+
+Après, je joue au soccer avec deux filles. Elles s'appellent Inès et Rose. Nous ne connaissons pas les règles, mais nous rions beaucoup.
+
+À trois heures, ma mère dit : « On rentre ! » « Encore cinq minutes ! » dis-je. « D'accord. Cinq minutes. »
+
+Cinq minutes plus tard, je dis : « Encore cinq minutes ! »
+
+Ma mère montre Noé. Il dort sur la couverture, avec son bâton. Un canard dort à côté de lui.
+
+« D'accord, dit ma mère. Encore cinq minutes. »
+* parc = park
+* arbres = trees
+* canards = ducks
+* étang = pond
+* bâton = stick
+* balançoire = swing
+* fourmis = ants
+? What does Noé always take? | A stick | A ball | A blanket | "Il prend toujours un bâton."
+? What does the sign say? | Do not give bread to the ducks | Do not swim in the pond | Do not walk on the grass | "Le pain est mauvais pour eux."
+? What comes to the picnic? | Ants | Dogs | Bees | "Puis cent fourmis."
+? What do Inès and Rose do? | Play soccer | Feed the ducks | Go home early | "Je joue au soccer avec deux filles."
+? Why did the mother agree to stay longer? | Noé was sleeping so nicely | The soccer game was not over | The picnic had not been eaten | A duck was asleep beside him.
+& What do you do at the park? Answer in French. | "Au parc, je monte sur la balançoire et je cours."
+
+== g4-fr-neige | 4 | French | French | La neige
+Ce matin, tout est silencieux. J'ouvre les rideaux. Tout est blanc ! Il a neigé toute la nuit.
+
+Ma mère écoute la radio. « Les écoles sont fermées », dit une voix. Hourra !
+
+Je mets mon habit de neige, mes bottes et ma tuque. Ma sœur Anaïs ne trouve pas ses mitaines. Je l'attends. J'ai chaud !
+
+Dehors, la neige est haute. Elle arrive à mes genoux. Je marche comme un astronaute.
+
+Nous faisons un bonhomme de neige. D'abord, une grosse boule. Ensuite, une moyenne. Enfin, une petite pour la tête. Nous mettons deux cailloux pour les yeux, une carotte pour le nez et un vieux chapeau.
+
+« Il est triste », dit Anaïs. Il n'a pas de bouche. J'ajoute une banane. Maintenant, il sourit.
+
+Notre voisin, monsieur Tremblay, a quatre-vingts ans. Il regarde la neige devant sa porte. Il a une petite pelle. Il soupire.
+
+Anaïs et moi prenons nos pelles. Nous travaillons pendant une heure. J'ai mal au dos, mais le chemin est propre.
+
+« Merci, les enfants ! » dit monsieur Tremblay. Il nous donne du chocolat chaud et des biscuits.
+
+Le soir, il neige encore. Je regarde par la fenêtre. Le chemin est tout blanc.
+
+Le bonhomme de neige sourit toujours. Il n'a pas de pelle, lui.
+* neige = snow
+* voisin = neighbour
+* pelle = shovel
+* chemin = path
+* chapeau = hat
+* triste = sad
+* chaud = hot
+? Why is there no school? | It snowed all night | It is a Saturday | It is a holiday | "Les écoles sont fermées."
+? What do they use for the nose? | A carrot | A banana | A stone | "Une carotte pour le nez."
+? Why did they add a banana? | To make the snowman smile | To feed the birds in winter | To give the neighbour a snack | "Maintenant, il sourit."
+? What did they do for Monsieur Tremblay? | They cleared his path | They made him a snowman | They found his old hat | "Le chemin est propre."
+? What is funny about the end? | The snow has covered the path again | The snowman has shovelled the path | The hot chocolate has gone cold | "Le chemin est tout blanc."
+& What do you like to do in the snow? Answer in French. | "J'aime glisser et faire un fort."
+
+== g4-fr-jardin | 4 | French | French | Le jardin
+Ma tante Hélène a un jardin. Il est petit, mais il est magnifique.
+
+En avril, la terre est froide. Nous attendons. En mai, nous préparons la terre. Je creuse avec une pelle. Je trouve des vers de terre. Ma tante dit : « Laisse-les ! Ils sont nos amis. Ils aident la terre. »
+
+Nous plantons des graines de carottes, de haricots et de tournesols. Les graines sont petites. Je fais un trou, je mets la graine et je la couvre. J'arrose avec un arrosoir vert.
+
+Chaque jour, je regarde. Rien. Chaque jour, je demande : « Est-ce que ça pousse ? » Ma tante dit : « Patience ! »
+
+Un matin, il y a une petite tige verte. Puis deux. Puis dix ! Je danse dans le jardin.
+
+En juin, les abeilles arrivent. Les fleurs s'ouvrent. En juillet, les haricots sont prêts. En août, mon tournesol est plus grand que moi. Il est plus grand que ma tante !
+
+Il y a aussi un lapin. Il vient le soir. Il adore nos carottes. Ma tante met une clôture. Le lapin passe dessous.
+
+À la fin de l'été, je tire sur une carotte. Elle est minuscule et tordue. C'est la seule que le lapin a laissée.
+
+Je la lave. Je la coupe en deux. Une moitié pour ma tante, une moitié pour moi.
+
+C'est la meilleure carotte du monde.
+* jardin = garden
+* terre = soil
+* graines = seeds
+* abeilles = bees
+* lapin = rabbit
+* trou = hole
+* tournesol = sunflower
+? When do they prepare the soil? | In May | In April | In August | "En mai, nous préparons la terre."
+? Why should the worms be left alone? | They help the soil | They eat the rabbit | They are asleep | "Ils aident la terre."
+? What does the aunt say when nothing grows? | Patience! | Hurry! | Stop! | Growing takes time.
+? How tall is the sunflower in August? | Taller than the aunt | As tall as a carrot | Shorter than the child | "Il est plus grand que ma tante !"
+? Why was the tiny carrot the best in the world? | They had grown it themselves and shared it | It was much sweeter than any other carrot | It was the largest one that they had grown | It was the only one that the rabbit had left.
+& What would you plant in a garden? Answer in French. | "Je voudrais planter des tomates et des fleurs jaunes."
+
+== g4-fr-heure | 4 | French | French | Quelle heure est-il ?
+« Quelle heure est-il ? » demande Malik. « Il est trois heures », dit son père.
+
+Sur une horloge, il y a deux aiguilles. La petite aiguille montre l'heure. La grande aiguille montre les minutes.
+
+Quand la grande aiguille est sur le douze, on dit : « Il est quatre heures. » Quand elle est sur le trois, on dit : « Il est quatre heures et quart. » Sur le six, on dit : « Il est quatre heures et demie. » Sur le neuf, on dit : « Il est cinq heures moins le quart. »
+
+À douze heures, on dit « midi » pendant le jour et « minuit » pendant la nuit.
+
+Au Québec et en France, on compte souvent jusqu'à vingt-quatre. Quinze heures, c'est trois heures de l'après-midi. Vingt heures, c'est huit heures du soir.
+
+Voici la journée de Malik. Il se lève à sept heures. L'école commence à huit heures et demie. Il mange à midi. Il rentre à quatre heures moins le quart. Il se couche à vingt heures trente.
+
+Ce soir, son grand-père arrive en train. Le billet dit : « 18 h ». Malik regarde l'horloge de la gare. La petite aiguille est sur le six.
+
+« Il est six heures, dit-il, mais le billet dit dix-huit ! Il est en retard de douze heures ! »
+
+Son père rit. Le train arrive. Un vieil homme descend avec une valise.
+
+« Juste à l'heure ! » dit son grand-père.
+* heure = hour, or the time
+* horloge = clock
+* midi = noon
+* minuit = midnight
+* quart = quarter
+* demie = half
+* gare = train station
+? What does the small hand show? | The hour | The minutes | The day | "La petite aiguille montre l'heure."
+? What time is "quatre heures et demie"? | 4:30 | 4:15 | 5:45 | "Et demie" means half past.
+? What does "midi" mean? | Noon | Midnight | Evening | It is twelve o'clock in the day.
+? What time is "quinze heures"? | 3 in the afternoon | 5 in the morning | 8 in the evening | Fifteen minus twelve is three.
+? Why was the train not late? | 18 h is the same as six in the evening | The station clock was twelve hours slow | The grandfather had come the day before | Eighteen minus twelve is six.
+& At what time do you get up, eat and go to bed? Answer in French. | "Je me lève à sept heures. Je mange à midi. Je me couche à huit heures et demie."
+
+== g4-fr-legumes | 4 | French | French | Les légumes
+Ce soir, nous faisons une soupe aux légumes. C'est la recette de mon arrière-grand-mère.
+
+« Qu'est-ce qu'il faut ? » demande mon père. Je lis la recette. Il faut trois carottes, deux pommes de terre, un oignon, un poireau, un peu de chou et des petits pois.
+
+« Pomme de terre », c'est un drôle de nom. Ce n'est pas une pomme ! Mais elle pousse dans la terre.
+
+Je lave les légumes. L'eau devient brune. Mon père coupe l'oignon. Il pleure. « Je ne suis pas triste, dit-il. C'est l'oignon. »
+
+Moi, je coupe les carottes en petits ronds. Une carotte est orange. Mais ma grand-tante a aussi des carottes violettes et des jaunes !
+
+Nous mettons tout dans une grande marmite avec de l'eau, du sel et une feuille de laurier. Ça cuit pendant une heure. Ça sent bon dans toute la maison.
+
+Mon frère Luca n'aime pas les légumes. Il dit : « Je déteste le chou. Je déteste les petits pois. Je déteste les poireaux. »
+
+Mon père prend le mélangeur. Vroum ! La soupe est lisse et orange.
+
+« Qu'est-ce que c'est ? » demande Luca. « De la soupe orange », dit mon père.
+
+Luca goûte. Il goûte encore. Il finit son bol. Il demande un autre bol.
+
+« C'est délicieux, dit-il. Heureusement, il n'y a pas de légumes dedans. »
+
+Personne ne dit un mot.
+* légumes = vegetables
+* carottes = carrots
+* oignon = onion
+* chou = cabbage
+* sel = salt
+* recette = recipe
+* bol = bowl
+? What does "pomme de terre" mean? | Potato | Apple | Carrot | It grows in the ground.
+? Why is the father crying? | Because of the onion | Because of his son | Because of the soup | "Je ne suis pas triste."
+? How long does the soup cook? | One hour | One minute | One day | "Ça cuit pendant une heure."
+? What did the father do with the blender? | He made the soup smooth | He washed the vegetables | He made some orange juice | "La soupe est lisse et orange."
+? Why does nobody say a word at the end? | The soup is full of the vegetables that Luca hates | The soup is so hot that nobody is able to talk | The soup has all been eaten before the others came | Luca thinks that there are none in it.
+& Which vegetables do you like? Which would you put in a soup? Answer in French. | "J'aime les carottes et le maïs. Je n'aime pas les oignons."
