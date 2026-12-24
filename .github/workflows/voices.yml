@@ -1,0 +1,67 @@
+# started 1798111486
+# Temporary: records, checks and packs voice lines on GitHub's machines. Removed before this branch is merged.
+name: Record spelling lines
+on:
+  push:
+    branches: [claude/project-thread-8qb2ry]
+    paths: [.github/workflows/voices.yml]
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q sherpa-onnx numpy kokoro-onnx soundfile "misaki[en]" https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          pip uninstall -yq spacy-curated-transformers curated-transformers curated-tokenizers torch
+          mkdir model && cd model
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do curl --retry 5 --retry-all-errors -sSfLO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+      - run: |
+          for w in 0 1 2 3; do python site/voice/record.py model .github/voice-lines.json clips $((${{ matrix.part }} * 4 + w)) 80 & done
+          wait
+          find clips -name '*.mp3' | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: 'clips-${{ matrix.part }}', path: clips }
+      - run: |
+          for m in nemo-parakeet-tdt-0.6b-v2-int8 whisper-small; do curl --retry 5 --retry-all-errors -sSfL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-$m.tar.bz2 | tar xj; done
+          python .github/check.py .github/voice-lines.json > first.tsv
+          for w in 0 1 2 3; do python .github/again_ci.py .github/voice-lines.json first.tsv again $w 4 > again-$w.tsv & done
+          wait; cat again-?.tsv > report-${{ matrix.part }}.tsv; grep CHECKED first.tsv >> report-${{ matrix.part }}.tsv
+          mkdir -p again; touch again/none
+      - uses: actions/upload-artifact@v4
+        with: { name: 'fixed-${{ matrix.part }}', path: again }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'report-${{ matrix.part }}', path: 'report-*.tsv' }
+  collect:
+    needs: record
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { pattern: clips-*, merge-multiple: true, path: all/clips }
+      - uses: actions/download-artifact@v4
+        with: { pattern: fixed-*, merge-multiple: true, path: all/again }
+      - uses: actions/download-artifact@v4
+        with: { pattern: report-*, merge-multiple: true, path: all/reports }
+      - uses: actions/checkout@v4
+        with: { ref: claude/project-thread-8qb2ry, path: repo }
+      - run: |
+          cd repo && mkdir -p .voice
+          cp -r ../all/again/* ../all/clips/ && tar cf - -C ../all clips reports | split -b 45M - .voice/part-
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mv .voice ../new
+          for n in 1 2 3 4 5 6; do
+            git fetch -q origin claude/project-thread-8qb2ry && git reset -q --hard origin/claude/project-thread-8qb2ry
+            rm -rf .voice && cp -r ../new .voice && git add .voice && git commit -qm "Recordings to check" && git push -q && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1
