@@ -28,7 +28,7 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 ## Add a course
 
 1. Put the page in a folder.
-2. Add one entry to `SUBJECTS` at the top of `site/nav.js`. It then appears on the home page, in the menu and in the links between courses.
+2. Add one entry to `SUBJECTS` at the top of `site/nav.js`. It then appears on the home page, in the menu and in the links between courses. The grades have `in: 'school'`, so they stand inside the School building (`FOLDERS` in the same file) and not on the home page itself.
 3. Add the two lines described there to the new page.
 
 Anything a page fixes to the top of the screen should use `top: var(--site-bar, 0px)`.

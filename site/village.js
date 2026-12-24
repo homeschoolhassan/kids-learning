@@ -1,18 +1,20 @@
-/* One building for each subject. Light comes from the left; `.w` windows glow at night. */
+/* One building for each subject, and for each folder of subjects. Light comes from the left; `.w` windows glow at night. */
 window.VILLAGE = (() => {
 const wrap = (d) => `<svg viewBox="0 0 200 200" aria-hidden="true" class="bld"><ellipse cx="108" cy="196" rx="86" ry="6" fill="#1c4a2c" opacity=".28"/>${d}</svg>`;
 const tree = (x, y, r) => `<path d="M${x - 3} ${y}h6v${196 - y}h-6z" fill="#7a4a2a"/><circle cx="${x}" cy="${y - r * .6}" r="${r}" fill="#3f9a4a"/><path d="M${x} ${y - r * 1.600}a${r} ${r} 0 0 1 0 ${r * 2}a${r * 1.400} ${r * 1.400} 0 0 0 0 ${-r * 2}" fill="#2c7a3c"/>`;
-return {
-'grade-1': wrap(`
+const schoolhouse = middle => wrap(`
   <path d="M14 112h172v84H14z" fill="#d9513e"/><path d="M130 112h56v84h-56z" fill="#b83c2c"/>
   <path d="M8 112 22 90h156l14 22z" fill="#5b3140"/><path d="M130 90h48l14 22h-62z" fill="#472534"/>
   <path d="M66 196V84l34-32 34 32v112z" fill="#f2684f"/><path d="M100 52l34 32v112h-34z" fill="#dd5642"/>
   <path d="M58 88 100 46l42 42-7 6-35-34-35 34z" fill="#fff3dc"/>
   <path d="M98 14h4v36h-4z" fill="#5b3140"/><path d="M102 15c10-5 16 5 28 0v17c-12 5-18-5-28 0z" fill="#ffd24a"/>
-  <circle cx="100" cy="100" r="15" fill="#fff3dc"/><path d="M100 91v9l7 4" stroke="#5b3140" stroke-width="3" fill="none" stroke-linecap="round"/>
+  ${middle}
   <path d="M84 196v-46a16 16 0 0 1 32 0v46z" fill="#5b3140"/><path d="M88 196v-46a12 12 0 0 1 12-12v58z" fill="#7d4757"/><circle cx="96" cy="170" r="2" fill="#ffd24a"/>
   <g class="w"><path d="M24 128h15v26H24zM44 128h15v26H44zM141 128h15v26h-15zM161 128h15v26h-15z"/></g>
-  <path d="M22 156h39v5H22zM139 156h39v5h-39z" fill="#fff3dc"/>`),
+  <path d="M22 156h39v5H22zM139 156h39v5h-39z" fill="#fff3dc"/>`);
+return {
+'school': schoolhouse('<circle cx="100" cy="100" r="15" fill="#fff3dc"/><path d="M100 91v9l7 4" stroke="#5b3140" stroke-width="3" fill="none" stroke-linecap="round"/>'),
+'grade-1': schoolhouse('<circle cx="100" cy="102" r="19" fill="#fff3dc"/><text x="100" y="112" font-size="28" font-family="Fredoka,Nunito,sans-serif" font-weight="600" text-anchor="middle" fill="#5b3140">1</text>'),
 'grade-2': wrap(`${tree(182, 168, 15)}
   <path d="M22 118h148v78H22z" fill="#e8963a"/><path d="M126 118h44v78h-44z" fill="#c97722"/>
   <path d="M14 118 34 92h124l20 26z" fill="#2f6b3a"/><path d="M126 92h32l20 26h-52z" fill="#21502b"/>
