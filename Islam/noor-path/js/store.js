@@ -3,10 +3,21 @@ const KEY = 'noorpath.v1';
 const today = () => new Date().toLocaleDateString('en-CA');
 export { today };
 
+// Before the path had letters, children began at joining. So a child who already has stars there starts past the letters.
+function bringOver(s) {
+  if (s.v >= 2) return s;
+  s.v = 2;
+  if (s.placement || Object.values(s.units).some(u => u.placed || u.days?.length)) {
+    s.started = true;
+    for (let i = 1; i <= 15; i++) s.units['l' + i] ||= { days: [], tries: 0, right: 0, skipped: true };
+  }
+  return s;
+}
 const fresh = () => ({
-  v: 1, created: today(), name: '',
+  v: 2, created: today(), name: '',
+  started: false,            // has chosen where to begin
   placement: null,           // {date, results:{unitId:score}}
-  units: {},                 // unitId: {days:[date...], tries, right, placed}
+  units: {},                 // step id: {days:[date...], tries, right, goes, placed, skipped}
   weak: {},                  // word text: {ref, unit, due, box}
   days: {},                  // date: {right, wrong, mins, done:{lesson,read,quiz,review}}
   reading: { c: 114, v: 1 }, // next ayah to read in the Reading path
@@ -16,11 +27,12 @@ const fresh = () => ({
 });
 
 let S;
-try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch { S = fresh(); }
+const read = o => bringOver(Object.assign(fresh(), { v: 1 }, o));
+try { const old = localStorage.getItem(KEY); S = old ? read(JSON.parse(old)) : fresh(); } catch { S = fresh(); }
 export const state = () => S;
 export function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} }
 export function reset() { S = fresh(); save(); }
-export function importState(obj) { S = Object.assign(fresh(), obj); save(); }
+export function importState(obj) { S = read(obj); save(); }
 
 export function day(d = today()) {
   return (S.days[d] ||= { right: 0, wrong: 0, mins: 0, done: {} });
@@ -30,7 +42,7 @@ export function unitRec(id) { return (S.units[id] ||= { days: [], tries: 0, righ
 // A star is earned on a day the child scores 80% or better in a unit.
 export function recordUnitScore(id, right, total) {
   const u = unitRec(id);
-  u.tries += total; u.right += right;
+  u.tries += total; u.right += right; u.goes = (u.goes || 0) + 1; delete u.skipped;
   if (total && right / total >= 0.8 && !u.days.includes(today())) u.days.push(today());
   save();
 }

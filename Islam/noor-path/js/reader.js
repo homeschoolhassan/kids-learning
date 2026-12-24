@@ -1,8 +1,9 @@
-// Reading an ayah: Husary (murattal with word highlight, or teaching recitation),
-// tap a word to slide it letter by letter, and record yourself.
-import { h, ICON, slideCard, refLabel, toast, stopAll } from './ui.js';
+// For the Quran pages: a word opened up letter by letter, and recording an ayah.
+import { h, ICON, refLabel, toast, stopAll } from './ui.js';
 import * as audio from './audio.js';
 import * as store from './store.js';
+import { LETTER_NAME } from './arabic.js';
+import { unitPills } from './ui.js';
 
 const TAJ = seg => Array.isArray(seg) ? `<span class="t-${seg[1]}">${seg[0]}</span>` : seg;
 export const wordHTML = (w, taj) => taj && w.j ? w.j.map(TAJ).join('') : w.t;
@@ -13,13 +14,29 @@ export function openWordSheet(word, ref) {
   const sh = h(`<div class="sheet"><div class="navrow" style="margin-bottom:6px"><span class="muted small">${ref ? refLabel(ref) : ''}</span><button class="btn icon x" aria-label="Close">${ICON.close}</button></div></div>`);
   const close = () => { stopAll(); scrim.remove(); sh.remove(); };
   scrim.onclick = close; sh.querySelector('.x').onclick = close;
-  sh.append(slideCard(word, ref, { auto: true }));
   document.body.append(scrim, sh);
+  wordCard(word, ref).then(card => { if (sh.isConnected) { sh.append(card); card.play(); } });
+}
+
+// One word: Husary reads it slowly while its letters light up, or the whole word where letter times are not known.
+async function wordCard(t, ref) {
+  const { word, light } = await import('./games.js'), w = word(t), [c, v, k] = ref;
+  w.dataset.letters = await audio.hasLetters(c, v, k) ? '1' : '0';
+  const read = rate => audio.playWords(c, v, { from: k, to: k, rate, at: light([w], k) });
+  const card = h(`<div class="slide"><div class="build"></div><div class="note"></div><div class="row c"><button class="btn primary slow">${ICON.play} Slowly</button><button class="btn hus">${ICON.spk} Husary</button></div></div>`);
+  card.querySelector('.build').append(w);
+  const note = card.querySelector('.note');
+  w.classList.add('tap');
+  w.spans.forEach((s, i) => { s.onclick = () => { w.spans.forEach(x => x.classList.toggle('right', x === s)); const u = w.units[i]; note.innerHTML = `<b>${(LETTER_NAME[u.b] || '').replace(/ \(.*/, '')}</b> ${unitPills(u)}`; }; });
+  card.play = () => read(.6);
+  card.querySelector('.slow').onclick = card.play; card.querySelector('.hus').onclick = () => read(1);
+  return card;
 }
 
 // --- recorder ---
 let rec = null, chunks = [], stream = null;
-async function startRec() {
+export const canRecord = () => !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
+export async function startRec() {
   stream = await navigator.mediaDevices.getUserMedia({ audio: true });
   const type = ['audio/webm', 'audio/mp4', 'audio/ogg'].find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
   rec = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
@@ -27,7 +44,7 @@ async function startRec() {
   rec.ondataavailable = e => chunks.push(e.data);
   rec.start();
 }
-function stopRec() {
+export function stopRec() {
   return new Promise(res => {
     rec.onstop = () => { stream.getTracks().forEach(t => t.stop()); res(new Blob(chunks, { type: rec.mimeType || 'audio/webm' })); rec = null; };
     rec.stop();
@@ -51,32 +68,4 @@ export async function recordButton(meta, onSaved) {
   return b;
 }
 
-export function readAyahView(c, n, { onSaid } = {}) {
-  const el = h(`<div style="width:100%;display:flex;flex-direction:column;gap:12px;align-items:center">
-    <div class="wordcard" style="width:100%"><div class="ar ar-l ayah" style="line-height:2.3"></div><div class="ref"></div></div>
-    <div class="row c ctl"></div><div class="row c mine"></div></div>`);
-  const ay = el.querySelector('.ayah');
-  audio.getSurah(c).then(async s => {
-    const v = s.v[n - 1];
-    const taj = store.state().settings.tajweed;
-    ay.innerHTML = v.w.map((w, k) => `<span class="wd" data-k="${k + 1}" style="cursor:pointer;border-radius:10px;padding:0 4px">${wordHTML(w, taj)}</span>`).join(' ') + ` <span style="color:var(--green)">${toArabicNum(n)}</span>`;
-    if (!taj) ay.classList.add('notaj');
-    el.querySelector('.ref').textContent = refLabel([c, n]);
-    ay.querySelectorAll('.wd').forEach(sp => sp.onclick = () => openWordSheet(v.w[sp.dataset.k - 1].t, [c, n, +sp.dataset.k]));
-    const ctl = el.querySelector('.ctl');
-    const hl = k => ay.querySelectorAll('.wd').forEach(sp => sp.style.background = +sp.dataset.k === k ? 'var(--gold-2)' : '');
-    const p = h(`<button class="btn primary">${ICON.play} Husary</button>`); p.onclick = () => audio.playAyah(c, n, hl);
-    const t = h(`<button class="btn">${ICON.teacher} Slow teacher</button>`); t.onclick = () => audio.playTeacher(c, n);
-    ctl.append(p, t, await recordButton({ c, v: n }, r => {
-      store.state().readDone[`${c}:${n}`] ||= store.today(); store.save();
-      onSaid && onSaid('read_saved');
-      const mine = el.querySelector('.mine'); mine.innerHTML = '';
-      const url = URL.createObjectURL(r.blob);
-      const me = h(`<button class="btn">${ICON.spk} My reading</button>`); me.onclick = () => { stopAll(); new Audio(url).play(); };
-      const hus = h(`<button class="btn">${ICON.spk} Husary</button>`); hus.onclick = () => audio.playAyah(c, n, hl);
-      mine.append(me, hus);
-    }));
-  });
-  return el;
-}
 export const toArabicNum = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);

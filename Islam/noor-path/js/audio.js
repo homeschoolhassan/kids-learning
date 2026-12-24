@@ -46,53 +46,58 @@ export const playing = () => !el.paused;
 async function playRange(src, from, to, tick) {
   stop();
   const my = ++token;
-  if (el.src !== src) { el.src = src; }
+  if (el.src !== src || el.error) el.src = src;
   const ok = await new Promise(r => {
     if (el.readyState >= 1) return r(true);
     const t = setTimeout(() => r(false), 6000);
     el.addEventListener('loadedmetadata', () => { clearTimeout(t); r(true); }, { once: true });
     el.addEventListener('error', () => { clearTimeout(t); r(false); }, { once: true });
   });
-  if (my !== token || !ok) return;
+  if (my !== token || !ok) return false;
   el.currentTime = from / 1000;
   stopAt = to; onTick = tick;
   return new Promise(res => {
     endCb = res;
-    el.play().then(() => { raf = requestAnimationFrame(loop); }).catch(() => finish());
+    el.play().then(() => { raf = requestAnimationFrame(loop); }).catch(() => { finish(); res(false); });
   });
 }
 
-// Play one word in Husary's voice. ref = [surah, ayah, wordPosition(1-based)]
-// opts.rate slows Husary down (pitch is kept); opts.onProgress(0..1) reports how far
-// through the word he is, so letters can light up in step with his voice.
-export async function playWord(ref, opts = {}) {
-  const s = await getSurah(ref[0]);
-  const v = s.v[ref[1] - 1]; if (!v) return;
-  const seg = v.sg.find(x => x[0] === ref[2]);
-  let from = seg ? seg[1] : v.a[0], to = seg ? seg[2] + 120 : v.a[1];
-  if (opts.part) { // play only a slice of the word, e.g. one letter: [startFraction, endFraction]
-    const d = to - 120 - from;
-    [from, to] = [from + d * opts.part[0], from + d * opts.part[1] + 60];
-  }
-  el.defaultPlaybackRate = el.playbackRate = opts.rate || 1;
-  el.preservesPitch = true;
-  const tick = opts.onProgress ? t => opts.onProgress(Math.min(1, Math.max(0, (t - from) / (to - 120 - from)))) : null;
-  await playRange(s.audio, from, to, tick);
-  el.defaultPlaybackRate = el.playbackRate = 1;
-}
+// When each word and letter is recited, for Al-Fatiha and Juz Amma: { "112:1": [[start, end, [[letter, time], ...]], ...] }.
+// Measured from the recording itself. Letters are left out where the measurement was not sure (see README).
+let timing = null, rules = null;
+const getJSON = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
+export const getTiming = () => (timing ||= getJSON('data/timing.json').catch(() => ({})));
+export const getRules = () => (rules ||= getJSON('data/rules.json'));
 
-// Play a full ayah (murattal) with a callback(wordPos) as each word is recited.
-export async function playAyah(c, n, onWord) {
-  el.defaultPlaybackRate = el.playbackRate = 1;
-  const s = await getSurah(c);
-  const v = s.v[n - 1];
-  let cur = 0;
-  return playRange(s.audio, v.a[0], v.a[1], t => {
-    const seg = v.sg.find(x => t >= x[1] && t < x[2]);
-    const w = seg ? seg[0] : 0;
-    if (w !== cur) { cur = w; onWord && onWord(w); }
-  }).then(() => onWord && onWord(0));
+async function wordTimes(c, n) {
+  const [s, t] = await Promise.all([getSurah(c), getTiming()]), v = s.v[n - 1];
+  return { src: s.audio, v, words: t[`${c}:${n}`] || v.w.map((_, i) => { const g = v.sg.find(x => x[0] === i + 1); return g ? [g[1], g[2]] : null; }) };
 }
+export const hasLetters = async (c, n, w) => !!(await wordTimes(c, n)).words[w - 1]?.[2];
+
+// Husary recites words from..to (1-based) of an ayah. at(word, letter) follows him: the word he is saying, and
+// the last letter he has reached, or -1 where only the word is known. at(0) when he stops.
+export async function playWords(c, n, { from = 1, to = 0, rate = 1, at } = {}) {
+  stop(); const mine = token;
+  const { src, v, words } = await wordTimes(c, n);
+  if (mine !== token) return false;
+  to ||= words.length;
+  const first = words[from - 1], last = words[to - 1];
+  const start = first ? Math.max(0, first[0] - 40) : v.a[0], end = last ? last[1] + (to === words.length ? 120 : 20) : v.a[1];
+  let w0 = -1, l0 = -2;
+  const tick = at && (ms => {
+    let w = 0; for (let i = from - 1; i < to; i++) if (words[i] && ms >= words[i][0] - 30) w = i + 1;
+    if (!w) return;
+    let l = -1; for (const [u, t] of words[w - 1][2] || []) if (ms >= t) l = u;
+    if (w !== w0 || l !== l0) { w0 = w; l0 = l; at(w, words[w - 1][2] ? l : -1); }
+  });
+  el.defaultPlaybackRate = el.playbackRate = rate; el.preservesPitch = true;
+  const ok = await playRange(src, start, end, tick);
+  el.defaultPlaybackRate = el.playbackRate = 1;
+  at && at(0, -1);
+  return ok !== false;
+}
+export const playAyah = (c, n, onWord) => playWords(c, n, { at: w => onWord && onWord(w) });
 
 // Teaching recitation (slow, ayah by ayah).
 export function playTeacher(c, n) {
