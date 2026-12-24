@@ -194,3 +194,195 @@ g3-wind-farms 2154809e01 man woman
 g3-winter-long-ago 8e38399087 man woman
 g3-word-history bb7660edab man woman
 g3-worms 431b1b09fb man woman
+lesson-g3-arts-a1 3a7b872310 man woman
+lesson-g3-arts-a2 772d3319ce man woman
+lesson-g3-arts-a3 8810115b15 man woman
+lesson-g3-arts-b1 aa403a1a55 man woman
+lesson-g3-arts-b2 9ab960a94a man woman
+lesson-g3-arts-b3 d7e5132e5d man woman
+lesson-g3-arts-c1 b29707bbd5 man woman
+lesson-g3-arts-c2 84da2f9faf man woman
+lesson-g3-arts-c3 5938ddef6c man woman
+lesson-g3-arts-c4 dcc1bc2649 man woman
+lesson-g3-arts-c5 bbcc89d38e man woman
+lesson-g3-arts-c6 35b379eb61 man woman
+lesson-g3-arts-d1 63aebd382e man woman
+lesson-g3-arts-d2 4917fe7842 man woman
+lesson-g3-arts-d3 2264f2febb man woman
+lesson-g3-arts-d4 ff4645eb23 man woman
+lesson-g3-arts-d5 c48e615d07 man woman
+lesson-g3-arts-d6 5fd2ae5e89 man woman
+lesson-g3-arts-d7 562c19abde man woman
+lesson-g3-arts-d8 16d96e6403 man woman
+lesson-g3-fr-a1 a98e163449 french man woman
+lesson-g3-fr-a2 0680ac30a7 french man woman
+lesson-g3-fr-a3 e6757fba95 french man woman
+lesson-g3-fr-a4 b9c3555b06 french man woman
+lesson-g3-fr-b1 ecdd9e56be french man woman
+lesson-g3-fr-b2 55427ffda8 french man woman
+lesson-g3-fr-b3 6bb2df819a french man woman
+lesson-g3-fr-b4 723b2adfb2 french man woman
+lesson-g3-fr-b5 b85c1d542a french man woman
+lesson-g3-fr-b6 b65ba57a81 french man woman
+lesson-g3-fr-c1 3a5ca34189 french man woman
+lesson-g3-fr-c2 8f57cbbbca french man woman
+lesson-g3-fr-c3 70aa6e6a15 french man woman
+lesson-g3-fr-c4 007778be4f french man woman
+lesson-g3-fr-c5 1587cd6a22 french man woman
+lesson-g3-fr-c6 56a95606c3 french man woman
+lesson-g3-fr-d1 1fe1a3e176 french man woman
+lesson-g3-fr-d2 5290ac5455 french man woman
+lesson-g3-fr-d3 4b7067dd98 french man woman
+lesson-g3-fr-d4 7a26b8d02e french man woman
+lesson-g3-fr-d5 0b751f63e3 french man woman
+lesson-g3-hpe-a1 0b6e968ed7 man woman
+lesson-g3-hpe-a2 f201f579b1 man woman
+lesson-g3-hpe-a3 1b2ec6001a man woman
+lesson-g3-hpe-a4 3ce0185b3a man woman
+lesson-g3-hpe-b1 a69847f01e man woman
+lesson-g3-hpe-b2 eb7323ae2c man woman
+lesson-g3-hpe-b3 6a030b2168 man woman
+lesson-g3-hpe-c1 561e8fa308 man woman
+lesson-g3-hpe-c2 5cfc5bff62 man woman
+lesson-g3-hpe-c3 666b4f2648 man woman
+lesson-g3-hpe-c4 fa5228537b man woman
+lesson-g3-hpe-d1 2a8a401308 man woman
+lesson-g3-hpe-d10 237d8f2a93 man woman
+lesson-g3-hpe-d11 2a404f0495 man woman
+lesson-g3-hpe-d2 caa90ce739 man woman
+lesson-g3-hpe-d3 319983cf0a man woman
+lesson-g3-hpe-d4 1c2ef44c1f man woman
+lesson-g3-hpe-d5 d16dcb6aec man woman
+lesson-g3-hpe-d6 0a2b9ee9d6 man woman
+lesson-g3-hpe-d7 e3902cc5d1 man woman
+lesson-g3-hpe-d8 05f4d8c3cf man woman
+lesson-g3-hpe-d9 8affd22311 man woman
+lesson-g3-lang-a1 29105cce12 man woman
+lesson-g3-lang-a2 0c1ed3ed62 man woman
+lesson-g3-lang-a3 a844695250 man woman
+lesson-g3-lang-b1 baf241edb1 man woman
+lesson-g3-lang-b10 0483164945 man woman
+lesson-g3-lang-b11 ecc94a190a man woman
+lesson-g3-lang-b12 09cd0f4600 man woman
+lesson-g3-lang-b13 f6c307f63d man woman
+lesson-g3-lang-b14 8ea0af4eb9 man woman
+lesson-g3-lang-b15 55dc1e0e18 man woman
+lesson-g3-lang-b16 dcac2c51e1 man woman
+lesson-g3-lang-b17 00bde29fca man woman
+lesson-g3-lang-b18 b08721a8a2 man woman
+lesson-g3-lang-b19 c97fefa5e8 man woman
+lesson-g3-lang-b2 b0666ac186 man woman
+lesson-g3-lang-b3 2cdb96521d man woman
+lesson-g3-lang-b4 323f922216 man woman
+lesson-g3-lang-b5 828d696f0d man woman
+lesson-g3-lang-b6 727d83252d man woman
+lesson-g3-lang-b7 2ad8fd7153 man woman
+lesson-g3-lang-b8 f25207b5f3 man woman
+lesson-g3-lang-b9 ce6d880e6e man woman
+lesson-g3-lang-c1 1efc560a16 man woman
+lesson-g3-lang-c2 2d707e597f man woman
+lesson-g3-lang-c3 ebbb3aae94 man woman
+lesson-g3-lang-c4 fc24e2aa6b man woman
+lesson-g3-lang-c5 d9fbda4204 man woman
+lesson-g3-lang-c6 3a6d835088 man woman
+lesson-g3-lang-c7 23a884c585 man woman
+lesson-g3-lang-c8 1c7784f89b man woman
+lesson-g3-lang-c9 e8d849e44d man woman
+lesson-g3-lang-d1 1cef3b34a5 man woman
+lesson-g3-lang-d2 8f839d44d6 man woman
+lesson-g3-lang-d3 65106fa8e0 man woman
+lesson-g3-lang-d4 704cdd8faf man woman
+lesson-g3-lang-d5 a3bdf3d0b3 man woman
+lesson-g3-lang-d6 9a974e39f5 man woman
+lesson-g3-math-b1 f027202825 man woman
+lesson-g3-math-b10 0de027618e man woman
+lesson-g3-math-b11 ab61e6472c man woman
+lesson-g3-math-b12 c549afb815 man woman
+lesson-g3-math-b13 5be57f3be2 man woman
+lesson-g3-math-b14 bbe299b63b man woman
+lesson-g3-math-b15 b14f9e23ab man woman
+lesson-g3-math-b16 2584b671c2 man woman
+lesson-g3-math-b17 b4af7c570a man woman
+lesson-g3-math-b18 f5f7b4de90 man woman
+lesson-g3-math-b19 b201a495f4 man woman
+lesson-g3-math-b2 855a8a7711 man woman
+lesson-g3-math-b20 0757444376 man woman
+lesson-g3-math-b3 111ed50f7b man woman
+lesson-g3-math-b4 3017b12609 man woman
+lesson-g3-math-b5 74b902e728 man woman
+lesson-g3-math-b6 05a360de97 man woman
+lesson-g3-math-b7 afe1174908 man woman
+lesson-g3-math-b8 3a5cde28df man woman
+lesson-g3-math-b9 09f9f85401 man woman
+lesson-g3-math-c1 cff9a7d661 man woman
+lesson-g3-math-c2 da95c38188 man woman
+lesson-g3-math-c3 f0cdfc634a man woman
+lesson-g3-math-c4 2fc1302be8 man woman
+lesson-g3-math-c5 a4bb299889 man woman
+lesson-g3-math-d1 851c3e5f67 man woman
+lesson-g3-math-d2 b1dd84c2cd man woman
+lesson-g3-math-d3 112db041f6 man woman
+lesson-g3-math-d4 bbfb19a8d8 man woman
+lesson-g3-math-d5 00a9bd2d09 man woman
+lesson-g3-math-e1 f078a859a9 man woman
+lesson-g3-math-e2 5c2d14413b man woman
+lesson-g3-math-e3 b7847594a5 man woman
+lesson-g3-math-e4 0e0fb8c4d5 man woman
+lesson-g3-math-e5 92cf695b86 man woman
+lesson-g3-math-e6 5fce665cf4 man woman
+lesson-g3-math-e7 17868174d9 man woman
+lesson-g3-math-e8 a909296124 man woman
+lesson-g3-math-f1 238fb17a0a man woman
+lesson-g3-math-f2 b676cf33e1 man woman
+lesson-g3-sci-a1 feac2f2100 man woman
+lesson-g3-sci-a2 cafd0bde95 man woman
+lesson-g3-sci-a3 20e0dd6808 man woman
+lesson-g3-sci-b1 00894d0d7d man woman
+lesson-g3-sci-b2 438bc863c9 man woman
+lesson-g3-sci-b3 3b975054cd man woman
+lesson-g3-sci-b4 20f517c5e9 man woman
+lesson-g3-sci-b5 f8d9cdd479 man woman
+lesson-g3-sci-b6 5a44f64f5c man woman
+lesson-g3-sci-b7 61131ee622 man woman
+lesson-g3-sci-b8 9cd22c26b4 man woman
+lesson-g3-sci-c1 d35b4e03b7 man woman
+lesson-g3-sci-c2 fecaf1da39 man woman
+lesson-g3-sci-c3 1a4796966d man woman
+lesson-g3-sci-c4 c65a007013 man woman
+lesson-g3-sci-c5 e422a5e455 man woman
+lesson-g3-sci-c6 b0632ec61d man woman
+lesson-g3-sci-d1 180d575f14 man woman
+lesson-g3-sci-d2 e014bbe834 man woman
+lesson-g3-sci-d3 e79955e424 man woman
+lesson-g3-sci-d4 7ca4b692b9 man woman
+lesson-g3-sci-d5 50e889b2d1 man woman
+lesson-g3-sci-d6 a01cf661a2 man woman
+lesson-g3-sci-e1 73316010d0 man woman
+lesson-g3-sci-e2 b904eb0e1b man woman
+lesson-g3-sci-e3 401b74ea21 man woman
+lesson-g3-sci-e4 3852904951 man woman
+lesson-g3-sci-e5 c753a2814c man woman
+lesson-g3-sci-e6 0362e5af02 man woman
+lesson-g3-ss-a1 55a76becf5 man woman
+lesson-g3-ss-a10 8db4f4c939 man woman
+lesson-g3-ss-a11 42676d360f man woman
+lesson-g3-ss-a12 b57c5af2f4 man woman
+lesson-g3-ss-a2 a30efc1cc0 man woman
+lesson-g3-ss-a3 9c627929ba man woman
+lesson-g3-ss-a4 aa5daae22c man woman
+lesson-g3-ss-a5 f20153b371 man woman
+lesson-g3-ss-a6 25e07fbab0 man woman
+lesson-g3-ss-a7 e0bd26e01e man woman
+lesson-g3-ss-a8 dfdabf83d9 man woman
+lesson-g3-ss-a9 6d26876087 man woman
+lesson-g3-ss-b1 09bae8ac13 man woman
+lesson-g3-ss-b10 ebb08b191c man woman
+lesson-g3-ss-b11 a19392c8bd man woman
+lesson-g3-ss-b2 1780bd6c42 man woman
+lesson-g3-ss-b3 69415c93af man woman
+lesson-g3-ss-b4 f5c1fdc7cb man woman
+lesson-g3-ss-b5 927ace897f man woman
+lesson-g3-ss-b6 3aff8f618d man woman
+lesson-g3-ss-b7 70facba212 man woman
+lesson-g3-ss-b8 73b4a3ed8c man woman
+lesson-g3-ss-b9 ae6ba05cfe man woman
