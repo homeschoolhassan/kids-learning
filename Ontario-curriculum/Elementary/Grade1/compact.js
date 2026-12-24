@@ -114,7 +114,10 @@
   /* One line at a time: sentences apart, and sounds to blend ("/c/ /a/ /t/") apart from the words around them. */
   function sentences(text) {
     var out = [];
+    /* "St. Lawrence" is not the end of a sentence. Grade 1 keeps its old lines, which are recorded that way. */
+    if (G1.course) text = text.replace(/\b(Ste?|Mrs?|Ms|Dr)\. (?=\p{Lu})/gu, '$1.\u00a0');
     text.replace(/([.!?…]["”’)]*) +(?=["“‘(]?[A-ZÀ-Þ\d])/g, '$1\n').split('\n').forEach(function (s) {
+      s = s.replace(/\u00a0/g, ' ');
       var sounds = s.match(/\/[^\s\/]+\//g) || [];
       if (sounds.length > 1 || sounds[0] === s.trim()) s.split(/(\/[^\s\/]+\/)/).forEach(function (x) { out.push(x.replace(/^[\s,.]+$/, '').replace(/^\s*,/, '')); });
       else out.push(s);

@@ -150,7 +150,7 @@ w slate : a small board to write on with a slate pencil
 w chore : a job you do at home
 ? Do one hour without electricity. What was different? What was fun?
 > sort | Then or now? | Then, about 1800: writing on a slate; fetching water from a well; reading by candlelight | Now: writing on a tablet; turning on a tap; reading by a lamp
-c Why did many children miss school at harvest time? | They had to help on the farm | It was too hot | School was only for adults
+c Why did many children miss school at harvest time? | They had to help out on the farm | It was too hot | School was only for adults
 c What did pupils write on? | Slates | Tablets with screens | Sand only
 c Which is the same then and now? | Children play games | Children use buses | Children watch TV
 1 Where did light come from at night? | Candles | Light bulbs
