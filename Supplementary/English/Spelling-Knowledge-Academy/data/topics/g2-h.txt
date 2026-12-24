@@ -1,0 +1,367 @@
+== g2-hundreds-chart | 2 | Mathematics | Patterns, coding and data | Patterns on a hundreds chart
+On the wall of Room 9 hangs a big square. It has ten rows, and there are ten numbers in each row. It starts with 1 in the top corner, and it ends with 100 at the bottom. It is a hundreds chart, and it hides one pattern after another.
+
+Put your finger on 23. Go one step to the right. You are on 24. One step right is one more. One step left is one less.
+
+Now go back to 23, and go one step down. You are on 33! One step down is ten more. One step up is ten less. So to add 10, you do not need to count at all. Just slide down.
+
+What if you want to add 12 to 23? Go down one row, and then go two to the right. 33, 34, 35. It is like a game board.
+
+Look down a column. That is a line that goes from top to bottom. 4, 14, 24, 34, 44. All of them end in 4!
+
+Now take a yellow crayon, and colour in the numbers as you count by twos. 2, 4, 6, 8. You get five yellow stripes. Take a new chart, and count by fives. You get just two stripes, one down the middle and one down the side. Count by tens, and there is one.
+
+If you count by nines, something odd happens. 9, 18, 27, 36, 45. The colours go down like a set of stairs! And if you count by threes, you get slanted lines all over the chart.
+
+You can play a game, too. Cover one number with a coin. Can your friend tell what is under it by looking at the numbers next to it? What is under the coin if 56 is on the left and 47 is above it?
+
+It must be 57.
+
+At the end of the day, the teacher takes down the chart to wash it. Under it, on the wall, someone has written one tiny number. It is 101.
+* chart = a page that shows facts in a clear way
+* column = a line that goes from top to bottom
+* row = a line that goes from side to side
+* pattern = something that repeats in a way you can guess
+* stripes = long, thin bands of colour
+* slanted = going up or down at an angle
+* corner = the place where two sides meet
+? What happens when you go one step down? | You add ten | You add one | You take away ten | 23 turns into 33.
+? How can you add 12 on the chart? | Down one and right two | Up one and left two | Down two and right one | 12 is one ten and two ones.
+? What do all the numbers in one column share? | The same last digit | The same first digit | The same colour | 4, 14, 24, 34, 44.
+? What do you see when you count by nines? | A line like stairs | Two straight stripes | One big circle | 9, 18, 27, 36, 45.
+? What number has 56 on its left and 47 above it? | 57 | 58 | 46 | It is one more than 56 and ten more than 47.
+& Make a hundreds chart, and colour in the threes. What do you see? | I see lines that go down to the left, like rain in the wind.
+
+== g2-grow-shrink | 2 | Mathematics | Patterns, coding and data | Growing and shrinking patterns
+Ali is building towers. The first one has 2 blocks. The next has 4 blocks, then 6, and then 8. What comes next?
+
+If you said 10, you are right! This is a growing pattern. Each time, it gets bigger by the same amount. The rule is "add 2".
+
+Now look at Beth. She has 20 grapes. She eats 3, so she has 17. Then she has 14, and then 11. This is a shrinking pattern. It gets smaller each time. The rule is "take away 3". What comes next? It is 8, and then 5.
+
+To find the rule, look at two numbers that are side by side. Ask, "Did it go up or down? By how much?" Then check the next two. Does it still work? A rule has to work all the way along.
+
+Try this one. 5, 10, 15, 20. It goes up by 5 each time. And this one? 50, 40, 30, 20. It goes down by 10.
+
+Some patterns do not go up by the same amount. Look at 1, 2, 4, 7, 11. First it goes up by 1, then by 2, then by 3, and then by 4. So next it will go up by 5, to 16. That is a tricky one!
+
+You can see growing patterns in real life. A plant gets two new leaves each week. You get one more candle on your cake each year. A pile of snow goes down a bit each warm day.
+
+Patterns help us to know what will come. If Ali needs 2 more blocks each time, how many will he need for his tenth tower? He does not have to build them all. He can count by twos ten times. It is 20.
+
+Ali builds and builds. The tenth tower is as tall as his chin. He puts on the last block. He holds his breath.
+
+Then the cat walks in. It turns out that a tower can be a shrinking pattern, too. The rule is "take away 20".
+* growing = getting bigger
+* shrinking = getting smaller
+* pattern = something that repeats or changes in a way you can guess
+* rule = what tells you how something goes
+* tower = something tall and thin that is built
+* tenth = coming after nine others
+* amount = how much there is of something
+? What is the rule for 2, 4, 6, 8? | Add 2 | Add 4 | Take away 2 | It gets bigger by 2 each time.
+? What comes next? 20, 17, 14, 11 | 8 | 9 | 14 | The rule is "take away 3".
+? How do you find the rule? | Look at how much it goes up or down | Add up all of the numbers you can see | Pick the number that you like the most | Then check that it works all along.
+? What comes next? 50, 40, 30, 20 | 10 | 15 | 0 | It goes down by 10.
+? How many blocks are in the tenth tower? | 20 | 10 | 12 | Count by twos ten times.
+& Make a growing pattern with coins, blocks or drawings. What is the rule? | My flowers have 3 petals, then 6, then 9, then 12. The rule is "add 3".
+
+== g2-whats-missing | 2 | Mathematics | Patterns, coding and data | What is missing?
+Someone has been at the numbers! There is a row of them on the fence, and one is gone. 4, 8, 12, blank, 20, 24. Detective Dot takes out her big glass. "Let us see," she says.
+
+She looks at the ones that are still there. From 4 to 8, it goes up by 4. From 8 to 12, it goes up by 4. "Aha!" says Dot. "So 12 and 4 is 16. The missing number is 16." Then she checks. Does 16 and 4 make 20? Yes! The case is closed.
+
+A missing number is like a missing piece of a puzzle. You use what you know to find what you do not know.
+
+Next, there is a sum on the gate. 7 and blank make 11. What goes in the blank? You can count up from 7. 8, 9, 10, 11. That is four jumps. Or you can turn it around. 11 take away 7 is 4.
+
+What about this one? Blank take away 5 is 9. Dot thinks, "I had some, I lost 5, and I have 9 left. So how many did I have to start with?" She puts them back. 9 and 5 is 14.
+
+It does not have to be a number. Red, blue, blue, red, blank, blue. It must be blue. In a letter pattern, A, C, E, G, you skip one letter each time, so the next one is I.
+
+If you are stuck, try a guess. Put it in, and see if it works. If it is too big, try a smaller one. That is not cheating. It is what a good detective does!
+
+Dot can draw a box or a letter in the blank. When you are older, you will see math with letters in it, such as an x. It is just a missing number with a funny name.
+
+At last, Dot finds out who took the numbers. There is a small goat behind the fence. He has a bit of paint on his beard.
+
+"Was it you?" says Dot. The goat burps. "Sixteen," she says, and writes it down.
+* missing = not there
+* detective = a person who solves mysteries
+* blank = an empty space
+* puzzle = a game or question that makes you think
+* guess = to say what you think when you are not sure
+* jumps = moves that go up or over
+* fence = a wall made of wood or wire around a yard
+? What is missing? 4, 8, 12, blank, 20 | 16 | 14 | 18 | It goes up by 4 each time.
+? 7 and what make 11? | 4 | 3 | 18 | 11 take away 7 is 4.
+? Some number take away 5 is 9. What is the number? | 14 | 4 | 5 | Put the 5 back. 9 and 5 is 14.
+? What can you do if you are stuck? | Try a guess and check it | Rub out all of the numbers | Leave it for the goat | If it is too big, try a smaller one.
+? Who took the numbers? | A goat | Detective Dot | A cat | He had paint on his beard!
+& Make a pattern with one number missing. Can someone in your family find it? | 10, 20, blank, 40. My brother said 30 in one second, so I will make a harder one.
+
+== g2-balance-equal | 2 | Mathematics | Patterns, coding and data | Balance and the equal sign
+What does the equal sign mean? "It means, here comes the answer!" says Jude. A lot of people think so. But it means something better than that.
+
+The equal sign is two short lines, one on top of the other. They are the same length. It means "is the same as". What is on this side is worth just as much as what is on that side.
+
+Think of a balance scale. It has a pan on each side. If you put 5 blocks on the left and 5 on the right, it stays level. If you add one more to the left, that side goes down. Clunk! To make it level again, you have two choices. You can take one off the left, or you can add one to the right.
+
+Now try it with sums. 3 and 4 on this side. 5 and 2 on that side. Do they balance? 3 and 4 is 7. 5 and 2 is 7. Yes! So 3 and 4 is the same as 5 and 2.
+
+You can even write the answer first. "9 is the same as 6 and 3." It may look the wrong way around, but it is fine. It is still level.
+
+What goes in the box? 8 and 2 is the same as 7 and something. A lot of people write 10, because they see 8 and 2. But 7 and 10 is 17. Clunk! It has to be 3, so that both sides are 10.
+
+If the two sides are not the same, we use a sign with a line through it. It means "is not equal to". 5 and 5 is not equal to 11.
+
+This was a clever idea. A man from Wales named Robert Recorde first used the sign in a book in 1557. He was tired of writing "is equal to" again and again. He chose two lines of the same length, because, he said, no two things can be more equal.
+
+Jude looks at the seesaw in the park. His dad is on one end. Jude gets on the other. Clunk! "Dad," he says, "you are not equal to me."
+* equal = the same in size or number
+* balance = to be level, with the same weight on both sides
+* scale = a tool that shows how heavy something is
+* level = flat, with no side higher than the other
+* worth = having a certain value
+* length = how long something is
+* seesaw = a long board that goes up at one end as the other goes down
+? What does the equal sign mean? | Is the same as | Here comes the answer | Add these up | Both sides are worth just as much.
+? What happens if you add a block to just one side? | That side goes down | Both sides go up | It stays level | Then it does not balance.
+? Which is the same as 3 and 4? | 5 and 2 | 5 and 4 | 6 and 2 | Both make 7.
+? 8 and 2 is the same as 7 and what? | 3 | 10 | 17 | Both sides are 10.
+? Why did Robert Recorde choose two lines? | They are the same length | They look like a scale | They are easy to rub out | He said that no two things can be more equal.
+& Find three ways to make 12. Do they all balance? | 6 and 6, 10 and 2, and 14 take away 2. They are all the same as 12, so they balance.
+
+== g2-code-twice | 2 | Mathematics | Patterns, coding and data | Code that happens twice
+Tam is a robot today. Her friend Abe has to tell her what to do. "Step. Clap. Step. Clap," says Abe. "Step. Clap. Step. Clap." His mouth is getting dry. "There has to be a shorter way!" he says.
+
+There is. "Repeat 4 times: step, clap." That is all he needs to say! Tam does it. Step, clap, step, clap, step, clap, step, clap.
+
+Code is a set of steps that tells a computer or a robot what to do. When a part of the code happens again and again, it is called a loop. A loop saves time. It makes the code short and easy to read, and there are fewer places to make a mistake.
+
+To find a loop, look for the part that repeats. "Hop, hop, turn, hop, hop, turn" is the same as "Repeat 2 times: hop, hop, turn." What about "Red, blue, red, blue, red, blue"? It is "Repeat 3 times: red, blue."
+
+You can draw a square with a loop. "Repeat 4 times: go forward, turn right." If you wrote it all out, it would take eight steps.
+
+Watch out for things that go before or after the loop. "Bow. Repeat 3 times: spin. Bow." Tam bows just twice, once at each end. If the bow were inside the loop, she would have to bow each time.
+
+You have loops in your own day. When you brush your teeth, you go back and forth. When you go up the stairs, you lift one foot and then the other. A song has a loop in it, too. It is the part that you sing again after each verse.
+
+Some loops stop after a set number of times. Some go on until something happens. "Stir until it is thick." And some never stop, unless you turn them off!
+
+"Repeat for ever: spin!" says Abe. Tam spins. She spins and spins. She falls over a chair and onto the rug.
+
+"This robot," she says from the floor, "has run out of power."
+* code = steps that tell a computer what to do
+* loop = a part of the code that happens again and again
+* repeat = to do again
+* robot = a machine that can do jobs or move by itself
+* computer = a machine that can store and use information
+* forward = to the front
+* mistake = something that is wrong but not on purpose
+? What is a loop? | A part of code that repeats | A robot that has no power | A step that you leave out | It saves time.
+? What does "Repeat 4 times: step, clap" tell Tam to do? | Step and clap, four times over | Step once and clap four times | Clap for as long as she wants | She does both each time.
+? Which loop is the same as hop, hop, turn, hop, hop, turn? | Repeat 2 times: hop, hop, turn | Repeat 2 times: hop, turn, turn | Repeat 4 times: hop, turn | Look for the part that repeats.
+? How many times does "Repeat 4 times: go forward, turn right" turn the robot? | 4 | 1 | 8 | It makes a square.
+? Why did Tam fall down? | Her loop did not stop | She hit a real robot | She did not clap | Abe said, "Repeat for ever!"
+& Make up a dance with a loop in it. Write the code. | Bow. Repeat 3 times: jump, wiggle, clap. Bow. My sister wanted to put the wiggle in twice.
+
+== g2-code-bug | 2 | Mathematics | Patterns, coding and data | Finding a bug in the code
+Beep! The toy turtle is at the start of the maze. There is a lettuce at the end. Remi has written some code to get it there. "Forward 2. Turn left. Forward 3." He pushes the button. Beep, beep. Bonk! The turtle hits a wall.
+
+"It is broken!" says Remi. "The turtle did just what you told it to," says Ana. "I think that there is a bug in your code."
+
+A bug is a mistake in the code. Finding it and fixing it is called debugging. Every person who writes code has bugs, even the very best ones. In 1947, some people found a real moth stuck in a huge computer! They taped it into their notebook.
+
+How do you find a bug? Do not just change things and hope. First, look at what you wanted to happen and what really happened. Then go one step at a time. Ana puts her finger on the map. "Forward 2. Good. Turn left. Hmm. The lettuce is on the right!"
+
+There it is! Remi changes "left" to "right". He pushes the button. Beep, beep. The turtle goes forward 2. It turns right. It goes forward 3. It stops, one square before the lettuce.
+
+"One more bug," says Ana. That happens a lot. You fix one, and then you can see the next. Remi counts the squares. It should be 4, not 3.
+
+There are a few kinds of bugs that you see a lot. A step may be wrong. A step may be missing. The steps may be in the wrong order. Think of socks and shoes!
+
+When you find a bug, you do not have to throw it all out. Fix just that part, and test it again.
+
+You can debug other things, too. A recipe that tastes odd may have a bug. So may a sum with the wrong answer.
+
+Remi pushes the button. Forward 2. Turn right. Forward 4. Munch! It is not a real munch. But Remi makes the sound.
+* bug = a mistake in a computer code
+* debugging = finding and fixing the mistakes in code
+* maze = a puzzle made of paths
+* lettuce = a green vegetable with big leaves
+* order = the way that things come one after another
+* forward = to the front
+* button = a small part that you press
+? What is a bug in code? | A mistake | A tiny robot | A kind of turtle | Even the best coders have them.
+? What was the first bug in Remi's code? | He turned left, not right | He had no turtle | He forgot the start | The lettuce was on the right.
+? What is a good way to find a bug? | Go one step at a time | Change all of the steps | Push the button harder | Put your finger on the map.
+? What was found in a huge computer in 1947? | A moth | A turtle | A lettuce | They taped it into their notebook.
+? How far should the turtle go after it turns? | 4 squares | 3 squares | 2 squares | It had stopped one square too soon.
+& Write some steps with a bug in them for getting dressed. Can someone find it? | Put on your shirt. Put on your boots. Put on your socks. Put on your coat. The socks are in the wrong place!
+
+== g2-two-sort-rules | 2 | Mathematics | Patterns, coding and data | Two sorting rules
+The sock drawer is a mess. Pia tips it out on the floor. "We have to sort these," says Dad. "By what?" asks Pia. "By colour, or by size?" "Why not both?" says Dad.
+
+If you sort by one rule, it is easy. Red socks go here, and blue socks go there. But what if you have two rules at the same time? Rule one is red. Rule two is stripes. Where do you put a red sock with stripes?
+
+Dad takes two long bits of string. He makes two big loops on the floor, and he lets them cross in the middle. This is called a Venn diagram. It was named after a man called John Venn.
+
+The left loop is for red socks. The right loop is for socks with stripes. A plain red sock goes in the left one. A blue sock with stripes goes in the right one. A red sock with stripes goes in the middle, where the loops cross, because it fits both rules. And a plain green sock? It does not fit either rule. It goes outside.
+
+You can use a table, too. Draw a big box, and cut it into four. Across the top, write "red" and "not red". Down the side, write "stripes" and "no stripes". Now each sock has just one place to go.
+
+What else can you sort in this way? Try animals. Rule one is "can fly". Rule two is "can swim". A robin goes in one loop, and a fish goes in the other. A duck goes in the middle! A dog can swim, too. Where would you put a giraffe?
+
+Count what is in each part. Pia has 5 plain red ones. She has 4 with stripes that are not red, 3 that are both, and 6 that are neither. How many red socks are there in all? Do not forget the middle! It is 8.
+
+"All done," says Dad. Pia holds up a sock. It is red with stripes on one side and blue with dots on the other.
+
+"This one," she says, "needs its own house."
+* sort = to put things into groups
+* rule = what tells you how something goes
+* diagram = a drawing that shows how something works or fits
+* stripes = long, thin bands of colour
+* plain = with no pattern
+* neither = not one and not the other
+* drawer = a box that slides in and out of a desk or chest
+? Where does a red sock with stripes go? | In the middle | In the left loop only | Outside | It fits both rules.
+? What is a drawing with two loops that cross called? | A Venn diagram | A sock table | A number line | It was named after John Venn.
+? Where does a plain green sock go? | Outside the loops | In the middle | In the right loop | It does not fit either rule.
+? Which animal can fly and swim? | A duck | A giraffe | A dog | It would go in the middle.
+? How many red socks are there in all? | 8 | 5 | 18 | 5 plain ones and 3 with stripes.
+& Pick two rules to sort your toys or books. What goes in the middle? | My rules are "has wheels" and "is blue". My blue truck goes in the middle, and my bear stays outside.
+
+== g2-bar-graphs | 2 | Mathematics | Patterns, coding and data | Bar graphs
+Room 7 wants a class pet. "A fish!" "A snake!" "A hamster!" They all shout at the same time. Miss Roy puts her hands on her ears.
+
+"One at a time," she says. She makes a chart. Each child gets one vote. She puts a line for each vote, and every fifth line goes across the others, like a gate. That is called a tally. Fish gets 6 votes. Hamster gets 10. Snake gets 4. Rabbit gets 5.
+
+"Now let us draw it," says Miss Roy. She makes a bar graph. A bar graph shows how many there are by how tall the bars are. You do not have to read a lot of words. You can see it all at once!
+
+A good bar graph needs a few things. It needs a title, so that we know what it is about. "Pets We Want" will do. It needs a name under each bar. It needs a line of numbers up the side. That is called the scale. The spaces between the numbers must all be the same. All of the bars must start on the bottom line, and they must be the same width.
+
+Miss Roy counts by twos on her scale. 0, 2, 4, 6, 8, 10. So where does the bar for rabbit stop? 5 is halfway between 4 and 6.
+
+Now you can ask the graph some questions. Which bar is the tallest? Hamster. Which is the shortest? Snake. How many more kids want a hamster than a fish? 10 take away 6 is 4. How many kids voted? Add them all. 6 and 10 and 4 and 5 make 25.
+
+A graph can't tell you why. It does not say that hamsters are the best. It just shows what people picked.
+
+So Room 7 gets a hamster. They have to pick a name. "Nibbles!" "Zoom!" "Sir Fluff!" They all shout at the same time.
+
+Miss Roy sighs. She gets out a new sheet of paper.
+* graph = a drawing that shows numbers
+* tally = a set of lines used for counting
+* scale = the row of numbers on the side of a graph
+* vote = to choose by counting how many people want each thing
+* title = the name at the top of something
+* width = how wide something is
+* halfway = in the middle between two things
+? What does a tall bar show? | That there are a lot | That it came first | That it is heavy | The tallest one was hamster.
+? How many kids wanted a snake? | 4 | 6 | 10 | It had the shortest bar.
+? How many more kids wanted a hamster than a fish? | 4 | 16 | 10 | 10 take away 6.
+? Where does the bar for rabbit stop? | Halfway between 4 and 6 | At the very top | On the line for 6 | Rabbit got 5 votes.
+? What can the graph not tell you? | Why they picked a pet | How many voted | Which pet won | It just shows how many.
+& Ask some people what fruit they like best. Draw a bar graph. What does it show? | Mango got 5, apple got 3, and grapes got 4. It shows that my family needs more mangoes.
+
+== g2-survey | 2 | Mathematics | Patterns, coding and data | Asking a survey question
+The school is going to buy one new thing for the yard. What should it be? "Let us ask everyone!" says Nadia. "That is a survey."
+
+A survey is when you ask a lot of people the same question and write down what they say. It helps you to find out what people think, like or do.
+
+The question matters a lot. Nadia starts with, "What do you want?" The first boy says, "A pony." The next girl says, "World peace." "Hmm," says Nadia. "That is too wide." She tries again. "Which would you like best for the yard, a swing, a slide, or a climbing wall?" Now she can count the answers. She adds "something else", too, so that no one is left out.
+
+Be fair when you ask. If you say, "You want a swing, don't you?" you are pushing people to say yes. If you ask, "Do you want the old, boring slide?" no one will pick it. Just ask, and then wait.
+
+Who should you ask? If Nadia asks just her four best friends, she will find out what four people want. But there are 200 kids! She should ask some from each grade, and boys and girls, and kids who use wheelchairs. Then she will get a better idea.
+
+Make a chart to keep track. Put a tally mark for each answer. Ask each person just once, or you will count them two times.
+
+When you are done, add up the marks. You can make a graph to show what you found.
+
+You do not have to agree with what you find! Nadia wants a swing. She asked 40 kids. 9 want a swing, 11 want a slide, 17 want a climbing wall, and 3 want something else.
+
+She looks at her chart for a while. Then she writes to the principal. "Dear Mr. Webb, a climbing wall got the most votes."
+
+At the bottom, she puts, "P.S. Could it have a swing on it?"
+* survey = asking a lot of people the same question
+* question = something that you ask
+* answers = what people say when you ask them something
+* fair = treating everyone the same way
+* principal = the person who is in charge of a school
+* tally = a set of lines used for counting
+* wheelchairs = chairs with wheels for people who cannot walk easily
+? What is a survey? | Asking many people the same question | Asking one friend a lot of questions | Telling people what they should want | It helps you to find out what people think.
+? What was wrong with "What do you want?" | It was too wide | It was too long | It was not kind | One boy said, "A pony."
+? Why should Nadia ask kids from each grade? | To get a better idea of what all want | To make sure that her swing will win | To get out of her math class for a day | Four friends are not enough.
+? How many kids want a climbing wall? | 17 | 11 | 40 | It got the most votes.
+? What is not fair to say when you ask? | You want a swing, don't you? | Which one would you like best? | Would you like something else? | It pushes people to say yes.
+& Write a good survey question for your family. What answers could they pick? | "What should we do on Sunday, swim, bake or go for a walk?" Bake won, with 3 out of 5.
+
+== g2-likely-unlikely | 2 | Mathematics | Patterns, coding and data | Likely and unlikely
+Will the sun come up tomorrow? Yes, for sure. Will a purple elephant come to tea? No way. Will it rain on Friday? Hmm. Maybe.
+
+When we talk about how sure we are that a thing will happen, we use some special words. If it will happen for sure, it is certain. If it can't happen, it is impossible. In between, it may be likely or unlikely.
+
+Likely means that it will most often happen, but not always. In January in Canada, snow is likely in a lot of places. Unlikely means that it could happen, but you should not count on it. It is unlikely that you will find a gold coin on your way to school.
+
+Let us play with a bag. In it are 9 red blocks and 1 blue one. Shut your eyes, and take one out. What will it be? It is likely to be red, because there are so many more of them. It is unlikely to be blue. It is impossible to get a green one. There are none in there!
+
+What if there are 5 red and 5 blue? Then you have an equal chance of getting each one. It is like tossing a coin. It could be heads or tails, and no one can say which.
+
+Does unlikely mean never? No! If you try enough times, you will get the blue block now and then. And if you get heads four times in a row, the coin does not remember that. The next toss is still an equal chance.
+
+We think like this every day. "It is likely to be cold, so I will take my coat." "Mom is unlikely to say yes, but I will ask."
+
+You can draw a line. Put "impossible" at one end and "certain" at the other. Then put things on it. Where would you put "I will eat lunch today"? How about "I will meet a talking cat"?
+
+Lou puts his hand in the bag. He pulls out a block. It is blue! He looks at it. "I think," he says, "that I should go and look for that gold coin."
+* certain = sure to happen
+* impossible = not able to happen
+* likely = what will most often happen
+* unlikely = what will not often happen
+* chance = how likely it is that something will happen
+* tossing = throwing something lightly
+* equal = the same in size or number
+? What word means that a thing can't happen? | Impossible | Certain | Likely | Like tea with a purple elephant!
+? A bag has 9 red blocks and 1 blue. What are you likely to pull out? | Red | Blue | Green | There are many more red ones.
+? What is the chance of getting heads when you toss a coin? | The same as tails | Much more than tails | It is certain | They have an equal chance.
+? Does unlikely mean never? | No | Yes | Only on Fridays | It could still happen now and then.
+? Which one is certain? | The sun will come up | It will rain on Friday | You will find gold | It happens every day.
+& Name one thing that is likely, one that is unlikely, and one that is impossible for you today. | Likely, I will spill something. Unlikely, I will meet a queen. Impossible, I will turn into a spoon.
+
+== g2-most-common | 2 | Mathematics | Patterns, coding and data | The most common answer
+"What size shoes should I buy?" asks the coach. She has to get gym shoes for the school box, so that kids who forget theirs can use them. She does not have a lot of money. She can't buy every size.
+
+So she asks ten kids what size they wear. They say 1, 2, 2, 13, 2, 3, 1, 2, 12, 2.
+
+"Which one do I hear the most?" says the coach. She puts them in groups. Size 12 comes up once. So do 13 and 3. Size 1 comes up two times. Size 2 comes up five times!
+
+The answer that comes up most often is called the mode. Here, the mode is size 2. So she will buy more of size 2 than of any other.
+
+It is easy to find the mode. Put the numbers in order, or make a tally. Then look for the biggest group. On a bar graph, it is the tallest bar.
+
+The mode does not have to be a number. If you ask people for their best-loved colour, and blue comes up the most, the mode is blue.
+
+There can be two modes. If 6 kids like dogs, and 6 kids like cats, both of them are the mode. If each answer comes up just once, there is no mode at all.
+
+Take care, though. The most common answer is not always more than half. Say that 20 kids pick a snack. 7 pick apples, 6 pick cheese, and 7 more pick other things, but only two or three for each. Apples are the mode. Even so, 13 kids did not pick them!
+
+And the mode is not the "right" answer, or the best one. If you wear a size 12, a box full of size 2 will not help you much. That is why the coach gets a few of the other sizes as well.
+
+She comes back from the shop with a big bag. The kids look in. There are nine shoes.
+
+"Nine?" they say. The coach looks, too. "It is most common," she says slowly, "to buy them in twos."
+* common = seen or happening often
+* mode = the answer that comes up the most
+* size = how big something is
+* coach = a person who trains a team
+* order = the way that things come one after another
+* snack = a small bit of food between meals
+* biggest = larger than all the others
+? What is the mode? | The answer that comes up most | The answer that is right | The biggest number | Look for the biggest group.
+? What is the most common shoe size? | 2 | 13 | 1 | It comes up five times.
+? Where is the mode on a bar graph? | At the tallest bar | At the shortest bar | At the first bar | The tallest bar has the most.
+? How many modes can there be? | One, two or none | Always just one | Always ten | If each comes up once, there is no mode.
+? What was odd about what the coach bought? | There were nine shoes | They were all size 12 | They were for dogs | Shoes come in pairs!
+& Ask ten people how many pets they have. What is the mode? | The mode was zero. One man said eleven, but nine of them were fish.
