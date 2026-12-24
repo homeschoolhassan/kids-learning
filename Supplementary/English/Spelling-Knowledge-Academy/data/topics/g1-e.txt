@@ -1,0 +1,737 @@
+== g1-letters-sounds | 1 | Language | Words and writing | Letters and their sounds
+Look at this word. Cat. It has three letters. C, A, T. Each letter has a name. It has a sound, too.
+
+The letter B has the name bee. But the sound it makes is b, as in ball, bus and bug. The letter S has the name ess. The sound it makes is s, like a snake. Sun, sock, soap!
+
+When you know the sounds, you can read. Say the sound of each letter, one by one. Then push them together. D, o, g. Dog! M, a, p. Map! It is like magic.
+
+Now change one letter. Take the c from cat, and put in an h. You have a hat. Take off the h, and put in a b. You have a bat. Put in an r, and look out! You have a rat.
+
+Some letters have more than one sound. The c in cat is hard. The c in city is soft. It sounds like an s. The g in goat is hard, and the g in giant is soft.
+
+Some letters like to work as a team. S and h make one new sound, as in ship and fish. C and h make the sound in chin and lunch. T and h make the sound in thumb and bath.
+
+And some letters make no sound at all! The k in knee is silent. So is the b in lamb. They just sit there and look nice.
+
+There are 26 letters. That is not a lot. But with just 26 letters, you can write every word there is. What will you write first?
+* letter = one of the signs we use to write words
+* sound = something that you hear
+* snake = a long animal with no legs
+* giant = a huge person in stories
+* thumb = the short, thick finger at the side of your hand
+* silent = making no sound
+? How many letters are in the word cat? | Three | Two | Five | C, A and T.
+? What do you get if you put h in place of the c in cat? | hat | bat | rat | The other two letters stay the same.
+? Which word has a soft c? | city | cat | cup | It sounds like an s.
+? Which two letters make the first sound in ship? | S and h | C and h | S and p | They work as a team.
+? Which letter is silent in knee? | K | N | E | It just sits there.
+& Start with the word pig. Change one letter at a time. How many new words can you make? | Pig, big, bag, bat, sat, sit.
+
+== g1-vowels | 1 | Language | Words and writing | The five vowels
+Try to say this word. Bg. You can't, can you? Something is missing. Now put an i in the middle. Big! That is better.
+
+The letters A, E, I, O and U are called vowels. All of the other letters are called consonants. A word needs a vowel, just as a bike needs wheels.
+
+Put your hand on your chin. Say a, e, i, o, u. Did your chin drop? When you say a vowel, your mouth is open, and the air comes out with nothing in the way.
+
+Each vowel has a short sound and a long sound. Listen to the short ones first. A as in apple. E as in egg. I as in ink. O as in octopus. U as in umbrella.
+
+In the long sound, the vowel says its own name. A as in cake. E as in me. I as in kite. O as in nose. U as in cube.
+
+Do you see the e at the end of cake? It is a magic e! It makes no sound, but it makes the a say its name. Look what it can do. Cap turns into cape. Kit turns into kite. Hop turns into hope.
+
+There is one more letter that likes to join in. It is Y. In yes, it is a consonant. In my and fly, it acts like a vowel, because there is no other vowel in the word.
+
+Change the vowel, and you change the word. Bag, beg, big, bog, bug! That is five words from one little hole.
+
+Now try it with p and t. Which vowels can go in the middle?
+* vowels = the letters a, e, i, o and u
+* apple = a round, crunchy fruit
+* umbrella = something you hold over you in the rain
+* octopus = a sea animal with eight arms
+* kite = a toy that flies in the wind on a string
+* magic = something that seems to have no reason
+? Which letters are vowels? | A, E, I, O and U | B, C, D, F and G | X, Y and Z | The others are called consonants.
+? What does the magic e do in cake? | Makes the a say its name | Makes a loud sound | Nothing at all | It has no sound of its own.
+? What does hop turn into with a magic e? | hope | hoop | shop | The o says its name.
+? Which word starts with a short vowel? | egg | ice | open | E as in egg.
+? When does Y act like a vowel? | In fly | In yes | In yellow | There is no other vowel in the word.
+& Which words can you make if you put a vowel between p and t? | Pat, pet, pit, pot and put. All five of them work!
+
+== g1-sound-alike | 1 | Language | Words and writing | Words that sound alike
+"I can see the sea," said Ben. "I can see it, too," said Zoe. "There are two of us!"
+
+Listen to Ben. He said see, and he said sea. They sound just the same. But they do not mean the same thing. When you see, you use your eyes. The sea is full of water.
+
+Listen to Zoe. She said too, and she said two. Too means as well. Two is a number.
+
+English has lots of words like this. They sound alike, but we spell them in different ways. The spelling tells us which one it is.
+
+The sun is in the sky. A son is a boy in a family.
+
+You have eight toes on a foot. No, you do not! You have five. Last night, you ate your supper. Eight is a number. Ate is what you did with the peas.
+
+A bear is a big, furry animal. Bare feet have no socks. If you write, "I went out in my bear feet," people will laugh!
+
+I know the way. No, I do not. One of those has a k that you cannot hear.
+
+How do you know which one to write? Think about what you mean. Then find a trick to help you. The word sea has an a, and so does the word beach. The word see has two e's, just like two eyes.
+
+Now here is a hard one. "Would you like some wood?" One is for asking. One is for the fire. Can you think of one more pair?
+* sea = a large area of salt water
+* eight = one more than seven
+* bear = a big, furry wild animal
+* toes = the small parts at the end of your foot
+* family = a group of people who love and care for each other
+* fire = the light, heat and flames that burning makes
+? What do you use to see? | Your eyes | The sea | Your ears | The word see has two e's, like two eyes.
+? Which word is a number? | two | too | to | Zoe says that there are two of them.
+? I have no socks on. Which word tells about my feet? | bare | bear | bar | A bear is an animal.
+? Which word tells what I did with my peas last night? | ate | eight | at | Eight is a number.
+? What tells us which word it is on a page? | The spelling | The sound | The colour | They sound alike.
+& Write a silly sentence with two words that sound alike. | I blew up a blue balloon.
+
+== g1-nouns | 1 | Language | Words and writing | Naming words
+Look around you. What do you see? You may see a chair, a cup, a book, your mom, or a cat. All of those are nouns. A noun is a naming word.
+
+A noun can name a person. A baby, a nurse, an uncle and a king are people.
+
+A noun can name a place. A park, a shop, a beach and a kitchen are places.
+
+A noun can name an animal or a thing. A frog, a sock, a train and a pizza are nouns, too.
+
+How can you tell if a word is a noun? Try to put the in front of it. The dog. The spoon. The moon. Those sound right. Now try the jumped. The happy. The under. Those sound odd, as if something is missing. They are not nouns.
+
+Some nouns are special. They are the names of just one person or one place. They begin with a capital letter. Girl is a noun, but Maya is the name of one girl. City is a noun, but Ottawa is the name of one city.
+
+Let us find the nouns in this sentence. "The goat ate my hat." There are two. Did you get goat and hat?
+
+Now try this one. "Dad put the fish in the sink." There are three!
+
+Without nouns, we could not say who or what we mean. "The ate my!" Who ate what? No one would know.
+
+Here is a game. Pick a letter, such as S. How many nouns can you think of in one minute? Soap, sand, star, shoe!
+* chair = a seat with legs and a back
+* nurse = a person who takes care of people who are ill
+* train = a line of cars that runs on tracks
+* spoon = a tool for eating soup
+* city = a very big town
+* goat = a farm animal with horns
+? What is a noun? | A naming word | A doing word | A number | It names a person, a place, an animal or a thing.
+? Which word is a noun? | spoon | jumped | happy | The spoon sounds right.
+? Which noun is a place? | park | baby | sock | You can go there.
+? Which word must begin with a capital letter? | Ottawa | city | girl | It is the name of one city.
+? What are the nouns in "The goat ate my hat"? | goat and hat | the and my | ate and my | One is an animal, and one is a thing.
+& Look in your bag. Name five nouns that you find. | A pencil, an apple, a mitten, a note and a rock.
+
+== g1-verbs | 1 | Language | Words and writing | Doing words
+Jump! Clap! Spin! Sit! Stop!
+
+If you did all of that, you know what a verb is. A verb is a doing word. It tells us what someone or something does.
+
+Dogs bark. Birds fly. Babies cry. Fish swim. The sun shines. Bark, fly, cry, swim and shines are all verbs.
+
+Some verbs are big and loud, like stomp and yell. Some are small and quiet. When you think, sleep or dream, you are still doing something. So think, sleep and dream are verbs, too.
+
+There are also little verbs that do not look like much. Am, is and are tell us what something is. "I am six." "The soup is hot." We use them all day.
+
+Every sentence needs a verb. "The cat the mouse." What did the cat do? Did it chase the mouse? Did it kiss the mouse? We have to know!
+
+Pick a good verb, and people can see what you mean. "Tom went to the door" is fine. But look what happens when we change went. Tom ran to the door. Tom crept to the door. Tom rolled to the door! Each one makes a new picture.
+
+A verb can tell us when. Today, I jump. Last week, I jumped. Many verbs add ed when it is over. But some of them change in their own way. Today, I run. Last week, I ran.
+
+Now stand up, and let us play. I will say a verb, and you do it. Hop! Wave! Wiggle! Freeze! Now it is your turn. What will you make me do?
+* jump = to push off the ground with your feet
+* swim = to move through water with your arms and legs
+* sleep = to rest with your eyes shut
+* chase = to run after
+* wave = to move your hand to say hello or goodbye
+* freeze = to stop and stay very still
+? What is a verb? | A doing word | A naming word | A colour | It tells us what someone does.
+? Which word is a verb? | swim | fish | water | Fish swim.
+? Which verb means to walk in a quiet way? | crept | stomped | yelled | Tom crept to the door.
+? Which one tells about last week? | I ran. | I run. | I am running. | Today, I run. Last week, I ran.
+? What is missing from "The cat the mouse"? | A verb | A noun | A capital letter | We do not know what the cat did.
+& Tell what you did this morning. Use five verbs. | I woke up, ate toast, brushed my teeth, fed the fish and kicked a ball.
+
+== g1-adjectives | 1 | Language | Words and writing | Describing words
+"Can you pass me the box?" says Dad. Lily looks. There are six boxes on the floor! "Which one?" she asks. "The small one," says Dad. There are three small ones. "The small, red, dusty one." "Oh," says Lily. "That one!"
+
+Small, red and dusty are describing words. They tell us more about a thing. We call them adjectives.
+
+Adjectives can tell us about size. Big, tiny, tall, short. They can tell us about colour. Pink, green, black. They can tell us how something feels, such as soft, cold, wet or sticky. They can tell us about taste. Sweet! Sour! They can tell us how many. Two shoes. Ten bugs.
+
+They can tell us how someone feels, too. I am sad. She is proud.
+
+Look at this sentence. "The dog sat on the chair." It is fine. But we can't see much. Now add some describing words. "The wet, smelly dog sat on the clean, white chair." Uh-oh! Now you can see it. You can even smell it.
+
+Do not use too many at once. "The big, fat, wet, brown, smelly, silly, old dog" is hard to read. Two good ones are better than seven.
+
+Here is a game you can play in the car. One person thinks of a thing. They give one describing word at a time, and the others guess. "It is round. It is orange. It is bumpy. It is sweet inside." Do you know what it is?
+
+It is an orange! Now you try. What is long, yellow and soft?
+* dusty = covered with tiny bits of dirt
+* tiny = very small
+* sour = having a sharp taste, like a lemon
+* sweet = tasting like sugar
+* proud = pleased with what you have done
+* round = shaped like a ball or a circle
+? What do describing words do? | Tell us more about a thing | Tell us what to do | Ask a question | Small, red and dusty tell us which box.
+? Which word tells about colour? | red | tall | cold | Pink and green do as well.
+? Which word tells how something tastes? | sour | round | dusty | A lemon is sour.
+? Which box did Dad want? | The small, red, dusty one | The big, blue one | All six | There were three small boxes.
+? What is long, yellow and soft? | A banana | A brick | A plum | You peel it before you eat it.
+& Tell about your shoes with three describing words. | They are old, blue and muddy.
+
+== g1-capitals | 1 | Language | Words and writing | Capital letters
+Every letter comes in two sizes. There is a small a, and there is a big A. The big ones are called capital letters. Some look just like the small ones, only bigger, like C and S. Some look very different, like G and R.
+
+When do we use the big ones?
+
+We use a capital letter at the start of a sentence. It is like a flag that says, "Here we go!" The cat is wet. Where is the towel? Both of those start with a capital.
+
+We use a capital letter for the name of a person. Sara. Ali. Mrs. Green. Your name has one, too.
+
+We use a capital letter for the name of a place, such as Toronto, Canada or Elm Street.
+
+We use one for the days of the week and the months of the year. Monday. Friday. June.
+
+And we use a capital for the word I, when it means me. "My dog and I ran home." It is always a big I, even in the middle of a sentence.
+
+We do not put capitals on words such as dog, hat or tree. They are not the name of just one. But if your dog is called Max, then Max gets a capital.
+
+Now look at this. "on monday, i went to the zoo with nina." Something is not right! Can you find four letters that should be capitals?
+
+Do not use capitals for all of the letters in a word. HELLO! It looks as if we are shouting. Shh! You may wake the baby.
+* capital = a large letter, such as A or B
+* sentence = a group of words that tells a whole thought
+* flag = a piece of cloth with colours that stands for a place or a group
+* street = a road in a town or city
+* week = seven days
+* shouting = calling out in a loud voice
+? What do we put at the start of a sentence? | A capital letter | A full stop | A small letter | It is like a flag that says, "Here we go!"
+? Which word needs a capital letter? | toronto | tree | hat | It is the name of a place.
+? How do we write the word I, when it means me? | With a capital | With a small letter | With two dots | It is always a big I.
+? Why does Max get a capital letter? | It is the name of one dog | It is short | Dogs are big | We write dog with a small d.
+? What does it look like if you use only capitals? | Shouting | Sleeping | Singing | You may wake the baby!
+& Fix this: "on monday, i went to the zoo with nina." | "On Monday, I went to the zoo with Nina."
+
+== g1-full-stops | 1 | Language | Words and writing | Full stops
+Take a big breath and read this. "I have a dog he is brown he likes to dig he dug up the garden mom was cross."
+
+Phew! Are you out of breath? Where does one idea end and the next one start? It is hard to tell.
+
+Now read this. "I have a dog. He is brown. He likes to dig. He dug up the garden. Mom was cross." That is much better!
+
+The little dot at the end is called a full stop. Many people in Canada call it a period. It is like a red light. It tells you to stop. Take a small breath. Then go on to the next sentence.
+
+A full stop goes at the end of a telling sentence. It sits on the line, close to the last word. It is tiny, but it has a big job.
+
+What comes after a full stop? The next sentence starts with a capital letter. So the dot says stop, and the capital says go.
+
+Not every sentence ends with a full stop. If you ask something, you need a question mark. "Where is the dog?" If you are excited or scared, you can use an exclamation mark. "He is in the bath!"
+
+How do you know where to put the stop? Read what you wrote out loud. When you come to the end of one whole idea, put in a dot.
+
+Try it with this one. "It is hot I want to swim can you come." Where do the stops go? Look out! One of them is not a full stop at all.
+* breath = the air that goes in and out of you
+* garden = a piece of land for growing plants
+* brown = the colour of soil and chocolate
+* idea = a thought or a plan
+* dot = a small, round mark
+* light = what lets us see things
+? What does a full stop tell you to do? | Stop | Go fast | Shout | It is like a red light.
+? Where does a full stop go? | At the end of a telling sentence | At the start of a word | In the middle of a word | It sits close to the last word.
+? What comes after a full stop? | A capital letter | A comma | One more dot | It starts the next sentence.
+? What goes at the end of "Where is the dog"? | A question mark | A full stop | Nothing | It asks something.
+? How can you find where the stop goes? | Read it out loud | Count the letters | Guess | Stop at the end of one whole idea.
+& Put in the stops: "It is hot I want to swim can you come" | "It is hot. I want to swim. Can you come?" The last one needs a question mark.
+
+== g1-one-many | 1 | Language | Words and writing | One and many
+One sock. Two socks. One duck. Three ducks. One pea. A hundred peas! What do you hear at the end of the word when there is more than one?
+
+It is the letter s. When we have more than one thing, we add an s to the word. Cat turns into cats. Star turns into stars. Easy!
+
+Some words need a bit more help. Try to say two foxs. It is hard! So we add es, and then we can say it. One fox, two foxes. One bus, two buses. One dish, two dishes. One lunch, two lunches.
+
+Then there are some odd words. They do not add an s at all. They change in their own way. One foot, two feet. One tooth, two teeth. One mouse, three mice. One child, ten children. One man, two men.
+
+And some words do not change one bit! One sheep, two sheep. One fish, six fish. One deer, a lot of deer. How do you know if it is one or many? Look for a number, or a word like some.
+
+Baby Eva said, "I have two foots, and I saw five mouses!" We know what she means. She has found the rule, and that is clever. She just does not know the odd ones yet.
+
+Now help me pack for a trip. I need one hat, two shoe, six sock, one brush and three dress. Oops! Can you fix my list?
+
+What if you have none? Then it is like many. No socks. No shoes. Oh, dear. It is going to be a cold trip!
+* foxes = wild animals with bushy tails
+* dishes = plates, bowls and cups
+* teeth = the hard white parts in your mouth
+* children = young people
+* sheep = a farm animal with wool
+* mice = small animals with long tails
+? What do we add to most words to show more than one? | s | t | a | Cat turns into cats.
+? What do we call more than one fox? | foxes | foxs | fox | We add es, so that we can say it.
+? What do we call more than one foot? | feet | foots | feets | It changes in its own way.
+? Which word stays the same for one and for many? | sheep | cat | child | One sheep, two sheep.
+? How can you tell if "fish" means one or many? | Look for a number | Look at the f | Say it fast | Words like some can help, too.
+& Fix the list: one hat, two shoe, six sock, one brush and three dress. | One hat, two shoes, six socks, one brush and three dresses.
+
+== g1-list | 1 | Language | Words and writing | Making a list
+Mom and Teo went to the shop for milk. They came home with bread, plums, soap and a red balloon. But where was the milk? "We forgot!" said Mom. "Next time, we will make a list."
+
+A list helps you to remember. You do not need to write whole sentences. You just write a word or two on each line. One thing goes under the next, like steps.
+
+Here is what Teo wrote.
+
+"Milk. Eggs. Rice. Six pears. Food for Fluff."
+
+Fluff is his rabbit. He drew a rabbit beside that one.
+
+There are many kinds of lists. You can make a list of things to do. Feed the fish. Make my bed. Call Nana. When you have done one, put a check mark beside it. It feels so good!
+
+You can make a list of things to pack for a trip. You can list the people to ask to your party. You can list what makes you laugh, or all the bugs that you have seen.
+
+Some lists need to be in order. If you are telling how to make a sandwich, put the first thing at the top. You can put numbers next to each one. For a shopping list, the order does not matter. But it helps to put the cold things together.
+
+At the shop, Teo held the list. "Milk," he read. Check! "Eggs." Check! "Rice, pears and rabbit food." Check, check, check!
+
+They got home. Teo looked in the bag. They had it all. "But Mom," he said, "how did we get two more balloons?"
+* list = words written one under the other
+* milk = a white drink that comes from cows
+* rabbit = a small, furry animal with long ears
+* shop = a place where you buy things
+* bread = a food made from flour and baked
+* remember = to keep something in your mind
+? What did Mom and Teo forget? | The milk | The soap | The balloon | They had no list.
+? How do you write a list? | A word or two on each line | In long sentences | In a circle | One thing goes under the next.
+? What can you do when you finish something on your list? | Put a check mark beside it | Throw the list away | Write it again | It feels so good!
+? Which list needs to be in order? | How to make a sandwich | Bugs that you have seen | What makes you laugh | Put the first step at the top.
+? Who is Fluff? | A rabbit | A baby | A cat | Teo put rabbit food on the list.
+& Make a list of five things that make you happy. | Snow. My dog's ears. Hot soup. Jokes. Sitting beside my grandpa.
+
+== g1-thank-you-card | 1 | Language | Words and writing | Writing a thank-you card
+Aunt Rosa sent a parcel. Inside was a pair of mittens. They were orange, and each one had a face like a fox! Leo wore them all day. He wore them at supper. It was hard to hold his fork.
+
+"How will Aunt Rosa know that you like them?" asked Papa. "I will write to her," said Leo. "I will make a card."
+
+He folded a sheet of thick paper in half. On the front, he drew a fox. On the inside, he wrote this.
+
+"Dear Aunt Rosa, Thank you for the fox mittens. They are so warm. I made them talk to each other. Love, Leo."
+
+It is a good card. Do you see why?
+
+It starts with Dear and her name. It says thank you, and it says what for. Then it says something more. It tells her what he did with the mittens. Now she can see that he really likes them. At the end, he puts his name, so that she knows who it is from.
+
+You can say thank you for a gift. You can also say thank you for something that a person did. "Thank you for helping me to find my shoe." "Thank you for the ride." It makes people feel good inside.
+
+Papa helped him with the address. Leo put on the stamp. He dropped the card into the red mailbox.
+
+Four days later, the phone rang. "I got a card!" said Aunt Rosa. "It is on my fridge. Tell the foxes I said hello." Leo held up a mitten. "Hello," said the fox.
+* card = a folded piece of thick paper with a message
+* mittens = warm covers for the hands
+* gift = something you give to someone
+* stamp = a small, sticky paper that you put on mail
+* fridge = a cold box for keeping food
+* mailbox = a box where you put letters to send them
+? What did Aunt Rosa send? | Mittens | A hat | A real fox | Each one had a face like a fox.
+? How does the card start? | Dear Aunt Rosa | Love, Leo | Thank you | It starts with Dear and her name.
+? What did Leo do with the mittens? | Made them talk to each other | Lost them | Gave them to Papa | He told her in the card.
+? Why did he put his name at the end? | So that she knows who it is from | So that the card looks long | So that he can get it back | It says, "Love, Leo."
+? Where did Aunt Rosa put the card? | On her fridge | In the mailbox | In a mitten | She called to tell him.
+& Who could you thank today? What for? Write one line. | "Dear Mr. Lee, thank you for the plums from your tree. We made jam!"
+
+== g1-my-name | 1 | Language | Words and writing | Writing your name
+What is the first word that many people learn to write? It is their own name!
+
+Your name is a special word. It belongs to you. Someone picked it for you. You may have the same name as your grandma, or a star, or a flower. You may have a name that means brave, or gift, or light. Do you know what your name means?
+
+Let us write it. A name starts with a capital letter. The other letters are small. So we write Hana, and not hAnA or HANA.
+
+Hold your pencil in a way that feels good. Do not squeeze it too hard. Sit up, and put your other hand on the paper to hold it still. Start each letter at the top.
+
+Some letters are tall, like h, l and b. Some are short, like a, n and o. Some have a tail that hangs down, like g, y and p. Put them all on the line, as if they were birds on a wire.
+
+It may look wobbly at first. That is all right. Try it with your finger in the sand. Try it with a wet brush on the steps. Try it in the air!
+
+Where do you need to write your name? On your work, so that your teacher knows it is yours. On your lunch bag, in your coat, and at the end of a letter.
+
+Look at your name now. How many letters does it have? Can you find any small words in it? Adam has a dam in it. Hannah is the same if you read it backwards. Try it and see!
+* name = what a person or thing is called
+* pencil = a thin stick used for writing
+* flower = the pretty part of a plant
+* teacher = a person who helps others learn
+* finger = one of the long parts at the end of your hand
+* coat = something warm that you wear outside
+? What does a name start with? | A capital letter | A small letter | A number | We write Hana, with a big H.
+? Which letter has a tail that hangs down? | g | l | a | So do y and p.
+? Why should you put your name on your work? | So that your teacher knows it is yours | So that it looks full | So that it is longer | Your coat and your lunch bag need it, too.
+? What small word is in the name Adam? | dam | ant | man | Look at the last three letters.
+? What is special about the name Hannah? | It is the same backwards | It has no vowels | It is very short | Try reading it from the end.
+& Ask someone at home how you got your name. What did they say? | I am named after my great-aunt, who had a boat.
+
+== g1-letter-grandma | 1 | Language | Words and writing | A letter to Grandma
+Grandma lives far away, on a hill with nine goats. She does not like the phone. She says that it hums in her ear. So June writes to her.
+
+June takes a sheet of paper. She writes the date at the top, so that Grandma will know when she wrote it. Then she starts.
+
+"Dear Grandma," she writes. She thinks. What should she say? Grandma can't see June's room, or the snow, or her new bed. June has to tell her.
+
+"How are you? How are the goats? We have a lot of snow. I made a snow cat. My tooth is loose. It wiggles when I eat. Dad says that you can come in the spring. Please bring a small goat. Love, June."
+
+She reads it out loud. Did she leave something out? Yes! She adds one more line. "P.S. I can ride a bike now."
+
+P.S. is for the thing that you forgot. It goes at the very end, after your name.
+
+June folds the paper and puts it in an envelope. On the front, she writes Grandma's name and address. She puts the stamp in the top corner. Off it goes in a truck. Then it goes on a train. Then it goes in a bag, all the way up the hill.
+
+Ten days go by. Then there is a letter in the box for June! It has a goat hair stuck to it.
+
+"Dear June," it says. "The goats are well. One of them ate the first half of your letter. What did it say? Love, Grandma. P.S. I am good at bikes, too."
+* letter = a message on paper sent to someone
+* paper = thin sheets used for writing
+* envelope = a paper cover for a letter
+* spring = the season after winter
+* corner = the place where two edges meet
+* loose = not held in place well
+? Why does June write to Grandma? | Grandma does not like the phone | June has no pen | Grandma lives next door | She says that the phone hums in her ear.
+? What does June put at the top? | The date | The stamp | Her name | Grandma will know when she wrote it.
+? What is a P.S. for? | Something you forgot to say | The first line | Your address | It goes after your name.
+? Where does the stamp go? | In the top corner of the envelope | Inside the letter | On the goat | It goes on the front.
+? What happened to half of June's letter? | A goat ate it | It got wet | June lost it | Grandma asks her what it said.
+& Write three things that you would tell someone who lives far away. | It is hot here. We have a new baby. I can whistle.
+
+== g1-first-sentence | 1 | Language | Words and writing | My first sentence
+Dog. Runs. The. Hill. Up.
+
+Those are five good words. But they do not make sense! Let us put them in order. "The dog runs up the hill." Now it is a sentence. Did you see that we had to use one word two times?
+
+A sentence tells a whole thought. It needs a who or a what. That is the dog. It needs to say what the dog does. The dog runs. Then you can add more, such as where. Up the hill!
+
+Now it is your turn. Think of an animal. What does it do? Say it out loud. "The pig naps." That is a whole sentence. It is short, but it works.
+
+Can you make it longer? Where does the pig nap? "The pig naps in the mud." When? "The pig naps in the mud at noon." What kind of pig is it? "The pink pig naps in the mud at noon." Look how it grew!
+
+When you write it down, check four things. Is there a capital letter at the start? Did you leave a space after each word? Is there a dot at the end? Does it make sense?
+
+You can count the words before you write. Put up one finger for each word. The. Pink. Pig. Naps. That is four fingers. Now write four words.
+
+If you do not know how to spell a word, say it slowly. Write the sounds that you hear. You can fix it after.
+
+Here are some words. Fish, a, hat, my, ate. What sentence can you make? There is more than one!
+* sentence = a group of words that tells a whole thought
+* words = things we say or write that have a meaning
+* hill = high ground, not as big as a mountain
+* noon = twelve o'clock in the day
+* space = an empty place
+* spell = to put the letters of a word in order
+? What does a sentence tell? | A whole thought | One letter | A number | It has a who and what they do.
+? Which one is a sentence? | The pig naps. | The pink pig. | In the mud. | It tells who, and it tells what the pig does.
+? What goes at the end of a telling sentence? | A dot | A capital letter | A space | It is called a full stop.
+? In "The pig naps in the mud," which part tells where? | in the mud | the pig | naps | It is where the pig naps.
+? What can you do if you can't spell a word? | Write the sounds that you hear | Stop writing | Leave a hole | Say it slowly. You can fix it after.
+& Make a sentence with these words: fish, a, hat, my, ate. | "A fish ate my hat." You could also say, "My hat ate a fish," but that is very odd!
+
+== g1-feeling-words | 1 | Language | Words and writing | Words for feelings
+"How are you?" says Miss Kim. "Good," says Ty. "Good," says Ann. "Good," says Raj. But Ty has a frown. Ann is hopping up and down. Raj is yawning. Are they all good? There must be some better words!
+
+Ty lost his cap. He is sad. Or he may be upset, or cross. Which word is right? Only Ty knows.
+
+Ann is going to see her cousin today. She is happy. She is more than happy. She is excited! She may burst.
+
+Raj did not sleep well. He is tired. He is a bit grumpy, too.
+
+There are so many words for how we feel. If you do something new, you may be nervous. If you do it well, you are proud. If no one will play with you, you may feel lonely. If you hear an odd noise at night, you may be scared. When you find out that it was just the cat, you are glad.
+
+You can feel two things at one time. On the first day at a new school, you can be scared and excited all at once.
+
+Why do these words matter? When you can say how you feel, people can help you. If you say, "I am lonely," a friend may come and sit with you. If you just kick the wall, they will not know. And it will hurt your foot.
+
+"How are you?" says Miss Kim the next day. "I am hungry," says Raj. "I am calm," says Ann. Ty has his cap back on. He thinks for a bit. "I am relieved," he says. "It was in my boot."
+
+How are you today? You can't say good!
+* happy = feeling glad
+* tired = needing rest
+* proud = pleased with what you have done
+* lonely = sad because you are alone
+* scared = feeling afraid
+* nervous = worried about what may happen
+? How did Raj feel when he did not sleep well? | Tired | Excited | Proud | He was yawning.
+? Which word means sad because you are alone? | Lonely | Calm | Glad | A friend could come and sit with you.
+? Can you feel two things at one time? | Yes | No | Only at night | You can be scared and excited on the first day.
+? Why does it help to say how you feel? | People can help you | It makes you taller | It makes you hungry | If you kick the wall, no one knows why.
+? Why did Ty feel better the next day? | He found his cap | He saw his cousin | He had a nap | It was in his boot.
+& How do you feel right now? What made you feel that way? | I feel cosy, because it is raining and I am inside with a blanket.
+
+== g1-size-words | 1 | Language | Words and writing | Words for size
+How big is a whale? It is big. But a bus is big, too. And a whale is much, much bigger than a bus! We need some better words.
+
+Let us start small. An ant is small. A flea is tiny. A germ is so tiny that you can't see it at all.
+
+Now let us grow. A horse is big. An elephant is huge. A blue whale is enormous! Say it slowly. E-nor-mous. It feels big in your mouth.
+
+Some words tell us which way something is big. A tree is tall. A river is long. A road can be wide. A book can be thick. The words small and big do not tell us all of that.
+
+We can use size words to compare, too. When we have two things, we add er. This cup is big, but that one is bigger. When we have three or more, we add est. That bowl is the biggest of all. Tall, taller, tallest. Long, longer, longest.
+
+Is a cat big or small? It depends! Next to a mouse, a cat is huge. Next to a cow, it is small. Next to a house, it is tiny. The cat did not change. We just put it beside something new.
+
+What about you? You are too big for a baby's bed. You are too small to reach the top shelf. But you are just the right size for your own boots.
+
+Look around the room. What is the tallest thing? What is the tiniest thing that you can see? Look on the floor. Is it a crumb?
+* tiny = very small
+* huge = very, very big
+* elephant = a very large animal with a trunk
+* whale = a very big animal that lives in the sea
+* wide = far from one side to the other
+* taller = going up higher than another
+? Which word means very, very big? | Enormous | Tiny | Thick | A blue whale is enormous.
+? Which word tells us about a tree? | Tall | Flat | Tiny | Trees go up high.
+? Which word do we use for the most big of three bowls? | biggest | bigger | big | We add est for three or more.
+? Is a cat big or small? | It depends on what is beside it | It is always big | It is always small | Next to a mouse, it is huge.
+? What is too tiny to see? | A germ | An ant | A crumb | It can still make you ill.
+& Put these in order from small to big: a bus, a pea, a dog, a hill, a shoe. | A pea, a shoe, a dog, a bus, a hill.
+
+== g1-colour-words | 1 | Language | Words and writing | Words for colours
+What colour is the sky? Blue, you say. But look at it early in the morning. It may be pink. At the end of the day, it may be orange or red. In a storm, it is dark grey. At night, it is black. The sky has a whole box of paints!
+
+Colour words help us to say what things look like. Red, yellow, blue, green, orange, purple, brown, pink, black, white, grey. How many of them can you spell?
+
+Some colours have the same name as a thing. Orange is a colour and a fruit. A rose is a flower, and rose is a kind of pink. What about gold and silver? They are colours and metals.
+
+One colour can come in many kinds. A lime is green. So is a frog, and so is a pine tree. But they are not the same green. We can say light green and dark green. We can say sea green or grass green. You can make up your own. What colour is pickle green? What about mud brown, or lemon yellow?
+
+We use colours to talk about feelings, too. If you are feeling blue, you are sad. If your face goes red, you may be cross or shy.
+
+In Canada, we spell colour with a u in it. In the United States, they leave out the u. Both of them mean the same thing.
+
+Some people do not see all of the colours. Red and green may look the same to them. They look at the shape or the place to help them.
+
+Now shut your eyes. What colour is the floor? Are you sure? Open them and look!
+* colour = what red, blue and green are
+* yellow = the colour of a lemon
+* purple = the colour you get from red and blue
+* orange = a colour, and a round fruit
+* grey = the colour of a rain cloud
+* storm = bad weather with strong wind and rain
+? What colour may the sky be in a storm? | Dark grey | Pink | Green | At night, it is black.
+? Which word is a colour and a fruit? | orange | purple | black | You can eat one!
+? What does feeling blue mean? | You are sad | You are cold | You like the sky | We use colours to talk about feelings.
+? How do we spell this word in Canada? | colour | color | culor | There is a u in it.
+? Do all people see colours in the same way? | No | Yes | Only at night | Red and green may look the same to some people.
+& Make up a new name for a colour. What does it look like? | Toad green. It is a brown and green mix, like a toad on a wet leaf.
+
+== g1-days-week | 1 | Language | Words and writing | Days of the week
+On Monday, Mina made a mud pie. On Tuesday, she told a tall tale. On Wednesday, she went for a walk. On Thursday, she had a thumb war with her thin uncle. On Friday, she fed five fish. On Saturday, she sat in the sun. On Sunday, she slept until ten!
+
+There are seven days in a week. Do you know them? Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Then it starts all over again. It never stops!
+
+Every one of them ends in the word day. That makes them easy to spell, or some of them, at least. Look out for Wednesday. There is a d in the middle that we do not say. You can say it like this to help you spell it. Wed, nes, day.
+
+Each name starts with a capital letter, because it is a special name.
+
+Where did the names come from? They are very old. Sunday is named after the sun. Monday is named after the moon. Saturday is named after Saturn, which is a planet with rings.
+
+If today is Tuesday, then yesterday was Monday, and tomorrow is Wednesday. Can you do it for today? Say it out loud.
+
+For many children, Saturday and Sunday are the weekend. They do not go to school. But for some families, Friday, Saturday or Sunday is a special day to pray and to rest.
+
+A week can feel long if you are waiting for something. Mina is waiting for Monday. Do you know why? She has got more mud.
+
+Which day do you like best?
+* week = seven days
+* Monday = the day after Sunday
+* Friday = the day before Saturday
+* yesterday = the day before today
+* tomorrow = the day after today
+* weekend = Saturday and Sunday
+? How many days are in a week? | Seven | Five | Ten | Then it starts all over again.
+? What comes after Tuesday? | Wednesday | Thursday | Monday | Mina went for a walk on that day.
+? If today is Friday, what was yesterday? | Thursday | Saturday | Sunday | Yesterday is the day before.
+? What is Monday named after? | The moon | The sun | A planet with rings | Sunday is named after the sun.
+? Which letter do we not say in Wednesday? | The d in the middle | The W | The y | Say it like this to spell it. Wed, nes, day.
+& Make up a line for your best day, like the ones about Mina. | On Saturday, I sang a silly song to six snails.
+
+== g1-months-year | 1 | Language | Words and writing | Months of the year
+There are twelve months in a year. If you put them in a line, you can walk from one birthday to the next!
+
+January comes first. In Ontario, it is cold, and there is snow. February is the shortest month. It has only 28 days, or 29 in some years. In March, the snow starts to melt, and in April, it rains and rains.
+
+May brings flowers. June brings long, sunny days. July and August are hot, and many children are on holiday. You can swim and eat corn.
+
+In September, many children go back to school. In October, the leaves turn red and gold, and we pick pumpkins. In November, it gets dark early. December is the last month. It is cold again. Then the old year ends, and a new one starts.
+
+It is not like that all over the world. In Australia, it is hot in January, and children swim in December!
+
+Most of the months have 30 or 31 days. Here is a trick. Make two fists, and put them side by side. Touch the first bump and say January. Now touch the dip after it, and say February. Go on like this. Each month that lands on a bump has 31 days. July and August are both on bumps!
+
+The name of a month starts with a capital letter.
+
+Some people use a different calendar as well. In the Muslim calendar, each month starts with a new moon. Ramadan is one of those months.
+
+In which month were you born? How many months must you wait until your birthday comes again?
+* month = one of the twelve parts of a year
+* January = the first month of the year
+* December = the last month of the year
+* birthday = the day you were born
+* pumpkins = big, round, orange vegetables
+* calendar = a chart of the days and months of a year
+? How many months are in a year? | Twelve | Seven | Thirty | January is the first.
+? Which month is the shortest? | February | July | May | It has only 28 days, or 29 in some years.
+? What happens to the leaves in October? | They turn red and gold | They start to grow | They turn blue | We pick pumpkins then, too.
+? What does it mean if a month lands on a bump? | It has 31 days | It is a cold month | It has 28 days | July and August are both on bumps.
+? What is it like in Australia in January? | Hot | Snowy | Dark all day | Children swim in December there.
+& What is the best thing about the month you were born in? | I was born in June. We can have my party in the park, and there are strawberries.
+
+== g1-alphabet-story | 1 | Language | Words and writing | The story of the alphabet
+Long, long ago, there were no letters. If you wanted to tell someone about your cow, you had to walk over and say it. Or you could draw a cow.
+
+So people drew pictures. A picture of a cow meant cow. A picture of an eye meant eye. But how do you draw a word like tomorrow? How do you draw because? They would need a lot of pictures!
+
+Then, about four thousand years ago, some people had a very clever idea. A sign did not have to stand for a thing. It could stand for a sound! With just a few signs, they could write any word that they could say.
+
+The letter A came from a picture of the head of an ox. Turn an A upside down. Can you see the two horns? The letter M came from a picture of water, with little waves on top. The letter O came from an eye.
+
+People who sailed ships took the letters from land to land. In each place, people changed them a bit. The Greeks used them, and then the Romans did. Our letters came from the Romans. The word alphabet comes from the first two Greek letters, alpha and beta. That is like calling it the AB!
+
+There are other ways to write. Arabic has 28 letters, and they join up like a string of beads. In Chinese, there are thousands of signs. Inuit and Cree people have signs that turn to show a new sound.
+
+Now we have our 26 letters, from A to Z. The next time you write an A, say hello to the ox.
+* alphabet = all the letters from a to z
+* picture = a drawing, painting or photo
+* clever = quick to learn and to have good ideas
+* sound = something that you hear
+* ox = a big animal like a cow that can pull a cart
+* ships = big boats that go on the sea
+? How did people write before they had letters? | They drew pictures | They used a phone | They typed | A picture of a cow meant cow.
+? What was the clever idea? | A sign could stand for a sound | A cow could write | Pictures could be bigger | With a few signs, they could write any word.
+? What did the letter A come from? | The head of an ox | A house | A wave | Turn it upside down to see the horns.
+? What does the word alphabet come from? | The names of two Greek letters | A man named Al | A kind of ship | They are alpha and beta.
+? How many letters are in our alphabet? | 26 | 28 | 10 | Arabic has 28.
+& Make up a sign for a sound. What picture did you start with? | For the s sound, I drew a snake. Then I made it into just one curvy line.
+
+== g1-spaces | 1 | Language | Words and writing | Why we leave spaces
+Look at this. "Thedogisbig." Can you read it? It is hard! All of the words are stuck together. Now look again. "The dog is big." That is better. Now there are spaces.
+
+A space is the little gap after each word. It has nothing in it. But it does a big job. It shows us where one word stops and the next one starts.
+
+When we talk, we do not stop after each word. Listen to someone say, "What are you doing?" It sounds like one long word! But when we write, we need the gaps.
+
+Spaces can change what you mean. Look at this. "I see a nice man." Now move one space. "I see an ice man." Oh! That is not the same at all. He must be very cold.
+
+How big should a space be? It should be as wide as your finger. Write a word. Put one finger down after it. Then start the next word on the other side of your finger. Some children use a flat stick, or a little spaceman made of card.
+
+Do not leave a space in the middle of a word. "I li ke my d og" is hard to read, too.
+
+A very long time ago, people did not leave any spaces when they wrote. You had to read out loud, slowly, to find the words. Then, more than a thousand years ago, some monks in Ireland started to put in gaps. Soon, everyone did it. What a good idea!
+
+Now look at this. "Thecatsatonmyhat." How many words are there? Where do the spaces go? Use your finger to help you.
+* space = an empty place
+* gap = a small, open place between things
+* finger = one of the long parts at the end of your hand
+* middle = the part that is the same distance from each end
+* nothing = not one thing
+* flat = with no bumps or curves
+? What is a space for? | To show where a word stops | To make the page look full | To hide a letter | Then we can see where the next word starts.
+? How wide should a space be? | As wide as your finger | As wide as your hand | As wide as the page | Put your finger down after each word.
+? Where should you not leave a space? | In the middle of a word | After a word | Before a word | "I li ke my d og" is hard to read.
+? What happens when you move one space in "a nice man"? | It says "an ice man" | It says "a mice man" | Nothing | That is not the same at all!
+? Did people always leave spaces? | No | Yes | Only on Sundays | Some monks in Ireland started to put them in.
+& Put in the spaces: "Thecatsatonmyhat." How many words are there? | "The cat sat on my hat." There are six words, and one flat hat.
+
+== g1-making-sign | 1 | Language | Words and writing | Making a sign
+Gus built a castle out of blocks. It took him all morning. It had four towers and a gate. Then he went to eat his lunch. When he came back, his baby sister was sitting on it.
+
+"She did not know," said his mom. "Next time, you could make a sign."
+
+So Gus built it again. Then he got a sheet of paper and a fat red pen. What should it say?
+
+"Please be kind and do not walk near my castle, because it took me all morning to make it." That was too long! By the time you had read it, you would be standing on the gate. A sign must be short.
+
+"DO NOT TOUCH." That was better. It had only three words, and he could write them big. He used dark letters on white paper, so that they were easy to see.
+
+But his sister was only one. She could not read! So Gus drew a picture. He drew a hand with a big red line across it.
+
+Then he thought about where to put it. If it was behind the castle, no one would see it. He put it right in front, down low, where a baby would look.
+
+He went to have his snack. His sister came in on her hands and knees. She saw the sign. She looked at it for a long time.
+
+Gus came back. The castle was still there! All four towers were standing. But where was the sign?
+
+His sister had it in her mouth.
+
+What sign do you need at your house?
+* castle = a big, strong home for a king or queen
+* sign = words or a picture that tell you something
+* touch = to put your hand on something
+* gate = a door in a fence or wall
+* paper = thin sheets used for writing
+* snack = a small bit of food between meals
+? What did Gus build? | A castle | A boat | A bed | It had four towers and a gate.
+? What was wrong with his first sign? | It was too long | It was too short | It was red | A sign must be quick to read.
+? Why did Gus draw a picture? | His sister could not read | He could not spell | He had no pen | He drew a hand with a line across it.
+? Where did he put the sign? | In front, down low | Behind the castle | On the roof | A baby would look there.
+? What did his sister do with the sign? | Put it in her mouth | Read it out loud | Gave it to Mom | The castle was still there.
+& Make a sign with three words or fewer. Where will you put it? | SHH! BABY SLEEPING. I will put it on the front door, so that no one rings the bell.
+
+== g1-write-picture | 1 | Language | Words and writing | Writing about a picture
+Kemi has a photo. It was taken last summer. "Write about it," says Uncle Bo. Kemi looks at the photo. "It is a photo of a boat," she writes. She puts down her pencil. "I am done!"
+
+"Look again," says Uncle Bo. "I can't see it from here. Tell me more."
+
+So Kemi looks again. This time, she looks at each part. She starts in the middle. "There is a small green boat," she writes. "My dad is in it. He has a big hat."
+
+Then she looks at the sides. "There is a duck next to the boat. It is looking at Dad's sandwich."
+
+Then she looks at the back. "There are tall trees. The sky is grey. I think that it is going to rain."
+
+"Good!" says Uncle Bo. "Now I can see it. What can you not see in the photo?"
+
+Kemi shuts her eyes. She thinks back. "It smelled like fish," she writes. "The water went slap, slap. My feet were cold." A photo can't show how things smell or sound. But words can!
+
+"What came next?" asks Uncle Bo. Kemi laughs. She picks up her pencil one more time. "Then Dad stood up," she writes. "The duck got the sandwich. The lake got Dad."
+
+You can do this with any picture. Say who or what is in it. Say where they are. Say what they are doing. Then tell us something that the picture can't.
+
+Find a photo at home. What will you write about it?
+* photo = a picture made with a camera
+* pencil = a thin stick used for writing
+* middle = the part that is the same distance from each end
+* lake = a big area of water with land all around it
+* sandwich = two slices of bread with food between them
+* summer = the warmest season of the year
+? What is in the middle of the photo? | A green boat | A duck | Tall trees | Kemi's dad is in it.
+? What is the duck looking at? | The sandwich | The hat | The sky | It gets it in the end!
+? What can words tell that a photo can't? | How it smelled | How big the hat was | What colour the boat was | It smelled like fish.
+? Why does Uncle Bo ask Kemi to write more? | He can't see it from her first words | He does not like boats | She spelled it wrong | "It is a photo of a boat" does not tell him much.
+? What does "The lake got Dad" mean? | He fell in | He went home | He liked the lake | He stood up in a small boat.
+& Pick a photo. Write one thing that you can see and one thing that you can't. | I can see my brother with a cake. I can't see that he had just dropped it, and we put it back on the plate.
+
+== g1-favourite-animal | 1 | Language | Words and writing | My favourite animal
+Which animal do you like best of all? Is it a lion? A bunny? A snail? You can write about it!
+
+This is what Ivy wrote.
+
+"My favourite animal is the owl. An owl has big, round eyes. It has soft feathers, so it can fly with no noise. It can turn its head almost all the way around! Owls sleep in the day. They hunt for mice at night. I like owls because they stay up late, and I want to stay up late, too."
+
+Look at how she did it. First, she told us which animal it was. Next, she told us what it looks like. Then she told us what it does. At the end, she told us why she likes it. The word because is a good one for that.
+
+Ivy knew some of the facts. She found the others in a book from the library. She did not make them up. Do all owls sleep in the day? Most of them do, but not all. A snowy owl hunts in the day, too. Ivy will fix that part.
+
+You do not have to pick an animal that is cute. Raj likes the toad. "It has bumps," he wrote. "It eats bugs. It blinks when it swallows, and its eyes push the food down. No one says that toads are cute, so I am on their side."
+
+Now it is your turn. Draw your animal first. That will help you to think. Then write one line for each part of it. Where does it live? What does it eat? What is the best thing about it?
+
+Do not forget to tell us why!
+* animal = a living thing that can move and eat
+* favourite = the one you like the most
+* feathers = soft things that cover a bird
+* owl = a bird with big eyes that hunts at night
+* because = for the reason that
+* toad = an animal like a frog, with bumpy skin
+? What is Ivy's favourite animal? | The owl | The toad | The lion | She likes that it stays up late.
+? Why can an owl fly with no noise? | It has soft feathers | It has big eyes | It is asleep | Its feathers help it to hunt.
+? What did Ivy tell us first? | Which animal it was | Why she likes it | What it eats | She said the name of the animal.
+? Which word helps us to tell why? | because | and | the | "I like owls because they stay up late."
+? How do a toad's eyes help it to eat? | They push the food down | They catch the bugs | They glow | It blinks when it swallows.
+& Write about your favourite animal. Tell why you like it. | I like the snail because it is never in a rush, and it always has its house with it.
