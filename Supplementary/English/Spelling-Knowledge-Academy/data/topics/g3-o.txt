@@ -1,0 +1,321 @@
+== g3-foreground | 3 | Arts | The Arts | Foreground and background
+Hold up your thumb, close one eye, and look at a house across the street. Your thumb is bigger than the house! Of course, it is not really. Things that are close to us look big, and things that are far away look small. Artists use that trick to make a flat sheet of paper look as if you could walk right into it.
+
+A picture can have three parts. The part that seems closest to you is called the foreground. The part that seems farthest away is the background. In between is the middle ground.
+
+Let us make a picture of a lake. Put a big rock and some tall grass at the bottom of the page. That is the foreground. Draw every blade of grass, and every crack in the rock. In the middle, put the lake with a small canoe on it. At the top, put some low hills and the sky. That is the background.
+
+How do you make it look deep? There are four easy tricks. The first is size. Make close things big and far things small. The second is place. Things on the ground that are farther away go higher up on the page. The third is overlapping. If the rock covers a part of the lake, we know that the rock is in front. The fourth is detail and colour. Close things are bright and sharp. Far things are pale and a bit blue, with fewer lines, as if there were mist in the air.
+
+You can see all of this in the paintings of the Group of Seven. They were Canadian artists who went into the wild parts of Ontario about a hundred years ago. Their friend Tom Thomson painted a famous picture called The Jack Pine. A dark, twisted tree stands in the foreground. Behind it is a lake, and behind that are hills and a yellow sky. Your eye goes to the tree first, and then it wanders off across the water.
+
+Artists can break the rules, too. What if the thing in the background is the most important part? A tiny figure on a huge, empty beach can tell you a whole story about being alone.
+
+Look out of a window now. What is in the foreground? What is in the background? If you painted it, what would you leave out?
+* foreground = the part of a picture that seems closest to you
+* background = the part of a picture that seems farthest away
+* artists = people who paint, draw or make things
+* picture = a drawing, painting or photo
+* detail = a small part of something
+* canoe = a long, narrow boat moved with paddles
+* famous = known by many people
+? What is the foreground? | The part that seems closest to you | The part that seems farthest away | The frame of the picture | The big rock and the grass are in the foreground.
+? How can you make something look far away? | Make it small and pale | Make it big and bright | Put it at the bottom of the page | Far things have fewer lines, too.
+? What does overlapping show? | Which thing is in front | Which thing is heavier | Which thing is the oldest | If the rock covers a part of the lake, the rock is in front.
+? What is in the foreground of The Jack Pine? | A dark, twisted tree | A yellow sky | A red canoe | The lake and the hills are behind it.
+? Why might an artist put one tiny figure on a huge beach? | To show that the person is alone | To save paint | Because the artist cannot draw people | Artists can break the rules.
+& Describe a picture that you would like to paint. What would you put in the foreground, the middle and the background? | In front, my cat on a window sill. In the middle, our street in the rain. At the back, tall grey buildings with a few yellow windows.
+
+== g3-sculpture | 3 | Arts | The Arts | Sculpture
+Outside the National Gallery in Ottawa stands a giant spider. It is made of bronze, and it is more than nine metres tall. You can walk right under it and look up between its long, thin legs. In a sac under its body are eggs made of white marble! It was made by an artist named Louise Bourgeois. She called it Maman, the French word for Mom. Her own mother was a weaver, clever and patient, just like a spider.
+
+A sculpture is a work of art that is not flat. You can walk around it, and it looks different from each side. A painting has height and width. A sculpture has depth as well.
+
+There are three main ways to make one. The first is to take away. An artist carves a block of wood or stone, and cuts off the parts that are not wanted. You have to think before you cut, because you cannot put a piece back! The second is to add. If you use clay, you can push, pinch and stick on more. If you change your mind, squash it and begin again. The third way is to put things together. You can use wire, wood, old spoons, or parts of a broken bicycle.
+
+Some sculptures are poured. For a bronze one, the artist first makes a shape, and then makes a mould around it. Very hot, melted metal is poured into the mould. When it cools, the mould comes off.
+
+Sculptures do not have to look like real things. Some are only shapes. Some of them move in the wind. An artist called Alexander Calder hung bits of coloured metal from wires, so that they turned slowly in the air. We call them mobiles.
+
+And some do not last. People carve ice in winter and sand in summer. In a day or a week, it is gone. Is it still art? Most artists would say yes.
+
+Try it with a bar of soap and a spoon. Draw a simple shape on it, such as a fish. Scrape off a little at a time. Turn it around often, and look at it from every side.
+
+What if you do it wrong? A story is told about an old carver whose bird lost its head. He looked at it for a long time. "Ah," he said. "It is sleeping." And he carved a wing over the place where its head would be.
+* sculpture = art that you can see from all sides
+* spider = a small animal with eight legs that spins webs
+* bronze = a brown metal made from copper and tin
+* carves = cuts wood or stone into a shape
+* clay = soft earth that you can shape
+* metal = a hard, shiny material such as iron
+* bicycle = something with two wheels that you ride
+? How is a sculpture different from a painting? | It is not flat | It is always very big | It has no colour | You can walk around it.
+? What is the name of the giant spider in Ottawa? | Maman | Louise | Alexander | It is the French word for Mom.
+? Why must you think before you carve stone? | You cannot put a piece back | Stone is very soft | The stone may melt | Carving is a way to take away.
+? What is a mobile? | A sculpture that hangs and moves | A sculpture made of ice | A bar of soap | Alexander Calder made them with wires and bits of metal.
+? How did the old carver fix his mistake? | He made the bird look as if it were asleep | He glued the head back on | He threw the bird away | He carved a wing over the place.
+& Make a small sculpture out of things that you were going to throw away. What did you use? | I made an owl out of an egg carton, two bottle caps for eyes, and a paper bag for wings.
+
+== g3-musical-notes | 3 | Arts | The Arts | Musical notes
+If you wanted to send a song to a friend who lives far away, and you had no phone and no way to record it, how would you do it? You could write it down. For about a thousand years, people have been writing music with a kind of alphabet of its own.
+
+The signs are called notes. Each note tells you two things, how high or low the sound is, and how long it lasts.
+
+Let us start with how high or low. Music is written on five lines, called a staff. Think of it as a ladder. The higher a note sits on the ladder, the higher it sounds. Notes can sit on the lines or in the spaces between them. They are named after letters, but there are only seven, A, B, C, D, E, F and G. After G, it goes back to A again.
+
+How can you remember which is which? When there is a curly sign called a treble clef at the start, the spaces, from the bottom to the top, spell the word face. F, A, C, E! For the lines, E, G, B, D, F, some people say, "Every good bear deserves fish." You can make up your own.
+
+Now for how long. A whole note looks like an empty egg, and in most songs, it lasts for four beats. A half note is an empty egg with a stick, and it lasts for two beats. A quarter note is a filled egg with a stick, and it lasts for one. So two quarter notes take as long as one half note. Does that sound like fractions? It is!
+
+There are signs for silence, too. They are called rests. A rest tells you not to play. The quiet bits are part of the music. Clap this. Clap, clap, rest, clap. If you leave out the rest, it is a different tune.
+
+Not all music is written down. Many people around the world learn songs by ear. They listen, and then they copy. Some of the greatest singers and drummers have never read a note. Both ways are good. If you can do both, you can learn from a teacher who sits next to you, and from someone who lived three hundred years ago.
+
+Make up a short tune on a piano, a whistle or some glasses with water in them. How would you write it down so that someone else could play it?
+* notes = signs that show musical sounds
+* music = sounds that are put together to be enjoyed
+* alphabet = all the letters from a to z
+* ladder = two poles with steps between them for climbing
+* silence = when there is no sound
+* fractions = parts of a whole
+* piano = an instrument with black and white keys
+? What two things does a note tell you? | How high or low it is, and how long it lasts | Who wrote it and when | How loud and how old it is | Each sign gives you both.
+? How many lines are in a staff? | Five | Seven | Three | Think of it as a ladder.
+? What word do the spaces spell? | face | egg | bear | From the bottom to the top, they are F, A, C and E.
+? How many quarter notes take as long as one whole note? | Four | Two | Eight | A whole note lasts for four beats.
+? What does a rest tell you to do? | Be silent | Play louder | Start again | The quiet bits are part of the music.
+& Make up a sentence to help you remember E, G, B, D, F. | Every grumpy baby drops food.
+
+== g3-work-songs | 3 | Arts | The Arts | Songs of work
+Imagine twenty sailors on the deck of a wooden ship. They have to pull a sail up a tall mast, and it weighs more than a horse. If they all pull at different times, it will not move. So one of them begins to sing. "Way, haul away!" On the word haul, all of them pull at once. Up goes the sail, a little at a time.
+
+That is a work song. People all over the world have sung as they worked. A song can help in three ways. It gives a beat, so that everyone moves together. It makes a dull job go faster. And it lifts people's spirits when they are tired.
+
+Songs that sailors sang are called sea shanties. One person sang a line, and the others answered. We call that call and response. The answer was the part where they pulled.
+
+In Scotland, and later in Cape Breton, women sat around a table to work on wool. They had to beat the wet cloth on the wood, again and again, to make it thick and warm. It took hours. They sang in Gaelic as they passed the cloth around, thump, thump, thump, and they made up new lines to tease each other.
+
+In Quebec, the people who paddled long canoes full of furs sang in French. They were called voyageurs, and they had to keep their paddles in time. A good singer was paid more than the others!
+
+Some work songs came from great sadness. Africans who were enslaved in America were made to work in the fields from dawn until dark. They sang songs that came from the music of Africa. Singing helped them to bear it, and to feel that they were not alone. Some songs spoke of freedom. From that music grew many kinds that we love today, such as gospel, blues and jazz.
+
+Do people still sing at work? Think of a farmer who hums to the cows, or a painter with a radio. Children have work songs, too. Have you ever sung a song while you put away your toys?
+
+Pick a job that you do not like, such as drying the dishes or raking leaves. What is the beat of it? Swish, swish, scrape. Swish, swish, scrape. Now put some words to it. Who knows? You may be sorry when the job is done.
+* sailors = people who work on ships
+* together = with each other
+* paddles = short poles with a flat end, used to move a boat
+* freedom = being free
+* response = an answer
+* sadness = the feeling of not being happy
+* dishes = plates, bowls and cups
+? How does a song help sailors to lift a sail? | Everybody pulls at the same time | It makes the sail lighter | It makes the wind blow | They all pull on the word haul.
+? What is call and response? | One person sings a line, and the others answer | Two people sing two songs at once | Everybody whispers | Sea shanties often did this.
+? Who sang as they beat wet wool on a table? | Women in Scotland and Cape Breton | Sailors on a ship | Farmers with cows | They sang in Gaelic.
+? Why were good singers useful in a long canoe? | They kept the paddles in time | They scared the bears away | They were very light | They were even paid more.
+? What grew from the songs of enslaved Africans in America? | Gospel, blues and jazz | Sea shanties | Songs in Gaelic | Singing helped them to feel that they were not alone.
+& Make up a two-line work song for a job at your house. | "Scrub that pot, one, two, three! Who left the glue in it? It was not me!"
+
+== g3-role-play | 3 | Arts | The Arts | Role play
+"Good morning. What seems to be the trouble?" Kavi has a tea towel around his neck and a pair of glasses with no glass in them. "It is my dragon," says June. She holds up a cushion. "He has the hiccups, and he has burned down the shed."
+
+Kavi is not a doctor, and June has no dragon. They are doing role play. In role play, you pretend to be somebody else. You think, speak and move the way that person would.
+
+How do you become another person? Start on the outside. How do they walk? An old king may move slowly, with his chin up. A thief may go on tiptoe and look over her shoulder. How do they sit? What do they do with their hands? Then find the voice. Is it high, low, fast, or as soft as a mouse?
+
+Next, go inside. What does this person want? A story gets interesting when somebody wants something. June wants to save her dragon. Kavi, the doctor, wants to go home for lunch. Now they have a problem!
+
+There is a golden rule in role play. Say, "Yes, and," and then go on. It means that you take what the other person gives you, and you add something to it. If June says, "He has the hiccups," and Kavi says, "No, he does not," the game is over. If he says, "Yes, and I see that they are green," it can go anywhere.
+
+Role play is not only for fun. It lets you practise things that are hard. You can practise what to say to a bully, or how to ask for help in a shop. Doctors and firefighters use it when they train. And when you play somebody who is not like you, you start to see how the world looks through their eyes. If you have fought with your sister, try playing her part. What did she want?
+
+When the play is over, step out of the part. Shake your arms and say your own name. That is important if you were playing someone who was angry or sad. You can leave the feeling behind with the costume.
+
+"Take two spoons of cold soup," says Kavi, "and keep him away from the curtains." "Thank you, Doctor," says June. The cushion hiccups. They both jump. "Did you do that?" whispers Kavi. "No," says June. "I thought it was you."
+* pretend = to act as if something is true
+* dragon = a huge beast in stories that can breathe fire
+* doctor = a person who helps people who are ill
+* costume = clothes that you wear to look like someone else
+* practise = to do something again and again to get better
+* hiccups = sudden, funny sounds from your throat
+* interesting = making you want to know more
+? What do you do in role play? | Pretend to be somebody else | Read a book aloud | Paint a picture of a king | You think, speak and move the way that person would.
+? What does "Yes, and" mean? | Take the other person's idea and add to it | Always do what you are told | Say yes and then stop | If you say no, the game is over.
+? What makes a story get interesting? | Somebody wants something | Nobody speaks | Everybody agrees | June wants to save her dragon, but Kavi wants his lunch.
+? How can role play help if you have fought with your sister? | You may see what she wanted | You can win the fight | You can make her laugh at you | You start to see through another person's eyes.
+? What should you do when the play is over? | Step out of the part | Stay angry | Keep your voice low all day | Shake your arms and say your own name.
+& You are a bus driver, and a bear gets on. What do you say? What does the bear say? | "Do you have a ticket?" "No, but I have a fish." "Yes, and it smells. Please sit at the back." "I will need two seats."
+
+== g3-stage | 3 | Arts | The Arts | Setting the stage
+The curtain goes up. Nobody has said a word yet. But we see a small bed, a candle, a window with snow behind it, and one empty chair. Already, we are asking questions. Who sleeps here? Whose chair is it?
+
+A play needs more than actors. It needs a place. Everything that is put on the stage to show where we are is called the set. The person who plans it is the set designer.
+
+A set designer reads the play again and again. Where and when does it happen? Is it a palace or a barn? Is it long ago, or on the moon? What do the actors need? If someone has to hide, there must be something to hide behind. The designer draws a plan and often makes a tiny model out of card. Then a team of people build it, paint it and put it in place.
+
+A lot of it is a trick. A stone wall may be made of painted wood or foam. A tree may have only a front. From the seats, it looks real. The things that the actors pick up and use, such as a letter, a lamp or a loaf of bread, are called props.
+
+Lights do a lot of the work, too. A cold blue light can turn the stage into night. An orange light from the side feels like the end of a summer day. If there is only one small circle of light on one face, we look at nothing else. Then there is sound. If you hear waves and gulls, you are at the beach, even if there is no sand at all.
+
+A set does not have to be big. In some plays, there is only one box. First, it is a table. Then somebody sits on it and holds a pretend wheel, and it is a car. Then it is a boat, or a grave, or a throne. The people who are watching fill in the rest. They do not mind. They like it!
+
+You can do this at home. Choose a story that you know. What are the three things that you would need to show us where we are? Not ten. Three. For the three bears, it could be a bowl, a chair and a pillow. Hang up a sheet for a curtain, and point a lamp at it.
+
+Now turn off all the other lights. Shh. It is about to start.
+* stage = the place where actors perform
+* curtain = a cloth that hangs down to cover something
+* actors = people who play parts in plays or films
+* designer = a person who plans how something will look
+* candle = a stick of wax that gives light
+* window = an opening in a wall with glass in it
+* palace = the home of a king or a queen
+? What is a set? | Everything on the stage that shows where we are | The words of a play | The people who watch | The person who plans it is the set designer.
+? What are props? | Things that the actors pick up and use | Lights above the stage | The seats | A letter or a lamp can be a prop.
+? How can lights show that it is night? | With a cold blue light | With an orange light | With no curtain | An orange light feels like the end of a summer day.
+? Why does the designer read the play so many times? | To find out what the place must be like | To learn all of the parts | To count the words | If someone has to hide, there must be something to hide behind.
+? How can one box be a car and then a boat? | The people who are watching imagine it | The box is painted each time | The actors tell them to close their eyes | They fill in the rest, and they like it.
+& Pick a story. Which three things would you put on the stage? | For Red Riding Hood, I would have one tall tree, a bed and a basket. Green light would make the woods, and yellow light would make the house.
+
+== g3-folk-dances | 3 | Arts | The Arts | Folk dances
+The fiddle starts, and at first nobody moves. Then an old man in a red vest holds out his hand to his granddaughter. In a moment, there are ten people in the ring, and then thirty. They hold hands. Step, step, step, hop! Nobody ever went to a dance school to learn this. They learned it at weddings, from their aunts.
+
+A folk dance is a dance that belongs to the people of a place. No one knows who made most of them up. They have been passed down from the old to the young, just like stories. People do them at weddings, at harvest time, on holidays, or just because it is Saturday night.
+
+Many folk dances are done in a circle or a line. In Greece, people hold hands or shoulders, and the leader at the end may twirl a white scarf. In a dance called the hora, which is done at many Jewish weddings, a ring of people goes around and around, faster and faster. In the Philippines, there is a dance called tinikling. Two people tap long bamboo poles together on the ground, and the dancers hop in and out between them. If they are slow, their ankles get pinched! It is said to copy a bird that steps through the grass.
+
+In Ukraine, there are dances with high kicks and leaps, and girls wear crowns of flowers with long ribbons. In Ireland and Scotland, the feet move very quickly while the arms stay still. Square dancing is done in Canada and the United States. Four pairs make a square, and a caller sings out what to do next. "Swing your partner, round and round!"
+
+The Métis jig mixes steps from First Nations, French and Scottish dances. That is just like the Métis themselves, who have roots in more than one people. You can see its fancy, quick steps wherever fiddles play the Red River Jig.
+
+A folk dance can tell you a lot. If people stamp hard, they may once have lived in a cold place. If they swing their arms as if they were cutting grain, they were farmers. When families move to a new country, they bring few things with them. But a dance weighs nothing, so it always comes along.
+
+Ask somebody in your family if they know a dance from when they were young. Will they teach you? Step, step, step, hop!
+* dance = to move your body to music
+* weddings = times when two people get married
+* harvest = the time when crops are picked
+* ribbons = long, thin strips of cloth
+* fiddle = a violin used for folk music
+* partner = a person you do something with
+* granddaughter = the daughter of your son or daughter
+? What is a folk dance? | A dance that belongs to the people of a place | A dance that you see only on a stage | A dance for one person | They have been passed down from the old to the young.
+? What do the dancers hop between in tinikling? | Bamboo poles | Lines of rope | Rows of chairs | It is a dance from the Philippines.
+? What does the caller do in a square dance? | Sings out what to do next | Plays the fiddle | Picks the winner | "Swing your partner, round and round!"
+? Which dance mixes First Nations, French and Scottish steps? | The Métis jig | The hora | Tinikling | It is danced to the fiddle.
+? Why does the passage say that a dance "always comes along"? | It weighs nothing, so people can take it anywhere | It is packed in a big bag | Dancers follow each other | Families bring few things when they move.
+& Make up a short folk dance about something that your family does. What are the steps? | It is the Pancake Dance. Stir with your arm, take two steps, flip your hands, jump, and turn around to show your plate.
+
+== g3-bhangra | 3 | Arts | The Arts | Bhangra
+Dum, taka, dum, taka! Before you even see the dancers, you can feel the drum in your chest. Then they burst in, with bright turbans and swirling scarves, shoulders bouncing, arms in the air, and huge smiles. You cannot keep your feet still. This is bhangra!
+
+Bhangra comes from the Punjab, a wide, green land of farms that lies in both India and Pakistan. Its name means the land of five rivers. For a long time, farmers there have danced to celebrate the spring harvest. The festival is called Vaisakhi, and it is in the middle of April. It is also a very special holy day for Sikhs. The wheat was in, the hard work was done, and it was time to be happy.
+
+You can still see the farm in the dance. Some of the moves are like sowing seeds, cutting wheat, or watching the crop sway in the wind. The dancers lift their knees high, hop on one foot, and twist their hands as if they were turning on a light.
+
+The drum is called a dhol. It is shaped like a barrel, and it hangs from the drummer's neck. The drummer plays it with two sticks. One is thick and curved, and it hits the big, low side. The other is as thin as a twig, and it hits the high side. Low and high, dum and taka, they chase each other around.
+
+Women have their own dance from the Punjab, called giddha. They clap, and they sing short, funny verses while two of them dance in the middle. Today, women and men both dance bhangra, often on the same team.
+
+When people from the Punjab moved to Canada, Britain and other places, they brought their music with them. Young people began to mix it with hip hop and pop. Now there are bhangra contests in Toronto and Vancouver, and people of every kind learn it at the gym. It is wonderful exercise. If you do it for ten minutes, you will find out!
+
+Try the first step. Stand with your feet apart. Put your arms up, with your palms to the sky. Bounce both shoulders up and down on each beat. Now hop from foot to foot. Are you smiling? If not, begin again. The smile is the most important part of the dance.
+* harvest = the time when crops are picked
+* festival = a special time when people celebrate
+* farmers = people who grow crops or raise animals
+* shoulders = the parts of the body between the neck and the arms
+* wheat = a plant whose grain is made into flour
+* barrel = a large, round wooden container
+* exercise = moving your body to stay healthy
+? Where does bhangra come from? | The Punjab | Scotland | Vancouver | The Punjab lies in both India and Pakistan.
+? What does the name Punjab mean? | The land of five rivers | The land of drums | The spring harvest | It is a wide, green land of farms.
+? What did farmers celebrate with the dance? | The spring harvest | The first snow | A new road | The festival is called Vaisakhi.
+? What is a dhol? | A drum shaped like a barrel | A bright turban | A kind of wheat | The drummer plays it with two sticks.
+? How has bhangra changed? | Young people have mixed it with hip hop and pop | It is now danced only by farmers | It has no drum any more | Now there are contests in Toronto and Vancouver.
+& Make up a dance move that shows a job that somebody does. What is the job? | I made up the window washer. You reach up high, make big circles with both hands, and then shake off the water.
+
+== g3-inuit-carving | 3 | Arts | The Arts | Inuit carving
+An old man turns a grey stone over in his hands. He looks at it for a long time. It is only a lump, about as big as a loaf of bread. "What are you going to make?" asks his grandson. "I do not know yet," says the old man. "I am trying to see who is in there."
+
+The Inuit live in the Arctic, in the far north of Canada. For thousands of years, their ancestors carved small things from ivory, bone and antler. Walrus tusks give ivory. They made tools, toys and tiny animals. A carving had to be small, because people moved from place to place, and they had to carry all that they owned.
+
+In the late 1940s, things began to change. An artist from the south named James Houston saw how fine the carvings were, and he helped to sell them in cities. People loved them. Inuit artists began to make larger ones out of stone. Selling them was a new way to earn money at a time when life in the North was getting harder.
+
+Many people call the stone soapstone, because some of it feels smooth and a bit like soap. In fact, there are many kinds. Some are green, some are black, and some are white. Artists may travel a long way by boat or snowmobile to dig it out of the ground.
+
+What do they carve? You will see hunters, mothers with babies in their hoods, seals, owls and walruses. A favourite is the dancing bear, a big, heavy polar bear that stands on one foot! Some carvings show spirits, or people who are turning into animals. They come from old stories.
+
+First, the artist chops the stone into a rough shape with an axe or a power saw. Then come smaller and smaller tools. It is dusty work, so many people do it outside, even in the cold, and they wear a mask. At the end, they rub the stone with wet sandpaper until it shines.
+
+Carvings by Inuit artists are in museums all over the world. Towns such as Kinngait, in Nunavut, are famous for them.
+
+The old man picks up his file. A curved back begins to show, then a round head. "It is a seal!" says the boy. "Yes," says his grandfather. "He was there all the time. I only had to let him out."
+* carving = something made by cutting wood, bone or stone
+* stone = a hard piece of rock
+* artist = a person who paints, draws or makes things
+* museums = places where special things are kept and shown
+* ancestors = people in your family who lived long ago
+* walrus = a large sea animal with two long tusks
+* famous = known by many people
+? Where do the Inuit live? | In the Arctic | In the desert | Near Lake Erie | It is in the far north of Canada.
+? Why were the old carvings small? | People had to carry all that they owned | The artists had small hands | Stone was too soft | They moved from place to place.
+? What changed in the late 1940s? | Artists began to sell larger carvings made of stone | People stopped making carvings | The Inuit learned to carve | It was a new way to earn money.
+? Why do many artists carve outside? | It is dusty work | Stone melts indoors | They need the snow | They also wear a mask.
+? What does the old man mean by "I only had to let him out"? | He could see the seal in the shape of the stone | A real seal was stuck inside | He had bought the seal | He looked at the stone for a long time first.
+& Find a stone or a piece of wood. Turn it around and around. Who is in there? | Mine has a bump and a flat end, so I think there is a sleepy duck in it, with its beak tucked under its wing.
+
+== g3-quilts | 3 | Arts | The Arts | Quilts that tell stories
+On Maggie's bed is a blanket made of a hundred small pieces of cloth. The blue square came from her father's work shirt. The yellow one, with ducks on it, was her own baby dress. That bit of black velvet came from her great-grandmother's best coat. When she cannot sleep, she puts her finger on a square and tells herself its story.
+
+A quilt has three layers, a pretty top, a warm middle and a plain back. They are held together with lots of tiny stitches. The top is often made of small pieces of cloth sewn into a pattern. That is called patchwork. Long ago, cloth cost a lot, so people saved every scrap. Making a quilt was a way to turn old clothes into something warm and beautiful.
+
+It takes a long time to sew one by hand. So people would hold a quilting bee. There were no bees! A bee was a day when neighbours came together to help. They sat around a big frame, and they sewed, talked and laughed.
+
+Some quilts tell a story in pictures. Harriet Powers was born into slavery in the state of Georgia in 1837. After she was free, she made quilts with pictures from the Bible. She also showed things that really happened, such as a night when stars seemed to fall from the sky like rain. She used shapes cut from cloth, like those made by people in West Africa. Only two of her quilts are left, and both are in great museums.
+
+Many First Nations make star blankets. A large star with eight points, made of small diamonds, seems to burn in the middle. A star blanket is given to someone to honour them, at a birth, a wedding or a graduation. To be wrapped in one is to be wrapped in respect.
+
+In Ontario, you may see quilt squares painted on barns. If you drive along some country roads, you can follow them from farm to farm, like pages in a book.
+
+Quilts can bring people together, too. A class can make one if each child draws a square. Side by side, a soccer ball, a mosque, a cat and a mango make one big picture.
+
+What would you put on a square to tell people about you? What old piece of cloth would you want to keep for ever?
+* quilt = a warm bed cover with three layers sewn together
+* blanket = a warm cover for a bed
+* pattern = something that repeats or follows a rule
+* neighbours = people who live near you
+* beautiful = very lovely to look at
+* square = a shape with four equal sides
+* stitches = loops of thread made with a needle
+? How many layers does a quilt have? | Three | One | A hundred | There is a top, a middle and a back.
+? Why did people long ago make quilts out of scraps? | Cloth cost a lot | They did not like blankets | They had too many beds | It turned old clothes into something warm.
+? What was a quilting bee? | A day when neighbours helped to sew | An insect that lives in quilts | A kind of needle | They sewed, talked and laughed.
+? What did Harriet Powers show on her quilts? | Stories in pictures | The names of her neighbours | Maps of Ontario | One of them shows a night when stars seemed to fall.
+? When might someone be given a star blanket? | When people want to honour them | When it is a rainy day | When they lose a game | It could be at a birth, a wedding or a graduation.
+& Draw a square for a family quilt. What is on it, and what story does it tell? | Mine has a green boot. My uncle lost it in the mud on the day that we went to pick pumpkins, and we still laugh about it.
+
+== g3-west-africa-music | 3 | Arts | The Arts | Music from West Africa
+The first drum speaks. Doom, doom, tak! A second drum answers it. Then a third one comes in, with a beat that seems to run in between the other two. A bell rings over the top. Nobody is playing the same thing, but it all fits together like the parts of a clock.
+
+In many places in West Africa, music is a part of almost everything. There are songs for the birth of a baby, for planting, for weddings and for saying goodbye to the dead. People do not only sit and listen. They clap, sing and dance. If you are there, you are part of the band.
+
+One of the best-known drums is the djembe. The j is said as in jam, and the d is silent. It is shaped like a big cup, cut from one piece of wood, with a goat skin on the top. You play it with your bare hands. If you hit the middle with a flat hand, you get a low, round sound. If you hit the edge, you get a high, sharp one.
+
+Another drum can talk! It is called the talking drum, and it has the shape of an hourglass. The player holds it under one arm and squeezes the strings on its sides, and the sound goes up and down. In languages such as Yoruba, the meaning of a word depends on how high or low you say it. So a drum that goes up and down can copy the tune of a sentence. People used it to send messages and to greet visitors, and they still use it to praise people at parties.
+
+Then there is the kora. It is made from half of a big, round gourd, and it has 21 strings. It sounds a little like a harp, and a little like rain. For hundreds of years, it has been played by people called griots. A griot is a singer who keeps the history of families and kings. In a time when little was written down, a griot was like a library that could walk.
+
+Music from West Africa went across the ocean with people who were taken away and enslaved. It helped to give the world blues, jazz, rock, reggae and hip hop. When you tap your foot to a song on the radio, you may be hearing its great-great-grandchild.
+
+Try it with two friends. One of you claps slowly, one claps twice as fast, and one makes up something in between. Doom, doom, tak!
+* drum = an instrument that you hit to make a beat
+* music = sounds that are put together to be enjoyed
+* goodbye = what you say when you leave
+* history = the story of what has happened in the past
+* strings = thin wires or threads that make a sound when you pull them
+* messages = words or signs sent from one place to another
+* library = a place with books that people can borrow
+? How do you play a djembe? | With your bare hands | With two sticks | By blowing into it | A flat hand in the middle makes a low sound.
+? How can a drum talk? | Its sound goes up and down like the tune of a sentence | There is a person inside it | It has words painted on it | The player squeezes the strings on its sides.
+? How many strings does a kora have? | 21 | 4 | 100 | It is made from half of a big, round gourd.
+? What does a griot do? | Keeps the history of families and kings | Makes drums out of clay | Sells instruments | A griot was like a library that could walk.
+? Which kinds of music have roots in West Africa? | Blues, jazz and hip hop | Sea shanties and jigs | No other kinds | The music went across the ocean with people who were enslaved.
+& Make a drum out of something in your kitchen. How many different sounds can you get from it? | I got four from a big yogurt tub. The middle was low, the edge was high, the side was sharp, and it hummed when I blew across it.
