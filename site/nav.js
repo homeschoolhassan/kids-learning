@@ -14,7 +14,7 @@
 (() => {
 if (window.KL) return;
 
-const G1 = 'Ontario-curriculum/Elementary/Grade1/', G3 = 'Ontario-curriculum/Elementary/Grade3/';
+const G1 = 'Ontario-curriculum/Elementary/Grade1/', G2 = 'Ontario-curriculum/Elementary/Grade2/', G3 = 'Ontario-curriculum/Elementary/Grade3/';
 const SUBJECTS = [
   { id: 'grade-1', name: 'Grade 1', color: '#c8402f',
     about: 'All seven Ontario curriculum subjects, taught lesson by lesson.',
@@ -28,6 +28,17 @@ const SUBJECTS = [
       { id: 'g1-french', color: '#c8402f', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
     ],
     later: ['Kindergarten', 'High school'] },
+  { id: 'grade-2', name: 'Grade 2', color: '#3d7a35',
+    about: 'The Ontario curriculum for Grade 2, taught lesson by lesson.',
+    courses: [
+      { id: 'g2-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G2 + 'language.html', about: 'Reading, spelling, sentences and stories' },
+      { id: 'g2-math', color: '#0b7f78', name: 'Mathematics', icon: '2+2', path: G2 + 'mathematics.html', about: 'Numbers to 200, adding, sharing, shapes and money' },
+      { id: 'g2-science', color: '#2f7a3a', name: 'Science', icon: 'leaf', path: G2 + 'science.html', about: 'Animals, liquids and solids, machines, air and water' },
+      { id: 'g2-social', color: '#5a4fc4', name: 'Social Studies', icon: 'globe', path: G2 + 'social-studies.html', about: 'Family traditions and communities around the world' },
+      { id: 'g2-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G2 + 'arts.html', about: 'Dance, drama, music and visual arts' },
+      { id: 'g2-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G2 + 'health.html', about: 'Moving, eating well, staying safe and feelings' },
+      { id: 'g2-french', color: '#c8402f', name: 'French', icon: 'é', path: G2 + 'french.html', about: 'Words and short sentences for every day' },
+    ] },
   { id: 'grade-3', name: 'Grade 3', color: '#0d6f8f',
     about: 'The Ontario curriculum for Grade 3, taught lesson by lesson.',
     courses: [

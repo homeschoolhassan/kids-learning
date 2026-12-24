@@ -16,6 +16,7 @@
      flow:seed>sprout>plant         steps with arrows
      code:repeat 3|  forward 1      lines of code
      map:5,4;🏫=2,3;🌳=4,1           a grid map with letters, numbers and a compass
+     ruler:0,7                      a ruler, with something that goes from 0 cm to 7 cm
      notes:q,q,h,ee,w,r             music notes: quarter, half, two eighths, whole, rest
      show:🌱🌿                       one or more big pictures                                         */
 (function () {
@@ -180,6 +181,11 @@
       var cx = 30 + s[0] * 52 + 46;
       out += '<path d="M' + cx + ' 28l9 34h-18z" fill="#c62828"/><path d="M' + cx + ' 96l9-34h-18z" fill="#8d99a6"/>' + text(cx, 22, 'N', 17, 'font-weight="700"') + text(cx, 114, 'S', 17, 'font-weight="700"') + text(cx + 28, 68, 'E', 17, 'font-weight="700"') + text(cx - 28, 68, 'W', 17, 'font-weight="700"');
       return svg(cx + 40, s[1] * 52 + 34, out, 'A grid map with a compass');
+    },
+    ruler: function (a) {
+      var p = a.split(',').map(Number), out = rect(16 + p[0] * 32, 10, (p[1] - p[0]) * 32, 20, HUE[1], 'rx="6"') + rect(4, 40, 344, 44, '#ffe39a', 'rx="4" stroke="' + INK + '" stroke-width="2"');
+      for (var i = 0; i <= 10; i++) out += line(16 + i * 32, 40, 16 + i * 32, 54, 2) + text(16 + i * 32, 74, i, 16, 'font-weight="700"');
+      return svg(352, 88, out, 'A ruler. The thing on it goes from ' + p[0] + ' to ' + p[1]);
     },
     notes: function (a) {
       var x = 16, out = '';
