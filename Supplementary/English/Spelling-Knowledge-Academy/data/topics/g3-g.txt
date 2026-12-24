@@ -1,0 +1,627 @@
+== g3-dividing | 3 | Mathematics | Number | Dividing as sharing
+Pirate Pete has 20 gold coins and a crew of 5. "Share them fairly," shouts the crew, "or we will throw you in the sea!" Pete gulps. How many coins should each pirate get?
+
+Pete gives one coin to each pirate. Then he goes around again, and again, until there are no coins left. Each pirate has 4. When you share things into equal groups, you divide. We write it like this. 20 ÷ 5 = 4. We say, "Twenty divided by five equals four."
+
+There is another way to think about dividing. Suppose that Pete has 20 coins, and he wants to put 5 of them in each bag. This time, he knows how many go in a group. What he does not know is how many groups there will be. He fills one bag, then another. He takes away 5 each time. 20, 15, 10, 5, 0. He fills 4 bags. It is the same number sentence, 20 ÷ 5 = 4, but it tells a different story.
+
+So dividing can answer two kinds of questions. How many will each one get? Or, how many groups can I make?
+
+The answer to a dividing question has a name. It is called the quotient. In 20 ÷ 5 = 4, the quotient is 4.
+
+The order of the numbers matters. When you multiply, you can turn the numbers around. 4 × 5 is the same as 5 × 4. But 20 ÷ 5 is not the same as 5 ÷ 20. Sharing twenty coins with five pirates is easy. Sharing five coins with twenty pirates would start a fight!
+
+What if you divide by 1? Then there is only one pirate, and he gets everything. 20 ÷ 1 is 20. What if you divide a number by itself? If there are 20 pirates and 20 coins, each one gets 1. So 20 ÷ 20 is 1.
+
+Can you divide by zero? Try to think of a story for it. "Share 20 coins with 0 pirates." It makes no sense, because there is nobody to take them. That is why we never divide by zero.
+
+The next day, Pete finds 30 more coins. Now a new pirate has joined, so there are 6 in the crew. How many of the new coins will each one get? Pete hopes that he gets it right. The sea looks very cold.
+* divide = to share into equal groups
+* pirate = a person who robs ships at sea
+* coins = round pieces of metal used as money
+* equal = the same in size or number
+* share = to give some to others
+* answer = what you get when you solve a problem
+* another = one more
+? What does 20 ÷ 5 mean? | 20 shared into 5 equal groups | 20 and 5 more | 5 groups of 20 | Each pirate gets the same number of coins.
+? What is a quotient? | The answer when you divide | The number of pirates | The sign for sharing | In 20 ÷ 5 = 4, the quotient is 4.
+? What is 20 ÷ 20? | 1 | 0 | 20 | With 20 pirates and 20 coins, each one gets one.
+? Why do we never divide by zero? | There is no one to share with | Zero is too big | It always makes 1 | A story about sharing with nobody makes no sense.
+? How many of the 30 new coins will each of 6 pirates get? | 5 | 6 | 4 | Six fives are 30.
+& Tell two different stories for 12 ÷ 3. | Three friends share 12 plums, and each gets 4. Or, I have 12 plums and put 3 in each bag, so I fill 4 bags.
+
+== g3-fact-partners | 3 | Mathematics | Number | Multiplying and dividing are partners
+Put on your left sock. Now take it off. You are back where you began. One action undoes the other. Multiplying and dividing work in the same way. One of them puts equal groups together, and the other takes them apart.
+
+Look at this picture in your mind. There are 3 rows of tulips, with 6 tulips in each row. How many tulips are there? 3 × 6 = 18. Now begin with the 18 tulips. If you plant them in 3 equal rows, how many will go in each? 18 ÷ 3 = 6. If you put 6 in each row, how many rows will you have? 18 ÷ 6 = 3.
+
+We used only three numbers, 3, 6 and 18. But we can write four facts with them. 3 × 6 = 18. 6 × 3 = 18. 18 ÷ 3 = 6. 18 ÷ 6 = 3. They are called a fact family, because they all belong together. If you know one of them, you know them all.
+
+This is a great help when you have to divide. Suppose that you are asked, "What is 28 ÷ 4?" You could share out 28 things, but that would take a long time. Try turning it into a multiplying question. "Four times what makes 28?" Four sevens are 28, so the answer is 7.
+
+You can draw a fact family as a triangle. Write the largest number, called the product, at the top. Write the two smaller numbers at the bottom corners. Cover one of the bottom numbers with your thumb. The other two will help you to find it. You could make some triangles out of card and test a friend.
+
+You can also use a partner to check your work. If you think that 45 ÷ 9 is 5, multiply to see if you are right. 5 × 9 is 45. Yes!
+
+Some families are smaller than others. Take 4, 4 and 16. There is only one multiplying fact, 4 × 4 = 16, and only one dividing fact, 16 ÷ 4 = 4. The two numbers are twins, so turning them around makes nothing new.
+
+Now try this one. The three numbers are 5, 8 and 40. Can you write all four facts? Say them out loud. Then hide the 8 with your thumb, and see if your brain can find it again.
+* partner = someone or something that works with another
+* family = a group that belongs together
+* product = the answer when you multiply
+* tulips = spring flowers shaped like cups
+* triangle = a shape with three sides
+* multiply = to find the total of equal groups
+* thumb = the short, thick finger at the side of the hand
+? What does dividing do? | Takes equal groups apart | Puts equal groups together | Makes any number bigger | It undoes multiplying.
+? Which fact belongs to the family of 3, 6 and 18? | 18 ÷ 6 = 3 | 6 + 3 = 9 | 18 × 3 = 54 | The family uses only those three numbers.
+? How can you find 28 ÷ 4? | Think, "Four times what makes 28?" | Think, "What is 28 and 4 more?" | Think, "What is half of 28?" | Four sevens are 28.
+? How can you check that 45 ÷ 9 is 5? | Multiply 5 × 9 | Add 5 and 9 | Take 9 away from 45 once | 5 × 9 is 45.
+? Why does the family of 4, 4 and 16 have only two facts? | Two of the numbers are the same | 16 is too big | 4 cannot be divided | Turning the numbers around makes nothing new.
+& Write the fact family for 5, 8 and 40. | 5 × 8 = 40, 8 × 5 = 40, 40 ÷ 5 = 8, and 40 ÷ 8 = 5.
+
+== g3-unit-fractions | 3 | Mathematics | Number | Unit fractions
+A family of mice finds a round slice of cheese. If two mice share it, each one gets a big piece. If four mice share it, the pieces are smaller. If ten mice share it, each one gets a tiny bit. The youngest mouse says, "I want one tenth, because ten is the biggest number!" Is that a good choice?
+
+When one whole is cut into equal parts, just one of those parts is called a unit fraction. The top number is always 1. One half is 1/2, one third is 1/3, and one tenth is 1/10.
+
+The bottom number is called the denominator. It tells how many equal parts the whole was cut into. This is where the little mouse made a mistake. A bigger number at the bottom means more parts. If there are more parts, then each part has to be smaller. So 1/10 is less than 1/4, and 1/4 is less than 1/2.
+
+You can see this for yourself. Cut three strips of paper that are the same length. Fold the first one into 2 equal parts, the second into 4, and the third into 8. Colour one part on each strip. Then lay them side by side. The coloured part gets shorter each time.
+
+How many unit fractions does it take to make the whole? It takes two halves, three thirds, four fourths, or ten tenths. The number at the bottom tells you.
+
+Unit fractions are like building blocks. All other fractions are made from them. What is 3/4? It is just 1/4 and 1/4 and 1/4. So if one mouse ate three pieces that were each 1/4 of the cheese, it ate 3/4. How much would be left? Only 1/4.
+
+Be sure that the parts are equal. If you cut a pizza into two parts, but one part is much larger, you have not made halves. You have only made an argument!
+
+You have to know what the whole is, too. One half of a grape is much smaller than one half of a watermelon. We can compare fractions only when the wholes are the same size.
+
+The little mouse thinks it over. "I have changed my mind," she says. "I would like one half, please." The other mice look at each other. "Nice try," they say.
+* fraction = a number that shows part of a whole
+* equal = the same in size or number
+* tenth = one of ten equal parts
+* third = one of three equal parts
+* cheese = a food made from milk
+* smaller = less in size or number
+* compare = to look at how things are the same or different
+? What is a unit fraction? | One of the equal parts of a whole | Any two parts of a whole | A whole that has not been cut | The top number is always 1.
+? Which is the smallest? | 1/10 | 1/4 | 1/2 | More parts means that each part is smaller.
+? How many thirds make a whole? | Three | One | Six | The number at the bottom tells you.
+? What fraction do you get from 1/4 and 1/4 and 1/4? | 3/4 | 1/12 | 3/12 | Three of the four equal parts is three fourths.
+? Why is half a grape smaller than half a watermelon? | The wholes are different sizes | Halves are never equal | A grape has no halves | You can compare fractions only when the wholes are the same size.
+& A friend says that 1/8 is bigger than 1/3 because 8 is bigger than 3. What would you say? | I would say, "Think of a cake. If you cut it into 8 equal pieces, each piece is smaller than if you cut it into 3."
+
+== g3-fraction-set | 3 | Mathematics | Number | Fractions of a set
+There are 12 puppies at the shelter. One half of them are brown, one third of them are black, and the rest are white. How many of each kind are there? You cannot cut a puppy into parts! So how can we use fractions here?
+
+A fraction does not have to be part of one thing. It can also be part of a group, or set, of things. The whole is now the set of 12 puppies.
+
+To find one half of the set, share it into 2 equal groups. 12 ÷ 2 = 6. So 6 puppies are brown. To find one third of the set, share it into 3 equal groups. 12 ÷ 3 = 4. So 4 puppies are black. How many are left? 6 and 4 make 10, so 2 puppies are white.
+
+Do you see the pattern? To find 1/4 of a set, divide by 4. To find 1/5 of a set, divide by 5. The bottom number tells you how many equal groups to make.
+
+What if the top number is more than 1? Let us find 3/4 of the 12 puppies, because that is how many have been given a bath. First find 1/4. 12 ÷ 4 = 3. One fourth is 3 puppies. We need three fourths, so take three of those groups. 3 × 3 = 9. Nine puppies are clean. How many still need a bath?
+
+You can also go the other way. Look at a set and name the fraction. There are 5 bowls on the floor, and 2 of them are empty. So 2/5 of the bowls are empty, and 3/5 are full. The bottom number is how many there are in the whole set. The top number is how many you are talking about.
+
+The things in a set do not have to look the same. A set can have 3 buttons, 2 shells and 1 key. The key is 1/6 of the set.
+
+Be careful about the size of the whole. Half of 12 puppies is 6, but half of 100 puppies is 50. Both are one half, but one of them makes a lot more noise!
+
+Empty your pockets or your school bag onto a table. How many things are in the set? What fraction of them are made of paper? What fraction of them did you forget you had?
+* set = a group of things that belong together
+* fraction = a number that shows part of a whole
+* puppies = young dogs
+* shelter = a safe place to stay
+* empty = with nothing or no one inside
+* equal = the same in size or number
+* noise = a loud or unpleasant sound
+? How do you find one third of 12? | Divide 12 by 3 | Take 3 away from 12 | Add 3 to 12 | There are 4 in each of the three groups.
+? How many puppies are white? | 2 | 4 | 6 | 6 are brown and 4 are black, so 2 are left.
+? What is 3/4 of 12? | 9 | 3 | 4 | One fourth is 3, and three of those make 9.
+? 2 out of 5 bowls are empty. What fraction are full? | 3/5 | 2/5 | 5/3 | Five take away two leaves three.
+? What does the bottom number tell about a set? | How many are in the whole set | How many you are talking about | How big each thing is | For 2/5 of the bowls, there are 5 bowls in all.
+& Find 1/4 of 20 and 3/4 of 20. How did you do it? | 20 ÷ 4 is 5, so 1/4 is 5. Three groups of 5 make 15, so 3/4 is 15.
+
+== g3-estimating | 3 | Mathematics | Number | Estimating a sum
+Yara has 50 dollars, and she is at the garden shop with her father. In the cart are a bag of soil for 19 dollars, a rose bush for 22 dollars, and a watering can for 11 dollars. "Do we have enough money?" asks her father. Yara does not have a pencil. She has to think fast.
+
+"19 is close to 20," she says. "22 is close to 20 as well. 11 is close to 10. So that is 20 and 20 and 10. It is about 50 dollars." Then she frowns. "That is very close. I had better work it out. 19 + 22 + 11 is 52. Oh no! We are 2 dollars short."
+
+What Yara did first is called estimating. To estimate is to find an answer that is close, but not exact. You use numbers that are easy to work with. An estimate is not a wild guess. A wild guess comes out of the air. An estimate comes from thinking.
+
+When is an estimate good enough? If you want to know if the trip will take about one hour or about five, you do not need to know the exact number of minutes. If a farmer wants to know about how many apples are in a truck, nobody will count them one by one.
+
+When do you need the exact answer? You need it when it really matters, or when your estimate is very close to the limit, as it was for Yara. A shopkeeper must give exact change. A doctor must give the exact amount of medicine.
+
+You can estimate with bigger numbers, too. What is 389 + 214? 389 is close to 400, and 214 is close to 200. So the sum is about 600. The real answer is 603. That is a very good estimate!
+
+You can make your estimate even better by looking at which way you rounded. If you made both numbers bigger, the real answer will be less. If you made both of them smaller, the real answer will be more.
+
+Yara puts back the watering can. "We have an old one at home," she says. "It has a hole in it," says her father. "I know," says Yara. "I estimate that it will still hold about half!"
+* estimate = to find an answer that is close but not exact
+* exact = just right, with nothing more or less
+* dollars = the money used in Canada
+* enough = as much as you need
+* garden = a place where people grow plants
+* minutes = parts of an hour, with sixty in each hour
+* limit = the most that is allowed
+? What is an estimate? | A careful answer that is close | A wild guess | The exact answer | It comes from thinking with easy numbers.
+? Why did Yara work out the exact answer? | Her estimate was very close to the limit | She does not like to estimate | Her father did not have any money | The real cost was 52 dollars, and she had only 50.
+? About how much is 389 + 214? | 600 | 500 | 700 | 400 and 200 make 600.
+? When do you need an exact answer? | When you measure medicine | When you tell how many apples are in a truck | When you say how long a trip may take | It really matters that the amount is right.
+? You made both numbers bigger when you rounded. What will the real answer be? | Less than your estimate | More than your estimate | The same as your estimate | You added a bit too much.
+& Estimate how many books are in your home. How did you do it? | I counted 24 books on one shelf, which is about 25. There are 4 shelves, so there are about 100 books.
+
+== g3-number-forms | 3 | Mathematics | Number | Numbers in many forms
+You can wear a raincoat, a party outfit or pyjamas, and you are still you. A number can dress up in different ways, too. Let us look at the wardrobe of the number 364.
+
+Most of the time, it wears its everyday clothes, 364. This is called standard form. It uses digits, and each digit has its own place.
+
+For a letter or a story, it may put on words. Three hundred sixty-four. This is called word form. We put a hyphen, which is a short line, between the tens and the ones in numbers from twenty-one to ninety-nine. So we write sixty-four, thirty-two and eighty-seven.
+
+When it wants to show what each digit is worth, it stretches out. 300 + 60 + 4. This is called expanded form. It helps you to see that the 6 is really 60.
+
+There are pictures as well. You can draw 364 with 3 large squares for the hundreds, 6 long sticks for the tens, and 4 dots for the ones.
+
+But there is more than one way to break up a number! You can say that 364 is 36 tens and 4 ones. You can say that it is 2 hundreds, 16 tens and 4 ones. You can write it as 350 + 14, or as 400 take away 36. All of these are worth just the same.
+
+Why would you want to do this? It makes hard questions easier. Suppose you want to take 90 away from 364. There are only 6 tens in the tens place, so that looks tricky. But if you think of 364 as 2 hundreds, 16 tens and 4 ones, you can take 9 tens away from 16 tens. That leaves 7 tens. The answer is 274.
+
+Zero can cause trouble in words. How do we write 508? We say, "Five hundred eight." We do not say anything about the tens, because there are none. In expanded form, it is 500 + 8. If you hear, "Five hundred eighty," that is 580, so listen with care!
+
+Now it is your turn. Take your house number, or the page number of a book. How many outfits can you find for it? Try to get to ten. There is no end to them, so do not stay up all night.
+* standard = the usual kind
+* expanded = made larger or stretched out
+* digits = the signs from 0 to 9
+* hyphen = a short line that joins two words
+* clothes = things that you wear
+* letter = a message on paper sent to someone
+* pictures = drawings, paintings or photos
+? What is the word form of 364? | Three hundred sixty-four | 300 + 60 + 4 | 36 tens and 4 ones | Word form uses words and no digits.
+? What is the expanded form of 508? | 500 + 8 | 50 + 8 | 500 + 80 | There are no tens in 508.
+? Which one is worth the same as 364? | 36 tens and 4 ones | 3 hundreds and 64 tens | 30 tens and 6 ones | 36 tens are 360, and 4 more make 364.
+? Where does a hyphen go? | In sixty-four | In three-hundred | In five hundred-eight | It joins the tens and the ones from twenty-one to ninety-nine.
+? What is 364 take away 90? | 274 | 374 | 270 | Take 9 tens away from 16 tens, and 7 tens are left.
+& Show the number 725 in four different ways. | Seven hundred twenty-five, 700 + 20 + 5, 72 tens and 5 ones, and 800 take away 75.
+
+== g3-two-step | 3 | Mathematics | Number | Solving a two-step problem
+Here is a problem about hot chocolate. "Ravi sells 6 cups in the morning and 9 cups in the afternoon. Each cup costs 2 dollars. How much money does he make?"
+
+Some children see a few numbers and grab them. "6 and 9 and 2 make 17!" they say. But 17 what? Cups? Dollars? You cannot add cups and dollars together. Let us slow down and think.
+
+First, read the whole problem, and then read it again. What does it ask for? It asks how much money Ravi makes. So the answer will be in dollars.
+
+Next, ask what you know. You know how many cups he sold in the morning and in the afternoon. You know the price of one cup.
+
+Then ask what you need to find out first. This is the hidden question. To know how much money there is, you need to know how many cups he sold in all. The problem does not tell you, but you can work it out. 6 + 9 = 15. That is step one.
+
+Now for step two. He sold 15 cups, and each one cost 2 dollars. 15 × 2 = 30. Ravi made 30 dollars.
+
+It can help to draw a picture or to act it out. You can also write a few words beside each step, so that you do not get lost. "Cups in all, 15. Money, 30 dollars."
+
+There may be more than one path. Leah finds the money for the morning first. 6 × 2 = 12. Then she finds the money for the afternoon. 9 × 2 = 18. Last, she adds them. 12 + 18 = 30. She took three steps, and she got the same answer. When two paths lead to the same place, you can feel sure that you are right.
+
+Last of all, look back. Does your answer make sense? If you had said that Ravi made 3 dollars, or 300, you would know that something was wrong.
+
+Try this one. "Ravi made 30 dollars. He spent 12 dollars on milk and chocolate. He shares what is left with his two sisters, so that all three get the same amount. How much does each one get?" What is the hidden question?
+* problem = a question to be solved
+* hidden = put where it cannot easily be seen
+* morning = the time from sunrise until noon
+* afternoon = the time between noon and evening
+* chocolate = a sweet brown food made from cocoa beans
+* money = coins and bills used to buy things
+* step = one part of doing something
+? Why can you not add 6, 9 and 2? | They do not count the same thing | The numbers are too small | You should always multiply | Cups and dollars cannot be added together.
+? What is the hidden question? | How many cups were sold in all? | What time did he start? | How big is each cup? | You need this before you can find the money.
+? How much money did Ravi make? | 30 dollars | 17 dollars | 15 dollars | 15 cups at 2 dollars each make 30 dollars.
+? What did Leah do first? | Found the money for the morning | Added all of the numbers | Guessed the answer | 6 × 2 is 12 dollars.
+? How much does each of the three children get at the end? | 6 dollars | 18 dollars | 10 dollars | 30 take away 12 is 18, and 18 ÷ 3 is 6.
+& Write a problem that has a hidden question in it. | "I had 20 stickers. I gave 4 to each of 3 friends. How many are left?" The hidden question is, "How many did I give away?"
+
+== g3-number-patterns | 3 | Mathematics | Patterns, coding and data | Number patterns
+4, 7, 10, 13. What comes next? If you said 16, you have found the pattern. Now, how did you know?
+
+A pattern is something that follows a rule. To find the rule, look at how you get from one number to the next. From 4 to 7 is a jump of 3. From 7 to 10 is a jump of 3. From 10 to 13 is a jump of 3. So the rule is, "Start at 4, and add 3 each time." It is important to say where to start. If you start at 5 and add 3 each time, you get 5, 8, 11, 14. That is another pattern.
+
+Some patterns shrink. 50, 45, 40, 35. The rule is, "Start at 50, and take away 5 each time." Sooner or later, you will get to zero.
+
+Other patterns grow very fast. 1, 2, 4, 8, 16. Here the jumps are not the same. First you add 1, and then 2, and then 4, and then 8. So adding the same number is not the rule. Look again. Each number is double the one before it. What comes after 16? Double it, and you get 32. If you keep going, you will pass one thousand in only a few more steps!
+
+Never look at just the first two numbers. If you see 2, 4, you might think that the next one is 6, because you are adding 2. But it might be 8, if you are doubling. You need at least three numbers before you can be sure of a rule, and it is wise to check it on all of them.
+
+You can find patterns on a calendar. Pick any day, and go straight down. If the first Monday is the 3rd, then the next Mondays are the 10th, the 17th and the 24th. The numbers go up by 7, because there are 7 days in a week.
+
+There are patterns in the world outside, too. A pine cone, a sunflower and the shell of a snail all grow in ways that follow a pattern.
+
+Can you find the missing number? 6, 12, something, 24, 30. Now make up a pattern of your own. Leave out one number, and give it to someone in your family. If they can tell you the rule, and not just the number, they have really solved it.
+* pattern = something that follows a rule or repeats
+* rule = something that tells how a thing is done
+* double = to make twice as much
+* missing = not there
+* calendar = a chart of the days, weeks and months
+* shrink = to get smaller
+* number = a word or sign that tells how many
+? What is the rule for 4, 7, 10, 13? | Start at 4 and add 3 | Start at 3 and add 4 | Start at 4 and double | Each jump is 3.
+? What comes next in 50, 45, 40, 35? | 30 | 25 | 40 | You take away 5 each time.
+? What is the rule for 1, 2, 4, 8, 16? | Double each time | Add 1 each time | Add 2 each time | The jumps are not the same, but each number is twice the last.
+? Why should you look at more than two numbers? | More than one rule may fit the first two | The first two are always wrong | Two numbers are hard to read | 2, 4 could be adding 2 or doubling.
+? What is the missing number in 6, 12, something, 24, 30? | 18 | 16 | 20 | You add 6 each time.
+& Make a pattern that shrinks. Write the rule. | 40, 36, 32, 28. The rule is, "Start at 40, and take away 4 each time."
+
+== g3-rules-tables | 3 | Mathematics | Patterns, coding and data | Rules and tables
+Imagine a strange machine with a hole at the top and a door at the bottom. You drop in the number 2, and out comes 6. You drop in 5, and out comes 15. You drop in 10, and out comes 30. What is the machine doing inside?
+
+Let us write down what we know in a table. A table has two rows or columns that go together. On one side, write "In." On the other side, write "Out." Under them, write 2 and 6, then 5 and 15, then 10 and 30.
+
+Now look across from In to Out. How do you get from 2 to 6? You could add 4. But if you add 4 to 5, you get 9, and that is not 15. So the rule cannot be, "Add 4." Try again. 2 × 3 is 6. 5 × 3 is 15. 10 × 3 is 30. It works every time! The rule is, "Multiply by 3."
+
+A rule must work for every pair in the table. If it fails even once, it is not the right one.
+
+Once you know the rule, you can work out numbers that you have not seen yet. If you drop in 7, what will come out? 7 × 3 is 21. You can go backwards as well. If 12 comes out, what went in? You need to undo the rule. 12 ÷ 3 is 4, so it was 4.
+
+Tables like this are useful in real life. Suppose that Malik walks 3 dogs every day. In 1 day, he takes 3 walks. In 2 days, it is 6, and in 5 days, it is 15. His table has the same rule as our machine! He can use it to find out how many walks he will take in a month without counting them all.
+
+Or think of tables for a party. Each table can seat 4 people. How many people can sit at 6 tables? How many tables do you need for 32 people?
+
+Not all rules use multiplying. A brother is 5 years older than his sister. When she is 3, he is 8. When she is 10, he is 15. The rule is, "Add 5." It will still be true when they are very old.
+
+Be the machine! Think of a secret rule. Ask someone to give you a number, and tell them what comes out. How many tries do they need to find your rule?
+* machine = something with moving parts that does work
+* table = facts set out in rows and columns
+* rule = something that tells how a thing is done
+* across = from one side to the other
+* multiply = to find the total of equal groups
+* secret = something that you do not tell others
+* useful = helpful for doing something
+? What is the rule of the strange machine? | Multiply by 3 | Add 4 | Add 10 | It works for 2, for 5 and for 10.
+? Why is "Add 4" not the rule? | It does not work for every pair | It is too easy | You cannot add in a machine | 5 and 4 make 9, but 15 came out.
+? What will come out if you drop in 7? | 21 | 11 | 10 | 7 × 3 is 21.
+? 12 came out. What went in? | 4 | 36 | 9 | Undo the rule by dividing by 3.
+? How many tables that seat 4 do you need for 32 people? | 8 | 28 | 6 | 32 ÷ 4 is 8.
+& Make a table with your own rule. Show three pairs of numbers. | In 1, out 6. In 4, out 9. In 10, out 15. My rule is, "Add 5."
+
+== g3-unknown | 3 | Mathematics | Patterns, coding and data | The unknown number
+Somebody has spilled juice on Theo's homework! He can read most of it, but there is a purple blob in the middle. It says, "8 + (blob) = 15." What number is under the juice?
+
+We call a number like this an unknown. We do not know it yet, but we can find out. In place of a blob, people often draw a box, or write a letter such as n. So we could write 8 + n = 15.
+
+To solve it, you need to understand the equal sign. Many people think that = means, "Here comes the answer." It does not. It means that what is on the left is worth the same as what is on the right. Think of a seesaw that is level. If one side has 15 on it, the other side must have 15 as well.
+
+So we have 8 on one side, and we need enough to make 15. You can count up from 8. You can also use the partner of adding, which is taking away. 15 take away 8 is 7. Let us check. 8 + 7 = 15. The seesaw is level!
+
+The unknown can be in any spot. Look at n take away 6 equals 10. Something was there, 6 were taken away, and 10 are left. So put the 6 back. 10 + 6 = 16.
+
+It works with multiplying, too. 4 × n = 20. Four groups of what make 20? You can divide to find out. 20 ÷ 4 = 5.
+
+Now here is a harder one. 7 + 5 = n + 4. Some people write 12 for n, because 7 and 5 make 12. But look at the seesaw. The left side has 12. The right side would have 12 and 4, which is 16. It would crash to the ground! We need the right side to be 12 as well. What goes with 4 to make 12? The answer is 8.
+
+You solve unknowns all the time, even if you do not write them down. "I have 6 dollars, and the book costs 10. How much more do I need?" That is just 6 + n = 10.
+
+Theo writes a neat 7 beside the blob. Then he makes up a new one for his teacher. "9 + (blob) = 20. I did not spill any juice this time," he adds. "It is a pattern of behaviour that I am trying to break."
+* unknown = something that is not known yet
+* equal = the same in size or number
+* level = flat, with no side higher than the other
+* solve = to find the answer
+* homework = lessons to be done at home
+* juice = the liquid from fruit
+* spilled = let something fall out of its container by accident
+? What does the equal sign mean? | Both sides are worth the same | The answer comes next | You have to add | Think of a seesaw that is level.
+? What is n in 8 + n = 15? | 7 | 23 | 8 | 15 take away 8 is 7.
+? What is n in 4 × n = 20? | 5 | 16 | 24 | 20 ÷ 4 is 5.
+? What is n in 7 + 5 = n + 4? | 8 | 12 | 16 | Both sides must be worth 12.
+? You have 6 dollars, and the book costs 10. Which one shows how much more you need? | 6 + n = 10 | 6 + 10 = n | 6 × n = 10 | Something goes with 6 to make 10.
+& Make up a problem with an unknown. How would you solve it? | n + 12 = 20. I would take 12 away from 20, so n is 8.
+
+== g3-loops | 3 | Mathematics | Patterns, coding and data | Loops in code
+Sofia wants to teach a robot to draw a square. A robot does just what it is told, so she has to give it steps that are very clear. A list of steps like this is called code.
+
+Here is what she writes first. "Move forward 5 steps. Turn right. Move forward 5 steps. Turn right. Move forward 5 steps. Turn right. Move forward 5 steps. Turn right." The robot rolls along, and it draws a perfect square. It works! But her hand is tired from all that writing.
+
+Sofia looks at her code again. The same two lines come up four times. "Move forward 5 steps. Turn right." There is a pattern, so there must be a shorter way.
+
+There is. It is called a loop. A loop tells the robot to do the same thing again and again. Now Sofia writes, "Repeat 4 times. Move forward 5 steps. Turn right." That is all! The robot draws the very same square.
+
+Loops are used everywhere. A song may have a part that you sing after each verse. When you brush your teeth, you move the brush back and forth many times. A baker who makes 50 buns does the same steps for each one. No one would write that out 50 times!
+
+There is another good thing about a loop. Suppose that Sofia wants a bigger square, with sides of 9 steps. In her long code, she would have to change four numbers. If she missed one, the square would come out wrong. In the loop, she changes just one.
+
+She has to be careful about what goes inside the loop. What if she put, "Beep," inside? Then the robot would beep four times. If she wants it to beep only once, at the end, that step has to go after the loop.
+
+The number of times matters as well. If she wrote, "Repeat 3 times," the square would have a side missing.
+
+You can try this with no robot at all. Ask a friend to be the robot, and stand in an open space. Say, "Repeat 4 times. Take 3 steps. Turn right." Does your friend end up back at the start? What would you change to make a rectangle? That one is a puzzle, because not all of the sides are the same.
+* robot = a machine that follows steps to do a job
+* code = steps written for a computer or a robot
+* loop = steps that are done again and again
+* repeat = to do or say again
+* square = a shape with four equal sides and four square corners
+* forward = toward the front
+* careful = taking care not to make mistakes
+? What is a loop? | Steps that are done again and again | A round robot | A mistake in the code | It saves you from writing the same steps many times.
+? What does "Repeat 4 times. Move forward 5 steps. Turn right." draw? | A square | A triangle | A straight line | It has four equal sides and four turns.
+? Why is a loop easier to change? | You change just one number | You can use any colour | You do not need steps | In the long code, there are four numbers to change.
+? Where should "Beep" go if the robot must beep only once? | After the loop | Inside the loop | It must be written four times | Steps inside the loop are done every time.
+? What happens if she writes "Repeat 3 times"? | One side is missing | The square is bigger | The robot goes backwards | A square needs four sides.
+& Write a loop for something you do every day. | Repeat 20 times. Lift the spoon. Take a bite. Chew. After the loop, say thank you.
+
+== g3-events | 3 | Mathematics | Patterns, coding and data | Events in code
+You walk up to the doors of the shop, and they slide open. You press a button, and the elevator comes. You clap your hands, and a toy dog barks. How do these things know what to do, and when?
+
+They are all waiting for an event. In code, an event is something that happens and makes a set of steps begin. The steps do not run until the event takes place.
+
+We can write it with the word when. "When someone comes near, open the doors." "When the button is pressed, send the elevator." The first part is the event. The second part is what happens because of it.
+
+Jamal is making a game on the computer. There is a frog that has to cross a pond. He writes, "When the space bar is pressed, make the frog jump." He tries it out. Tap! The frog hops. He writes, "When the frog touches a fly, add 1 to the score." Then he writes, "When the frog touches the water, say splash and start again."
+
+Now the game can do three different things. The frog does not do them in order, one after the other. Each one waits for its own event. If you never touch a fly, your score will stay at zero.
+
+Two events can even happen at the same time. If the frog lands on a fly at the edge of the water, the score goes up and the frog falls in! Jamal has to think about that. Does he want the player to keep the point?
+
+Sometimes an event does the wrong thing. Jamal's sister plays the game, and the frog jumps when she presses the space bar, but it never comes down. That is called a bug. Jamal looks through his code one step at a time until he finds it. He forgot to write, "Come down." Fixing a bug is called debugging.
+
+You have events in your own day. "When the bell rings, line up." "When the kettle whistles, turn it off." "When the traffic light is red, stop."
+
+Play this game with your family. Make three rules, such as, "When I touch my nose, sit down." Then touch your nose and see who follows the code. Who in your family has the most bugs?
+* event = something that happens
+* button = something you press to make a machine work
+* computer = a machine that works with information
+* elevator = a small room that carries people up and down
+* score = the number of points in a game
+* player = a person who takes part in a game
+* barks = makes the sound of a dog
+? What does an event do in code? | Makes a set of steps begin | Turns the computer off for good | Draws a square | The steps wait until it happens.
+? What is the event in "When the button is pressed, send the elevator"? | The button is pressed | The elevator comes | The doors close | The elevator comes because of the event.
+? What makes the score go up in Jamal's game? | The frog touches a fly | The frog touches the water | The space bar breaks | Each thing waits for its own event.
+? What is a bug? | A mistake in the code | A kind of event | A fast frog | Fixing it is called debugging.
+? Why did the frog not come down? | Jamal forgot to write that step | It was afraid of the water | His sister pressed too hard | He found it by looking one step at a time.
+& Write three events for a game about a cat. | When the arrow is pressed, the cat walks. When the cat touches a mouse, add 1. When a dog comes near, the cat hides.
+
+== g3-dance-code | 3 | Mathematics | Patterns, coding and data | A program for a dance
+Step, step, clap. Step, step, clap. Spin! Mina has made up a dance for her grandmother's birthday. She wants to teach it to her four cousins, but they live far away. She cannot show them the moves, so she has to write them down.
+
+A set of steps that tells someone, or something, just what to do is called a program. Computers follow programs. Dancers can, too!
+
+Mina's first try says, "Move your feet and clap a bit, and then turn around." She sends it to her cousin Ali. He calls her back, laughing. "How many times do I clap? Which way do I turn?" The steps were not clear enough.
+
+So she tries again. She makes a short list of moves and gives each one a name. "Step" means one step to the right. "Back" means one step to the left. "Clap" means clap once, above your head. "Spin" means turn all the way around, to the right, until you face the front again.
+
+Now she can write her program. "Step, step, clap. Back, back, clap. Spin." She counts the beats. Each move takes one beat, except for the spin, which takes two. So the whole thing takes eight beats, and that fits the music.
+
+She wants to do it four times, but she does not write it out four times. She writes, "Repeat 4 times," and puts the moves inside. That is a loop. Then she adds one more line at the end. "When the music stops, bow." That is an event.
+
+She tests it on her little brother. He goes to the right and never comes back! He has run into the sofa. Mina looks at her program. In one line, she wrote "step" where it should say "back." She fixes the mistake, and her brother gets back to the place where he began.
+
+On the birthday, all five cousins stand in a row. They have never danced together before. The music starts. Step, step, clap. Back, back, clap. Spin! They all move at the same time, like one big machine with ten feet. Grandmother claps and claps. "Do it again!" she calls. "Repeat 4 times!" shouts Ali.
+* program = a set of steps that tells what to do
+* dance = to move your body to music
+* cousins = the children of your aunt or uncle
+* repeat = to do or say again
+* beats = the steady counts in music
+* clear = easy to understand
+* birthday = the day of the year when someone was born
+? What was wrong with Mina's first try? | The steps were not clear enough | The dance was too long | It had too many loops | Ali did not know how many times to clap.
+? What does "Back" mean in Mina's program? | One step to the left | One step to the right | Turn around | It undoes the word "Step."
+? How many beats does the whole pattern take? | Eight | Seven | Four | There are six moves of one beat, and a spin of two beats.
+? Why did her brother run into the sofa? | One word in the program was wrong | He was not listening | The music was too fast | It said "step" where it should say "back."
+? Which line is an event? | When the music stops, bow. | Repeat 4 times. | Step, step, clap. | The bow waits until the music stops.
+& Write a short dance program that ends in the same place where it begins. | Repeat 2 times. Step, clap, back, clap. When the music stops, jump.
+
+== g3-tree-diagrams | 3 | Mathematics | Patterns, coding and data | Tree diagrams for sorting
+Hassan has a big box of blocks. They are all mixed up. Some are red, and some are blue. Some are large, and some are small. Some are round, and some are square. How can he sort them when there are three things to think about?
+
+He could use a tree diagram. It is a drawing that splits into branches, like a tree that has been turned on its side. At each split, you ask one question.
+
+Hassan starts with the question, "What colour is it?" He draws two branches, one for red and one for blue. Then he looks at the red branch and asks, "Is it large or small?" That gives him two more branches. He does the same thing for blue. Now there are four. Next, he asks, "Is it round or square?" Each of the four branches splits in two again. At the end, there are eight branches.
+
+Each branch leads to just one kind of block. If you go along red, then small, then round, you get to the small, red, round blocks. No block can be in two places, and no block is left out.
+
+A tree diagram can also help you to find out how many choices you have. Suppose that you have 3 shirts and 2 pairs of shorts. How many different outfits can you make? Draw 3 branches for the shirts. From each shirt, draw 2 branches for the shorts. Then count the ends. There are 6. You could also multiply. 3 × 2 = 6.
+
+What if you have 2 hats as well? Each of the 6 ends splits in two, so you have 12 outfits. That is almost two weeks without wearing the same thing!
+
+Scientists use trees like this to tell what kind of animal or plant they have found. "Does it have a backbone? Does it have feathers? Can it fly?" Each answer takes you down another branch, until there is only one animal left.
+
+Hassan puts his blocks into eight small bags. Then he finds one more block under the bed. It is large, blue and square. He looks at his tree, and he follows it with his finger. Blue, large, square. He knows just which bag it goes in.
+
+Next, he will sort his socks. He may need a bigger piece of paper.
+* diagram = a drawing that explains something
+* branches = parts that grow or split off from a main part
+* sort = to put things into groups
+* round = shaped like a ball or a circle
+* choices = things that you can pick from
+* backbone = the row of bones down the middle of the back
+* blocks = solid pieces of wood or plastic used for building
+? What does a tree diagram do at each split? | Asks one question | Adds a new leaf | Takes away a block | Each answer leads down a different branch.
+? How many kinds of blocks does Hassan have? | Eight | Three | Six | 2 colours, 2 sizes and 2 shapes make 2 × 2 × 2.
+? How many outfits can you make with 3 shirts and 2 pairs of shorts? | 6 | 5 | 3 | Each shirt can go with either pair of shorts.
+? Why is no block in two places? | Each branch leads to just one kind | The bags are too small | He has only one block of each colour | A block cannot be both red and blue on this tree.
+? How do scientists use trees like this? | To tell what kind of animal they have found | To count the leaves in a forest | To choose what to wear | They ask one question at a time.
+& Make a tree to sort the animals dog, fish, robin and snake. What questions will you ask? | Does it have legs? If yes, does it have feathers? That splits the robin from the dog. If no, does it live in water? That splits the fish from the snake.
+
+== g3-bar-graphs | 3 | Mathematics | Patterns, coding and data | Bar graphs with a scale
+The ice cream shop wants to know which flavour people like best. For one week, the owner counts every cone. She sells 40 vanilla, 60 chocolate, 25 strawberry and 10 garlic. (The garlic was her uncle's idea.)
+
+She wants to show this on a bar graph. A bar graph uses bars to show how many. The taller the bar, the larger the number. It lets you compare things at a quick look.
+
+If she drew one square for each cone, the chocolate bar would be 60 squares tall! It would not fit on the page. So she uses a scale. A scale tells how much each square, or each line, is worth. She lets each line stand for 10 cones. Now she writes 0, 10, 20, 30, 40, 50 and 60 up the side. The chocolate bar goes up to the line for 60, and the vanilla bar goes up to the line for 40.
+
+What about strawberry? There is no line for 25. But 25 is halfway between 20 and 30, so she stops the bar in the middle.
+
+The numbers on the scale must go up by the same amount each time. If they went 0, 10, 20, 50, the bars would not be fair, and the graph would trick us. A good scale begins at zero, too. You should be careful when you see a graph that starts at a bigger number. It can make a small difference look huge.
+
+A graph needs a title, so that we know what it is about. This one is, "Cones Sold in One Week." It also needs labels. Under each bar is the name of the flavour. Beside the scale are the words, "Number of cones."
+
+What can we learn from it? Chocolate sold the most. She sold 20 more chocolate cones than vanilla ones. Chocolate and vanilla together sold 100. And garlic? The bar is so short that it looks lonely.
+
+How do you choose a scale? Look at your largest number. If it is 12, you may count by ones or twos. If it is 60, count by fives or tens. If it is 900, count by hundreds.
+
+What do you think the owner will order for next week? What would you say to her uncle?
+* graph = a drawing that shows numbers
+* scale = the numbers on a graph that show what each line is worth
+* flavour = the taste of a food
+* title = the name of a book, picture or graph
+* labels = words that tell what something is
+* compare = to look at how things are the same or different
+* chocolate = a sweet brown food made from cocoa beans
+? Why does the owner use a scale of 10? | One square for each cone would be too tall | She sold only 10 cones | Ten is her favourite number | The chocolate bar would need 60 squares.
+? Where does the strawberry bar stop? | Halfway between 20 and 30 | At the line for 20 | At the line for 30 | 25 is in the middle.
+? How many more chocolate cones than vanilla cones were sold? | 20 | 100 | 40 | 60 take away 40 is 20.
+? Which scale would not be fair? | 0, 10, 20, 50 | 0, 5, 10, 15 | 0, 100, 200, 300 | The numbers must go up by the same amount each time.
+? Why should you be careful if a scale does not begin at zero? | A small difference can look huge | The graph will be too short | The bars will have no colour | The graph could trick you.
+& You counted 14 robins, 20 crows and 6 jays. What scale would you use, and why? | I would count by twos, because all of the numbers are even, and the tallest bar would be only 10 squares.
+
+== g3-mean-mode | 3 | Mathematics | Patterns, coding and data | The mean and the mode
+Five friends went fishing. They caught 2, 5, 2, 7 and 4 fish. A man on the dock asked, "How did you do?" They could list all five numbers. But is there one number that could stand for the whole group?
+
+There is more than one way to choose it. Let us look at two of them.
+
+The first is the mode. The mode is the number that comes up most often. Look at the list again. 2, 5, 2, 7, 4. Only the 2 is there twice, so the mode is 2. The mode is easy to find, and you can use it for things that are not numbers. If most of the children in a group have brown shoes, then brown is the mode.
+
+A list may have two modes, if two things come up the same number of times. It may have no mode at all, if everything comes up just once.
+
+The second is the mean. Think of it as fair sharing. Suppose that the five friends put all of their fish in one big pail and then shared them equally. How many would each one get? First, add them up. 2 + 5 + 2 + 7 + 4 = 20. Then, divide by the number of friends. 20 ÷ 5 = 4. The mean is 4 fish each. People also call this the average.
+
+You can see it with blocks. Build five towers that are 2, 5, 2, 7 and 4 blocks high. Now move blocks from the tall towers to the short ones until they are all level. Each one will be 4 blocks high. You did not add or take away any blocks. You just made it fair.
+
+So which number would you tell the man on the dock? If you said, "Most often, we got 2," that is true. If you said, "On average, we got 4," that is true as well. But they do not sound the same! When someone gives you one number for a whole group, it is wise to ask what kind it is.
+
+Here is something odd. The mean may be a number that nobody got. If one friend caught 1 fish and another caught 5, the mean is 3. No one caught 3 fish. The mean only tells you what would be fair.
+
+Find out how many letters there are in the first names of the people in your family. What is the mode? What is the mean?
+* mode = the number or thing that comes up most often
+* mean = the number each would get if all were shared equally
+* average = another word for the mean
+* often = many times
+* fishing = trying to catch fish
+* level = flat, or all at the same height
+* equally = in the same amounts
+? What is the mode of 2, 5, 2, 7, 4? | 2 | 4 | 7 | It is the only number that comes up twice.
+? How do you find the mean? | Add them up, and divide by how many there are | Pick the biggest number | Count the one that comes up most | It is like fair sharing.
+? What is the mean of 2, 5, 2, 7 and 4? | 4 | 5 | 20 | 20 ÷ 5 is 4.
+? Can the mean be a number that nobody got? | Yes | No, never | Only if there is no mode | The mean of 1 and 5 is 3.
+? Which one can be used for the colour of shoes? | The mode | The mean | Neither one | You cannot add up colours and divide them.
+& Three friends read 3, 3 and 9 books. What are the mode and the mean? Which one tells the story better? | The mode is 3, and the mean is 5. I think the mode is better, because two of the three friends read only 3.
+
+== g3-own-data | 3 | Mathematics | Patterns, coding and data | Collecting your own data
+"Everybody loves hockey," says Noah. "No, they do not," says his sister Eve. "Lots of people like soccer." They argue all through breakfast. At last, their mother puts down her cup. "Why don't you find out?" she says.
+
+Facts that you collect are called data. You can collect data by counting, measuring or asking. When you ask many people the same question, it is called a survey.
+
+The first thing to do is to write a good question. Noah wants to ask, "Isn't hockey the best sport?" Eve shakes her head. "That is not fair. You are telling them what to say!" They think of a better one. "Which of these sports do you like to watch the most?" Then they give some choices. "Hockey, soccer, basketball, or something else." The last choice is important. If someone loves tennis, there has to be a place for it.
+
+Next, they decide whom to ask. Noah wants to ask his hockey team. But of course they will say hockey! If you ask only one kind of person, you will not get a true picture. So they go to the park, and they ask people of all ages.
+
+They need a way to keep track. Eve draws a chart and makes a small line, called a tally mark, for each answer. Every fifth mark goes across the other four. That makes it easy to count by fives.
+
+After an hour, they have asked 30 people. Hockey has 11, soccer has 12, basketball has 4, and something else has 3. They check that the numbers add up. 11 + 12 + 4 + 3 = 30. Good!
+
+So who was right? Soccer won by just one person. "That is so close that it might be different on another day," says Eve. She is wise to say so. Thirty people in one park cannot speak for the whole country.
+
+They make a bar graph, and they tape it to the fridge. Under it, Noah writes what they did, where they did it, and how many people they asked. That way, anyone can check their work.
+
+"There is one more thing that I want to know," says their mother. "Which of you likes to wash the dishes the most?" That survey does not take long at all.
+* data = facts that you collect
+* survey = asking many people the same question
+* question = something you ask
+* collect = to bring together
+* choices = things that you can pick from
+* hockey = a game played on ice with sticks and a puck
+* country = a land with its own government
+? What is a survey? | Asking many people the same question | A list of rules for a game | A kind of bar graph | It is one way to collect data.
+? What was wrong with "Isn't hockey the best sport?" | It tells people what to say | It is too long | It has too many choices | A good question is fair.
+? Why did they not ask only the hockey team? | The team would mostly say hockey | The team was too far away | The team does not like to talk | You need to ask different kinds of people.
+? How many people did they ask? | 30 | 12 | 11 | 11 + 12 + 4 + 3 = 30.
+? Why does Eve say that it might be different on another day? | Soccer won by only one person | The park is closed on other days | She wants hockey to win | A small lead can change easily.
+& Write a fair survey question. What choices would you give? | "Which fruit would you like for a snack? Apple, mango, grapes, or something else." It does not tell people what to pick.
+
+== g3-solids | 3 | Mathematics | Shape, measurement and money | Prisms and pyramids
+A tent, a cereal box, and a tomb for a king who lived more than four thousand years ago. What do they have in common? They are all solid shapes. You can walk around them, and they take up space.
+
+Flat shapes, such as squares and triangles, have length and width. Solid shapes have a third thing, which is height. That is why they are also called three-dimensional shapes, or 3D for short.
+
+Let us meet two families of solids. The first is the prisms. A prism has two ends that are the same shape and size, and flat sides that join them. A cereal box is a prism, because both ends are rectangles. A cube is a prism, too. All of its faces are squares. Many tents are prisms with a triangle at each end. If you slice a prism straight across, like a loaf of bread, each slice is the same shape as the ends.
+
+The second family is the pyramids. A pyramid has only one base, which is the part that it sits on. From the base, the sides are triangles that lean in and meet at a point at the top. The most famous pyramids were built in Egypt as tombs for kings. The base of each one is a square, and it has four sides that are triangles. The Great Pyramid was made with more than two million blocks of stone.
+
+How can you tell what kind of prism or pyramid it is? Look at the base. If the base is a triangle, it is a triangular prism or a triangular pyramid. If the base is a square, a pyramid is called a square pyramid.
+
+Some solids belong to neither family. A ball is a sphere. A can is a cylinder. An ice cream cone is a cone. They all have a part that is curved. Prisms and pyramids have only flat faces, so they will not roll away.
+
+You can build your own with straws and bits of clay. The clay goes at the corners. How many straws do you need for a square pyramid? Four for the base, and four more that go up to the point. That makes eight.
+
+Go on a hunt around your home. You will find lots of prisms. Pyramids are harder to find. Why do you think so many boxes are prisms, and hardly any are pyramids?
+* prism = a solid with two ends that are the same shape
+* pyramid = a solid with one base and sides that meet at a point
+* solid = having length, width and height
+* cylinder = a solid shaped like a can
+* triangle = a shape with three sides
+* famous = known by many people
+* height = how tall something is
+? What do the two ends of a prism look like? | They are the same shape and size | One is big, and one is a point | They are always round | Flat sides join them.
+? What shape are the sides of a pyramid? | Triangles | Circles | Squares | They lean in and meet at a point.
+? What kind of solid is a cereal box? | A prism | A pyramid | A cylinder | Both ends are rectangles of the same size.
+? Why does a prism not roll? | All of its faces are flat | It is too heavy | It has no corners | A ball and a can have a curved part.
+? How many straws do you need to build a square pyramid? | Eight | Four | Twelve | There are four for the base and four that go up to the point.
+& Why do you think so many boxes are prisms and not pyramids? | Prisms stack neatly on a shelf with no gaps. Pyramids would waste a lot of space, and things would not fit well inside.
+
+== g3-faces-edges | 3 | Mathematics | Shape, measurement and money | Faces, edges and corners
+Close your eyes and hold a small box in your hands. What can you feel? There are smooth, flat parts. There are long, sharp lines. There are pointy bits that poke your palm. Each of these has a name.
+
+The flat parts are called faces. The lines where two faces meet are called edges. The points where the edges meet are the corners. In mathematics, one corner of a solid is called a vertex, and more than one are called vertices.
+
+Let us count them on a box. It has a top and a bottom, a front and a back, and two sides. That makes 6 faces. To count the edges, begin with the 4 around the top. There are 4 around the bottom, and 4 that go up and down. That makes 12 edges. There are 4 vertices at the top and 4 at the bottom, so there are 8.
+
+Now try a square pyramid. It has 1 square face at the bottom and 4 triangles, so there are 5 faces. It has 4 edges around the base and 4 that go up to the point. That makes 8 edges. It has 4 vertices at the base and 1 at the top. That makes 5.
+
+It is easy to lose count, because you may count the same part twice. Here is a tip. Put a small sticker on each part as you count it. When every part has a sticker, you are done.
+
+Here is a surprise. For each solid, add the number of faces and the number of vertices. Then take away the number of edges. For the box, 6 + 8 = 14, and 14 take away 12 is 2. For the pyramid, 5 + 5 = 10, and 10 take away 8 is 2. It is 2 both times! It works for every prism and every pyramid. A man named Euler wrote about this almost three hundred years ago. His name sounds like "oiler."
+
+If you cut along some of the edges of a box and open it out flat, you get a shape called a net. You can see all of the faces at once. Ask if you can take apart an empty cereal box and look at it. Then see if you can fold it back up.
+
+Can you work out how many faces, edges and vertices a tent has, if it is a prism with a triangle at each end? Do not forget the floor!
+* faces = the flat parts of a solid shape
+* edges = the lines where two faces meet
+* vertex = a point where edges meet
+* vertices = more than one point where edges meet
+* corners = places where sides or edges meet
+* bottom = the lowest part
+* smooth = even, with no bumps
+? What is an edge? | A line where two faces meet | A flat part | A point | A box has twelve of them.
+? How many faces does a box have? | 6 | 8 | 12 | Top, bottom, front, back and two sides.
+? How many vertices does a square pyramid have? | 5 | 4 | 8 | There are four at the base and one at the top.
+? What is a net? | A solid that has been opened out flat | A bag for catching fish | A box with no faces | You can see all of the faces at once.
+? Faces and vertices, take away edges. What do you get for a box? | 2 | 12 | 14 | 6 + 8 is 14, and 14 take away 12 is 2.
+& Count the faces, edges and vertices of a tent with a triangle at each end. | It has 5 faces, with the floor. It has 9 edges and 6 vertices. 5 + 6 take away 9 is 2, so the rule works!
+
+== g3-congruent | 3 | Mathematics | Shape, measurement and money | Same shape, same size
+A cookie cutter comes down on the dough. Press, twist, lift. Press, twist, lift. Out come twelve stars, and each of them is just like the others. If you put one on top of another, they would match all the way around.
+
+When two shapes have the same shape and the same size, we say that they are congruent. That is a big word for a simple idea. It just means that they are a perfect match.
+
+How can you check? One way is to cut out one of the shapes and lay it on top of the other. If no part sticks out, they are congruent. Another way is to trace one on thin paper and slide the paper over the second shape. You can also measure. Two rectangles are congruent if they have the same length and the same width.
+
+Here is where many people get tricked. A shape does not change when you move it. You can slide it across the page. You can turn it upside down. You can flip it over, like a pancake. It is still congruent to the one that you began with. So if a triangle is pointing up and another one is pointing to the side, do not say no too fast. Turn your head, and look again.
+
+What about two circles, one as big as a coin and the other as big as a plate? They have the same shape, but they are not the same size. So they are not congruent. A small photo and a large copy of it are the same, too. We say that shapes like these are similar.
+
+Congruent shapes are useful. The tiles on a kitchen floor fit together because they are all the same. If you lose a piece of a wheel, the new piece has to be congruent to the old one, or the car will not run. When things are made in a factory, a worker checks that each part matches the first one.
+
+Are your two hands congruent? Put them together, palm to palm. They match very well. Now put one on top of the other, with both palms down. The thumbs stick out on different sides! You have to flip one hand over to make it match.
+
+Fold a sheet of paper in half, and cut out any shape you like through both layers. Open it up. You have made two congruent shapes with one snip.
+* congruent = having the same shape and the same size
+* match = to be the same as something else
+* measure = to find the size of something
+* similar = alike in some ways
+* cookie = a small, flat, sweet cake
+* upside = the top side of something
+* circles = perfectly round shapes
+? What does congruent mean? | The same shape and the same size | The same colour and shape | Close together | Congruent shapes match all the way around.
+? What happens to a shape when you flip it over? | It is still congruent to the first one | It gets smaller | It becomes a new shape | Moving a shape does not change its size or shape.
+? Are a small circle and a large circle congruent? | No, they are not the same size | Yes, they are both round | Yes, if they are the same colour | They have the same shape, but not the same size.
+? How can you check if two shapes are congruent? | Lay one on top of the other | Weigh them both | Count how many there are | No part should stick out.
+? Why do tiles fit together so well? | They are all the same shape and size | They are made of clay | They are very old | Congruent shapes leave no strange gaps in the pattern.
+& Find two things in your home that are congruent, and two that are the same shape but not congruent. | Two of our forks are congruent. The big pot lid and the small one are both circles, but they are not the same size.
