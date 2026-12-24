@@ -1,11 +1,17 @@
-/* The home page: the village, one view for each subject, and the parents' page.
+/* The home page: the village, one view for each folder and subject, and the parents' page.
    Views have their own address (#/math), so Back, bookmarks and links work. */
 {
-const { SUBJECTS, all, recent, icon, esc } = KL;
+const { SUBJECTS, FOLDERS, PLACES, folderOf, all, recent, icon, esc } = KL;
 const view = document.getElementById('view');
 /* How far this child is in a course, from what the course saves (see site/family.js). */
 const progress = c => { const p = Family.progress(c.id, KL.child); return p.text || p.more || ''; };
-const card = (c, hash = '') => `<li data-find="${esc(`${c.name} ${c.about} ${c.subject.name}`.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase())}"><a href="${esc(c.url + hash)}">${icon(c)}<span><strong>${c.name}</strong><small>${c.about}</small>${progress(c) ? `<small class="done">${progress(c)}</small>` : ''}</span></a></li>`;
+const flat = s => esc(s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase());
+/* full: away from its own subject's page, a school course says which grade it is for. */
+const card = (c, { hash = '', full = false, only = false } = {}) => `<li data-find="${flat(`${c.name} ${c.about} ${c.subject.name} ${folderOf(c.subject)?.name || ''}`)}"${only ? ' data-only hidden' : ''}><a href="${esc(c.url + hash)}">${icon(c)}<span><strong>${full && c.subject.in ? `${c.subject.name} ` : ''}${c.name}</strong><small>${c.about}</small>${progress(c) ? `<small class="done">${progress(c)}</small>` : ''}</span></a></li>`;
+const gradeCard = s => `<li data-find="${flat(`${s.name} ${s.about} ${folderOf(s).name}`)}"><a href="#/${s.id}">${icon({ color: s.color, icon: s.mark })}<span><strong>${s.name}</strong><small>${s.courses.length} subjects: ${s.courses.slice(0, 3).map(c => c.name).join(', ')} and more</small></span></a></li>`;
+const village = (list, cls = '') => `<div class="street${cls}"><svg class="hills" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C14 24 28 30 42 44S74 18 100 40V100H0Z" fill="var(--hill)"/><path d="M0 66C20 50 38 64 56 60S86 50 100 62V100H0Z" fill="var(--grass)"/></svg>
+    <ul class="village">${list.map(s => `<li><a href="#/${s.id}">${VILLAGE[s.id]}<span class="sign">${s.name}</span></a></li>`).join('')}</ul></div>`;
+const near = list => `<nav class="band near" aria-label="Other subjects"><ul>${list.map(x => `<li><a href="#/${x.id}" style="--c:${x.color}">${x.name}</a></li>`).join('')}</ul></nav>`;
 const cards = list => `<ul class="cards">${list.join('')}</ul>`;
 const cloud = k => `<svg class="cloud ${k}" viewBox="0 0 120 50" aria-hidden="true"><path d="M20 46a16 16 0 0 1 2-32 24 24 0 0 1 44-4 18 18 0 0 1 28 10 13 13 0 0 1 4 26z"/></svg>`;
 
@@ -13,11 +19,10 @@ function home() {
   const last = recent().slice(0, 3);
   view.innerHTML = `${FamilyPages.today()}<section class="hero"><div class="orb"></div>${cloud('a')}${cloud('b')}
     <div class="hero-top"><h1>${KL.child ? `What shall we learn, ${esc(KL.child.name)}?` : 'What shall we learn today?'}</h1></div>
-    <div class="street"><svg class="hills" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C14 24 28 30 42 44S74 18 100 40V100H0Z" fill="var(--hill)"/><path d="M0 66C20 50 38 64 56 60S86 50 100 62V100H0Z" fill="var(--grass)"/></svg>
-    <ul class="village">${SUBJECTS.map(s => `<li><a href="#/${s.id}">${VILLAGE[s.id]}<span class="sign">${s.name}</span></a></li>`).join('')}</ul></div></section>
-  ${last.length ? `<section class="band carry"><h2>Carry on</h2>${cards(last.map(r => card(all.find(c => c.id === r.id), typeof r.hash === 'string' && r.hash[0] === '#' ? r.hash : '')))}</section>` : ''}
+    ${village(PLACES)}</section>
+  ${last.length ? `<section class="band carry"><h2>Carry on</h2>${cards(last.map(r => card(all.find(c => c.id === r.id), { full: true, hash: typeof r.hash === 'string' && r.hash[0] === '#' ? r.hash : '' })))}</section>` : ''}
   <section class="band find"><div class="find-top"><h2>All courses</h2><input id="q" type="search" placeholder="Find a course" aria-label="Find a course"></div>
-    ${SUBJECTS.map(s => `<div class="row"><h3><a href="#/${s.id}">${s.name}</a></h3>${cards(s.courses.map(c => card(c)))}</div>`).join('')}
+    ${PLACES.map(s => `<div class="row"><h3><a href="#/${s.id}">${s.name}</a></h3>${cards(s.subjects ? [...s.subjects.map(gradeCard), ...s.subjects.flatMap(g => g.courses.map(c => card(c, { full: true, only: true })))] : s.courses.map(c => card(c)))}</div>`).join('')}
     <p class="none" role="status" hidden>No course matches that. Try a shorter word.</p></section>
   ${KL.child || KL.family() ? '' : FamilyPages.invite()}`;
   view.querySelector('#q').oninput = e => {
@@ -25,7 +30,7 @@ function home() {
     let shown = 0;
     view.querySelectorAll('.row').forEach(row => {
       let n = 0;
-      row.querySelectorAll('li').forEach(li => { li.hidden = !words.every(w => li.dataset.find.includes(w)); n += !li.hidden; });
+      row.querySelectorAll('li').forEach(li => { li.hidden = !words.every(w => li.dataset.find.includes(w)) || ('only' in li.dataset && !words.length); n += !li.hidden; });
       row.hidden = !n; shown += n;
     });
     view.querySelector('.none').hidden = shown > 0;
@@ -33,10 +38,20 @@ function home() {
   return '';
 }
 
+/* A building with more buildings inside, such as School. */
+function folder(f) {
+  view.innerHTML = `<section class="hero inside"><div class="orb"></div>${cloud('a')}
+    <div class="hero-top"><h1>${f.name}</h1><p>${f.about}</p></div>${village(f.subjects, ' few')}</section>
+  ${f.later ? `<section class="band"><p class="later">Coming later: ${f.later.join(', ')}.</p></section>` : ''}
+  ${near(PLACES.filter(x => x !== f))}`;
+  return f.name;
+}
+
 function subject(s) {
-  view.innerHTML = `<section class="place"><div class="in"><div class="text"><h1>${s.name}</h1><p>${s.about}</p></div>${VILLAGE[s.id]}</div></section>
+  const f = folderOf(s);
+  view.innerHTML = `<section class="place"><div class="in"><div class="text">${f ? `<a class="up" href="#/${f.id}">Back to ${f.name}</a>` : ''}<h1>${s.name}</h1><p>${s.about}</p></div>${VILLAGE[s.id]}</div></section>
   <section class="band">${cards(s.courses.map(c => card(c)))}${s.later ? `<p class="later">Coming later: ${s.later.join(', ')}.</p>` : ''}</section>
-  <nav class="band near" aria-label="Other subjects"><ul>${SUBJECTS.filter(x => x !== s).map(x => `<li><a href="#/${x.id}" style="--c:${x.color}">${x.name}</a></li>`).join('')}</ul></nav>`;
+  ${near(f ? [...f.subjects.filter(x => x !== s), ...PLACES.filter(x => x !== f)] : PLACES.filter(x => x !== s))}`;
   return s.name;
 }
 
@@ -131,9 +146,9 @@ function backup(box) {
 let route = null;
 function show() {
   const next = location.hash.replace(/^#\/?/, ''), first = route === null;
-  const s = SUBJECTS.find(x => x.id === next), [page, ...rest] = next.split('/');
+  const s = SUBJECTS.find(x => x.id === next), f = FOLDERS.find(x => x.id === next), [page, ...rest] = next.split('/');
   const title = page === 'parents' ? FamilyPages.parents(view, rest, backup) : page === 'join' ? FamilyPages.join(view, rest[0]) : page === 'who' || (next === '' && Family.askWho()) ? FamilyPages.who(view)
-    : page === 'class' && KL.child ? FamilyPages.own(view, rest[0]) || home() : s ? subject(s) : home();
+    : page === 'class' && KL.child ? FamilyPages.own(view, rest[0]) || home() : s ? subject(s) : f ? folder(f) : home();
   document.title = title ? `${title} | Kids Learning` : 'Kids Learning';
   route = next;
   if (!first) { scrollTo({ top: history.state?.y || 0, behavior: 'instant' }); if (!view.contains(document.activeElement)) view.focus({ preventScroll: true }); }

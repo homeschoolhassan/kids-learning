@@ -7,6 +7,8 @@
      icon    a name from ICONS, or one to three characters
      color   optional, when it should differ from the subject's color
      app     true for full-screen apps, which get no links at the end
+   A subject with `in: 'school'` is kept inside the School building (see FOLDERS below) and not on
+   the home page itself.
    Then put these two lines in the new page (adjust the ../ to its folder):
      in <head>:            <link rel="stylesheet" href="../site/nav.css">
      just after <body>:    <script src="../site/nav.js"></script>
@@ -16,7 +18,7 @@ if (window.KL) return;
 
 const G1 = 'Ontario-curriculum/Elementary/Grade1/', G2 = 'Ontario-curriculum/Elementary/Grade2/', G3 = 'Ontario-curriculum/Elementary/Grade3/';
 const SUBJECTS = [
-  { id: 'grade-1', name: 'Grade 1', color: '#c8402f',
+  { id: 'grade-1', in: 'school', mark: '1', name: 'Grade 1', color: '#c8402f',
     about: 'All seven Ontario curriculum subjects, taught lesson by lesson.',
     courses: [
       { id: 'g1-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G1 + 'language-grade1-guide.html', about: 'Listening, speaking, reading and writing' },
@@ -26,9 +28,8 @@ const SUBJECTS = [
       { id: 'g1-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G1 + 'arts-grade1-guide.html', about: 'Art, music, drama and dance' },
       { id: 'g1-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G1 + 'health-physical-education-grade1-guide.html', about: 'Moving, playing and staying healthy' },
       { id: 'g1-french', color: '#c8402f', name: 'French', icon: 'é', path: G1 + 'french-grade1-guide.html', about: 'First words and phrases in French' },
-    ],
-    later: ['Kindergarten', 'High school'] },
-  { id: 'grade-2', name: 'Grade 2', color: '#3d7a35',
+    ] },
+  { id: 'grade-2', in: 'school', mark: '2', name: 'Grade 2', color: '#3d7a35',
     about: 'The Ontario curriculum for Grade 2, taught lesson by lesson.',
     courses: [
       { id: 'g2-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G2 + 'language.html', about: 'Reading, spelling, sentences and stories' },
@@ -39,7 +40,7 @@ const SUBJECTS = [
       { id: 'g2-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G2 + 'health.html', about: 'Moving, eating well, staying safe and feelings' },
       { id: 'g2-french', color: '#c8402f', name: 'French', icon: 'é', path: G2 + 'french.html', about: 'Words and short sentences for every day' },
     ] },
-  { id: 'grade-3', name: 'Grade 3', color: '#0d6f8f',
+  { id: 'grade-3', in: 'school', mark: '3', name: 'Grade 3', color: '#0d6f8f',
     about: 'The Ontario curriculum for Grade 3, taught lesson by lesson.',
     courses: [
       { id: 'g3-language', color: '#1c67c4', name: 'Language', icon: 'Aa', path: G3 + 'language.html', about: 'Reading, writing, word building and grammar' },
@@ -49,8 +50,7 @@ const SUBJECTS = [
       { id: 'g3-arts', color: '#b03468', name: 'The Arts', icon: 'brush', path: G3 + 'arts.html', about: 'Dance, drama, music and visual arts' },
       { id: 'g3-health', color: '#a8560a', name: 'Health and PE', icon: 'ball', path: G3 + 'health.html', about: 'Moving well, staying safe and feeling good' },
       { id: 'g3-french', color: '#c8402f', name: 'French', icon: 'é', path: G3 + 'french.html', about: 'A head start on the French of Grade 4' },
-    ],
-    later: ['Grades 4 to 8'] },
+    ] },
   { id: 'math', name: 'Math Games', color: '#1c67c4',
     about: 'Extra practice with numbers, as games.',
     courses: [
@@ -93,6 +93,15 @@ const SUBJECTS = [
     ],
     later: ['Picture books', 'Reading log'] },
 ];
+
+/* Subjects kept together behind one building. Its drawing is in site/village.js, under the same id. */
+const FOLDERS = [
+  { id: 'school', name: 'School', color: '#c8402f', about: 'The Ontario curriculum, taught lesson by lesson.', later: ['Kindergarten', 'Grades 4 to 8', 'High school'] },
+];
+for (const f of FOLDERS) f.subjects = SUBJECTS.filter(s => s.in === f.id);
+const folderOf = s => FOLDERS.find(f => f.id === s.in) || null;
+/* What stands on the home page: each folder where its first subject is, and every other subject. */
+const PLACES = SUBJECTS.flatMap(s => { const f = folderOf(s); return !f ? [s] : f.subjects[0] === s ? [f] : []; });
 
 const svg = d => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const ICONS = {
@@ -183,7 +192,7 @@ const icon = c => `<span class="ic" style="--c:${c.color || c.subject.color}" ar
 const ICON_CSS = `.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:600 22px/1 Fredoka,Nunito,"Segoe UI",sans-serif}
 .ic svg{width:26px;height:26px}.ic b{font-weight:600}.ic b[data-n="3"]{font-size:17px}`;
 
-window.KL = { SUBJECTS, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc, raw, family, child, storeOf, openIdb, FAMILY, ACTIVE, ROLE, grownUp };
+window.KL = { SUBJECTS, FOLDERS, PLACES, folderOf, all, course, recent, homeUrl, icon, ICON_CSS, ICONS, esc, raw, family, child, storeOf, openIdb, FAMILY, ACTIVE, ROLE, grownUp };
 
 /* ---------- set up the page ---------- */
 const head = document.head;
@@ -200,7 +209,8 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;border:0;
 
 /* ---------- the bar and the menu ---------- */
 const bar = document.createElement('kl-bar');
-const s = course && course.subject;
+const s = course && course.subject, folder = s && folderOf(s);
+const links = x => `<ul>${x.courses.map(c => `<li><a href="${c.url}"${c === course ? ' aria-current="page"' : ''}>${icon(c)}${c.name}</a></li>`).join('')}</ul>`;
 bar.attachShadow({ mode: 'open' }).innerHTML = `<style>${BASE}
 nav{height:100%;display:flex;align-items:center;gap:4px;background:#16325c;padding:env(safe-area-inset-top,0px) max(10px,env(safe-area-inset-right,0px)) 0 max(10px,env(safe-area-inset-left,0px))}
 nav a,nav button{min-height:44px;display:flex;align-items:center;gap:8px;padding:0 12px;border-radius:12px;white-space:nowrap}
@@ -212,6 +222,7 @@ nav .short{display:none}nav a:not(.home){min-width:0;overflow:hidden;text-overfl
 /* filled in by site/family.js: who is learning, and the class that is on now */
 nav .kid{margin-left:auto;padding:0 10px 0 4px;flex:none}nav .kid svg{width:36px;height:36px}nav .kid~.menu{margin-left:0}
 nav .class{background:#fff;color:#16325c;font-weight:700;margin-left:auto;display:block;line-height:44px;flex:0 1 auto;min-width:0;max-width:15em;overflow:hidden;text-overflow:ellipsis}nav .class:hover{background:#eaf0f8}nav .class~.kid{margin-left:0}nav .class.on{background:#ffffff1f;color:#fff}
+@media(max-width:760px){.deep{display:none}}
 @media(max-width:640px){.now,.now-sep{display:none}nav .kid span{display:none}nav .kid{padding:0 4px}nav:has(.class) .crumb{display:none}}
 @media(max-width:480px){nav:has(.class) .home span{display:none}nav:has(.kid) .home{flex:none}}
 @media(max-width:420px){nav .wide{display:none}nav .short{display:inline}nav{gap:0}nav a,nav button{padding:0 8px;gap:6px}}
@@ -221,6 +232,8 @@ dialog[open]{animation:in .2s ease-out}@keyframes in{from{transform:translateX(4
 @media(prefers-reduced-motion:reduce){dialog[open]{animation:none}}
 .top{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 12px 8px 20px;z-index:1}
 h2{font:600 24px/1.1 Fredoka,Nunito,sans-serif}.top button{width:44px;height:44px;display:grid;place-items:center;border-radius:12px;background:#eaf0f8}.top svg{width:22px}
+details{margin:2px 0}summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 8px;border-radius:12px;cursor:pointer;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}summary:hover{background:#eaf0f8}
+summary::after{content:"";margin-left:auto;margin-right:8px;width:9px;height:9px;border:solid #4c5b78;border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .15s}details[open]>summary::after{transform:rotate(225deg)}details ul{padding-left:12px}
 section{padding:8px 12px 10px}h3 a{display:flex;align-items:center;min-height:40px;padding:0 8px;font:600 18px/1.2 Fredoka,Nunito,sans-serif;color:var(--c);border-radius:10px}h3 a:hover{text-decoration:underline}
 li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;border-radius:14px}li a:hover{background:#eaf0f8}li a[aria-current]{background:#fff0bf}
 .foot{padding:12px 20px calc(28px + env(safe-area-inset-bottom,0px))}.voice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:8px}.voice select{font:inherit;color:inherit;min-height:44px;padding:0 12px;border:2px solid #c9d6e8;border-radius:12px;background:#fff}
@@ -228,12 +241,13 @@ li a{display:flex;align-items:center;gap:12px;min-height:52px;padding:4px 8px;bo
 </style>
 <nav aria-label="Site">
   <a class="home" href="${homeUrl()}" aria-label="${course ? 'Home' : 'Kids Learning, home'}">${ICONS.home}<span>${course ? 'Home' : 'Kids Learning'}</span></a>
+  ${folder ? `<span class="sep crumb deep" aria-hidden="true">/</span><a class="crumb deep" href="${homeUrl(folder.id)}">${folder.name}</a>` : ''}
   ${s ? `<span class="sep crumb" aria-hidden="true">/</span><a class="crumb" href="${homeUrl(s.id)}">${s.name}</a><span class="sep now-sep" aria-hidden="true">/</span><span class="now" aria-current="page">${course.name}</span>` : ''}
   <button class="menu" aria-haspopup="dialog" aria-label="All courses">${ICONS.grid}<span class="wide">All courses</span><span class="short">Courses</span></button>
 </nav>
 <dialog aria-label="All courses"><div class="top"><h2>All courses</h2><button aria-label="Close">${ICONS.close}</button></div>
-${SUBJECTS.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3><ul>${x.courses.map(c =>
-  `<li><a href="${c.url}"${c === course ? ' aria-current="page"' : ''}>${icon(c)}${c.name}</a></li>`).join('')}</ul></section>`).join('')}
+${PLACES.map(x => `<section style="--c:${x.color}"><h3><a href="${homeUrl(x.id)}">${x.name}</a></h3>${x.subjects ? x.subjects.map(g =>
+  `<details${g === s ? ' open' : ''}><summary>${g.name}</summary>${links(g)}</details>`).join('') : links(x)}</section>`).join('')}
 <p class="foot"><label class="voice">Reading voice <select><option value="woman">Voice 1 (woman)</option><option value="man">Voice 2 (man)</option></select></label><a href="${homeUrl('parents')}">For parents: progress and timetable</a></p></dialog>`;
 const root = KL.barRoot = bar.shadowRoot, menu = root.querySelector('dialog');
 root.querySelector('.menu').onclick = () => { menu.showModal(); const c = menu.querySelector('[aria-current]'); if (c) c.scrollIntoView({ block: 'center' }); };
