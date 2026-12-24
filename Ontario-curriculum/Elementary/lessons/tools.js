@@ -254,6 +254,20 @@
     fresh();
   }];
 
+  LAB.gridmap = ['🗺️ Find it on the map', function (box) {
+    var THINGS = ['🏫', '🏥', '🌳', '🏠', '⛪', '🕌', '🏪', '🚉'], W = 5, H = 4, goal, right = 0, ask = el('p', 'g1-now', '', box), pic = el('div', '', null, box), say = out(box), row = el('div', 'g1-opts', null, box);
+    function fresh() {
+      var spots = shuffle(Array.from({ length: W * H }, function (x, i) { return i; })).slice(0, 5), things = shuffle(THINGS).slice(0, 5);
+      goal = things[0];
+      redraw(pic, 'map:' + W + ',' + H + ';' + things.map(function (t, i) { return t + '=' + (spots[i] % W + 1) + ',' + (Math.floor(spots[i] / W) + 1); }).join(';'));
+      ask.textContent = 'What is in square ' + 'ABCDE'[spots[0] % W] + (Math.floor(spots[0] / W) + 1) + '?';
+      say.textContent = 'Go across to the letter. Then go up to the number.';
+      row.textContent = '';
+      shuffle(things).forEach(function (t) { button(t, function () { if (t !== goal) { G1.wrong(this); say.textContent = 'Not that one. Letter first, then number.'; return; } right++; say.textContent = '🎉 Yes! You have found ' + right + '.'; [].forEach.call(row.children, function (b) { b.disabled = true; }); again(fresh); }, row); });
+    }
+    fresh();
+  }];
+
   LAB.spell = ['🐝 Hear it and spell it', function (box, arg) {
     var words = shuffle(arg.split(',')), at = 0, tries = 0, right = 0, say = out(box, 'Press the speaker. Then type the word you hear.'), row = el('div', 'kl-row', null, box);
     button('🔊 Say the word', hear, row, 'kl-btn-2');
