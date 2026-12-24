@@ -94,7 +94,7 @@ const values = o => Object.values(o || {});
 const COURSES = {
   iqra(r) { const d = r('iqra-path-v1'), k = d?.kids?.find(x => x.id === d.active) || d?.kids?.[0]; return { ...of(values(k?.lessons).filter(x => x.passed).length, 61, 'lessons'), more: some(k?.stars, 'star') }; },
   'islamic-studies'(r) { const l = values(r('islamic-studies-v1')?.lessons).filter(x => x.stars); return { ...of(l.length, 69, 'lessons'), more: some(l.reduce((a, x) => a + x.stars, 0), 'star') }; },
-  noor(r) { const n = values(r('noorpath.v1')?.units).reduce((a, u) => a + (u.placed ? 3 : Math.min(3, (u.days || []).length)), 0); return of(n, 243, 'stars'); },
+  noor(r) { const n = values(r('noorpath.v1')?.units).reduce((a, u) => a + (u.placed ? 3 : Math.min(3, (u.days || []).length)), 0); return { more: some(n, 'star') }; },
   beep(r) { return of(values(r('beep-ai-adventure-v1')?.done).filter(Boolean).length, 9, 'stickers'); },
   grammar(r) { const g = r('gq_state'); return { ...of(values(g?.topicProgress).filter(t => t.bestScore >= 80).length, 11, 'topics'), more: some(g?.totalStars, 'star') }; },
   multiplication(r) { const m = r('multiplication-adventure-v1'); return { ...of(values(m?.tables).filter(n => n >= 11).length, 12, 'times tables'), more: some(m?.stars, 'star') }; },
