@@ -62,35 +62,48 @@ async function playRange(src, from, to, tick) {
   });
 }
 
-// When each word and letter is recited, for Al-Fatiha and Juz Amma: { "112:1": [[start, end, [[letter, time], ...]], ...] }.
-// Measured from the recording itself. Letters are left out where the measurement was not sure (see README).
-let timing = null, rules = null;
+// When each word and letter is recited: { "ayah": [[start, end, [[letter, time], ...], word], ...] } for each surah in data/t.
+// Measured from the recording itself (see README). Letters are 0 or missing where the measurement was not sure. The word's
+// number is there only where Husary goes back and says some words again; everywhere else the words are in order.
+const times = new Map();
+let rules = null;
 const getJSON = path => fetch(path).then(r => { if (!r.ok) throw Error(path); return r.json(); });
-export const getTiming = () => (timing ||= getJSON('data/timing.json').catch(() => ({})));
+export const getTiming = async c => {
+  if (!times.has(c)) times.set(c, getIndex().then(i => (i.timed || []).includes(c) ? getJSON(`data/t/${String(c).padStart(3, '0')}.json`) : {}).catch(() => { times.delete(c); return {}; }));
+  return times.get(c);
+};
 export const getRules = () => (rules ||= getJSON('data/rules.json'));
 
+// visits: the words in the order he says them. checked: whether the times were measured. If not, they are the times that
+// Quran.com publishes: near enough to play a word, but nothing on the screen follows them.
 async function wordTimes(c, n) {
-  const [s, t] = await Promise.all([getSurah(c), getTiming()]), v = s.v[n - 1];
-  return { src: s.audio, v, words: t[`${c}:${n}`] || v.w.map((_, i) => { const g = v.sg.find(x => x[0] === i + 1); return g ? [g[1], g[2]] : null; }) };
+  const [s, t] = await Promise.all([getSurah(c), getTiming(c)]), v = s.v[n - 1], own = t[n];
+  const visits = own ? own.map((x, i) => ({ w: x[3] || i + 1, start: x[0], end: x[1], letters: x[2] || null })) : v.sg.map(g => ({ w: g[0], start: g[1], end: g[2], letters: null }));
+  return { src: s.audio, v, visits, checked: !!own };
 }
-export const hasLetters = async (c, n, w) => !!(await wordTimes(c, n)).words[w - 1]?.[2];
+export const hasLetters = async (c, n, w) => !!(await wordTimes(c, n)).visits.findLast(x => x.w === w)?.letters;
+export const isTimed = async (c, n) => (await wordTimes(c, n)).checked;
 
 // Husary recites words from..to (1-based) of an ayah. at(word, letter) follows him: the word he is saying, and
-// the last letter he has reached, or -1 where only the word is known. at(0) when he stops.
+// the last letter he has reached, or -1 where only the word is known. at(-1) where only the ayah is known. at(0) when he stops.
 export async function playWords(c, n, { from = 1, to = 0, rate = 1, at } = {}) {
   stop(); const mine = token;
-  const { src, v, words } = await wordTimes(c, n);
+  const { src, v, visits, checked } = await wordTimes(c, n);
   if (mine !== token) return false;
-  to ||= words.length;
-  const first = words[from - 1], last = words[to - 1];
-  const start = first ? Math.max(0, first[0] - 40) : v.a[0], end = last ? last[1] + (to === words.length ? 120 : 20) : v.a[1];
-  let w0 = -1, l0 = -2;
-  const tick = at && (ms => {
-    let w = 0; for (let i = from - 1; i < to; i++) if (words[i] && ms >= words[i][0] - 30) w = i + 1;
-    if (!w) return;
-    let l = -1; for (const [u, t] of words[w - 1][2] || []) if (ms >= t) l = u;
-    if (w !== w0 || l !== l0) { w0 = w; l0 = l; at(w, words[w - 1][2] ? l : -1); }
+  const count = v.w.length; to ||= count;
+  const all = from === 1 && to === count;
+  let b = visits.findLastIndex(x => x.w === to), a = b < 0 ? -1 : visits.findLastIndex((x, i) => i <= b && x.w === from);
+  if (all) { a = 0; b = visits.length - 1; }
+  const list = a >= 0 ? visits.slice(a, b + 1) : [];
+  const start = !list.length || (all && !checked) ? v.a[0] : Math.max(0, list[0].start - 40);
+  const end = !list.length || (all && !checked) ? v.a[1] : list.at(-1).end + (b === visits.length - 1 ? 120 : 20);
+  let w0 = -9, l0 = -9;
+  const tick = at && checked && (ms => {
+    const x = list.findLast(x => ms >= x.start - 30); if (!x) return;
+    let l = -1; for (const [u, t] of x.letters || []) if (ms >= t) l = u;
+    if (x !== w0 || l !== l0) { w0 = x; l0 = l; at(x.w, l); }
   });
+  if (at && !checked) at(-1, -1);
   el.defaultPlaybackRate = el.playbackRate = rate; el.preservesPitch = true;
   const ok = await playRange(src, start, end, tick);
   el.defaultPlaybackRate = el.playbackRate = 1;
