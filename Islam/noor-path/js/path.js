@@ -1,6 +1,5 @@
 // The whole path: stages, and the steps in each. A step's id never changes, because progress is saved under it.
 import { stars, state } from './store.js';
-import { PORTIONS, NAMES } from './portions.js';
 
 const LETTER_PAIRS = ['اب', 'تث', 'جح', 'خد', 'ذر', 'زس', 'شص', 'ضط', 'ظع', 'غف', 'قك', 'لم', 'نه', 'وي', 'ء'];
 const letters = LETTER_PAIRS.map((l, i) => ({ id: 'l' + (i + 1), kind: 'letters', title: 'Letters ' + (i + 1), ar: [...l].join(' '), letters: [...l] }));
@@ -48,14 +47,6 @@ export const STAGES = [
   { id: 'amma', title: 'Sky of Juz Amma', about: 'Read it all, with tajwid', icon: '🌌', color: '#5B4BB5', steps: [
     [104, 'Al-Humazah'], [102, 'At-Takathur'], [101, 'Al-Qariah'], [100, 'Al-Adiyat'], [99, 'Az-Zalzalah'], [98, 'Al-Bayyinah'], [97, 'Al-Qadr'], [96, 'Al-Alaq'], [95, 'At-Tin'], [94, 'Ash-Sharh'], [93, 'Ad-Duha'], [92, 'Al-Layl'], [91, 'Ash-Shams'], [90, 'Al-Balad'], [89, 'Al-Fajr'], [88, 'Al-Ghashiyah'], [87, 'Al-Ala'], [86, 'At-Tariq'], [85, 'Al-Buruj'], [84, 'Al-Inshiqaq'], [83, 'Al-Mutaffifin'], [82, 'Al-Infitar'], [81, 'At-Takwir'], [80, 'Abasa'], [79, 'An-Naziat'], [78, 'An-Naba']].map(x => surah(...x)) }
 ];
-// After Juz Amma, the rest of the Quran, one juz at a time. A lantern is about a page.
-const TINT = ['#3FA66B', '#2E6FD0', '#C27A12', '#8E6CC9', '#14876A', '#B8452F'];
-export const JUZ = PORTIONS.map((list, i) => {
-  const first = NAMES[list[0][0]], last = NAMES[list.at(-1)[0]];
-  return { id: 'z' + (29 - i), juz: 29 - i, title: 'Juz ' + (29 - i), about: first === last ? first : `${first} to ${last}`, icon: '📖', color: TINT[i % TINT.length],
-    steps: list.map(([c, from, to]) => ({ id: `p${c}.${from}`, kind: 'read', c, from, to, title: `${NAMES[c]} ${from}${to > from ? '–' + to : ''}` })) };
-});
-STAGES.push(...JUZ);
 STAGES.forEach(s => s.steps.forEach(x => { x.stage = s; }));
 export const UNITS = STAGES.flatMap(s => s.steps);
 export const unitById = id => UNITS.find(u => u.id === id);
@@ -63,8 +54,5 @@ export const unitById = id => UNITS.find(u => u.id === id);
 // A step is lit once it has a star, after a second go, or when the child started further on.
 export const isLit = id => { const u = state().units[id]; return !!u && (stars(id) > 0 || u.goes >= 2 || !!u.skipped); };
 export const nextStep = () => UNITS.find(u => !isLit(u.id)) || null;
-// Once a child knows the letters and signs, every juz is open, each from its first page that is still dark.
-export const canRead = () => STAGES[2].steps.every(u => isLit(u.id));
-export const nextIn = stage => stage.steps.find(u => !isLit(u.id)) || null;
-export const isOpen = u => isLit(u.id) || u === nextStep() || (u.kind === 'read' && canRead() && u === nextIn(u.stage));
+export const isOpen = u => isLit(u.id) || u === nextStep();
 export const knownLetters = () => { const l = letters.filter(u => isLit(u.id)).flatMap(u => u.letters); return l.length > 3 ? l : ['ا', 'ب', 'ت', 'ث']; };

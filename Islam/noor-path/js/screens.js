@@ -2,7 +2,7 @@ import { el, glyph } from './games.js';
 import { h, ICON, HILAL, toast, stopAll, starsHTML, esc } from './ui.js';
 import { play, leave, lantern } from './play.js';
 import { roundsFor, chunk, checkFor, PLAY } from './rounds.js';
-import { STAGES, JUZ, UNITS, unitById, isLit, isOpen, nextStep, nextIn, canRead } from './path.js';
+import { STAGES, UNITS, unitById, isLit, isOpen, nextStep } from './path.js';
 import * as store from './store.js';
 import * as audio from './audio.js';
 import { say } from './sound.js';
@@ -20,38 +20,26 @@ export function pathScreen(view) {
   const hello = next ? 'hello' : 'all_lit';
   const hero = el('button', { class: 'hero', type: 'button', onclick: () => next ? go('#step/' + next.id) : go('#play') },
     el('span', { class: 'moon', html: HILAL }), el('span', { class: 'hero-t' }, el('b', { text: name ? `Salaam, ${name}!` : 'Salaam!' }), el('span', { text: next ? next.title : 'You lit every lantern' })),
-    next ? glyph(next.c ? '' : next.ar, 'hero-ar') : null, el('span', { class: 'cta big', html: ICON.play + '<span>Play</span>' }));
-  if (next?.c) audio.getIndex().then(i => { hero.querySelector('.hero-ar').textContent = i.surahs[next.c - 1].ar; });
+    next ? glyph(next.kind === 'surah' ? '' : next.ar, 'hero-ar') : null, el('span', { class: 'cta big', html: ICON.play + '<span>Play</span>' }));
+  if (next?.kind === 'surah') audio.getIndex().then(i => { hero.querySelector('.hero-ar').textContent = i.surahs[next.c - 1].ar; });
   view.append(el('div', { class: 'night' }, hero, el('button', { class: 'ear', type: 'button', 'aria-label': 'Hear Hilal', html: ICON.spk, onclick: () => say(hello, next && 'tap_lantern') })));
-  // The place after this one is always drawn too, so nobody thinks that the path is over.
-  const places = STAGES.filter(s => !s.juz), here = places.findIndex(s => s.steps.includes(next));
-  places.forEach((s, k) => {
-    const lit = s.steps.filter(u => isLit(u.id)).length, far = !lit && k !== here, soon = far && k === here + 1;
-    const sec = el('section', { class: 'stage' + (far ? ' far' : '') + (soon ? ' soon' : ''), style: { '--c': s.color } }, el('div', { class: 'place' }, el('span', { class: 'pic', 'aria-hidden': 'true', text: s.icon }), el('div', {}, soon && el('small', { text: 'Next place' }), el('h2', { text: s.title }), el('p', { text: s.about })),
-      far ? el('button', { class: 'pillb', type: 'button', 'aria-label': 'Start at ' + s.title, onclick: () => check(view, s) }, 'Start here') : el('span', { class: 'tally', text: `${lit} of ${s.steps.length}` })));
-    if (!far || soon) sec.append(road(s, next, k));
+  STAGES.forEach((s, k) => {
+    const lit = s.steps.filter(u => isLit(u.id)).length, here = s.steps.includes(next), far = !lit && !here;
+    const head = el('div', { class: 'place' }, el('span', { class: 'pic', 'aria-hidden': 'true', text: s.icon }), el('div', {}, el('h2', { text: s.title }), el('p', { text: s.about })), far ? el('button', { class: 'pillb', type: 'button', 'aria-label': 'Start at ' + s.title, onclick: () => check(view, s) }, 'Start here') : el('span', { class: 'tally', text: `${lit} of ${s.steps.length}` }));
+    const sec = el('section', { class: 'stage' + (far ? ' far' : ''), style: { '--c': s.color } }, head);
+    if (!far) {
+      const road = el('div', { class: 'road' });
+      s.steps.forEach((u, i) => {
+        const on = isLit(u.id), now = u === next, lamp = lantern(on), n = store.stars(u.id);
+        const b = el('button', { class: 'stop' + (on ? ' on' : now ? ' now' : ' shut'), type: 'button', 'data-id': u.id, style: { '--x': Math.round(Math.sin((i + k) * 1.05) * 100) / 100 }, 'aria-label': `${u.title}${on ? `, ${n} of 3 stars` : now ? ', next' : ', not open yet'}`, onclick: () => isOpen(u) ? go('#step/' + u.id) : say('locked') },
+          lamp, el('span', { class: 'lbl' }, u.kind === 'surah' ? null : glyph(u.ar), el('b', { text: u.title }), on ? h(starsHTML(n)) : null));
+        road.append(b);
+      });
+      sec.append(road);
+    }
     view.append(sec);
   });
-  const open = canRead();
-  view.append(el('section', { class: 'whole-q' }, el('h2', { text: 'The whole Quran' }), el('p', { text: open ? 'Pick any juz. Each lantern is about a page.' : 'After the letters and signs, every juz opens.' }),
-    el('div', { class: 'juzgrid' }, ...JUZ.map(s => { const lit = s.steps.filter(u => isLit(u.id)).length; return el('button', { class: 'juz' + (s.steps.includes(next) ? ' now' : '') + (open ? '' : ' shut'), type: 'button', style: { '--c': s.color, '--w': lit / s.steps.length }, onclick: () => open ? go('#juz/' + s.juz) : say('locked') }, el('b', { text: s.title }), el('span', { text: s.about }), el('small', { text: lit ? `${lit} of ${s.steps.length} lit` : `${s.steps.length} lanterns` }), el('i', { class: 'bar' })); }))));
   requestAnimationFrame(() => { const n = view.querySelector('.stop.now'); if (n && UNITS.indexOf(next) > 5) n.scrollIntoView({ block: 'center' }); });
-}
-
-function road(s, next, k = 0) {
-  return el('div', { class: 'road' }, ...s.steps.map((u, i) => {
-    const on = isLit(u.id), now = u === next, n = store.stars(u.id);
-    return el('button', { class: 'stop' + (on ? ' on' : now ? ' now' : ' shut'), type: 'button', 'data-id': u.id, style: { '--x': Math.round(Math.sin((i + k) * 1.05) * 100) / 100 }, 'aria-label': `${u.title}${on ? `, ${n} of 3 stars` : now ? ', next' : ', not open yet'}`, onclick: () => isOpen(u) ? go('#step/' + u.id) : say('locked') },
-      lantern(on), el('span', { class: 'lbl' }, u.ar ? glyph(u.ar) : null, el('b', { text: u.title }), on ? h(starsHTML(n)) : null));
-  }));
-}
-export function juzScreen(view, n) {
-  const s = JUZ.find(s => s.juz === n); if (!s || !canRead()) return go('#path');
-  const next = nextIn(s), at = JUZ.indexOf(s), side = i => JUZ[i] ? el('button', { class: 'pillb', type: 'button', onclick: () => go('#juz/' + JUZ[i].juz) }, JUZ[i].title) : el('span');
-  view.innerHTML = '';
-  view.append(el('div', { class: 'juzbar' }, el('button', { class: 'mini', type: 'button', 'aria-label': 'Back to the path', html: ICON.back, onclick: () => go('#path') }), el('div', {}, el('h1', { text: s.title }), el('p', { text: s.about })), next && el('button', { class: 'cta', type: 'button', html: ICON.play + '<span>Play</span>', onclick: () => go('#step/' + next.id) })),
-    road(s, next), el('div', { class: 'juzbar' }, side(at - 1), side(at + 1)));
-  requestAnimationFrame(() => { const e = view.querySelector('.stop.now'); if (e && s.steps.indexOf(next) > 2) e.scrollIntoView({ block: 'center' }); });
 }
 
 function startScreen(view) {
@@ -79,22 +67,18 @@ async function check(view, stage) {
 // ---------- one step ----------
 export async function stepScreen(view, id) {
   const u = unitById(id); if (!u) return go('#path');
-  if (!isOpen(u)) return go('#path');
-  const part = u.c ? await busy(view, () => chunk(u)) : null; if (u.c && !part) return;
-  const rounds = await busy(view, () => roundsFor(u, part)); if (!rounds || !location.hash.endsWith(id)) return;
-  const wasLit = isLit(id), home = u.stage.juz ? '#juz/' + u.stage.juz : '#path';
-  const again = () => { if (part) { store.state().at[id] = part.at; store.save(); } stepScreen(view, id); };
-  play(view, { id, rounds, exit: () => go(home), result: ({ right, total }) => {
+  const part = u.kind === 'surah' ? await busy(view, () => chunk(u.c)) : null; if (u.kind === 'surah' && !part) return;
+  const rounds = await busy(view, () => roundsFor(u, part?.ayat)); if (!rounds || !location.hash.endsWith(id)) return;
+  const wasLit = isLit(id);
+  play(view, { id, rounds, exit: () => go('#path'), result: ({ right, total }) => {
     store.markDone('lesson');
     if (part) {
-      part.ayat.forEach(n => { store.state().readDone[`${u.c}:${n}`] ||= store.today(); });
-      if (part.last) delete store.state().at[id]; else store.state().at[id] = part.next;
-      store.save();
-      if (!part.last) return { line: 'good2', note: `${u.title}: ${part.next} of ${part.of} parts done`, next: { label: 'Go on', go: () => stepScreen(view, id) }, again };
+      part.ayat.forEach(n => { store.state().readDone[`${u.c}:${n}`] ||= store.today(); }); store.save();
+      if (!part.last) return { line: 'good2', note: `${u.title}: ayah ${part.ayat.at(-1)} of ${part.count}`, next: { label: 'Next ayat', go: () => stepScreen(view, id) }, again: () => stepScreen(view, id) };
     }
     store.recordUnitScore(id, right, total);
-    const lit = isLit(id), n = u.stage.juz ? nextIn(u.stage) || nextStep() : nextStep();
-    return { lit, stars: store.stars(id), line: !lit ? 'nearly_lit' : u.kind === 'surah' ? 'surah_done' : wasLit ? 'lit_again' : 'lit', again,
+    const lit = isLit(id), n = nextStep();
+    return { lit, stars: store.stars(id), line: !lit ? 'nearly_lit' : part ? 'surah_done' : wasLit ? 'lit_again' : 'lit', again: () => stepScreen(view, id),
       note: lit && store.stars(id) < 3 ? 'Come back another day for the next star.' : '', next: !lit ? { label: 'Try again', go: () => stepScreen(view, id) } : n && { label: 'Next lantern', go: () => go('#step/' + n.id) } };
   } });
 }
@@ -124,10 +108,10 @@ export async function parentsScreen(view) {
   const recs = await store.listRecordings().catch(() => []), rbox = h('<div class="path"></div>'), player = new Audio();
   if (!recs.length) rbox.append(h('<div class="card muted">No recordings yet.</div>'));
   recs.slice(0, 40).forEach(r => {
-    const e = h(`<div class="card"><div class="row" style="justify-content:space-between"><b>${idx.surahs[r.c - 1].en} ${r.v}${r.words ? `, words ${r.words.join('–')}` : ''}</b><span class="pill ${r.status === 'good' ? 'pill-green' : r.status === 'again' ? 'pill-gold' : 'pill-soft'}">${r.status === 'good' ? 'Good' : r.status === 'again' ? 'Practise again' : 'New'}</span></div><div class="small muted">${esc(r.date)} · ${r.secs}s</div><div class="row" style="margin-top:8px"></div></div>`), row = e.querySelector('.row:last-child');
+    const e = h(`<div class="card"><div class="row" style="justify-content:space-between"><b>${idx.surahs[r.c - 1].en} ${r.v}</b><span class="pill ${r.status === 'good' ? 'pill-green' : r.status === 'again' ? 'pill-gold' : 'pill-soft'}">${r.status === 'good' ? 'Good' : r.status === 'again' ? 'Practise again' : 'New'}</span></div><div class="small muted">${esc(r.date)} · ${r.secs}s</div><div class="row" style="margin-top:8px"></div></div>`), row = e.querySelector('.row:last-child');
     const b = (html, fn) => { const x = h(`<button class="btn">${html}</button>`); x.onclick = fn; row.append(x); };
     b(ICON.spk + ' Child’s reading', () => { stopAll(); player.src = URL.createObjectURL(r.blob); player.play(); });
-    b(ICON.spk + ' Husary', () => { player.pause(); const [from, to] = r.words || []; audio.playWords(r.c, r.v, { from, to }); });
+    b(ICON.spk + ' Husary', () => { player.pause(); audio.playAyah(r.c, r.v); });
     b('✓ Good', async () => { r.status = 'good'; await store.updateRecording(r); parentsScreen(view); });
     b('↺ Practise again', async () => { r.status = 'again'; await store.updateRecording(r); delete st.readDone[`${r.c}:${r.v}`]; store.save(); toast('This ayah comes back in the surah’s lantern'); parentsScreen(view); });
     b('Delete', async () => { if (!confirm('Delete this recording?')) return; await store.deleteRecording(r.id); parentsScreen(view); });

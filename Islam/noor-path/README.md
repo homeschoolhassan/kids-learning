@@ -17,9 +17,9 @@ To test it on your own computer, run `python3 -m http.server` inside this folder
 
 | Tab | What it does |
 |---|---|
-| Path | 763 lanterns: 8 places from the first letter to all of Juz Amma with tajwid, then the other 29 juz, about a page at a time, until the whole Quran is read. Tap the glowing one and play |
+| Path | 81 lanterns in 8 places, from the first letter to all of Juz Amma with tajwid. Tap the glowing one and play |
 | Play | Games to play again with what the child already knows |
-| Quran | All 114 surahs, ayah by ayah or as the 604 Madani pages. The ayah stays in view while the panel at the bottom plays Husary, shows a tapped word letter by letter with its tajwid, slows down, repeats, records, or hides the words to read from memory |
+| Quran | All 604 Madani pages, by surah, juz or page. Tap a word to see it letter by letter. Tap an ayah number for Husary, the slow teacher recitation, and recording |
 | Parents | Progress, recordings to check (Good or Practise again), where to start, settings, backups |
 
 The path is in js/path.js, the games in js/games.js, which games a step has in js/rounds.js, and every spoken line in js/lines.js. A lantern lights after one good round (80% right the first time) or a second go. Its three stars come on three different days. A child who can already read starts further on after six quick questions, or a parent picks the place.
@@ -36,11 +36,7 @@ The app never judges a child's reading. The child records, then hears both readi
 
 `data/rules.json` says where each rule happens in Al-Fatiha and Juz Amma, as `[surah, ayah, word, first letter, last letter, (next word, first letter, last letter)]`. The rules were read from the marks of the mushaf, and an example was kept only where Quran.com's tajweed data has the same rule in the same word. Quran.com has no data for heavy and light letters, the two Laams or clear Noon and Meem, so those follow the marks alone, and Raa is used only where it has its own vowel.
 
-`data/t/NNN.json` says when Husary recites each word and letter of surah NNN, by ayah, as `[start, end, [[letter, time], ...], word]` in milliseconds. The word number is there only where he repeats a phrase. The times were measured from the recording with a speech model (wav2vec2-large-xlsr-53-arabic, forced alignment), and pauses were found from the loudness. Letters that were not heard clearly light together with the one before them, and where a word's letters are left out only the word lights up.
-
-`timed` in `data/index.json` lists the surahs that have such a file. In every other surah the whole ayah lights up, because its word times have not been checked against the recording. The same goes for a single ayah that is not in its surah's file. Add a surah to the list when you add its file.
-
-`js/portions.js` cuts the juz before Juz Amma into lanterns. A long ayah is read in parts, cut at the mushaf's own pause marks where there are any.
+`data/timing.json` says when Husary recites each word and letter of Al-Fatiha and Juz Amma, as `[start, end, [[letter, time], ...]]` in milliseconds. It was measured from the recording with a speech model (wav2vec2-large-xlsr-53-arabic, forced alignment), and pauses were found from the loudness. Letters that were not heard clearly light together with the one before them. In about 300 of the 2,337 words the letters are left out, and only the word lights up. Other surahs use the word times published by Quran.com.
 
 ## The tutor's voice
 
