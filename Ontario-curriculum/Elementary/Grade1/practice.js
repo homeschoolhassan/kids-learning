@@ -1,5 +1,5 @@
 /* Grade 1 practice: turns each lesson's activity and quick check into Easy, Medium and Hard questions.
-   Easy has 2 choices, Medium has 3, and Hard has 4 and asks the question a harder way.
+   Easy has 2 choices, Medium has 3, and Hard has 4.
    A question is { q, a, o, k }: the text, the right answer, all the choices, and the lesson key. */
 (function () {
   'use strict';
@@ -13,18 +13,17 @@
   function ask(q, a, others, n) { return { q: q, a: String(a), o: shuffle([String(a)].concat(pick(others, n - 1).map(String))) }; }
 
   var FROM = {
+    /* Never "does NOT fit", and never "which one fits “Not true”?": a child has to turn those around in their head.
+       A thing from a "no" or "not" group is shown by itself, and the child says which group it goes in. */
     sort: function (d, level) {
       var out = [];
       d.bins.forEach(function (bin, i) {
-        var rest = [];
-        d.bins.forEach(function (b, j) { if (j !== i) rest = rest.concat(b[1]); });
-        if (level === 1) {
-          bin[1].forEach(function (x) { out.push(ask(x + '\n' + d.ask, bin[0], d.bins.filter(function (b) { return b !== bin; }).map(function (b) { return b[0]; }), 2)); });
-        } else if (level === 2) {
-          bin[1].forEach(function (x) { out.push(ask(d.ask + '\nWhich one fits “' + bin[0] + '”?', x, rest, 3)); });
-        } else {
-          rest.forEach(function (x) { out.push(ask(d.ask + '\nWhich one does NOT fit “' + bin[0] + '”?', x, bin[1], 4)); });
-        }
+        var rest = [], names = [];
+        d.bins.forEach(function (b, j) { if (j !== i) { rest = rest.concat(b[1]); names.push(b[0]); } });
+        var plain = level > 1 && !/^(yes|true)\b|\b(not|no|false)\b|n[’']t\b/i.test(bin[0]);
+        bin[1].forEach(function (x) {
+          out.push(plain ? ask(d.ask + '\nWhich one fits “' + bin[0] + '”?', x, rest, level + 1) : ask(x + '\n' + d.ask, bin[0], names, level + 1));
+        });
       });
       return out;
     },

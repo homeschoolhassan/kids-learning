@@ -386,6 +386,34 @@ c Which fraction is more than one half? | 5/8 | 2/6 | 1/3
 3 Which fraction is closest to one whole? | 7/8 | 1/8 | 1/2 | 3/4
 g Many children think 1/8 is bigger than 1/4 because 8 is bigger than 4. Cutting real food fixes this fast.
 
+# b21 | Groups of a half, a third and a fourth | B2.7
+! You can count equal groups of a fraction, just as you count groups of a whole number.
+- Four children each eat **half** a pita. 4 groups of one half is 1/2 + 1/2 + 1/2 + 1/2.
+- Two halves make 1 whole. So four halves make **2 wholes**.
+~ table:Groups of one half,Total;1 group,one half;2 groups,1 whole;3 groups,1 and a half;4 groups,2 wholes
+- It takes 2 halves, 3 **thirds** or 4 **fourths** to make 1 whole.
+- You can divide too. How many halves are in 3 apples? Cut each apple in two and count: 6 halves.
+= What is 6 groups of one third? | It takes 3 thirds to make 1 whole. | 6 thirds is 3 thirds and 3 more thirds. | So 6 groups of one third is 2 wholes.
+= A jug holds 2 litres. How many bottles of one fourth of a litre can it fill? | 1 litre fills 4 bottles. | 2 litres fill 4 + 4 bottles. | It can fill 8 bottles.
+w one half : one of 2 equal parts
+w one third : one of 3 equal parts
+w one fourth : one of 4 equal parts. It is also called a quarter
+? Fold papers into fourths and cut them up. How many wholes can you build with 12 pieces?
+> match | Match the groups to the total | 2 groups of one half = 1 whole; 6 groups of one half = 3 wholes; 6 groups of one third = 2 wholes; 16 groups of one fourth = 4 wholes; 5 groups of one half = 2 and a half
+c 8 children each eat half an orange. How many oranges is that? | 4 | 8 | 16 > Every 2 halves make 1 whole orange.
+c How many fourths are in 1 whole? | 4 | 3 | 2
+c How many thirds can you cut from 2 pies? | 6 | 5 | 3 > Each pie makes 3 thirds, and 3 + 3 = 6.
+1 How many halves make 1 whole? | 2 | 4
+1 How many thirds make 1 whole? | 3 | 2
+1 2 children each eat half an apple. How many apples do they eat? | 1 | 2
+2 What is 4 groups of one fourth? | 1 whole | 4 wholes | One half
+2 Each lap is half a kilometre. Ana walks 10 laps. How many kilometres does she walk? | 5 | 10 | 20 > 10 halves make 5 wholes.
+2 How many halves are in 4 sandwiches? | 8 | 6 | 2 > Each sandwich makes 2 halves.
+3 A cake needs one third of a cup of oil. How many cakes can you make with 3 cups? | 9 > Each cup is enough for 3 cakes, and 3 × 3 = 9.
+3 Each guest eats one fourth of a pizza. There are 12 guests. How many pizzas do you need? | 3 > 4 guests share each pizza, and 12 ÷ 4 = 3.
+3 What is 7 groups of one half? | 3 and a half | 7 | 14 | 4 and a half > 6 halves make 3 wholes, and there is 1 half left.
+g Use real food or folded paper. Your child doesn't need a rule for multiplying fractions yet, only a picture and a count.
+
 # c1 | Patterns with numbers | C1.1, C1.3, C1.4
 ! A pattern has a rule. If you know the rule, you can say what comes next.
 - In 4, 7, 10, 13 the rule is **add 3**. The numbers are growing.
@@ -607,6 +635,32 @@ c The sun will rise tomorrow. How likely is it? | Certain | Unlikely | Impossibl
 3 A spinner has 10 equal parts and 1 is gold. Which word fits landing on gold? | Unlikely | Certain | Impossible | Equally likely
 3 You pulled red 9 times out of 10. What is the best guess about the bag? | It has more red than other colours | It has only red | It has no red | It has the same of each
 g Try real experiments. When the result doesn't match the prediction, ask why that can happen.
+
+# d6 | Would another group be the same? | D2.2
+! What is true for one group may not be true for another, so make a prediction and test it.
+- Our class counted the books they read in a week. The **mean** was 3, and the **mode** was 2.
+- Would it be the same for Grade 8? Would it be the same for a class next door?
+- Groups that are **alike** often give answers that are close. Groups that are **different** may not.
+- Say how likely it is: **impossible**, **unlikely**, **equally likely**, **likely** or **certain**. Then collect the data and see.
+= Leo asked 5 children how many pets they have: 1, 0, 1, 2, 1. Will 5 grandparents give the same mode? | The mode for the children is 1. | Leo predicts that it is unlikely to be the same. | He asks 5 grandparents: 0, 0, 1, 0, 4. | Their mode is 0. It is different, so his prediction was right. | Look at the means! Both totals are 5, so both means are 1. The mean can be the same when the mode is not.
+~ table:Group,Mode,Mean;Children,1,1;Grandparents,0,1
+w population : the whole group that you want to find out about
+w prediction : a careful guess about what will happen
+w mean : the number each one gets when you share the total equally
+w mode : the answer that comes up most often
+? Ask your family how many hours they sleep. Predict the mode for your friends' families. Then ask and test it.
+> sort | We asked our Grade 3 class. Will this group likely give a close answer? | Likely close: Bedtimes of another Grade 3 class; Shoe sizes of the Grade 3 class next door; Teeth lost by children in Grade 3 at another school | Likely different: Bedtimes of adults; Shoe sizes of Grade 8; Teeth lost by babies
+c Your class has a mean height of 130 cm. Which group will likely be close to that? | Another Grade 3 class | A Grade 8 class | A Kindergarten class
+c You made a prediction. What do you do next? | Collect data and test it | Tell everyone it is true | Change your class's answers
+c The mode for our class is soccer. For another class it is hockey. What does that show? | Groups can be different | Someone made a mistake | Everyone likes hockey
+1 Which group is most like a Grade 3 class? | Another Grade 3 class | A group of teachers
+1 What is a prediction? | A careful guess | A kind of graph
+2 What is the mode of 2, 4, 4, 5? | 4 | 2 | 5 > 4 comes up most often.
+2 What is the mean of 2, 3 and 4? | 3 | 4 | 9 > The total is 9, and 9 ÷ 3 = 3.
+3 Class A has a mean of 5 books. Class B read 4, 6, 5 and 5 books. Is its mean the same? | Yes, because 20 ÷ 4 = 5 | No, because 4 and 6 aren't 5 | No, because the mean is 20 | You can't tell without a graph
+3 You ask 3 children in a school of 300. Why should you be careful? | 3 children may not be like the rest | 300 is too big a number to write | You can only ask an even number | Children never tell you the truth
+3 In June, the mode for "How do you get to school?" was bike. Which month will likely give a different mode? | January | May | September | The next June > In January it is cold and there may be snow.
+g The prediction doesn't have to be right. Ask "Why do you think so?" before you collect the data, and "What surprised you?" after.
 
 # e1 | 3D objects | E1.1, E1.3
 ! We name solid objects by their faces, edges and corners.
