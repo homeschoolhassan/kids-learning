@@ -17,6 +17,7 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `site/sync.js`, `functions/api/family.js` | Keeps a family's devices in step, if a parent turns it on |
 | `site/qr.js` | Draws the square that another device scans to join |
 | `Ontario-curriculum/Elementary/Grade1/` | Grade 1 subjects, and the lesson screens that every grade uses |
+| `Ontario-curriculum/Elementary/Grade2/` | Grade 2 subjects, one file of plain-text lessons each |
 | `Ontario-curriculum/Elementary/Grade3/` | Grade 3 subjects, one file of plain-text lessons each |
 | `Ontario-curriculum/Elementary/lessons/` | Turns those lesson files into pages: pictures, hands-on tools and number questions |
 | `Supplementary/` | Math games and English |

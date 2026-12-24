@@ -170,6 +170,66 @@
     ratio: function (l) {
       var k = one([2, 5, 10]), n = rnd(2, l === 1 ? 4 : 9), t = one([['cup of rice', 'cups of water', 2], ['bike', 'wheels', 2], ['hand', 'fingers', 5], ['nickel', 'pennies', 5], ['dime', 'pennies', 10], ['box', 'crayons', 10]].filter(function (x) { return x[2] === k; })), why = n + ' × ' + k + ' = ' + n * k, q = 'There ' + (k === 1 ? 'is ' : 'are ') + k + ' ' + t[1] + ' for every ' + t[0] + '. How many ' + t[1] + ' for ' + n + '?';
       return l === 3 ? type(q, n * k, why) : ask(l, q, n * k, [n + k, (n + 1) * k, (n - 1) * k, n], why);
+    },
+
+    /* ---------- Grade 2 ---------- */
+    /* Facts to 20, such as 8 + 7 and 15 − 8. */
+    facts: function (l) {
+      var a = rnd(2, 10), b = rnd(2, 10), s = a + b;
+      if (l === 1 ? s > 12 : s < 9) return null;
+      var minus = rnd(0, 1), x = minus ? s : a, y = minus ? a : b, ans = minus ? b : s, sign = minus ? ' − ' : ' + ', why = minus ? 'Think: ' + a + ' + ' + b + ' = ' + s + '.' : a === b ? 'This is a double.' : Math.abs(a - b) === 1 ? 'Double ' + Math.min(a, b) + ' and add 1.' : 'Check: ' + s + ' − ' + b + ' = ' + a + '.';
+      if (l === 3) return rnd(0, 1) ? type(x + sign + y + ' = ?', ans, why) : type((minus ? x : '____') + sign + (minus ? '____' : y) + ' = ' + (minus ? ans : s), a, why);
+      return ask(l, x + sign + y + ' = ?', ans, near(ans, [1, 2, 3]), why);
+    },
+    /* Adding and taking away to 100. */
+    hundred: function (l, kind) {
+      var minus = kind === 'sub', a = rnd(l === 1 ? 11 : 14, 88), b = rnd(l === 1 ? 2 : 11, l === 1 ? 30 : 75), trade = minus ? a % 10 < b % 10 : a % 10 + b % 10 > 9, ans = minus ? a - b : a + b;
+      if (ans < 3 || ans > 100 || (l === 1 && trade) || (l === 3 && !trade)) return null;
+      var why = minus ? 'Check by adding: ' + ans + ' + ' + b + ' = ' + a + '.' : 'Tens first, then ones. Then put them together.', q = a + (minus ? ' − ' : ' + ') + b + ' = ?';
+      if (l < 3) return ask(l, q, ans, near(ans, [1, 10, 2]), why);
+      return rnd(0, 1) ? type(q, ans, why) : minus ? type(one(NAMES) + ' has ' + a + ' cards and gives away ' + b + '. How many cards are left?', ans, a + ' − ' + b + ' = ' + ans) : type(one(NAMES) + ' has ' + a + ' shells and finds ' + b + ' more. How many shells now?', ans, a + ' + ' + b + ' = ' + ans);
+    },
+    /* Counting to 200 by the numbers in bys. */
+    count: function (l, bys) {
+      var b = one(bys.split(',').map(Number)), k = rnd(0, 200 / b - 3), len = Math.min(5, 200 / b - k + 1), s = [], back = l === 3 && rnd(0, 1);
+      while (s.length < len) s.push(b * (k + s.length));
+      if (back) s.reverse();
+      var hole = l < 2 ? len - 1 : rnd(1, len - 1), a = s[hole], q = 'Count ' + (back ? 'back ' : '') + 'by ' + b + 's. What number is missing?\n' + s.map(function (x, i) { return i === hole ? '____' : x; }).join(', ');
+      return l === 3 ? type(q, a, 'Each number is ' + b + (back ? ' less.' : ' more.')) : ask(l, q, a, near(a, [b / 5 > 1 ? 5 : 1, 10, b * 2]), 'Each number is ' + b + ' more.');
+    },
+    even: function (l) {
+      var n = rnd(l === 1 ? 1 : 11, l === 1 ? 20 : 99), odd = n % 2, why = 'Look at the ones: ' + n % 10 + ' is ' + (n % 10 % 2 ? 'odd' : 'even') + '.';
+      if (l === 1) return ask(1, 'Is ' + n + ' even or odd?', odd ? 'odd' : 'even', [odd ? 'even' : 'odd'], why);
+      if (l === 3 && rnd(0, 1)) return type('What is the next ' + (odd ? 'odd' : 'even') + ' number after ' + n + '?', n + 2, 'Skip one number each time.');
+      var o = []; while (o.length < l) { var x = rnd(11, 99); if (x % 2 !== odd && o.indexOf(x) < 0) o.push(x); }
+      return ask(l, 'Which number is ' + (odd ? 'odd' : 'even') + '?', n, o, why);
+    },
+    groups: function (l) {
+      var n = rnd(2, 5), t = l === 1 ? rnd(2, 4) : one([2, 3, 4, 5, 10]), p = n * t, sum = Array(n + 1).join(' + ' + t).slice(3);
+      if (l === 1) return ask(1, 'How many dots are there in all?', p, [p + t, p - 1, n + t].filter(function (x) { return x !== p; }), sum + ' = ' + p, 'groups:' + n + 'x' + t);
+      if (l === 2) return t > 5 ? null : ask(2, 'What does the picture show?', n + ' groups of ' + t, [n + 1 + ' groups of ' + t, n + ' groups of ' + (t + 1), n + ' and ' + t].filter(function (x) { return x !== n + ' groups of ' + t; }), sum + ' = ' + p, 'groups:' + n + 'x' + t);
+      return rnd(0, 1) ? type(n + ' bags have ' + t + ' oranges each. How many oranges are there?', p, sum + ' = ' + p) : ask(3, 'Which is the same as ' + sum + '?', n + ' groups of ' + t, [n + 1 + ' groups of ' + t, n + ' groups of ' + (t + 1), n + ' + ' + t, n - 1 + ' groups of ' + t], t + ' is there ' + n + ' times.');
+    },
+    /* Sharing up to 12 things. */
+    sharing: function (l) {
+      var k = one([2, 3, 4, 6]), each = rnd(1, Math.floor(12 / k)), p = k * each, what = one(['crackers', 'grapes', 'stickers', 'crayons', 'blocks']), why = k + ' groups of ' + each + ' make ' + p + '.';
+      if (each === 1 && l > 1) return null;
+      if (l === 1) return ask(1, 'Share ' + p + ' ' + what + ' among ' + k + ' friends. How many does each friend get?', each, [each + 1, k, p].filter(function (x) { return x !== each; }), why, 'groups:' + k + 'x' + each);
+      if (l === 2) return ask(2, 'Share ' + p + ' ' + what + ' equally among ' + k + ' friends. How many does each friend get?', each, [each + 1, each - 1, p - k, each + 2].filter(function (x) { return x !== each; }), why);
+      return type(rnd(0, 1) ? 'Put ' + p + ' ' + what + ' into groups of ' + each + '. How many groups do you make?' : 'Some friends share ' + p + ' ' + what + '. Each friend gets ' + each + '. How many friends are there?', k, why);
+    },
+    /* Coins up to 200 cents. */
+    coins: function (l) {
+      var c = [], n = rnd(2, l + 2), s = 0;
+      for (var i = 0; i < n; i++) { var v = one(l === 1 ? [5, 10] : l === 2 ? [5, 10, 25] : [5, 10, 25, 25, 100]); c.push(v); s += v; }
+      if (s > 200) return null;
+      c.sort(function (x, y) { return y - x; });
+      var pic = 'money:' + c.map(function (v) { return v >= 100 ? '$1' : v; }).join(',');
+      return l === 3 ? type('How many cents is this?', s, 'Start with the biggest coin. Then count on.', pic) : ask(l, 'How many cents is this?', s + '¢', near(s, [5, 10, 25]).filter(Boolean).map(function (x) { return x + '¢'; }), 'Start with the biggest coin. Then count on.', pic);
+    },
+    ruler: function (l) {
+      var from = l === 3 ? rnd(1, 4) : 0, n = rnd(2, 10 - from), what = one(['pencil', 'ribbon', 'key', 'leaf', 'worm']);
+      return l === 3 ? type('How many centimetres long is the ' + what + '? Look where it starts!', n, 'It goes from ' + from + ' to ' + (from + n) + '.', 'ruler:' + from + ',' + (from + n)) : ask(l, 'How long is the ' + what + '?', n + ' cm', near(n, [1, 2]).filter(Boolean).map(function (x) { return x + ' cm'; }), 'It starts at 0. Read the number at the other end.', 'ruler:0,' + n);
     }
   };
   /* The bars question that asks for a name needs the numbers it was drawn with. */
