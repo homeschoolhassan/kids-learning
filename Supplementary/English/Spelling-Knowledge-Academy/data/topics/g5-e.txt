@@ -1,0 +1,619 @@
+== g5-hundred-thousand | 5 | Mathematics | Number | Numbers to one hundred thousand
+The stadium was full. Up on the big screen, in lights as tall as a person, it said, "Tonight's crowd: 48,309."
+
+"Forty-eight, three hundred and nine," read Callista. Her uncle shook his head. "If it were that, we could all go home on one bus."
+
+A large number is easier to read if you break it into groups of three, starting from the right. The last three digits, 309, are the ones group. The next, 48, is the thousands group. So you read the first group, say "thousand", and then read the second group: forty-eight thousand, three hundred and nine. Some countries put a small space there and some put a comma. Either way, the gap is where you say the word "thousand".
+
+Each digit has a value that depends on where it is standing. In 48,309, the 4 is in the ten thousands place, so it is worth 40,000. The 8 is worth 8,000. The 3 is worth 300, the 0 holds the tens place open, and the 9 is worth 9. If you add them all up, 40,000 and 8,000 and 300 and 9, you are back where you began. That is called expanded form.
+
+Each place is ten times the one to its right. Ten ones make a ten, ten tens make a hundred, and it goes on like that. So what comes after 99,999? Every place is full. Add one more, and they all roll over, like the numbers in an old car. You get 100,000.
+
+To compare two large numbers, look first at how many digits they have. 100,000 is more than 99,999, even with all those nines, for it has six digits. If they have the same number, start at the left and look for the first place where they differ. Take 48,309 and 48,390. The ten thousands match, the thousands match, and the hundreds match. In the tens, 0 is less than 9, so 48,390 is greater.
+
+How big is a hundred thousand? If you counted out loud, one number each second, and never stopped to eat or sleep, it would take you a bit less than 28 hours. Your hair is a good way to see it, too. A person has about that many on their head.
+
+Callista looked at the man in the seat in front of them. The lights shone on the back of his neck, and on a good deal above it.
+
+"Some of us," said her uncle quietly, "have been rounded down."
+* digits = the signs from 0 to 9 that we use to write numbers
+* value = how much something is worth
+* expanded = stretched out to show each part
+* thousand = ten hundreds
+* compare = to look at which is greater or how things differ
+* stadium = a very large place for watching sports
+* rounded = changed to a number that is close and easier to use
+? How do you say 48,309? | Forty-eight thousand, three hundred and nine | Four thousand, eight hundred and thirty-nine | Forty-eight, three hundred and nine | The gap is where you say "thousand".
+? What is the 4 worth in 48,309? | 40,000 | 4,000 | 400,000 | It is in the ten thousands place.
+? What number comes after 99,999? | 100,000 | 99,910 | 1,000,000 | Every place rolls over.
+? Which is greater, 48,309 or 48,390? | 48,390 | 48,309 | They are equal | The first difference is in the tens place.
+? How do you write sixty-two thousand and five? | 62,005 | 62,500 | 6,205 | Zeros hold the hundreds and tens places open.
+& Find a number in the ten thousands, such as a town's population or a car's distance. Write it in words. | Our car has gone eighty-three thousand, two hundred and seventeen kilometres, and it sounds like it.
+
+== g5-hundredths | 5 | Mathematics | Number | Hundredths
+The race was won by a nose. In fact, it was won by less than that. The first runner crossed the line in 12.34 seconds, and the second in 12.36. Nobody in the crowd could have told you which was which. Only the camera knew.
+
+The bit after the dot is where it all happened. A decimal point separates whole things from parts of a thing. The first place to its right is for tenths. If you cut one second into ten equal parts, each is a tenth, or 0.1. The second place is for hundredths. Cut each of those tenths into ten again, and you have a hundred tiny pieces. Each is one hundredth, or 0.01.
+
+So 12.34 is 12 wholes, 3 tenths and 4 hundredths. You could also say 34 hundredths, because each of the 3 tenths is made of 10 hundredths, and that makes 30, with 4 more. You read it as "twelve and thirty-four hundredths".
+
+You use hundredths each time that you buy something. A dollar has a hundred cents, so a cent is one hundredth of a dollar. When a price is $5.07, there are 5 dollars, no dimes, and 7 cents. That zero is doing a job. It keeps the tenths place open, so that the 7 stays where it belongs. $5.70 is quite another price, as you will find if you mix them up at the till.
+
+A zero on the end does no harm at all, though. 0.5 is the same as 0.50, for five tenths and fifty hundredths are the same amount. It is like half a chocolate bar, whether you break it into 5 pieces out of 10 or 50 crumbs out of 100.
+
+A metre has a hundred centimetres, so 1.42 metres is 1 metre and 42 centimetres. A grid of ten squares by ten squares is a good way to see it all. If you colour in 34 of the small squares, you have coloured 0.34 of the whole.
+
+How long is one hundredth of a second? A bee flaps its wings about twice in that time. When you blink, it takes you at least ten of them.
+
+The runner who came second bent over with her hands on her knees. "Two hundredths," she said to her coach. "What can I do about two hundredths?"
+
+The coach thought it over. "You looked round at the clock," he said, "near the end." She stared at him. "That," he said, "is about what it costs."
+* hundredths = parts that you get when you cut a whole into one hundred equal pieces
+* tenths = parts that you get when you cut a whole into ten equal pieces
+* decimal = a number with a point that shows parts of a whole
+* point = the dot in a decimal number
+* amount = how much there is of something
+* camera = a machine that takes pictures
+* grid = lines that cross to make squares
+? What is the 4 worth in 12.34? | 4 hundredths | 4 tenths | 4 wholes | It is in the second place after the point.
+? How do you write five dollars and seven cents? | $5.07 | $5.70 | $5.7 | The zero keeps the tenths place open.
+? Which is equal to 0.5? | 0.50 | 0.05 | 5.0 | Five tenths are fifty hundredths.
+? How many centimetres are in 1.42 metres? | 142 | 14.2 | 1,420 | One metre is 100 cm, and 42 more.
+? How far behind was the second runner? | 0.02 seconds | 0.2 seconds | 2 seconds | 12.36 take away 12.34.
+& Find three decimals with hundredths in your home. What does each one measure? | The milk is $6.29, the thread is 0.25 mm, and my sister says that I am 1.38 m, with shoes.
+
+== g5-compare-decimals | 5 | Mathematics | Number | Comparing decimals
+"Mine is bigger," said Ezekiel. "Mine is 0.15, and yours is only 0.4. Fifteen is more than four."
+
+It sounded right. It sounded so right that Noa handed over the larger piece of fudge. She was halfway home before she stopped in the street and said a word that her mother does not like.
+
+When we compare whole numbers, the longer one wins. 15 beats 4. But with decimals, the length tells you nothing. What matters is where the digits are. In 0.4, the 4 is in the tenths place. In 0.15, there is only a 1 in the tenths place. One tenth is far less than four tenths, and the 5 hundredths that come after it can't make up for that.
+
+So here is the method. Line up the decimal points, one above the other. Then start at the left, and look at one place at a time. First, compare the wholes. If they are the same, compare the tenths. If those are the same, go on to the hundredths. As soon as you find a difference, stop. You have your answer.
+
+Try 3.27 and 3.3. The wholes match. In the tenths, 2 is less than 3. So 3.27 is less than 3.3, even though it has more digits.
+
+If it helps, fill up the gaps with zeros, so that both numbers have the same number of places. 0.4 turns into 0.40. Now you are comparing 40 hundredths with 15 hundredths, and nobody can fool you. Adding zeros to the end of a decimal does not change what it is worth.
+
+Money makes it easy to see. $0.40 is four dimes. $0.15 is one dime and a nickel. Which would you rather have?
+
+A number line works, too. Draw a line from 0 to 1, and mark off the tenths. 0.15 is halfway between the first mark and the second. 0.4 is a long walk farther on.
+
+This matters in real life. In sport, the lowest time wins, but the longest jump does. In medicine, a nurse who mixed up 0.5 and 0.05 would give ten times too much. That is why they always write the zero in front of the point, so that nobody misses the dot.
+
+Noa went back the next day. She had a chart, a number line and eight coins.
+
+Ezekiel listened to all of it. He turned rather red. "I have eaten it," he said.
+
+"I know," said Noa. "You owe me 0.25 of a piece of fudge. I will wait."
+* comparing = looking at which of two things is greater
+* decimals = numbers with a point that shows parts of a whole
+* length = how long something is
+* method = a way of doing something
+* difference = how much two numbers are apart
+* nickel = a coin that is worth five cents
+* medicine = something that you take when you are ill, or the work of doctors
+? Which is greater, 0.4 or 0.15? | 0.4 | 0.15 | They are equal | Four tenths beats one tenth.
+? Which is greater, 3.27 or 3.3? | 3.3 | 3.27 | They are equal | 3.30 is more than 3.27.
+? Which list goes from least to greatest? | 0.09, 0.5, 0.62 | 0.5, 0.09, 0.62 | 0.62, 0.5, 0.09 | 0.09 has no tenths at all.
+? Why can you add a zero to the end of 0.4? | It does not change its value | It makes it ten times greater | It makes it a whole number | 0.4 and 0.40 are the same.
+? Why did Noa ask for 0.25? | 0.40 take away 0.15 is 0.25 | 0.40 and 0.15 make 0.25 | A quarter was all that was left | It is the difference between the two pieces.
+& Put these in order, from least to greatest: 1.2, 1.02, 1.12, 0.99. How did you know where to start? | 0.99, 1.02, 1.12, 1.2. I looked at the wholes first, and 0.99 did not have one.
+
+== g5-add-decimals | 5 | Mathematics | Number | Adding decimals
+A soup was $4.75. A bun was $1.50. A lemonade was $2.30. Behind the counter, the machine that did the adding had just died, with a small sigh.
+
+"I can do it on paper," said the boy. He was fourteen, and it was his first day. He wrote the numbers down in a hurry, all pushed up against the right-hand side. Then he looked at the total, which was enormous, and he turned pale.
+
+Adding decimals is just like adding whole numbers, with one rule on top. Line up the points. They must stand in a straight line, one under the other, like buttons on a shirt. Then the tenths are under the tenths, and the hundredths under the hundredths, and you are adding like to like. You would not add dimes to dollars and call them all dollars.
+
+Here is how it goes. Begin at the right, with the hundredths. 5 and 0 and 0 make 5. Then the tenths: 7 and 5 and 3 make 15. That is one whole and 5 tenths, so write down the 5 and carry the 1. Then the ones: 4 and 1 and 2 make 7, and the one that you carried makes 8. Bring the point straight down. The total is $8.55.
+
+If one number is shorter, fill the gap with a zero. To add 3.6 and 1.25, think of 3.60 and 1.25. That makes 4.85. If one is a whole number, its point is hiding at the end. 7 is the same as 7.00.
+
+Subtracting works in the same way. If you pay with a ten-dollar bill, your change is 10.00 take away 8.55. You can count up. From 8.55 to 9 is 45 cents, and from 9 to 10 is a dollar. So it is $1.45.
+
+Always make an estimate first. The soup is about 5 dollars, the bun is about 1.50, and the lemonade is about 2.50, so it should be close to 9. If your answer comes out as 90, or as 900, something has slipped. An estimate is like a railing on the stairs. You may not need it, but you will be glad that it is there.
+
+The boy crossed it all out and began again, with the points in a row. "$8.55," he said.
+
+The old woman on the other side of the counter had worked it out in her head before he had found his pencil. She gave him a ten.
+
+"Keep the change," she said. "I used to teach that."
+* decimals = numbers with a point that shows parts of a whole
+* total = the whole amount when you add things together
+* estimate = a careful guess
+* subtracting = taking one number away from another
+* change = the money that you get back when you pay too much
+* counter = a long, flat surface in a shop
+* enormous = very, very large
+? What must you do before you add decimals? | Line up the points | Take out the points | Line up the last digits | Then you add like to like.
+? What is 3.6 add 1.25? | 4.85 | 1.61 | 4.31 | Think of 3.60 and 1.25.
+? What is 4.75 add 1.50? | 6.25 | 5.25 | 6.75 | The tenths make 12, so carry 1 whole.
+? You pay $10 for something that costs $8.55. What is your change? | $1.45 | $2.45 | $1.55 | Count up from 8.55.
+? What had the boy done wrong the first time? | He had lined up the right-hand edges | He had forgotten the price of the soup | He had used a pencil and not a pen | All of the points should be in a row.
+& Add up three prices from a flyer or a menu. Make an estimate first. How close was it? | I guessed $20, and it was $19.68. The difference would buy me nearly half of a pickle.
+
+== g5-two-by-two | 5 | Mathematics | Number | Two digits times two digits
+There were 24 rows of seats in the hall, and 13 seats in each row. Two hundred and ninety people had said that they were coming. "Will they fit?" asked the principal. She looked around for somebody who could tell her, and everybody looked at the floor.
+
+You could count the seats. It would take a while. Or you could multiply 24 by 13.
+
+It looks hard, so do what people have always done with a big job, and cut it up. Think of 13 as 10 and 3. Ten rows of 24 make 240. Three rows of 24 make 72. Put them together, and you have 312.
+
+You can see why it works if you draw it. Make a rectangle that is 24 long and 13 high. Now split it both ways. Cut the 24 into 20 and 4, and the 13 into 10 and 3. You have four smaller boxes. 20 times 10 is 200. 4 times 10 is 40. 20 times 3 is 60. 4 times 3 is 12. Add them all up: 200, 240, 300, 312. It is known as the area model, and there is nothing in it that you can't do in your head.
+
+The way that your grandparents write it is the same thing, packed up small. First, multiply 24 by the 3, and get 72. On the next line, multiply 24 by the 10, and get 240. That is where the zero at the end comes from. It is not magic. It is there because you are multiplying by 1 ten, not by 1. Then add the two lines.
+
+People have thought of other ways as well. In ancient Egypt, they only ever doubled. One 24 is 24, two are 48, four are 96, and eight are 192. Since 13 is 8 and 4 and 1, they added 192, 96 and 24. That makes 312 again.
+
+Before you begin, estimate. 24 is about 25, and 13 is about 12. 25 times 12 is 300. So 312 is a very likely answer, and 3,120 is not. The last digit is a good check, too. 4 times 3 is 12, so the answer has to end in a 2.
+
+"Three hundred and twelve," said a small voice. It was Mr. Adebayo, the caretaker. He had put those chairs out every June for nineteen years.
+
+"So we have 22 to spare," said the principal. "No," said Mr. Adebayo. "Two of them are broken, and I sit in one."
+* multiply = to find the total of equal groups
+* rectangle = a shape with four sides and four square corners
+* model = something that shows how a thing works
+* estimate = a careful guess
+* doubled = made twice as great
+* split = to divide into parts
+* digit = one of the signs from 0 to 9
+? What is 24 times 13? | 312 | 96 | 240 | 240 and 72 make 312.
+? How can you split 13 to make it easier? | Into 10 and 3 | Into 1 and 3 | Into 13 and 0 | Then multiply by each part.
+? What is 32 times 21? | 672 | 96 | 532 | 640 and 32 make 672.
+? Why is there a zero at the end of the second line? | You are multiplying by a ten | It is there to look neat | Zero is what is left over | 24 times 10 is 240.
+? How many chairs were really free for guests to spare? | 19 | 22 | 25 | 22 take away the 2 broken ones and 1 for Mr. Adebayo.
+& Draw an area model for 35 times 12. What are the four boxes? | 300, 50, 60 and 10. That makes 420.
+
+== g5-long-division | 5 | Mathematics | Number | Long division
+Seven friends found a jar of marbles in a garden shed. There were 952 of them. Nobody knew whose they were. "We will share them," said Lakshmi. Seven people looked at 952 marbles. It was going to be a long afternoon.
+
+They could have gone around in a circle, one for you and one for you. That does work. But it would take 136 trips. Long division is a way of dealing them out in big handfuls.
+
+Suppose that the marbles are packed as 9 bags of a hundred, 5 tubes of ten, and 2 loose ones. Start with the largest. Nine bags among 7 people is one bag each, and that uses up 7. There are 2 bags left, and you can't share those out as they are. So open them. Two bags make 20 tubes, and with the 5 that you had, there are now 25. Share those: 7 threes are 21, so each person gets 3 tubes, and 4 are left. Open them. That makes 40 loose marbles, and the 2 from before makes 42. Seven sixes are 42. Each person gets 6, and the box is empty.
+
+So each of them has one hundred, three tens and six ones. That is 136.
+
+On paper, it goes in the same order, over and over: divide, multiply, subtract, bring down. Those four words are a dance, and you do it once for each digit. Divide 7 into 9. Multiply 1 by 7. Subtract to get 2. Bring down the 5, and you have 25. That "bringing down" is the moment when you open the bags.
+
+If the first digit is too small, just take two. For 416 divided by 8, you can't give out 4 bags among 8 people, so you go straight to 41 tubes. Each gets 5, with 1 left over, and then 16 ones give 2 each. It comes to 52.
+
+Sometimes there is a bit left at the end. 100 divided by 7 is 14, with a remainder of 2. The remainder must always be less than the number that you are dividing by. If it is not, somebody could have had one more.
+
+To check, multiply. 136 times 7 is 952. It has to come back.
+
+They had just finished. There were seven neat heaps on the grass. Then the gate opened, and Lakshmi's little brother came in.
+
+He looked at the heaps, and at the seven of them. "What are we doing?" he asked. Nobody spoke for some time. 952 divided by 8 is 119.
+* division = sharing into equal groups
+* remainder = the amount that is left over after sharing
+* dealing = giving out one by one
+* loose = not tied up or packed
+* subtract = to take one number away from another
+* handfuls = the amounts that you can hold in your hands
+* friends = people whom you like and trust
+? What is 952 divided by 7? | 136 | 163 | 119 | One hundred, three tens and six ones.
+? What does "bring down" mean in the marble story? | Opening bags to make smaller groups | Putting the marbles down on the grass | Starting the whole thing over again | Two bags became 20 tubes.
+? What is 416 divided by 8? | 52 | 25 | 58 | 8 times 52 is 416.
+? What is the remainder when 100 is divided by 7? | 2 | 14 | 7 | 7 times 14 is 98.
+? How can you check a division? | Multiply the answer by the number you divided by | Add the answer to the number that you divided by | Do the whole division again from the bottom up | 136 times 7 is 952.
+& Share 365 days among 7 days of the week. What does the remainder tell you? | 52 remainder 1. So my birthday moves on by one day each year, unless there is a leap year.
+
+== g5-primes | 5 | Mathematics | Number | Prime and composite numbers
+Give a baker 12 buns and ask her to lay them out in a rectangle, and she will ask you which one. 3 rows of 4? 2 rows of 6? One long line of 12? Give her 13, and she can only sigh. They will not go into rows, whatever she does. There will be one long line, or there will be one bun left over.
+
+12 is friendly, and 13 is not.
+
+The numbers that divide exactly into another are called its factors. The factors of 12 are 1, 2, 3, 4, 6 and 12. The factors of 13 are 1 and 13, and that is all. A number that has exactly two factors, 1 and itself, is a prime number. A number with more than two is composite.
+
+The first few primes are 2, 3, 5, 7, 11, 13, 17 and 19. Notice that 2 is the only even one, because every other even number can be split into twos. What about 1? It has only one factor, itself. So it is not prime, and it is not composite, either. It is just 1.
+
+About 2,200 years ago, a Greek named Eratosthenes worked out a way to find them. Write out all of the numbers from 1 to 100. Cross out 1. Put a ring around 2, and cross out all of its multiples. Put a ring around 3, and do the same. 4 has gone already. Go on to 5, and then 7. Everything that is still standing is a prime. There are 25 of them, and the last one is 97. It is called a sieve, because the others fall through.
+
+Primes are the bricks of all the other numbers. Any composite number can be built by multiplying primes, and there is only one set of them that will do it. 12 is 2 times 2 times 3. 60 is 2 times 2 times 3 times 5. If you try it on paper, with branches, it is known as a factor tree.
+
+They never run out. Euclid proved that more than two thousand years ago. The largest one that we know of was found in 2024, and it has more than 41 million digits. When you buy something online, very large primes help to lock up the number of your card. It is easy to multiply two of them, and terribly hard to work backwards.
+
+Some insects seem to know about it. In North America, there are cicadas that stay underground for 13 years, or for 17, and then all come up at once.
+
+"Why 13?" asked the baker, when she heard. "I expect," said her son, "that they do not like to be put in rows."
+* prime = having only two factors, 1 and itself
+* composite = having more than two factors
+* factors = numbers that divide exactly into another number
+* multiples = the numbers that you get when you count by a number
+* sieve = a tool with small holes that lets some things fall through
+* even = able to be divided by two
+* backwards = in the opposite direction
+? What is a prime number? | A number with exactly two factors | A number that is always even | A number with a lot of factors | They are 1 and itself.
+? Which of these is prime? | 17 | 15 | 21 | 15 is 3 times 5, and 21 is 3 times 7.
+? Why is 1 not a prime? | It has only one factor | It is too small to count | It is an even number | It is not composite, either.
+? What is 30 made of, in primes? | 2 times 3 times 5 | 5 times 6 | 3 times 10 | 6 and 10 are not primes.
+? What is the only even prime? | 2 | 4 | 0 | Every other even number can be split into twos.
+& Is the number of your house or your age prime? Find all of its factors. | We live at 51. I thought that it was prime, but it is 3 times 17. I have been fooled for years.
+
+== g5-improper | 5 | Mathematics | Number | Improper fractions
+There is nothing rude about an improper fraction. It is only a fraction that is wearing a top that is too big for it.
+
+You know that in a fraction such as 3/4, the bottom number, the denominator, tells you how many equal parts make one whole. The top one, the numerator, tells you how many of those parts you have. Three quarters is less than one whole. But who says that you must stop at one whole? If there are two pizzas, each cut into quarters, and you take five of the pieces, then you have five quarters. We write that as 5/4.
+
+When the numerator is equal to the denominator or greater than it, the fraction is called improper. 4/4 is exactly one whole. 5/4 is one whole and a bit. 8/4 is two wholes. 9/4 is two wholes and a quarter.
+
+A number line makes it plain. Start at 0 and take steps of one quarter. One quarter, two quarters, three quarters, four quarters: that is the 1. The line does not come to an end there, so just keep walking. Five quarters is the next step.
+
+How can you tell quickly how big one is? Ask how many times the bottom goes into the top. For 17/5, five goes into 17 three times, with 2 left over. So it is 3 wholes and 2 fifths. For 20/5, it goes exactly four times, so that is simply 4.
+
+Why would anybody want to use them? Because they are easy to work with. Suppose that a recipe needs 3/4 of a cup of flour, and you want to make it three times. That is three quarters, three times over, which is nine quarters. You have only one measuring cup, and it holds a quarter. 9/4 tells you at once what to do. Scoop nine times.
+
+The word "improper" is a bit unfair, and it has been around for hundreds of years. Some teachers prefer to say "a fraction greater than one". In algebra, later on, people use them all the time and hardly ever turn them into anything else.
+
+At the party, there were four pizzas, and each had been cut into eighths. Hamza had been told that he could have "a pizza". He had eaten eight slices, and he was holding another.
+
+"That is improper," said his sister. "It is nine eighths," said Hamza, with his mouth full.
+
+"That," said his sister, "is what I said."
+* improper = when the top of a fraction is the same as the bottom or greater
+* fraction = a number that shows parts of a whole
+* numerator = the top number of a fraction
+* denominator = the bottom number of a fraction
+* quarters = four equal parts of a whole
+* equal = the same in size or number
+* recipe = steps that tell you how to cook something
+? Which of these is an improper fraction? | 7/4 | 4/7 | 1/2 | The top is greater than the bottom.
+? What is 4/4 equal to? | One whole | Four wholes | One quarter | All of the parts are there.
+? How many wholes are in 17/5? | 3, with 2 fifths left over | 2, with 3 fifths left over | 5, with 1 fifth left over | Five goes into 17 three times.
+? You need 3/4 of a cup, three times. How much is that? | 9/4 cups | 3/12 cups | 6/4 cups | Nine scoops of a quarter.
+? How many slices had Hamza taken in all? | Nine | Eight | Four | He had eaten eight and was holding one.
+& Cut some paper circles into thirds. Lay out 7/3. How many circles do you need? | Three circles, and there are two thirds that I did not use. 7/3 is 2 wholes and 1 third.
+
+== g5-mixed-numbers | 5 | Mathematics | Number | Mixed numbers
+"How long is the garden?" asked Granny, who was on the phone. "Eleven quarters of a metre," said Bertil. There was a silence. "Is that long?" said Granny.
+
+It is a perfectly correct answer, and nobody can picture it. If he had said "two and three quarters", she would have seen it at once.
+
+A mixed number is a whole number and a fraction, side by side. We write 2 3/4, and we say "two and three quarters". That "and" is important, for it means that they are added together.
+
+It is another way to write an improper fraction. To get from one to the other, you need to know how many parts make a whole. Take 11/4. Four quarters make one whole, so how many fours are there in 11? Two, and that uses up 8, with 3 left over. So 11/4 is 2 3/4. You are dividing, and the remainder goes on top.
+
+To go back, multiply. In 2 3/4, each whole is 4 quarters, so two wholes are 8 quarters. Add the other 3, and you have 11 quarters. Multiply the whole number by the bottom, and then add the top.
+
+Which should you use? For telling people things, a mixed number is best. You are 10 1/2 years old, not 21/2, though both are true. For working things out, the improper fraction is often easier. If you want to know how many quarter-metre tiles will fit along the garden path, 11/4 tells you straight away that it is 11.
+
+To compare two mixed numbers, look at the wholes first. 3 1/8 is greater than 2 7/8, no matter how grand that seven looks. If the wholes match, compare the fractions.
+
+You will meet them in kitchens, in workshops, and on rulers that are marked in inches. A piece of wood might be 5 3/8 inches long. A film may last for 1 3/4 hours, which is an hour and 45 minutes, for three quarters of 60 is 45.
+
+One warning. In algebra, when you get there, two things that are side by side are multiplied. In a mixed number, they are added. 2 3/4 is not 2 times 3/4. It is just an old habit that nobody has ever been able to break.
+
+"Two and three quarters," said Bertil. "Ah," said Granny. "So your new brother could lie down in it four times."
+
+Bertil went to look at his brother, and then he fetched the tape measure.
+* mixed = made up of two or more kinds
+* whole = complete, with nothing missing
+* improper = when the top of a fraction is the same as the bottom or greater
+* remainder = the amount that is left over after sharing
+* habit = something that is done often without thinking
+* compare = to look at which is greater or how things differ
+* correct = right
+? What does 2 3/4 mean? | 2 and 3/4 added together | 2 times 3/4 | 23 divided by 4 | The "and" is important.
+? What is 11/4 as a mixed number? | 2 3/4 | 3 1/4 | 1 1/4 | Four goes into 11 twice, with 3 left over.
+? What is 3 2/5 as an improper fraction? | 17/5 | 6/5 | 32/5 | 3 times 5 is 15, and 2 more is 17.
+? Which is greater, 3 1/8 or 2 7/8? | 3 1/8 | 2 7/8 | They are equal | Look at the wholes first.
+? How long is 1 3/4 hours? | 1 hour and 45 minutes | 1 hour and 34 minutes | 1 hour and 75 minutes | Three quarters of 60 is 45.
+& How old are you as a mixed number? Turn it into an improper fraction. | I am 10 3/4. That is 43/4, and it makes me feel ancient.
+
+== g5-fractions-decimals | 5 | Mathematics | Number | Fractions and decimals
+There were two signs in the shop window. One said, "Half off!" The other said, "Now only 0.5 of the price!" Everybody went in by the first door. Hardly anyone could say why.
+
+A fraction and a decimal are two names for one amount, just as "Elizabeth" and "Liz" may be the same person. One half and 0.5 sit on exactly the same spot on the number line.
+
+Some are easy to change, because decimals are made of tenths and hundredths. 3/10 is three tenths, so it is 0.3. 47/100 is 47 hundredths, so it is 0.47. If you can hear it, you can write it.
+
+What if the bottom number is not 10 or 100? See if you can turn it into one. For 1/2, multiply the top and the bottom by 5, and you get 5/10, which is 0.5. For 3/4, multiply both by 25. It becomes 75/100, or 0.75. For 2/5, multiply both by 2. That is 4/10, or 0.4. As long as you do the same thing to the top and the bottom, the value does not change.
+
+There is another way, and it always works. A fraction is a division that nobody has done yet. 3/4 means 3 divided by 4. If you put that into a calculator, it will tell you 0.75.
+
+Going back is easy, too. 0.6 is six tenths, or 6/10. Divide the top and the bottom by 2, and it is 3/5. 0.25 is 25/100, and that is 1/4.
+
+A few are worth knowing by heart, as you would know your friends' faces. A half is 0.5, and a quarter is 0.25. Three quarters is 0.75, a fifth is 0.2, and a tenth is 0.1.
+
+Then there are the strange ones. Divide 1 by 3, and you get 0.333, and the threes never stop. There is no last three. That is why we like to write 1/3. It is short, it is exact, and you can go home for supper.
+
+Which should you use? For sharing a pie, a fraction. For money and for measuring, decimals. When you want to compare 3/5 and 5/8, turn them both into decimals. 0.6 and 0.625. Now anyone can see it.
+
+In the shop, the owner was cross. "It is the same price!" she told her son. "Why does nobody use the other door?"
+
+He went out to look at it from the street. "Mum," he said, "nobody has ever run home shouting 'Nought point five'."
+* fraction = a number that shows parts of a whole
+* decimal = a number with a point that shows parts of a whole
+* amount = how much there is of something
+* value = how much something is worth
+* calculator = a small machine that does math
+* exact = correct in every detail
+* multiply = to find the total of equal groups
+? What is 3/10 as a decimal? | 0.3 | 0.03 | 3.10 | It is three tenths.
+? What is 3/4 as a decimal? | 0.75 | 0.34 | 0.43 | It is the same as 75/100.
+? What is 0.6 as a fraction in its simplest form? | 3/5 | 1/6 | 6/100 | 6/10, with both numbers divided by 2.
+? Which is greater, 3/5 or 5/8? | 5/8 | 3/5 | They are equal | 0.625 is more than 0.6.
+? What is odd about 1/3 as a decimal? | The threes never end | It is greater than 1 | It has no point in it | There is no last three.
+& Use a calculator to divide 1 by 9, then 2 by 9, then 3 by 9. What do you notice? Can you guess 7 by 9? | 0.111, 0.222, 0.333, all for ever. So 7 by 9 is 0.777. It works!
+
+== g5-percent | 5 | Mathematics | Number | Percent
+"I got 18 on my test," said Linnea. "I got 45," said her cousin. Their grandfather beamed at them both. "Then you must be the clever one," he said to the cousin.
+
+"Out of how many?" said Linnea.
+
+Hers was out of 20. Her cousin's was out of 50. To compare them, we need to give them the same bottom number, and the one that everybody has agreed on is 100. "Percent" comes from the Latin "per centum", which means "out of a hundred". The sign looks like a slash with a small circle on each side.
+
+So 1 percent is 1 out of 100. 50 percent is 50 out of 100, which is a half. 100 percent is all of it. On a grid of a hundred squares, 23 percent is 23 squares coloured in.
+
+Now for the tests. 18 out of 20: multiply both by 5, and that is 90 out of 100, or 90 percent. 45 out of 50: multiply both by 2, and that is 90 out of 100. They had done exactly as well as each other.
+
+A percent, a fraction and a decimal are three coats on the same back. 25 percent is 25/100, which is 0.25, and that is a quarter. 10 percent is 0.1, or one tenth. 75 percent is 0.75, or three quarters. To turn a decimal into a percent, multiply by 100. So 0.07 is 7 percent, and not 70.
+
+You will see percents everywhere. A phone tells you that it has 12 percent of its battery left. A label says that a shirt is 60 percent cotton, and the rest, 40 percent, is something else, because the parts of one whole must add up to 100. The forecast gives a 30 percent chance of rain, which means that on ten days like this one, it would rain on about three.
+
+Can you have more than 100 percent? It depends. You can't eat 120 percent of a pie. But if a puppy weighed 5 kilos last month and weighs 10 now, it is 200 percent of what it was. A coach who asks for 110 percent is only being loud.
+
+And always ask, "Percent of what?" Half of a crumb is 50 percent. So is half of a mountain.
+
+"So you are both the clever one," said their grandfather. He was very pleased. He got out his wallet to give them each a reward.
+
+"What did you get on yours?" asked Linnea. "When you were at school?" He put the wallet away again. "I was never told," he said, "out of how many."
+* percent = out of one hundred
+* compare = to look at which is greater or how things differ
+* agreed = thought the same as someone else
+* forecast = what experts say the weather will be
+* reward = something given for good work
+* battery = a small object that stores power
+* cotton = soft, white plant fibre that is made into cloth
+? What does "percent" mean? | Out of a hundred | Out of ten | Out of a thousand | It comes from Latin.
+? What is 18 out of 20 as a percent? | 90 | 18 | 38 | Multiply both numbers by 5.
+? What is 0.07 as a percent? | 7 percent | 70 percent | 0.7 percent | Multiply by 100.
+? A shirt is 60 percent cotton. How much is something else? | 40 percent | 60 percent | 100 percent | The parts add up to 100.
+? Why was 18 as good as 45? | The tests were out of different totals | The cousin had cheated on the test | The tests were on the same day | Both were 90 percent.
+& Look for three percents today. For each one, ask, "Percent of what?" | "99 percent of germs" is on the soap. It does not say which germs, or what the last one is planning.
+
+== g5-ratios | 5 | Mathematics | Number | Ratios
+Auntie Femi's orange drink was famous. It was never too strong, and it was never too weak. People had been trying for years to find out how she did it. On her eightieth birthday, she told them. "One cup of syrup," she said, "and four cups of water." There was a pause. "Is that all?" said somebody.
+
+"It is all," said Auntie Femi, "if you know what it means."
+
+It is a ratio. A ratio compares two amounts and tells you how much of one there is for each amount of the other. We say "one to four", and we can write it as 1:4.
+
+The clever part is that it does not say how much to make. If you use 1 jug of syrup and 4 jugs of water, it will taste just the same. So will 2 cups and 8, or 5 cups and 20. Those are equivalent ratios. You can multiply or divide both sides by the same number, and the taste does not change. What you must not do is add the same number to both. 1 to 4 is delicious. If you add 3 cups to each, you have 4 to 7, and it will take the skin off your teeth.
+
+The order matters. Four of syrup to one of water is made of the same numbers, and nobody would finish the glass.
+
+Take care, too, over what is being compared. In a ratio of 1 to 4, there are 5 parts in all. So the syrup is one fifth of the drink, and not one quarter. A class has 12 people who walk and 18 who take the bus. The ratio of walkers to riders is 12 to 18. Divide both by 6, and it is 2 to 3. But the walkers are 12 out of 30, which is two fifths of the class.
+
+You use ratios to mix paint, to read maps, and to make concrete. A bicycle's gears are a ratio. If the front one has 44 teeth and the back one has 11, the wheel goes around four times for each turn of the pedals.
+
+To find a missing number, look for what the other side was multiplied by. If you need 20 cups of water for the party, that is 4 times 5. So you need 1 times 5, or 5 cups of syrup.
+
+At the next family party, there were sixty people. Her nephew mixed the drink himself, with great care, in a clean dustbin.
+
+Auntie Femi took a sip. Everyone waited. "Hmm," she said. "Did I not say anything about the lemon?"
+* ratio = a way of comparing two amounts
+* equivalent = equal in value
+* syrup = a thick, sweet liquid
+* compares = looks at how two things differ or match
+* gears = wheels with teeth that turn one another
+* concrete = a mix of cement, sand and stones that sets hard
+* pedals = the parts of a bicycle that you push with your feet
+? What does a ratio of 1 to 4 tell you? | For each 1 of this, there are 4 of that | There are only 4 cups of drink in all | One of these is a quarter of the drink | It compares two amounts.
+? Which ratio is equal to 1 to 4? | 3 to 12 | 4 to 1 | 4 to 7 | Multiply both sides by 3.
+? In a drink of 1 part syrup to 4 parts water, what fraction is syrup? | One fifth | One quarter | Four fifths | There are 5 parts in all.
+? What is 12 to 18 in its simplest form? | 2 to 3 | 6 to 9 | 1 to 6 | Divide both by 6.
+? How many cups of syrup go with 20 cups of water? | 5 | 4 | 16 | Four times 5 is 20.
+& What is the ratio of spoons to forks in your kitchen drawer? Can you make it simpler? | 14 to 8, which is 7 to 4. I do not know where the forks go.
+
+== g5-rates | 5 | Mathematics | Number | Rates
+A snail can cover about 5 metres in an hour. A sneeze leaves your nose at something like 16 kilometres an hour. A cheetah can reach 100, though not for long. Your thumbnail grows at about 3 millimetres a month. All of those are rates, and all of them have a hidden line down the middle.
+
+A rate compares two amounts that are measured in different units. A ratio might compare cups with cups. A rate compares kilometres with hours, or dollars with kilograms, or words with minutes. You can spot one by the word "per", which means "for each". When a sign says 100 km/h, that slash is "per".
+
+A unit rate tells you how much there is for just one. It is the most useful kind, because it lets you compare. To find it, divide. If you walk 12 kilometres in 3 hours, then you walk 4 kilometres in each one. If 6 oranges cost $4.50, then one costs 75 cents, since 4.50 divided by 6 is 0.75.
+
+Once you have it, you can go anywhere. Ten oranges would be 10 times 75 cents, or $7.50. In 5 hours, you would walk 20 kilometres, as long as you did not get tired, and that is a large "as long as". A rate is often an average. You did not really walk at exactly 4 kilometres an hour. You stopped to tie your shoe, and you ran away from a goose.
+
+Here is a trap. You drive to your aunt's at 60 kilometres an hour, and it takes 2 hours. How far is it? 60 times 2 is 120 kilometres. How long would it take at 80? 120 divided by 80 is one and a half. Going faster takes less time, not more. It is good to stop and ask, "Does that make sense?"
+
+Rates tell us a lot about people. Your heart beats about 85 times per minute. You blink about 15 times in the same minute. When a doctor counts for 15 seconds and multiplies by 4, that is a unit rate in the making.
+
+Anoush typed at 20 words per minute. Her essay was to be 500 words long. She worked it out: 500 divided by 20 was 25 minutes. It was due at nine. So she sat down at half past eight with a plate of toast.
+
+At nine, she had 40 words. "But my rate is twenty per minute!" she said.
+
+Her mother looked over her shoulder at the page. "That is how fast you type," she said. "How fast do you think?"
+* rate = a way of comparing two amounts that have different units
+* per = for each
+* units = amounts used for measuring, such as metres or hours
+* average = what is usual, found by sharing amounts out equally
+* compare = to look at which is greater or how things differ
+* slash = a line that leans to one side
+* trap = something that is made to catch you
+? What does "per" mean? | For each | As well as | Less than | A rate often has it.
+? You walk 12 km in 3 hours. What is your unit rate? | 4 km per hour | 9 km per hour | 36 km per hour | Divide 12 by 3.
+? Six oranges cost $4.50. What does one cost? | 75 cents | 65 cents | $1.50 | 4.50 divided by 6 is 0.75.
+? It is 120 km. How long does it take at 80 km per hour? | One and a half hours | Two hours | Forty minutes | 120 divided by 80.
+? Why did Anoush run out of time? | Typing was only part of the work | Her typing had become much slower | She had multiplied and not divided | Thinking takes time, too.
+& Find a rate for yourself, such as steps, words or bites per minute. What would it be per hour? | I take 19 bites per minute. That is 1,140 bites an hour. I hope that nobody ever makes me do it.
+
+== g5-mental-percents | 5 | Mathematics | Number | Mental maths with percents
+A sign said "30% off!" and a jacket said "$60". A man stood between the two, with his lips moving. After a while, he put the jacket down and went away, and that shop never knew what it had lost.
+
+You do not need a calculator for this. It is mental maths, the kind that you do in your head. You need one friend, and its name is 10 percent.
+
+Ten percent is one tenth. To find it, divide by 10. Ten percent of 60 is 6. Ten percent of 250 is 25. Ten percent of $8 is 80 cents. All you have done is move every digit one place to the right.
+
+Once you have that, you can build nearly anything. 20 percent is two of them. 30 percent is three. So 30 percent of 60 is 3 times 6, which is 18. The jacket is $18 off, and you will pay $42. For 5 percent, take half of the 10. For 15 percent, take the 10 and the 5, and add them up. 15 percent of 40 is 4 and 2, which makes 6. That one is good for working out a tip.
+
+For 1 percent, divide by 100. One percent of 300 is 3, so 4 percent of 300 is 12.
+
+There are other friends as well. 50 percent is half. 25 percent is half of a half. To take 25 percent of 80, halve it to get 40, and halve it again to get 20. For 75 percent, take away that quarter. 80 take away 20 is 60.
+
+Here is a trick that seems like magic. You can swap the numbers. 16 percent of 25 is the same as 25 percent of 16, and that is just a quarter of 16, which is 4. It works every time, because 16 times 25 is the same as 25 times 16.
+
+There is a short cut for sales, too. If it is 30 percent off, then you pay 70 percent. So you can go straight to 7 times 6, which is 42.
+
+And look out for this one. A shop puts its prices up by 50 percent on Monday, and then has a sale at 50 percent off. A $20 hat goes up to $30. Then half of 30 comes off, and it is $15. It is not back where it began, for the second 50 percent was of a bigger number.
+
+Odalys and her father were at the till with a lamp. It was $45, with 20 percent off. The machine was thinking about it.
+
+"Thirty-six," said Odalys. Then the machine said so, too. The woman at the till looked from one to the other. "Do you work Saturdays?" she asked.
+* percent = out of one hundred
+* mental = done in your mind
+* tenth = one of ten equal parts
+* halve = to divide into two equal parts
+* calculator = a small machine that does math
+* tip = extra money that you give for good service
+* swap = to change one thing for another
+? What is 10 percent of 250? | 25 | 2.5 | 10 | Divide by 10.
+? What is 30 percent of 60? | 18 | 30 | 6 | It is three times 6.
+? What is 15 percent of 40? | 6 | 4 | 15 | 4 and 2 make 6.
+? What is an easy way to find 16 percent of 25? | Find 25 percent of 16 | Find 16 percent of 16 | Find 25 percent of 25 | A quarter of 16 is 4.
+? A lamp is $45, with 20 percent off. What do you pay? | $36 | $25 | $9 | 10 percent is 4.50, so 20 percent is 9.
+& A game is $70, with 40 percent off. Work it out in two ways. | 10 percent is 7, so 40 percent is 28, and 70 take away 28 is 42. Or 60 percent is 6 times 7, which is 42. Same!
+
+== g5-round-decimals | 5 | Mathematics | Number | Rounding decimals to tenths
+"The fish," said Uncle Aurelio, "was 41.37 centimetres long." He held up his hands to show them.
+
+His brother moved the hands a little closer together. "Say forty-one point four," he said, "and we might believe you."
+
+We round decimals when the last digits do not matter, or when we can't really be sure of them. Nobody measures a wet fish to the hundredth of a centimetre. To round to the nearest tenth is to ask, "Which tenth is this closest to?"
+
+41.37 lies between 41.3 and 41.4. Picture them as two houses on a street, with ten steps between them. 41.37 is standing seven steps along. It is nearer to 41.4, so that is where it goes.
+
+There is a rule that will do it for you. Look at the digit in the hundredths place, just to the right of the one that you want to keep. If it is 0, 1, 2, 3 or 4, leave the tenths as they are. If it is 5, 6, 7, 8 or 9, the tenths go up by one. Then drop everything after the tenths. So 6.82 becomes 6.8, and 6.88 becomes 6.9. What about 6.85? It is exactly in the middle, and by agreement, we go up. That makes 6.9.
+
+Look only at that one digit. For 2.349, the hundredths digit is 4, so it rounds to 2.3. Do not round the 9 first, turn the 4 into a 5, and then go up. That is rounding twice, and it leads you to the wrong house.
+
+Sometimes there is a pile-up. Try 3.97. The hundredths digit is 7, so the 9 tenths must go up. But ten tenths make a whole, so it rolls over to 4.0. We keep that zero. It tells people that you have measured to the tenth. "4.0" is a more careful thing to say than "4".
+
+Rounding is good for estimates. 5.18 times 3.9 is about 5 times 4, so expect something near 20. But do not round too early. If you round each step of a long sum, the small errors add up, and by the end you may be a good way off. Do the work first, and round once, at the finish.
+
+And there are times when you should not do it at all. If a door is 80.4 centimetres wide, and your couch is 80.44, then they are both 80.4 to the nearest tenth.
+
+Uncle Aurelio had found that out in May. The couch was still in the hall.
+* round = to change a number to one that is close and easier to use
+* nearest = closest
+* tenths = parts that you get when you cut a whole into ten equal pieces
+* hundredths = parts that you get when you cut a whole into one hundred equal pieces
+* errors = mistakes, or small differences from what is true
+* estimates = careful guesses
+* agreement = when people decide on the same thing
+? What is 41.37 to the nearest tenth? | 41.4 | 41.3 | 41 | The hundredths digit is 7, so go up.
+? What is 6.82 to the nearest tenth? | 6.8 | 6.9 | 7.0 | The hundredths digit is 2.
+? What is 2.349 to the nearest tenth? | 2.3 | 2.4 | 2.35 | Look only at the hundredths digit.
+? What is 3.97 to the nearest tenth? | 4.0 | 3.9 | 3.10 | Ten tenths make a whole.
+? Why did the couch not fit? | It was a tiny bit wider than the door | It had been measured in inches and not centimetres | It was much longer than the hall | 80.44 is more than 80.4.
+& Measure three things to the nearest tenth of a centimetre. Which was the hardest? | The cat. She was 46.2, and then she was 51.8.
+
+== g5-add-fractions | 5 | Mathematics | Number | Adding fractions with like denominators
+Two eighths of the pie went to Grandpa. Three eighths went to the twins. "How much is that?" asked Mum. "Five sixteenths," said Dad, who was cutting. "That is less than half. There is loads left."
+
+Everyone looked at the pie. There was not loads left.
+
+Dad had added the tops, and then he had added the bottoms. It is the most natural mistake in the world, and here is why it is wrong. The numerator, on the top, tells you how many pieces there are. But the denominator, the number on the bottom, is not really an amount. It is a name. It tells you what size the pieces are. Two eighths and three eighths is like two apples and three apples. You do not get five "apple-apples". You get five apples. So 2/8 and 3/8 make 5/8.
+
+When the bottoms are alike, just add the tops and keep the bottom as it is. The pieces have not changed size simply because you put them on the same plate.
+
+Taking away works in the same way. If there are 7/8 of a pie, and someone eats 2/8, there are 5/8 left. Seven pieces take away two pieces is five pieces.
+
+Sometimes you go over one whole. 5/6 and 4/6 make 9/6. That is an improper fraction, and you can write it as a mixed number. Six sixths are one whole, and there are 3/6 left over, so it is 1 3/6. And 3/6 is a half, so it is 1 1/2.
+
+It is good manners to give your answer in its simplest form. See whether the top and the bottom can both be divided by the same number. 1/8 and 3/8 make 4/8, which is the same as 1/2.
+
+With mixed numbers, add the wholes and then the fractions. 2 1/5 and 1 3/5 make 3 4/5. If the fractions come to more than one whole, move it over. 1 4/5 and 1 3/5 make 2 7/5, and that is 3 2/5.
+
+Always check it against your common sense. If you add two amounts, the answer should be larger than either of them. Five sixteenths is less than three eighths, so Dad had added some pie and ended up with less of it.
+
+What if the bottoms are different? Then you must first cut the pieces so that they match. That is for another day.
+
+"So 5/8 have gone," said Dad, "and 3/8 are left." He began to cut them up for himself, Mum and Aunt Ro.
+
+They heard a chair being moved. "Actually," said one of the twins, "it was four eighths."
+* denominator = the bottom number of a fraction
+* numerator = the top number of a fraction
+* eighths = eight equal parts of a whole
+* simplest = made of the smallest numbers that will do
+* natural = normal, or just what you would expect
+* mistake = something that is wrong
+* improper = when the top of a fraction is the same as the bottom or greater
+? What is 2/8 add 3/8? | 5/8 | 5/16 | 6/8 | The pieces are still eighths.
+? Why do we not add the bottom numbers? | They tell us the size of the pieces | They are too large to be added | They are always the same as the top | It is like the name of the pieces.
+? What is 7/8 take away 2/8? | 5/8 | 5/0 | 9/8 | Seven pieces take away two.
+? What is 5/6 add 4/6 as a mixed number? | 1 1/2 | 9/12 | 1 1/6 | 9/6 is one whole and 3/6.
+? If the twins really took 4/8, how much pie was left? | 2/8 | 3/8 | 4/8 | 2/8 and 4/8 make 6/8.
+& Fold a strip of paper into eighths. Show 3/8 add 4/8. What would you need to make a whole? | It comes to 7/8, so I need just 1/8. It is always one piece short. That was me.
+
+== g5-order-ops | 5 | Mathematics | Number | Order of operations
+What is 2 + 3 × 4? Do it in your head before you read on.
+
+If you said 20, you added first. If you said 14, you multiplied first. Two sensible people can look at the same line and get two different numbers. That is no way to build a bridge.
+
+So a long time ago, people agreed on an order for the operations. It is not a law of nature. It is more like driving on the right-hand side of the road. It works because everybody does it.
+
+First, do what is inside the brackets. Next come exponents, which you will meet soon. After that, multiply and divide, going from left to right, whichever comes first. Last of all, add and subtract, going from left to right. Many people remember it as BEDMAS: Brackets, Exponents, Division, Multiplication, Addition, Subtraction.
+
+There is a trap in that word. The D comes before the M, but dividing does not beat multiplying. They are equal, and you take them as they come. For 12 ÷ 3 × 2, go from the left. 12 divided by 3 is 4, and 4 times 2 is 8. In the same way, for 10 − 4 + 3, first take 4 from 10, which gives 6, and then add 3 to get 9.
+
+So why does multiplying go first? Think of a story. You have 2 apples, and then you buy 3 bags with 4 in each. How many do you have? The bags are 3 times 4, or 12. With your 2, that is 14. The multiplying belongs to the bags. You have to open them before you can count.
+
+If you do want the adding to be done first, put it in brackets. They are like a fence with a sign on it that says, "Us first." (2 + 3) × 4 is 5 times 4, and that is 20. When you write your own, use brackets to be kind to the reader, even if you do not strictly need them.
+
+Take a long one slowly, and write a new line for each step. 20 − 2 × (3 + 4) + 1. Brackets: 3 and 4 make 7. Multiply: 2 times 7 is 14. Then from the left: 20 take away 14 is 6, and 6 add 1 is 7.
+
+Every so often, a sum like this goes around online, and millions of people fight about it. "Only a genius can solve this!" it says.
+
+Winifred looked at one for ten seconds over her cereal. "It is 14," she said, and she went on eating. Her uncle was on his third day.
+* operations = things that you do with numbers, such as adding or dividing
+* brackets = marks that go around something to keep it together
+* order = the way that things follow one another
+* multiply = to find the total of equal groups
+* divide = to share into equal parts
+* agreed = decided on the same thing together
+* sensible = showing good judgment
+? What is 2 + 3 × 4? | 14 | 20 | 24 | Multiply first, and then add the 2.
+? What is (2 + 3) × 4? | 20 | 14 | 9 | Brackets go first.
+? What is 12 ÷ 3 × 2? | 8 | 2 | 6 | Go from left to right.
+? What is 20 − 2 × (3 + 4) + 1? | 7 | 127 | 5 | 20 take away 14, and add 1.
+? Why do we have an order of operations? | So that everyone gets the same answer | So that long sums look more difficult | So that people have something to fight about | It is something that people agreed on.
+& Use the numbers 1, 2, 3 and 4 once each, with any operations and brackets. Can you make 24? | 1 times 2 times 3 times 4 is 24! I spent ten minutes on something cleverer first.
+
+== g5-estimate-large | 5 | Mathematics | Number | Estimating large numbers
+"How many birds are there?" asked the small girl. Above the marsh, the snow geese had all gone up at once, and the sky was making a noise like a football crowd. "About twenty-two thousand," said the woman with the notebook. She had looked for perhaps five seconds.
+
+"You did not count them," said the girl.
+
+It is quite true. Nobody can count twenty thousand geese, least of all the geese. But you do not have to count in order to know something. You can estimate, and an estimate is not a wild guess. It is a guess with its homework done.
+
+Here is what the woman did. She counted ten birds. She kept in her mind how much sky they took up. Then she used that patch to find a hundred, and that one to find a thousand. After that, she just asked herself how many thousands there were. This is known as sampling. It works for crowds, for stars, and for beans in a jar.
+
+You can do it on the page, too. How many words are in this book? Count the words in one ordinary line. Say that there are 11. Count the lines on a page: 30. So a page has about 330 words. If there are 200 pages, then it is about 66,000.
+
+It helps to use round numbers. For 48,309 and 31,772, think of 48 thousand and 32 thousand, and that is about 80 thousand. For 412 times 28, think of 400 times 30, which is 12,000. The true answer is 11,536, so we were not far off, and it took no time at all.
+
+You can fence it in, as well. There can't be fewer than this, and there can't be more than that. If you know that it is between ten thousand and thirty thousand, you already know a lot.
+
+How close is close enough? It depends on why you want to know. For a wedding, you had better count the chairs. For geese, the nearest thousand will do. An Italian scientist, Enrico Fermi, was famous for this. He would ask his students, "How many piano tuners are there in Chicago?" and they had to work it out from what they knew, step by step.
+
+An estimate should wear a word like "about", so that nobody takes it for more than it is.
+
+The girl looked up for a long time. The geese turned, and the whole sky went from white to grey to white.
+
+"Twenty-two thousand," she said, "and four." The woman wrote it down.
+* estimate = a careful guess that uses what you know
+* sampling = looking at a small part to learn about the whole
+* marsh = low, wet land with grasses
+* ordinary = usual, and not special
+* patch = a small area
+* notebook = a small book for writing in
+* fence = a wall of wood or wire around something
+? How did the woman estimate the number of geese? | She counted a few and scaled up | She asked the other people who were there | She made up any large number she liked | Ten, then a hundred, then a thousand.
+? A page has 30 lines with 11 words each. About how many words are in 200 pages? | 66,000 | 6,600 | 660,000 | 330 times 200.
+? Which is the best estimate for 48,309 add 31,772? | 80,000 | 70,000 | 8,000 | 48 thousand and 32 thousand.
+? Which is the best estimate for 412 times 28? | 12,000 | 1,200 | 120,000 | 400 times 30.
+? How is an estimate different from a wild guess? | It is worked out from something you know | It is always exactly right in the end | It is made by someone who has a notebook | It has done its homework.
+& Estimate something that you can't count, such as the leaves on a tree or the tiles in a station. Show your steps. | One branch has about 60 leaves on a small twig, and 20 twigs. That is 1,200. There are about 40 branches, so about 48,000. My dad has to rake them.

@@ -1,0 +1,565 @@
+== g5-congruent | 5 | Mathematics | Shape, measurement and money | Congruent shapes
+The last piece of the puzzle was missing. Matteo's father said that it did not matter. Matteo's grandfather, who had spent nine days on it, said nothing, and got down on the floor with a torch.
+
+"I will make a new one," said Matteo. "It just has to be congruent."
+
+Two shapes are congruent if they are exactly the same shape and exactly the same size. If you cut one out, you could lay it on top of the other, and nothing would stick out. It does not matter which way they are facing. You are allowed to slide one, turn it, or flip it over like a pancake. A shape does not become a different shape because it is lying on its side.
+
+Shapes that match have parts that match. Each side of the first has a partner on the second that is just as long. Each angle has a partner that is just as wide. If a triangle has sides of 3, 4 and 5 centimetres, then any other triangle with those three sides must be congruent to it. You can't make two different ones. Try it with straws. That is why bridges and roofs are full of triangles, for they can't be pushed out of shape.
+
+It is not so for other shapes. Take four straws of the same length. You can make a square, or push it over and make a leaning diamond. The sides are the same, but the angles are not, so the two are not congruent.
+
+What if the shape is the same, but the size is not? A small square and a large square are alike, but one will not fit exactly over the other. We call those similar. A photo and a tiny copy of it are similar.
+
+And watch out for area. A rectangle that is 2 by 6 and another that is 3 by 4 both cover 12 squares. They are equal in area, but they are not congruent.
+
+Congruent shapes are all around you, since factories make so many things that must be just the same. Tiles, bricks, coins, the pages of a book. If they were not, nothing would stack.
+
+Matteo laid a piece of card under the hole, and drew around the edge. He cut it out. He painted it to match the sky. It went in with a small click, and you could hardly see the join.
+
+"Congruent!" said his grandfather, from the floor. He got up slowly. He was holding something small, blue, and rather chewed.
+* congruent = exactly the same in shape and size
+* similar = the same shape, but not always the same size
+* angle = the space between two lines that meet
+* area = how much space a flat shape covers
+* flip = to turn something over
+* factories = buildings where things are made by machines
+* partner = one of two that go together
+? What does it mean if two shapes are congruent? | They have the same shape and the same size | They have the same area and the same colour | They have the same shape, but are of different sizes | One would fit exactly over the other.
+? You turn a shape on its side. Is it still congruent to the first one? | Yes, turning does not change it | No, it is now a different shape | Only if it is a square | You may slide it, turn it or flip it.
+? A photo and a tiny copy of it are what? | Similar | Congruent | Equal in area | The shape is the same, but not the size.
+? A 2 by 6 rectangle and a 3 by 4 rectangle both have an area of 12. Are they congruent? | No, the sides are different | Yes, the areas are the same | Yes, they are both rectangles | One would not fit over the other.
+? Why are bridges full of triangles? | A triangle can't be pushed out of shape | A triangle is the cheapest shape to paint | A triangle has more sides than a square | Three sides fix its shape.
+& Find three pairs of congruent things in one room. How can you be sure? | Two forks, two tiles, and the soles of my shoes. The shoes only match if I flip one.
+
+== g5-measure-angles | 5 | Mathematics | Shape, measurement and money | Measuring angles
+"Turn it a bit," said Saoirse, who was holding the other end of the couch. "How much is a bit?" said her brother. They had been on the stairs for twenty minutes.
+
+An angle is an amount of turn. Open a book a little way, and there is an angle between the covers. Open it farther, and the angle grows. The covers do not get any longer. This is what people find odd at first: the length of the lines has nothing to do with it. A clock on a tower and a watch on your wrist make the same angle at three o'clock.
+
+We measure angles in degrees, and we write a tiny circle after the number. If you turn all of the way around, until you are back where you began, that is 360 degrees. Why 360? The people of ancient Babylon liked to count in sixties, and 360 can be shared out in a great many ways. Half of a turn is 180 degrees, and it makes a straight line. A quarter of a turn is 90 degrees, a right angle, as square as the corner of a page.
+
+There are names for the ones in between. An acute angle is less than 90 degrees. An obtuse angle is more than 90, but less than 180. If it is more than 180, it is a reflex angle.
+
+The tool for the job is a protractor. Most are half circles made of clear plastic. Put the small cross at the middle of its flat edge exactly on the vertex, where the two lines meet. Turn it until the zero line lies along one of the arms. Then follow the numbers around to where the other arm crosses the edge.
+
+There is a catch. Protractors have two rows of numbers, one going each way. Which should you read? Begin with the one that has its zero on your arm. And before you measure, look at the angle and ask, "Is it less than a corner, or more?" If it is acute, and you read 130, then you are on the wrong row. It is 50.
+
+If an arm is too short to reach the numbers, make it longer with a ruler. It will not change the angle, as we know.
+
+One thing that is good to know: the three angles of any triangle add up to 180. If two of them are 60 and 70, the last must be 50.
+
+"Forty-five degrees," said Saoirse, at last. "To the left. Then lift."
+
+It worked. The couch went around the corner like a dream. It was the wrong couch, as it turned out, but it was a beautiful piece of turning.
+* angle = the amount of turn between two lines that meet
+* degrees = the units that we use to measure angles
+* protractor = a tool for measuring angles
+* vertex = the point where two lines meet
+* acute = less than a right angle
+* obtuse = more than a right angle, but less than a straight line
+* reflex = more than a straight line, but less than a full turn
+? How many degrees are there in a full turn? | 360 | 180 | 90 | Half a turn is 180.
+? What kind of angle is 130 degrees? | Obtuse | Acute | Right | It is between 90 and 180.
+? Where do you put the middle of the protractor? | On the vertex | At the end of an arm | On the zero | It goes where the two lines meet.
+? You make both arms of an angle longer. What happens to the angle? | It stays the same | It becomes larger | It becomes smaller | An angle is an amount of turn.
+? Two angles of a triangle are 60 and 70 degrees. What is the third? | 50 degrees | 130 degrees | 60 degrees | They add up to 180.
+& Find an acute, a right and an obtuse angle at home. Guess each one in degrees before you measure it. | The scissors were acute, the window was right, and my dad in his armchair is about 120.
+
+== g5-protractor | 5 | Mathematics | Shape, measurement and money | Drawing with a protractor
+On the treasure map, it said, "From the old well, face the church. Turn 35 degrees to the right. Walk 60 paces." That is all very well. But which way is 35 degrees?
+
+To measure an angle that is there already is one thing. To draw one that is not there yet is another, and it takes a steady hand. You will need a sharp pencil, a ruler, and a protractor.
+
+First, use the ruler to draw one arm. Make it a good length, about 8 centimetres, so that it goes past the edge of the protractor. Put a dot at one end. That dot is the vertex, where the turn will happen.
+
+Next, lay the protractor down. Its centre mark goes right on the dot. Its zero line lies along your arm. Take your time over this. If it is a hair out now, it will be a long way out at the end.
+
+Then find the zero that is sitting on your arm, and count up from there: 10, 20, 30. For 35, go halfway between 30 and 40. Make a tiny mark on the paper, right at the edge. Now lift the protractor off, and join the dot to the mark with the ruler. Draw a small curve between the two arms, and write 35 degrees next to it.
+
+Check it before you go on. 35 is less than a right angle, so it should look sharp. If yours is wide, then you have counted from the wrong end, and drawn 145. It happens to everybody once.
+
+With this, you can draw shapes that are just right. For a triangle with a side of 6 centimetres and angles of 50 and 60 degrees at its ends, draw the side first. Then draw an angle at each end, and make the arms long enough to cross. Where they meet is the third corner. Measure it. It should be 70, because the three make 180. If you get 69 or 71, that is only the thickness of your pencil.
+
+For an angle that is greater than 180, take it away from 360. To draw 300, draw 60 instead, and mark the outside.
+
+People who fly planes, sail ships, design houses and aim telescopes all work with angles. Over a long way, one degree matters. After 60 kilometres, you would be about 1 kilometre off to the side.
+
+So they stood at the well, and faced the church, and turned 35 degrees to the right. They walked 60 paces, and they dug.
+
+"Whose paces?" asked the smallest pirate, some time later.
+* protractor = a tool for measuring and drawing angles
+* vertex = the point where two lines meet
+* degrees = the units that we use to measure angles
+* steady = not shaking
+* thickness = how wide something is from one side to the other
+* curve = a line that bends smoothly
+* paces = steps that you take when you walk
+? What do you draw first? | One arm, with a dot at the end | The curve between the two arms | Both of the arms at once | The dot will be the vertex.
+? You wanted 35 degrees, but you drew 145. What went wrong? | You counted from the wrong end | You used a blunt pencil | You drew the arms too long | 180 take away 35 is 145.
+? A triangle has angles of 50 and 60 degrees. What is the third? | 70 degrees | 110 degrees | 90 degrees | The three add up to 180.
+? How can you draw an angle of 300 degrees? | Draw 60 degrees, and mark the outside | Draw 30 degrees, and multiply it by ten | Draw 120 degrees, and flip it over | 360 take away 300 is 60.
+? What else did the pirates need to know? | How long each pace should be | How old the church was | How many degrees make a turn | "Whose paces?" is a good question.
+& Draw a triangle with two angles that you choose. Guess the third, and then measure it. How close were you? | I chose 40 and 80, so I guessed 60. It was 61, or perhaps my table is not flat.
+
+== g5-triangle-area | 5 | Mathematics | Shape, measurement and money | Area of triangles
+Take a sandwich, and cut it from corner to corner. You now have two triangles, and they are exactly the same size. If you can see that, you know all that you need to know about the area of a triangle.
+
+The area of a shape is how much flat space it covers, and we count it in squares. For a rectangle, it is easy: multiply the base by the height. A slice of bread that is 12 centimetres by 10 covers 120 square centimetres. Each half of the sandwich is half of that, so it is 60.
+
+So there is the rule. The area of a triangle is the base times the height, divided by 2.
+
+"But my triangle does not have a square corner," somebody always says. It makes no difference. Draw a box around it that just fits, with the base along the bottom and the point touching the top. Now draw a line straight down from the point to the base. It cuts the box into two smaller ones. In each of those, your triangle is exactly half. So it is half of the whole.
+
+You must be careful about the height. It is not the length of the sloping side. It is how far it is from the base straight up to the point, and it always makes a right angle with the base. If you want to know how tall you are, you do not measure along your arm. In a drawing, it is often a dotted line with a tiny square at the bottom.
+
+Any of the three sides can be the base. Turn it round to whichever is easiest. As long as you use the height that goes with it, the answer will be the same each time.
+
+Try one. A sail has a base of 4 metres and a height of 7. 4 times 7 is 28, and half of that is 14 square metres. Now another. A flag is a triangle, 50 centimetres along the base and 30 high. 50 times 30 is 1,500, and half of that is 750 square centimetres.
+
+If you like, you can halve first. For the sail, half of 4 is 2, and 2 times 7 is 14. It is quicker.
+
+And do not forget the 2! It is the most common mistake of all. If you leave it out, you have found the area of the box and not of the triangle.
+
+At lunch, Tobiah gave his sister half of his sandwich, cut from corner to corner. She held it up beside his. "Yours is bigger," she said.
+
+He explained about the box, and the base, and the height. It took some time. When he looked down, there was only one triangle.
+* area = how much space a flat shape covers
+* base = the side of a shape that you measure from
+* height = how far it is from the base straight up to the top
+* triangle = a shape with three sides
+* sloping = leaning, and not straight up or flat
+* dotted = made of a row of dots
+* sandwich = two pieces of bread with food between them
+? How do you find the area of a triangle? | Base times height, divided by 2 | Base times height, times 2 | Add up the three sides | It is half of a box.
+? A sail has a base of 4 metres and a height of 7 metres. What is its area? | 14 square metres | 28 square metres | 11 square metres | Half of 28.
+? What is the height of a triangle? | How far it is straight up from the base | The length of its longest side | The length of its sloping side | It makes a right angle with the base.
+? A triangle has a base of 50 cm and a height of 30 cm. What is its area? | 750 square cm | 1,500 square cm | 80 square cm | Half of 1,500.
+? You forget to divide by 2. What have you found? | The area of the box around it | The area of half of the triangle | The distance around the triangle | The box is twice as large.
+& Draw a triangle on squared paper. Work out its area, and then count the squares to check. Did they agree? | It should be 12. I counted 9 whole ones and a lot of crumbs, which came to about 3.
+
+== g5-parallelogram-area | 5 | Mathematics | Shape, measurement and money | Area of parallelograms
+A tall stack of paper sits neatly on a desk. Somebody bumps it, and the whole stack leans over to one side. Has any of the paper gone? No. There is just as much of it as there was. It has only been pushed.
+
+From the front, the stack was a rectangle. Now it is a parallelogram, a shape with four sides in which the opposite sides are parallel. They run side by side, always the same distance apart, like rails. The opposite sides are the same length, too.
+
+Since the paper is all still there, the area can't have changed. So for a parallelogram, the area is the base times the height, just as it is for a rectangle.
+
+Here is another way to see it. Draw a parallelogram on squared paper and cut it out. From one of the top corners, draw a line straight down to the base. That makes a small triangle at the end. Snip it off. Slide it over to the other end. It fits exactly into the gap, and you are holding a rectangle. Nothing was added, and nothing was thrown away.
+
+As with triangles, the danger is in the height. The sloping side is longer than the height, and it will try to fool you. Suppose that the base is 9 centimetres, the sloping side is 5, and the height is 4. The area is 9 times 4, which is 36 square centimetres. It is not 45. The 5 is there to tell you how far it is around the edge, if anybody should ask. That is the perimeter: 9 and 5 and 9 and 5, or 28 centimetres.
+
+It is odd, but true, that you can keep the perimeter and lose the area. Make a rectangle out of four strips of card, with a pin at each corner. Now push it over, little by little. The sides are as long as ever. But the shape gets lower and lower, until it is quite flat, and there is no space inside at all.
+
+You may have noticed something else. Cut a parallelogram from corner to corner, and you get two congruent triangles. Each is half of the base times the height. There is the rule for triangles again, coming in by the back door.
+
+Mr. Ferreira had tiled his kitchen floor in slanting tiles, each of them 20 centimetres along the base and 15 high. That is 300 square centimetres each. He had worked it out perfectly. He had bought the right number, down to the very last tile.
+
+He had not thought of the edges. Along each wall, there was a row of small, empty triangles.
+
+"Ah," said his wife. "Snip and slide."
+* parallelogram = a shape with four sides and two pairs of parallel sides
+* parallel = always the same distance apart
+* base = the side of a shape that you measure from
+* height = how far it is from the base straight up to the top
+* perimeter = the distance around the outside of a shape
+* opposite = across from each other
+* slanting = leaning to one side
+? How do you find the area of a parallelogram? | Base times height | Base times the sloping side | Base times height, divided by 2 | It is the same as for a rectangle.
+? The base is 9 cm, the sloping side is 5 cm, and the height is 4 cm. What is the area? | 36 square cm | 45 square cm | 28 square cm | 9 times 4.
+? What do you get if you snip off the triangle and slide it over? | A rectangle | A larger parallelogram | Two triangles | It fits into the gap at the other end.
+? You push over a frame made of four strips. What happens? | The area gets smaller, and the perimeter stays the same | The perimeter gets smaller, and the area stays the same | Both of them stay just as they were | The sides are as long as ever.
+? A tile is 20 cm along the base and 15 cm high. What is its area? | 300 square cm | 150 square cm | 70 square cm | 20 times 15.
+& Cut out a paper parallelogram and turn it into a rectangle with one cut. What did you find? | It works if you cut straight down. My first cut was not straight, and now I have a boat.
+
+== g5-convert-units | 5 | Mathematics | Shape, measurement and money | Converting units
+"The ceiling is 2,400 high," said the carpenter. "And how high is the bookcase?" Mrs. Lindqvist looked at the label. "It is 2.3," she said. There was a pause while each of them wondered about the other.
+
+Both were right. He had said it in millimetres, and she had said it in metres. Before you can compare two measurements, they must be speaking the same language.
+
+In the metric system, this is wonderfully easy, for everything goes by tens, hundreds and thousands. There are 10 millimetres in a centimetre, 100 centimetres in a metre, and 1,000 metres in a kilometre. For mass, it is 1,000 grams to a kilogram. For liquids, it is 1,000 millilitres to a litre. The beginnings of the words tell you. "Kilo" means a thousand. "Centi" means a hundredth, and "milli" means a thousandth.
+
+To convert is to change from one unit to another. Nothing about the thing itself changes. The bookcase does not grow. You are only choosing a different size of step to walk along it with.
+
+So which way do you go, times or divide? Think about the steps. If you go to a smaller unit, you will need more of them. So multiply. 2.3 metres is 2.3 times 1,000, which is 2,300 millimetres. If you go to a larger unit, you will need fewer. So divide. 450 centimetres is 450 divided by 100, or 4.5 metres.
+
+Say it to yourself like a rule for giants and mice. "Smaller steps, more of them. Larger steps, fewer."
+
+Then see if it makes sense. If you find that your pencil is 1,500 metres long, you went the wrong way.
+
+With more than one step, take them in turn. How many centimetres are there in 3 kilometres? 3 times 1,000 is 3,000 metres, and 3,000 times 100 is 300,000 centimetres. That is a long ribbon.
+
+Time does not play by these rules. There are 60 seconds in a minute, 60 minutes in an hour, and 24 hours in a day. So 1.5 hours is not 1 hour and 50 minutes. It is an hour and a half, or 90 minutes.
+
+It can be a costly thing to get wrong. In 1999, a spacecraft was lost at Mars because one team had worked in metric units and another had not. It had cost more than a hundred million dollars.
+
+"So 2,400 take away 2,300," said the carpenter. "You have 100 to spare."
+
+"A hundred!" said Mrs. Lindqvist, and she bought a very large vase to put on the top.
+* convert = to change from one form to another
+* units = amounts used for measuring, such as metres or hours
+* metric = using metres, grams and litres
+* millimetres = tiny units of length, a thousand to a metre
+* divide = to share into equal parts
+* measurements = the sizes that you find when you measure
+* spacecraft = a machine that travels in space
+? How many millimetres are in 2.3 metres? | 2,300 | 230 | 23 | Multiply by 1,000.
+? How many metres are in 450 centimetres? | 4.5 | 45 | 0.45 | Divide by 100.
+? You change to a smaller unit. What must you do? | Multiply, because you need more of them | Divide, because the unit is smaller | Nothing, because the size stays the same | Smaller steps, more of them.
+? How long is 1.5 hours? | 90 minutes | 150 minutes | 105 minutes | Half of an hour is 30 minutes.
+? Why would the vase not fit? | The space was only 100 millimetres high | The bookcase was much taller than the ceiling | The vase was too heavy for the shelf | That is just 10 centimetres.
+& Measure your height in centimetres. Now write it in metres, in millimetres and in kilometres. Which one sounds the best? | 141 cm, 1.41 m, 1,410 mm, 0.00141 km. I will be using the millimetres.
+
+== g5-rotations | 5 | Mathematics | Shape, measurement and money | Rotations
+At the fair, the big wheel turned slowly against the sky. In one of its seats, right at the bottom, sat Aunt Honorine, who did not like heights. "How far round will I be," she asked the man, "when I stop?" "One quarter turn, clockwise," he said, "and then another, and another, and then you are home."
+
+A rotation is a turn. The shape goes around a point, and that point does not move at all. It is called the centre of rotation. On a wheel, it is the hub. On a clock, it is the pin in the middle that holds the hands.
+
+To describe one, you must say three things. Where is the centre? How far does it turn? Which way does it go? Clockwise is the way that a clock's hands go. The other way is counterclockwise.
+
+A quarter turn is 90 degrees. A half turn is 180. Three quarters is 270, and a full turn is 360, which brings you home. If you think about it, a quarter turn clockwise lands you in the same place as three quarters of a turn the other way.
+
+When a shape is rotated, it stays congruent to the one that you started with. No side gets longer. No angle gets wider. Only its place and the way that it faces are changed. That makes it like a slide, which we call a translation, and a flip, which is a reflection.
+
+How do you draw one? Tracing paper is a great help. Trace the shape, put the tip of your pencil on the centre, and turn the paper. The centre may be on a corner of the shape, in the middle of it, or somewhere far outside. Each corner stays the same distance from it the whole way.
+
+Some shapes look just the same before they have gone all the way around. If you turn a square by 90 degrees, no one can tell. In one full turn, it fits onto itself four times. We say that it has rotational symmetry of order 4. An equilateral triangle has order 3. A snowflake has order 6. The letter S has order 2, for you can turn it upside down and it is still an S. The letter F has to go the whole way.
+
+Aunt Honorine went up a quarter turn, and she opened one eye. She went up another, to the very top. There was the town, and the river, and the sea.
+
+The wheel stopped. "A small problem with the motor!" the man called up. "Ten minutes!"
+
+"What is the order of rotation," Aunt Honorine called down, "of an ice cream?"
+* rotation = a turn around a point
+* clockwise = in the direction that a clock's hands move
+* counterclockwise = in the opposite direction to a clock's hands
+* centre = the middle point
+* symmetry = when parts of a shape match each other
+* congruent = exactly the same in shape and size
+* reflection = a flip that makes a shape look as it does in a mirror
+? What stays still in a rotation? | The centre of rotation | Every corner of the shape | The whole shape | It is like the hub of a wheel.
+? How many degrees are in a quarter turn? | 90 | 45 | 180 | Four of them make 360.
+? A quarter turn clockwise is the same as what? | Three quarters of a turn counterclockwise | A quarter of a turn counterclockwise | A half turn in either direction | 90 and 270 make 360.
+? How many times does a square fit onto itself in one full turn? | Four | Two | Eight | It fits after each 90 degrees.
+? What changes when you rotate a shape? | The way that it faces | The length of its sides | The size of its angles | It stays congruent.
+& Which capital letters look the same after a half turn? Find as many as you can. | H, I, N, O, S, X and Z. My name has none of them, so I have to be read the right way up.
+
+== g5-views | 5 | Mathematics | Shape, measurement and money | Top, front and side views
+Three people were asked to draw the same thing. The first drew a circle. The second drew a triangle. The third drew a triangle as well, and then she said, "It is a party hat."
+
+They had all told the truth. One had looked down on it from above, and the other two had looked at it from the side.
+
+A solid object has three dimensions: length, width and height. A piece of paper has only two. So to show the whole of something on paper, you need more than one drawing. People who design things nearly always use three: a top view, a front view and a side view. Each is flat, as if you had squashed the thing against a window.
+
+Try it with blocks. Put three in a row. On top of the left-hand one, put one more. From the front, you see an L shape: two squares high on the left, then one, then one. From the top, you see three squares in a row. You can't tell from above that one of them is a tower. From the right-hand side, you see two squares, one on top of the other. The low blocks are standing in front, but the tall one is looking over their heads.
+
+In a drawing like this, you put a line wherever there is a change of level. If one block sits farther back than its neighbour, there is an edge between them, so you draw it.
+
+Now go the other way. If you are given three views, can you build the thing? Start with the top view, since it tells you where the blocks stand. The front and the side then tell you how high they go. It is like being a detective with three witnesses. Sometimes there is more than one answer that would fit them all, and then you need to ask for another view.
+
+Maps are top views. A photo for a passport is a front view. When an architect draws a house, the plan of the rooms is from above, with the roof taken off. A builder who saw only the front would have no idea how deep to dig.
+
+"What is it?" asked Fenella. She was holding up her drawing. From the top, it was a circle. From the front, it was a rectangle. From the side, it was a rectangle, with something that looked like an ear.
+
+"A tin of beans," said her father. "With an ear."
+
+"It is a mug," said Fenella. "The handle is on the side. You always look at things from the front."
+* view = what you can see from one place
+* dimensions = the ways in which something can be measured, such as length and height
+* solid = having length, width and height
+* architect = a person who designs buildings
+* detective = a person who solves crimes
+* witnesses = people who saw what happened
+* level = how high something is
+? What shape is a party hat from above? | A circle | A triangle | A square | You see its round edge.
+? Why does one view often not tell you enough? | It leaves out one of the three dimensions | It is always drawn much too small to read | It can only show what is on the inside | Paper is flat.
+? What can you not tell from a top view? | How high things are | How many things are in a row | How wide things are | You need a front or a side view.
+? Three blocks stand in a row, with one more on the left-hand block. How many squares do you see from the front? | 4 | 3 | 2 | Two on the left, then one and one.
+? Which of these is a top view? | A map of a town | A passport photo | A picture of a front door | You are looking down from above.
+& Choose something in the kitchen. Draw it from the top, the front and the side. Can anyone guess what it is? | They guessed a wheel, then a hat, and then a flying saucer. It was the frying pan.
+
+== g5-sales-tax | 5 | Mathematics | Shape, measurement and money | Sales tax
+The book was $20. Nadezhda had a twenty-dollar bill. She had worked it out to the last cent, and there was no last cent. She put it on the counter with great pride.
+
+"That will be $21, please," said the man.
+
+She looked at the price again. She looked at the man. "Who," she said, "is the other dollar for?"
+
+It is for all of us. It is a tax: money that people must pay to the government, so that it can run the things that everybody shares. Taxes pay for hospitals, schools, roads, libraries, and the person who comes to clear the snow. There are several kinds. One that you meet in shops is sales tax. It is added on when you buy something.
+
+In Canada, the tax is not usually on the price tag. It is added at the till. How much you pay depends on where you are. The federal tax, the GST, is 5 percent all across the country. Many provinces add one of their own. In Ontario, the two are joined into one, which is called the HST, and it is 13 percent. In Alberta, there is only the 5.
+
+Some things have less tax, or none. Most basic food, such as milk, bread and carrots, has no sales tax. Books are a special case in Ontario, where you pay only the 5 percent. That is why it was a dollar.
+
+To work it out, find the percent, and add it on. For a $40 game at 13 percent, 10 percent is $4, and 1 percent is 40 cents. So 3 percent is $1.20. Put them together, and the tax is $5.20. In all, you pay $45.20.
+
+You can do it in one step, too. The game is 100 percent of the price, and the tax is another 13. So multiply 40 by 1.13.
+
+If you just need to be sure that you have enough, take a tenth, and then a bit more. For something at $18, a tenth is about 2, so allow for 2 or 3 more. If you have $21, you will be all right.
+
+Not everybody agrees about how much tax there should be, or what it should be spent on. That is one of the things that people vote about.
+
+Nadezhda felt in all of her pockets. She found a button, and a bus ticket, and 85 cents.
+
+"Hold on," said the man. He felt in his own. "There," he said. "Fifteen cents. Now you can tell people that I helped to build a bridge."
+* tax = money that people must pay to the government
+* government = the group of people who run a country
+* percent = out of one hundred
+* federal = to do with the whole country
+* provinces = the large parts that Canada is divided into
+* price = how much money something costs
+* basic = simple and needed most
+? What is sales tax used for? | To pay for things that people share | To make the shops look nicer inside | To pay for the books in the shop | Such as hospitals, schools and roads.
+? A book costs $20, and the tax is 5 percent. What do you pay? | $21 | $25 | $20.50 | 5 percent of 20 is 1.
+? What is 13 percent of $40? | $5.20 | $13 | $4 | $4 and $1.20.
+? A game is $40, and the tax is 13 percent. What do you pay in all? | $45.20 | $53 | $40.13 | Add the tax to the price.
+? Which of these usually has no sales tax in Canada? | Carrots | A toy car | A football | Most basic food is not taxed.
+& Look at a receipt. Which things had tax on them, and which did not? | The bread and the milk had none. The cat's fish did. The cat pays more than we do.
+
+== g5-credit-debit | 5 | Mathematics | Shape, measurement and money | Credit and debit
+There were two cards in Uncle Baptiste's wallet. They were the same size and the same shape, and each had his name on it. "One of these," he said, "uses my money, and the other uses somebody else's. Which would you rather have?"
+
+"Somebody else's!" said his niece.
+
+"Ah," said Uncle Baptiste. "Sit down."
+
+The first is a debit card. When he taps it, the money comes straight out of his own account at the bank. If he has $200 and he buys a $60 coat, then there is $140 left. If he has only $50, the machine will most likely say no. It is just like cash, but without the coins.
+
+The second is a credit card. When he taps that one, the bank pays the shop, and he now owes the bank. It is a loan. At the end of the month, they send him a bill for everything. If he pays all of it on time, it costs him nothing extra. He has had the use of their money for a few weeks, and he has shown that he can be trusted.
+
+But suppose that he pays only a part. Then the bank charges interest on what he still owes. Interest is the price of borrowing, and on credit cards, it is high, often about 20 percent for a year. If he owes $1,000 and pays nothing back, a year later he owes about $1,200. Next year, they charge interest on the interest.
+
+At the bottom of each bill, there is a line that says "minimum payment", and it is a small, friendly number. If you pay only that much, it can take you many years to finish. By then, the coat will have cost you twice as much, and the moths will have had it.
+
+So why have a credit card at all? It is safer for buying things online. It is useful in an emergency. Paying it back on time builds a good credit history, which will help if you ever want to borrow for a house. It is a good tool, like a saw. You just do not wave it about.
+
+And with either card, look after your PIN. That is the secret number, and it is for you alone. The bank will never phone you and ask for it. If somebody does, it is not the bank.
+
+"So," said Uncle Baptiste. "Which would you rather have?"
+
+His niece thought it over. "The debit card," she said.
+
+"Very wise," he said, looking pleased.
+
+"And your PIN," said his niece.
+* debit = money that is taken straight out of your bank account
+* credit = money that you may borrow now and pay back later
+* interest = extra money that you pay for borrowing
+* account = the place where a bank keeps track of your money
+* owes = has to pay money back
+* emergency = a sudden time when help is needed
+* minimum = the least that is allowed
+? Where does the money come from with a debit card? | Your own bank account | The shop that you are in | A loan from the bank | It is like cash without the coins.
+? What is a credit card? | A way of borrowing from the bank | A way of saving money at the bank | A card for people with no bank | You owe the bank until you pay the bill.
+? When do you pay interest on a credit card? | When you do not pay all of the bill on time | Each time that you tap it in a shop | When you pay the bill off early | It is charged on what you still owe.
+? He owes $1,000, at 20 percent for a year. What does he owe after a year? | About $1,200 | About $1,020 | About $2,000 | 20 percent of 1,000 is 200.
+? Who should know your PIN? | Only you | The bank, if it phones | Your best friend | It is a secret number.
+& Ask an adult how they choose between cash, debit and credit. What did they say? | Dad uses debit for food and credit for trips. Granny uses cash for everything, and she counts it twice.
+
+== g5-balanced-budget | 5 | Mathematics | Shape, measurement and money | A balanced budget
+On the first of the month, the Achterberg twins were each given $40. By the fifth, Joost had a kite, a large bag of toffee, and 35 cents. By the thirtieth, it was his grandmother's birthday.
+
+A budget is a plan for your money, made before it has gone. It has two sides. On one side is the money that comes in, which is your income. On the other is the money that goes out, which is your expenses. If the two are equal, or there is some left over, the budget is balanced. If more goes out than comes in, you have a deficit, and that has to come from somewhere. If there is some left, it is a surplus.
+
+Joost's sister, Marijke, had made one. She got $40, and she expected $10 more for walking the neighbour's dog. That made $50. Then she wrote down what she wanted it for. $12 for the pool. $8 for treats. $15 for a gift for Granny. $10 to go into savings. That comes to $45. She had $5 left, and she called it "Oh dear", for the thing that you did not think of.
+
+It helps to sort your list into needs, wants and savings. Needs come first. For a grown-up, that means rent, food, and lights. Wants are what make life fun, and there is nothing wrong with them, as long as they wait their turn. Many people put away the savings as soon as the money comes in, and not at the end, because at the end there never seems to be any.
+
+What if it does not balance? There are only two things that you can do. Bring in more, or spend less. Go down the list and ask of each one, "Could it be smaller? Could it wait?" It is better to be asked that by a piece of paper than by an empty purse.
+
+A budget is a guess, so check it as you go. Write down what you really spend. In the second week, the dog's family went away, and Marijke earned only $5. Her $5 surplus was gone. But she knew it that day, and not at the end of the month. She took a little off the treats, and all was well.
+
+Cities and whole countries have budgets as well, with the same two sides, and rather more zeros.
+
+On the thirtieth, Granny opened Marijke's gift, which was a scarf. Then she opened Joost's. It was a piece of toffee, on a kite.
+
+"It is lovely," she said. "Where did you find the money?"
+* budget = a plan for how to use money
+* balanced = having enough coming in to cover what goes out
+* income = money that comes in
+* expenses = the things that you have to pay for
+* deficit = when more money goes out than comes in
+* surplus = an amount that is left over
+* savings = money that you put away for later
+? When is a budget balanced? | When what goes out is no more than what comes in | When you have spent all that you have | When you buy only the things that you want | The two sides are equal, or some is left.
+? What did Marijke plan to spend and save in all? | $45 | $50 | $40 | 12, 8, 15 and 10.
+? What is a deficit? | Spending more than you have coming in | Having some money left over at the end | Putting some money away for later | It has to come from somewhere.
+? When do many people put money into savings? | As soon as they are paid | At the very end of the month | Only on their birthdays | At the end, there may be none left.
+? The dog's family went away. What did Marijke do? | She spent a little less on treats | She asked her brother for his money | She took back the scarf that she had bought | She fixed it as soon as she knew.
+& Make a budget for $30 for one month. Put in needs, wants, savings and an "Oh dear". | $10 for savings, $8 for a gift, $9 for fun and $3 for "Oh dear". I have already lost a mitten, so that is that.
+
+== g5-compare-prices | 5 | Mathematics | Shape, measurement and money | Comparing prices
+"This one is cheaper," said Leopold, holding up a small jar of peanut butter. It was $4. "This one is cheaper," said his mother, holding up a large one. It was $9.
+
+"Nine is not less than four," said Leopold.
+
+"That," said his mother, "is what they want you to think."
+
+To compare prices fairly, you need to ask how much you get for the money. The small jar held 250 grams. The large one held 750. So find what 100 grams would cost in each. For the small one, 250 grams is two and a half hundreds, and $4 divided by 2.5 is $1.60. For the large one, 750 grams is seven and a half hundreds, and $9 divided by 7.5 is $1.20. The large jar was the better buy by 40 cents for every 100 grams.
+
+That is called the unit price: the cost of one unit, whether it is one egg, one litre, or one hundred grams. Many shops print it for you, in very small type, in the corner of the label on the shelf. Look for it.
+
+There is another way that is sometimes quicker. Make the amounts match. Three small jars would hold 750 grams, and three times $4 is $12. The large one is only $9. That settles it.
+
+You might expect the larger pack always to be the better buy. It often is, but not always. Shops know that you expect it. Six rolls for $5.40 is 90 cents each. A pack of ten for $9.50 is 95 cents each. The big one costs more for every roll, and it is wearing a bright yellow sticker that says "FAMILY SIZE!"
+
+Watch out for deals. "3 for $10" sounds good, until you see that they are $3.25 each. "Buy one, get one at half price" means that you pay for one and a half, and get two. It is 25 percent off each, if you wanted two.
+
+And that is the most important part. Will you use it? A huge bag of spinach at a wonderful price is no bargain if half of it turns to slime at the back of the fridge. If you throw out half, you have paid double for the rest. The cheapest thing in the shop is the one that you did not need and did not buy.
+
+They bought the large jar, and Leopold carried it home. He had saved his mother three dollars, he told everyone.
+
+He ate peanut butter at breakfast, at lunch, and at four. By Thursday, it was gone.
+
+"The small one," said his mother, "used to last us two weeks."
+* compare = to look at which is greater or how things differ
+* unit = one single amount that you measure by
+* price = how much money something costs
+* bargain = something that you buy for a good price
+* label = a small piece of paper that tells you about something
+* cheaper = costing less money
+* expect = to think that something will happen
+? What is a unit price? | The cost of one unit, such as one egg | The cost of everything in your basket | The cost of the largest pack in the shop | It lets you compare fairly.
+? Six rolls cost $5.40. What is the price of one? | 90 cents | 95 cents | $1.10 | 5.40 divided by 6.
+? 250 g costs $4, and 750 g costs $9. Which is the better buy? | The 750 g jar | The 250 g jar | They are the same | Three small ones would cost $12.
+? "3 for $10", and one is $3.25. Is it a good deal? | No, three at $3.25 come to $9.75 | Yes, you save 25 cents in all | Yes, any deal will save you money | It costs more than three single ones.
+? Why was the large jar not such a saving after all? | Leopold ate it much faster | It had held less than the label said | It had gone bad by the Thursday | It was gone in a few days.
+& Find two sizes of the same thing in a shop or a flyer. Work out the unit prices. Which would you buy? | The cereal was 70 cents for 100 g in the big box and 65 in the small one. I told the whole shop.
+
+== g5-volume-capacity | 5 | Mathematics | Shape, measurement and money | Volume and capacity
+Zuleika filled the bath to the very top. Then she got in. "What," said her mother, coming up the stairs, "is that on my ceiling?"
+
+It was volume. Volume is the amount of space that something takes up. Zuleika takes up some, and so does water, and the two of them can't be in the same place. So the water had to go somewhere else.
+
+We measure volume in cubes. A cube that is one centimetre long, one wide and one high is one cubic centimetre. It is about the size of a small sugar lump. To find the volume of a box, imagine that you are packing it. Say that it is 5 centimetres long, 4 wide and 3 high. One layer on the bottom is 5 times 4, or 20 cubes. There are 3 layers. That makes 60 cubic centimetres. So it is length times width times height.
+
+Capacity is a bit different. It is how much something can hold. We measure it in litres and millilitres, and we use it for things that have an inside: a bottle, a bucket, a tank. A solid brick has a volume, but no capacity. A lunch box has both. Its volume tells you how much room it takes up in your bag. Its capacity tells you how much lunch you get.
+
+The two are close friends in the metric system. One millilitre of water fills one cubic centimetre exactly. So a litre, which is 1,000 millilitres, fills a cube that is 10 centimetres on each side. Even better, a litre of water has a mass of about one kilogram.
+
+What about something with a strange shape, such as a stone, or a key? You can't measure its length, width and height. But you can do what Zuleika did, with less mess. Pour water into a measuring jug, up to 200 millilitres. Lower in the stone. If the water goes up to 230, then the stone has a volume of 30 cubic centimetres. That is called displacement.
+
+They say that an ancient Greek, Archimedes, saw this when he got into his own bath. He was so thrilled that he ran out into the street shouting "Eureka!" That means "I have found it!" We do not know whether it is true. It was written down about two hundred years later.
+
+"So I have done an experiment," said Zuleika. "I have found my volume. It is as much as came out."
+
+"Very good," said her mother. "And here is the mop. You can find out its capacity."
+* volume = the amount of space that something takes up
+* capacity = how much something can hold
+* cubic = measured in cubes
+* displacement = the pushing aside of water by something that is put in it
+* layer = one flat part that lies on top of another
+* ancient = very, very old
+* experiment = a test to find something out
+? What is volume? | The amount of space that something takes up | The amount of liquid that a bottle can hold | The distance around the outside of a box | It is measured in cubes.
+? A box is 5 cm by 4 cm by 3 cm. What is its volume? | 60 cubic cm | 12 cubic cm | 20 cubic cm | 5 times 4 times 3.
+? Which of these has a volume, but no capacity? | A solid brick | An empty bucket | A lunch box | It has no inside to fill.
+? What is the volume of 1 millilitre of water? | 1 cubic centimetre | 10 cubic centimetres | 1 cubic metre | They match exactly.
+? The water goes up from 200 to 230 mL. What is the volume of the stone? | 30 cubic cm | 230 cubic cm | 430 cubic cm | It pushed aside 30 mL of water.
+& Find the volume of something with an odd shape, using a measuring jug. What did you choose? | A potato. It pushed the water up by 140 mL. It was the cleanest potato that we have ever eaten.
+
+== g5-time-zones | 5 | Mathematics | Shape, measurement and money | Time zones
+The phone rang at ten past three in the morning. "Happy birthday!" cried Great-Aunt Philippa, all the way from London. "Did I wake you? I waited until after breakfast!"
+
+She had, too. In London, it was ten past eight, and the sun was coming up.
+
+The Earth turns around once every 24 hours. While one side is facing the sun, the other is in the dark. So it can't be noon everywhere at once. If all of the clocks in the world said the same thing, some people would be eating lunch at midnight.
+
+Long ago, each town set its own clock by the sun. When it was noon in Toronto, it was a few minutes past in Kingston. Nobody minded, because no one could travel quickly enough to notice. Then the trains came. With a different time in every town, the timetables were a nightmare. Sandford Fleming, an engineer in Canada, was one of those who pushed for a better plan. In 1884, people from 25 countries met in Washington and agreed on a line through Greenwich, in London, to count from.
+
+The idea is to cut the world into 24 zones, like the slices of an orange, one for each hour. The Earth turns through 360 degrees in a day, so each slice is 15 degrees wide. As you go east, you add an hour for each zone. As you go west, you take one away. The real lines are not straight. They wander around borders, so that a country is not cut in two in the middle of a kitchen. A few places, such as India, are half an hour off.
+
+Canada is so wide that it has six. When it is noon in Vancouver, it is 1:00 in Calgary, 2:00 in Winnipeg, 3:00 in Toronto, and 4:00 in Halifax. In Newfoundland, which has a half-hour zone of its own, it is 4:30.
+
+To work it out, ask two things. How many hours apart are they? Is the other place east, and so later, or west, and so earlier? A plane leaves Toronto at 9:00 in the morning, and it takes 5 hours to reach Vancouver. By Toronto time, it lands at 2:00. But Vancouver is 3 hours earlier. So the clock on the wall there says 11:00 in the morning.
+
+In summer, many places also put their clocks forward by an hour. Not everyone does, and not all on the same day.
+
+"I am sorry," said Great-Aunt Philippa. "I shall add five hours next time."
+
+She did. The next year, she rang at noon in London, plus five.
+* zones = areas that are set apart from others
+* noon = twelve o'clock in the middle of the day
+* midnight = twelve o'clock at night
+* borders = the lines between countries or places
+* timetables = lists of times when things will happen
+* engineer = a person who designs and builds things
+* nightmare = a very bad dream, or something that is terrible
+? Why do we have time zones? | The sun can't shine on the whole Earth at once | The Earth is much wider than it is tall | Every country wants to have its own clock | The Earth turns once in 24 hours.
+? It is noon in Vancouver. What time is it in Toronto? | 3:00 in the afternoon | 9:00 in the morning | 1:00 in the afternoon | Toronto is 3 hours ahead.
+? A flight leaves Toronto at 9:00 and takes 5 hours. What time is it in Vancouver when it lands? | 11:00 in the morning | 2:00 in the afternoon | 5:00 in the afternoon | It is 2:00 in Toronto, less 3 hours.
+? What made people want one plan for time? | Trains, and their timetables | Clocks that would not work | A wish to sleep in longer | Every town had had its own time.
+? London is 5 hours ahead of Toronto. When should she ring to reach Toronto at noon? | 5:00 in the afternoon in London | 7:00 in the morning in London | Noon in London | Noon and 5 hours, so she had got it right.
+& Choose a city far away. What time is it there now? What do you think people are doing? | It is 11 at night in Tokyo. They are asleep, or they ought to be.
+
+== g5-scale-drawings | 5 | Mathematics | Shape, measurement and money | Scale drawings
+On paper, the tree house was perfect. It had a slide, a balcony, and a bed for the dog. Constantin had drawn all of it to scale.
+
+"How large is the balcony?" asked his grandfather, who was going to have to build it.
+
+"One centimetre," said Constantin.
+
+You can't draw a house at its real size, unless you have a sheet of paper as large as a house. So you shrink it. But you must shrink every part by the same amount, or it will come out wrong, with a door that is wider than the wall. A scale drawing keeps all of the shapes and all of the angles just as they are. Only the lengths change.
+
+The scale tells you how. It might say, "1 centimetre stands for 2 metres." So a wall that is 3 centimetres long in the drawing is 6 metres in real life. To go from the drawing to the real thing, multiply. To go from the real thing to the drawing, divide. A garden that is 14 metres long will be 7 centimetres on the page.
+
+It can also be written as a ratio, such as 1 to 200. That means that the real thing is 200 times as long as the drawing, whatever unit you use. One centimetre stands for 200 centimetres, which is 2 metres. It is the same scale, dressed in different clothes.
+
+Maps work in just the same way. If 1 centimetre stands for 5 kilometres, and two towns are 6 centimetres apart, then it is 30 kilometres as the crow flies. The road, which goes round the hill, will be longer.
+
+A scale can make things greater, too. In a science book, a flea may be drawn as long as your hand. If it says "50 to 1", then the drawing is 50 times the size of the flea. If the picture is 10 centimetres long, the flea is 0.2 centimetres, or 2 millimetres.
+
+Be careful with area. Suppose that you double each length in a drawing. The area is not doubled. It is four times as great, for it is twice as long and twice as wide. People who order carpets have learned this with tears.
+
+"Let me see that scale," said his grandfather. It was written in the corner. 1 centimetre to 20 centimetres.
+
+He looked at the balcony again. He put on his other glasses. "It is lovely," he said. "I will build it on Saturday. The dog may stand on it, one foot at a time."
+* scale = how the size of a drawing compares with the real thing
+* balcony = a small, high platform on the outside of a building
+* shrink = to make or become smaller
+* angles = the amounts of turn between lines that meet
+* ratio = a way of comparing two amounts
+* lengths = how long things are
+* double = to make twice as great
+? What does a scale drawing keep the same? | The shapes and the angles | All of the real lengths | The size of the paper | Only the lengths change.
+? 1 cm stands for 2 metres. A wall is 3 cm in the drawing. How long is it really? | 6 metres | 3 metres | 1.5 metres | Multiply 3 by 2.
+? A garden is 14 metres long. How long is it in the same drawing? | 7 cm | 28 cm | 14 cm | Divide by 2.
+? You double every length in a drawing. What happens to its area? | It becomes four times as great | It becomes twice as great | It does not change at all | Twice as long and twice as wide.
+? How large was the balcony really? | 20 centimetres | 2 metres | 1 centimetre | It was only big enough for a paw.
+& Draw your bedroom from above, with 1 cm for every 50 cm. How large is your bed on the page? | It is 4 cm long and 2 cm wide. The heap of clothes is 3 cm wide and has no scale.
+
+== g5-interest | 5 | Mathematics | Shape, measurement and money | Interest in simple words
+Wolfram lent his sister $10. "You can pay me back in a year," he said, "with interest."
+
+"I am very interested," said his sister, and she took the money.
+
+It is a strange word for it. Interest is a kind of rent. If you live in somebody's house, you pay them for the use of it. If you use somebody's money, you pay for the use of that. It works both ways. When you borrow, you pay interest. When you save, the bank is using your money, and so the bank pays you.
+
+It is counted as a percent for each year. Suppose that you put $200 into a savings account that pays 3 percent. Three percent of 200 is $6. After a year, you have $206, and you have done nothing for it but wait. The $200 that you began with has a name. It is called the principal, with the same spelling as the person who runs your school.
+
+If you take out the $6 each year and leave the rest, you will get $6 every time. In 5 years, that is $30. It is called simple interest: the principal, times the rate, times the number of years.
+
+But if you leave the $6 where it is, something more interesting happens. The next year, you earn 3 percent of $206, which is $6.18. That is 18 cents more. It does not sound like much. But then those 18 cents start to earn as well. That is known as compound interest, and it is a snowball rolling down a hill. At first, you can hardly see that it is growing. If you leave it for long enough, it is as large as a shed.
+
+At 3 percent, your money would double in about 24 years. At 6 percent, it takes about 12. So starting early counts for more than starting with a lot.
+
+The snowball rolls the other way, too. If you owe money at 20 percent, and do not pay it back, it doubles in about 4 years. That is why people say, "Pay off what you owe before you save."
+
+There is one more thing. Prices go up over time. If your savings earn 2 percent, and everything in the shops costs 3 percent more, you have more dollars, but they buy you less.
+
+A year went by. Wolfram held out his hand. "Ten dollars," he said, "and 5 percent. That is $10.50."
+
+His sister gave him fifty cents. "There is the interest," she said. "Shall we say the same again next year?"
+* interest = money that is paid for the use of money
+* borrow = to use something and give it back later
+* savings = money that you put away for later
+* principal = the amount of money that you start with
+* rate = how much is paid for each year, as a percent
+* compound = growing on top of what has grown already
+* owe = to have to pay money back
+? What is interest like? | Rent that is paid for the use of money | A gift that you get on your birthday | A tax that is added on in a shop | You pay for the use of something.
+? You save $200 at 3 percent. How much interest do you earn in one year? | $6 | $3 | $60 | 3 percent of 200.
+? What is the principal? | The amount that you start with | The amount that you earn each year | The bank that holds your money | It was $200 in the story.
+? What makes compound interest grow faster? | You earn interest on the interest | You put in more money every day | The bank forgets to count it | It is like a snowball.
+? What did Wolfram's sister do in the end? | She paid the interest and kept the loan | She paid back all of the money | She paid back more than she owed | She still has his ten dollars.
+& If you put away $100 at 5 percent and left the interest in, what would you have after two years? | $105 after one year. Then 5 percent of 105 is $5.25, so it is $110.25. The 25 cents came from nowhere!
