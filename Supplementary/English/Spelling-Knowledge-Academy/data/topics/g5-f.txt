@@ -1,0 +1,393 @@
+== g5-linear-patterns | 5 | Mathematics | Patterns, coding and data | Linear patterns
+The café had square tables, and each table had room for 4 people, one on each side. Then a party of ten came in. "No trouble at all," said the waiter, and he pushed three tables together in a row. Ten sat down. He looked at them, and then he looked at the tables. Three fours are twelve. Where had the other two seats gone?
+
+They had gone in the joins. When you push two tables together, you lose a side of each.
+
+Let us see what happens as the row grows. One table seats 4. Two seat 6. Three seat 8. Four seat 10. Hold on. He had needed four. It is as well that two of the party were small, and shared.
+
+4, 6, 8, 10. Each new table adds 2 people. When a pattern goes up or down by the same amount each time, it is a linear pattern. The word comes from "line". If you put the numbers on a graph, with the tables along the bottom and the people up the side, the dots will make a perfectly straight line.
+
+A table of values helps you to see it. Write the number of tables in one row and the number of seats under it. Then look for a rule that takes you straight from the top number to the bottom one. Here it is: double the number of tables, and add 2. For 4 tables, double is 8, and 2 more is 10. The "double" is there because each table has a person on both of its long sides. The 2 are the ones at the far ends.
+
+That kind of rule is powerful. You could find the seats for 20 tables by adding 2 again and again, and it would take you a while. With the rule, you just say that 20 doubled is 40, and 2 more is 42.
+
+You can run it backwards, as well. If 30 people are coming, take off the 2 at the ends, which leaves 28, and then halve it. You need 14 tables.
+
+Some patterns go down. A candle is 20 centimetres tall, and it burns 3 centimetres each hour. 20, 17, 14, 11. That makes a straight line that slopes downhill. But 1, 2, 4, 8, 16 is not linear, for it does not add the same amount each time. Its line bends upward and goes through the roof.
+
+The waiter thought it all out on the back of a menu. The next time that a party of ten came in, he was ready for them.
+
+"We would like," they said, "to sit in a circle."
+* linear = going in a straight line
+* pattern = something that repeats or changes by a rule
+* graph = a picture that shows numbers
+* rule = something that tells you what to do each time
+* halve = to divide into two equal parts
+* slopes = goes up or down at an angle
+* values = the numbers that things are worth
+? What makes a pattern linear? | It changes by the same amount each time | It doubles each time that it grows | It always gets larger and never smaller | Its graph is a straight line.
+? How many people can sit at 4 tables in a row? | 10 | 16 | 12 | Double 4, and add 2.
+? How many can sit at 20 tables in a row? | 42 | 80 | 40 | Double 20, and add 2.
+? Which of these is linear? | 5, 8, 11, 14 | 1, 2, 4, 8 | 1, 4, 9, 16 | It goes up by 3 each time.
+? The candle is 20 cm tall and burns 3 cm an hour. How tall is it after 4 hours? | 8 cm | 12 cm | 17 cm | 4 times 3 is 12, and 20 take away 12 is 8.
+& Make a linear pattern with toothpicks or blocks. What is its rule? | Squares in a row: 4, 7, 10, 13. Three times the number of squares, and add 1.
+
+== g5-algebraic | 5 | Mathematics | Patterns, coding and data | Algebraic expressions
+Every day, Mr. Osei packs his four children's lunches, and in each one, he puts the same number of grapes. Then he eats 3 himself, standing at the sink. How many grapes does he use?
+
+You can't tell me. You do not know how many go into each box. But you can still tell me quite a lot.
+
+Let us use a letter to stand for the number that we do not know. We will call it g. There are four boxes with g grapes in each one, so that is 4 times g. Then there are the 3 at the sink. In all, it is 4g + 3.
+
+That is an algebraic expression. The letter is called a variable, because what it stands for can vary, or change. On Monday, g might be 5. Then he uses 4 times 5, which is 20, and 3 more, so 23. On Friday, when he has been to the market, g might be 10. That makes 43. One short line does for the whole week.
+
+Notice that we write 4g, not 4 × g. The times sign looks too much like the letter x, and people who do algebra like to save ink. A number next to a letter means that they are multiplied. The + 3 stays the same, whatever happens. That kind of number is known as a constant.
+
+Putting a number in place of the letter, and working it out, is called evaluating. Do the multiplying first, as always. If n is 6, then 5n + 2 is 30 and 2, or 32. If n is 0, it is just 2. Do not fall into the trap of writing 56. When n is 6, 5n means 5 times 6, and not a 5 with a 6 beside it.
+
+A good part of the work is turning English into algebra. "Seven more than a number" is n + 7. "Twice a number" is 2n. "A number shared among three" is n ÷ 3. "Five less than a number" is n − 5. Watch that last one, for the words come in the opposite order.
+
+Any letter will do. It does not have to be the first one of the word, and g does not stand for "grapes". It stands for how many there are. A grape is not a number.
+
+Mr. Osei's youngest was looking over his shoulder. "4g + 3," she read. "What is the 3?"
+
+"Nothing," he said. "It is a constant."
+
+"Dad," she said. "I counted. It was more like 4g + 11."
+* algebraic = using letters to stand for numbers
+* expression = numbers, letters and signs that go together
+* variable = a letter that stands for a number that can change
+* constant = always staying the same
+* evaluating = finding what something is worth
+* opposite = as different as it can be
+* grapes = small, round fruits that grow in bunches
+? What does the g stand for in 4g + 3? | The number of grapes in each box | The word "grapes" | The number of children | It stands for a number.
+? If g is 5, what is 4g + 3? | 23 | 48 | 12 | 4 times 5 is 20, and 3 more.
+? How do you write "five less than a number"? | n − 5 | 5 − n | 5n | Begin with the number, and take 5 away.
+? If n is 6, what is 5n + 2? | 32 | 58 | 13 | 5 times 6 is 30, and 2 more.
+? Which part of 4g + 3 is the constant? | The 3 | The 4 | The g | It stays the same whatever g is.
+& Write an expression for something at home that changes. What does your letter stand for? | 2s + 1. s is the number of people who wear socks today. The 1 is the sock that is always on the stairs.
+
+== g5-equations | 5 | Mathematics | Patterns, coding and data | Solving equations
+There is a box on one side of a set of scales, and next to it are 5 marbles. On the other side are 17 marbles, and nothing else. The two sides are perfectly level. How many marbles are in the box? You are not allowed to look.
+
+You probably know already. But how did you do it?
+
+An equation says that two things are equal. The box and the marbles can be written as b + 5 = 17. To solve it is to find the number that makes it true. The equals sign is the middle of the scales. It does not mean "here comes the answer". It means "these two weigh the same".
+
+And that gives you the golden rule. You may do anything that you like to one side, as long as you do the same to the other. Take 5 marbles from the left. Down goes the right. So take 5 from the right, too, and they are level again. Now the box is alone on its side, with 12 across from it. b = 12.
+
+What we did was undo. Something had been added, so we took it away. Every operation has an opposite that undoes it. Adding and subtracting undo each other. So do multiplying and dividing.
+
+Try 3n = 24. Three boxes that are all alike weigh the same as 24 marbles. The n has been multiplied by 3, so divide both sides by 3. One box holds 8.
+
+For n − 4 = 9, a 4 has been taken away. Put it back, on both sides. n = 13.
+
+Now for one with two steps: 2n + 3 = 15. Think of how you put your shoes and socks on. To take them off, you begin with whatever went on last. First, take away the 3, and you have 2n = 12. Then divide by 2, and n = 6.
+
+You can check it every time, and it takes no more than a moment. Put your number back in place of the letter. Two times 6 is 12, and 3 more is 15. It works. If it does not, you know that before your teacher does.
+
+Lots of people guess and check, and that is not cheating. With small numbers, it is often quicker. But the scales will still work when the numbers are horrible.
+
+"So there are 12 marbles in the box," said Ignatius. "Correct," said his grandmother, and she took off the lid.
+
+There were 11, and an acorn.
+* equation = numbers and signs that show that two things are equal
+* solve = to find the answer to something
+* scales = a machine that shows how heavy things are
+* level = flat, with no side higher than the other
+* undo = to put something back to the way that it was
+* opposite = as different as it can be
+* equal = the same in number or size
+? What does the equals sign mean? | Both sides are worth the same | The answer comes after this sign | It is time to add everything up | It is the middle of the scales.
+? What is b, if b + 5 = 17? | 12 | 22 | 5 | Take 5 away from both sides.
+? What is n, if 3n = 24? | 8 | 21 | 27 | Divide both sides by 3.
+? What do you do first to solve 2n + 3 = 15? | Take 3 away from both sides | Divide only the 15 by 2 | Add 3 to both sides | Undo what was done last.
+? How can you check your answer? | Put the number back in place of the letter | Solve the same equation again tomorrow morning | Ask whether the number looks too large | See whether both sides are equal.
+& Make up an equation with two steps for someone else to solve. | I think of a number, multiply it by 4 and take away 1, and I get 27. It is 7. My brother said, "Is it lunch?"
+
+== g5-conditionals | 5 | Mathematics | Patterns, coding and data | Conditional statements in code
+"If it is raining, take an umbrella," said the note on the door. "Otherwise, take your sunglasses."
+
+Mirela read it, looked outside, and took the umbrella. Without thinking about it, she had just run a program.
+
+A computer does as it is told, one line after another, like a train on a track. That is fine if the same thing is always wanted. But most of the time, what should happen next depends on something. For that, the track needs a switch, and in code, it is called a conditional statement.
+
+It begins with the word "if". After that comes a condition, which is a question that can only have the answer true or false. Is the score more than 10? Has the button been pressed? Then come the lines to run if it is true. After them, there may be an "else", with what to do if it is false. One or the other will be run, but never both.
+
+Here is one from a game, written in plain words. If lives = 0, show "Game over". Else, go on playing.
+
+The conditions often compare two things, and you know the signs already: greater than, less than, equal to. Be careful at the edges. "If age > 12, you may ride" leaves out a person who is exactly 12. If you want them to have a turn, you must write "12 or more". A lot of bugs live just there, on the line between one thing and the next.
+
+You can join two conditions with "and" or with "or". "If it is Saturday and the sun is out, go to the beach" needs both of them to be true. "If it is Saturday or Sunday, sleep in" needs only one.
+
+You can also put several in a row. If the mark is 80 or more, print an A. Else, if it is 70 or more, print a B. The computer goes down the list, stops at the first one that is true, and skips all of the rest. So the order matters. If you were to ask about 70 first, then nobody would ever get an A.
+
+They are all around you. A furnace asks whether the room is colder than 20. An automatic door asks whether anyone is there. The lights in the street ask whether it is dark.
+
+Mirela came home soaked to the skin. "You had an umbrella!" said her father.
+
+She held it up. It was still tied. "The note," she said, "did not say to open it."
+* conditional = happening only if something else is true
+* condition = a thing that must be true before something else can happen
+* statement = a line of code that tells a computer what to do
+* compare = to look at which is greater or how things differ
+* exactly = no more and no less
+* automatic = able to work by itself
+* skips = jumps over and leaves out
+? What kind of question is a condition? | One that is either true or false | One that has a lot of different answers | One that only a person can answer | It must be one or the other.
+? What does "else" do? | It says what to do if the condition is false | It runs after the "if" part every time | It brings the whole program to an end | Only one of the two parts is run.
+? "If age > 12, you may ride." Who can't ride? | A person who is exactly 12 | A person who is 13 | A person who is 40 | 12 is not greater than 12.
+? "If it is Saturday and the sun is out" is true when what happens? | Both things are true | Only the first one is true | At least one of them is true | "And" needs them both.
+? Why did Mirela get wet? | Nobody had told her to open the umbrella | It had been sunny when she left | She had taken the sunglasses with her | She did just what the program said.
+& Write an "if" and an "else" for something in your own day. Then find a way that it could go wrong. | If my alarm rings, get up, else sleep. It rang on Sunday.
+
+== g5-variables-code | 5 | Mathematics | Patterns, coding and data | Variables in code
+Imagine a row of jars on a shelf. Each has a label, and each has one thing inside. You can look in a jar whenever you like. You can tip out what is there and put in something new. The label stays the same.
+
+In code, those jars are called variables. A variable has a name and a value. When a game begins, there may be a line that says score = 0. That makes a jar, sticks "score" on the front, and drops in a zero.
+
+Then you catch a star, and the program runs this: score = score + 10. To anyone who has done algebra, that looks like nonsense. How can a number be equal to itself and 10 more? But here, the equals sign does a different job. It means "work out what is on the right, and put it in the jar on the left". So look in the jar and find 0. Add 10. Put 10 back in the jar. The next star makes it 20.
+
+Computers do this in the order that you write it. Try this on paper. a = 3. b = 5. a = b. b = 1. What is in the jar called a? It is 5. When we said a = b, it took a copy of what was in b just then. Changing b afterward makes no difference to a. They are two jars, and they do not hold hands.
+
+A value does not need to be a number. It might be some words, such as your name, or it might be true or false. Then a program can say, "Hello, Benedikt!" to one person and "Hello, Oyin!" to another, with only one line of code.
+
+Choose your names well. The computer does not care whether you call something x7 or lives. But the next person who reads it will care, and that person will probably be you, in three weeks, with no idea what x7 was for.
+
+Variables help you to change things, too. Suppose that the speed of a ball is written as 5 in twenty different places. If it is too slow, you have twenty lines to fix, and you will miss one. If it is in a jar called ballSpeed, you change it once.
+
+And give each jar something to start with. Many bugs come from looking into a jar before anybody has filled it.
+
+Benedikt's first game was a great success. Everybody played it. His sister had the top score, which was 940.
+
+He looked at the code again that evening. When you missed a star, it took you to a line that said score = score + 10.
+
+"I thought," said his sister, "that I was good at it."
+* variable = a name in code that holds something that can change
+* value = the number or words that are held in a variable
+* label = a small piece of paper that says what something is
+* copy = something that is made just like another thing
+* nonsense = words that have no meaning
+* program = a set of steps that a computer follows
+* success = something that has gone well
+? What is a variable in code like? | A jar with a label and something in it | A train that runs along a track | A line that can never be changed | It has a name and a value.
+? score = 20, and then score = score + 10. What is score now? | 30 | 10 | 20 | Take 20, add 10, and put it back.
+? a = 3, b = 5, a = b, b = 1. What is a? | 5 | 1 | 3 | It took a copy when b was 5.
+? Why should you give a variable a clear name? | People will know what it is for | The computer runs clear names faster | The program will not start without one | You may read it again in three weeks.
+? What was wrong with Benedikt's game? | You got points for missing a star | You could not catch any of the stars | The score always stayed at zero | It added 10 when it should not have.
+& If your day were a program, what variables would it need? What would they start at? | hunger = 5, homework = 3, socks = 1. The last one ought to be 2.
+
+== g5-double-bar | 5 | Mathematics | Patterns, coding and data | Double bar graphs
+Two classes had been picking up litter for a week. Each of them was sure that it had picked up the most. By Friday, they were hardly speaking. "Right," said the caretaker, "I kept a list." And she had.
+
+On Monday, Room 5 had 12 bags, and Room 6 had 8. On Tuesday, it was 9 and 11. On Wednesday, 10 and 10. On Thursday, 6 and 14. On Friday, 8 and 9.
+
+A list like that is hard to argue with, but it is also hard to see. So she drew a double bar graph. A plain bar graph shows one set of numbers. A double one shows two sets, side by side, so that you can compare them. For each day, there are two bars, standing with their shoulders touching. Room 5 is green, and Room 6 is orange. Then there is a gap before the next day.
+
+A graph like this needs a few things. It needs a title, so that we know what it is about. It needs labels on both of its axes: the days along the bottom, and the number of bags up the side. It needs a scale that goes up in even steps and starts at zero. Above all, it needs a key, or legend, to say which colour is which. Without that, it is just stripes.
+
+What can you read from it? First, look at one pair at a time. On Wednesday, the bars are level. On Thursday, there is the biggest gap: 14 take away 6 is 8. Next, follow one colour all of the way along. The green bars begin high and then sink. The orange ones climb until Thursday, and then they drop.
+
+Then add them up. Room 5: 12, 9, 10, 6 and 8 make 45. Room 6: 8, 11, 10, 14 and 9 make 52. So Room 6 had more.
+
+It is good to ask what a graph does not show. Is there the same number of people in each class? How full were the bags? Did somebody have the flu? Room 5 had 18 students, and Room 6 had 26. For each person, that is 2.5 bags and 2 bags. Now who has won?
+
+There was a long silence while everybody worked it out. They looked at each other. They shook hands.
+
+"So we were both right," said somebody from Room 5.
+
+"There were 97 bags," said the caretaker, "outside one school. Does anyone want to draw a graph of who dropped it?"
+* double = made of two of something
+* legend = a key that tells you what the colours or signs mean
+* scale = the numbers along the side of a graph
+* axes = the two lines that a graph is built on
+* compare = to look at how two things differ or match
+* gap = an empty space between two things
+* litter = rubbish that is dropped on the ground
+? What does a double bar graph show? | Two sets of numbers, side by side | One set of numbers, drawn twice | The biggest number only | It helps you to compare them.
+? What tells you which colour is which? | The legend | The title | The scale | It is also called a key.
+? On which day was the gap the greatest? | Thursday | Monday | Wednesday | It was 14 and 6.
+? How many bags did Room 6 pick up in all? | 52 | 45 | 97 | 8, 11, 10, 14 and 9.
+? Why could Room 5 say that they had done well? | They had fewer people, and more bags each | They had picked up more bags than Room 6 | They had won on each of the five days | It was 2.5 bags for each person.
+& Collect two sets of numbers for five days, such as the time that two people get up. Sketch a double bar graph. What does it show? | Mum gets up at six each day. My bar is taller. It is not something to be proud of, she says.
+
+== g5-mean | 5 | Mathematics | Patterns, coding and data | The mean
+Five friends had picked strawberries. Tamsin had 3, Obi had 7, Lucia had 10, Per had 12, and Wen had 8. "That is not fair," said Tamsin. "Fine," said Per, who was a kind person. "Put them all in the bowl, and we will share them out."
+
+3, 7, 10, 12 and 8 make 40. Shared among five people, that is 8 each.
+
+That 8 is the mean. It is the number that each would get if everything were put together and then dealt out evenly. To find it, add up all of the values, and divide by how many there are. When people say "the average", this is usually what they have in mind.
+
+You can see it as levelling, too. Build towers of blocks that are 3, 7, 10, 12 and 8 high. Then move blocks from the tall ones to the short ones until they are all the same. You will stop when each is 8. The total never changes. It has only been smoothed out, like jam.
+
+There are two others in the family. The median is the one in the middle when they are in order: 3, 7, 8, 10, 12. Here, that is 8 as well. The mode is the one that comes up most often, and in this list, there isn't one.
+
+The mean may be a number that nobody has. If families have 2, 3, 1 and 4 children, the mean is 10 divided by 4, or 2.5. Nobody has half a child. It just tells you where the middle of the weight is.
+
+You need to be careful with it, since one odd value can pull it a long way. Suppose that five people in a room earn $10 an hour, and then a film star walks in who earns $10,000. The mean is now over $1,600. Have they all grown rich? The median is still $10, and in a case like that, it tells you more. A value that is a long way from the others is called an outlier.
+
+And don't forget the zeros. If you scored 6, 0 and 3 in three games, the mean is 9 divided by 3. The zero does not add anything, but it is still a game.
+
+They ate their eight strawberries each, sitting on the wall. Everyone was happy.
+
+"Tomorrow," said Tamsin, "it is raspberries." She had already worked out that however few she picked, she would come out quite well.
+
+"Tomorrow," said Per, "we are using the mode."
+* mean = the total shared out equally
+* average = a number that shows what is usual for a group
+* median = the number in the middle when they are in order
+* mode = the number that comes up most often
+* outlier = a value that is far from all of the others
+* total = the whole amount when you add things together
+* smoothed = made even and flat
+? How do you find the mean? | Add up the values, and divide by how many there are | Put them in order, and take the one in the middle | Take the smallest away from the largest | It is like sharing them out evenly.
+? What is the mean of 3, 7, 10, 12 and 8? | 8 | 10 | 40 | 40 divided by 5.
+? What is the mean of 6, 0 and 3? | 3 | 4.5 | 9 | The zero still counts as a game.
+? What can one very large value do? | Pull the mean up a long way | Change the median into the mode | Leave the mean just as it was | It is called an outlier.
+? What did Tamsin like about sharing? | She could pick a few and still get a lot | She could give all of hers to Per | She liked raspberries less than strawberries | She would get the mean.
+& Find the mean of five numbers in your life, such as your bedtimes or your spelling marks. Is there an outlier? | The goals that I scored: 0, 1, 0, 1, 8. The mean is 2. In the last one, their goalie had gone home.
+
+== g5-sampling | 5 | Mathematics | Patterns, coding and data | Sampling
+How do you know if the soup needs salt? You do not have to drink all of it. You take a spoon, stir it well, and have a taste. That is sampling.
+
+It is a small part that tells you about the whole. The whole group that you want to know about is called the population. It may be people, but it may also be fish in a lake, or light bulbs from a factory. The part that you look at is the sample. If a factory tested every bulb until it burned out, it would know everything about them, and it would have none left to sell.
+
+The important word in the soup was "stir". If you do not, the spoon gets whatever happened to be on the top. A good sample has to be like the whole thing, only smaller. We say that it is representative.
+
+Suppose you want to know what the 400 students in your school would like for the new playground. You ask 20 of your friends, and they all say, "A basketball net." Of course they do. You met them at basketball. That sample is biased, which means that it leans to one side. You have asked one corner of the soup.
+
+It would be better to choose at random, so that everyone has the same chance. Put all of the names in a box, shake it, and draw out 40. Or you could take some from each grade, so that the little ones get their say. That is known as a stratified sample.
+
+Size matters, as well. If you ask only 3 people, one odd answer can tip it all over. With 40, it settles down. But a large sample that is badly chosen is still bad. In 1936, a magazine in the United States had more than two million people tell it how they would vote for president. It was wrong. Its lists had come partly from people who owned telephones and cars, and in those hard times, that left out a great many of the others.
+
+Now you can scale up. If 10 out of your 40 want swings, that is a quarter. So you would expect about a quarter of all 400, or 100 people. You will not be exactly right. You will be close.
+
+Clementine's father came into the kitchen, and lifted the lid, and had a taste. "It needs salt," he said. Ten minutes later, he had another.
+
+"It is always a small sample," said Clementine to her mother, "and yet there is only half a pot."
+* sampling = looking at a small part to learn about the whole
+* population = the whole group that you want to learn about
+* representative = having the same mix as the whole group
+* random = by chance, with no plan
+* biased = leaning unfairly to one side
+* factory = a building where things are made by machines
+* expect = to think that something will happen
+? What is a sample? | A small part of the whole group | The whole of the group | The answer that you hope to get | It is like one spoon of soup.
+? Why was it a poor idea to ask 20 friends from basketball? | They were likely to want the same thing | There were too many of them to count | They did not go to the same school | The sample was biased.
+? What is a random sample? | One in which everyone has the same chance | One in which you choose the people whom you like | One in which nobody will tell you the answer | You could draw names from a box.
+? 10 out of 40 want swings. About how many out of 400 is that? | 100 | 10 | 40 | A quarter of 400.
+? Why was the magazine wrong in 1936? | Its lists had left out many kinds of people | It had asked far too few people to vote | It had asked people who were not alive | A large sample can still be biased.
+& What would you like to know about your school? How would you pick a fair sample? | Do people really like the green jelly? I would ask every tenth person in the line, and not just the ones who are eating it.
+
+== g5-relative-frequency | 5 | Mathematics | Patterns, coding and data | Relative frequency
+"I am much better than you," said Rohan. "I scored 12 baskets. You scored 9."
+
+"How many times did you throw it?" asked Beatrix.
+
+He did not answer that straight away. He had thrown it 30 times. She had thrown it 15.
+
+How often something happens is its frequency. Rohan's was 12, and hers was 9. But a frequency by itself does not tell you very much, any more than "18 marks" does if you do not know what the test was out of. We need to compare it with the total. That is the relative frequency: the number of times that it happened, out of the number of times that it could have.
+
+His is 12 out of 30. Divide both by 6, and it is 2/5, or 0.4, or 40 percent. Hers is 9 out of 15. Divide both by 3, and it is 3/5, or 60 percent. He scored more baskets, and she is the better shot.
+
+You can write it as a fraction, a decimal or a percent. It always lies somewhere between 0 and 1. Zero means that it never happened. One means that it happened every time.
+
+If you find it for each part of a group, they must add up to one whole. In a class of 25, 10 people come by bus, 8 walk, 5 come by car, and 2 ride bicycles. That is 40 percent, 32 percent, 20 percent and 8 percent. Add them up: 100. If yours come to 97, somebody has got lost on the way to school.
+
+It lets you compare groups that are not the same size. In another school, 60 people walk. Is that a lot? If there are 100 students, it is. If there are 600, it is only 10 percent.
+
+You can use it to look ahead, as well. If it has rained on 9 out of the last 30 days in April, that is 30 percent, and you might guess at about the same next year. The more times you try something, the more you can trust it. Beatrix had only thrown the ball 15 times. She may just have been having a good day.
+
+"Then we will each throw 100," said Rohan. It took them until supper. He got 41, and she got 58.
+
+"There," he said. "I have gone up."
+
+"By one percent," said Beatrix, "and I have gone down by two."
+
+"At that rate," said Rohan, "I will beat you in the spring."
+* frequency = how often something happens
+* relative = measured by comparing with something else
+* total = the whole amount when you add things together
+* percent = out of one hundred
+* compare = to look at which is greater or how things differ
+* fraction = a number that shows parts of a whole
+* trust = to believe that something is good or true
+? What is relative frequency? | How often it happened, out of all the tries | How many times something happened in all | How long it takes for something to happen | It compares a count with the total.
+? What was Rohan's relative frequency at first? | 40 percent | 12 percent | 30 percent | 12 out of 30 is 2/5.
+? In a class of 25, 8 walk. What percent is that? | 32 | 8 | 17 | Multiply both numbers by 4.
+? What should all of the parts of a group add up to? | 100 percent | 50 percent | It depends on the size of the group | They make one whole.
+? Why did they throw the ball 100 times? | More tries give a result that you can trust | They had both forgotten the first scores | The first ball was the wrong size | One good day can fool you.
+& Toss a paper ball at a bin 20 times. What is your relative frequency? Then try with your other hand. | My right hand got 13 out of 20, or 65 percent. The left one got 2, and one of those was the cat's doing.
+
+== g5-probability-fraction | 5 | Mathematics | Patterns, coding and data | Probability as a fraction
+In a drawer, there are 6 black socks, 3 blue ones and 1 red. It is dark. The bus is coming. You put in your hand and take one. What are the chances that it is black?
+
+Probability is a number that tells you how likely something is. To find it, count how many ways it could go the way that you want, and put that on top. Count how many ways it could go in all, and put that on the bottom. There are 10 socks, and each is as easy to grab as the next. Six of them are black. So the probability is 6/10, or 3/5.
+
+For blue, it is 3/10. For red, it is 1/10. Add them all together, and you have 10/10, which is 1. It had to come to that. You are certain to get some kind of sock.
+
+That is how the scale works. Something impossible has a probability of 0. You will not pull out a green one, for there aren't any. Something certain has a probability of 1. All of the rest is somewhere in between. One half is right in the middle, and we call it an even chance.
+
+An ordinary die has six faces. The chance of a 4 is 1/6. For an even number, there are three ways, 2, 4 and 6, so it is 3/6, or 1/2. For a number less than 3, it is 2/6, or 1/3.
+
+You can also turn it around. If the probability of rain is 3/10, then the probability of no rain is 7/10. The two must make a whole.
+
+Does a probability of 1/6 mean that you will get one 4 in every six rolls? No. You might get none, and you might get three. It tells you what to expect over a long time. If you roll it 600 times, there will be about 100. What you work out by thinking is the theoretical probability. What really happens when you try it is the experimental one. The more you roll, the closer the two will come.
+
+And the die has no memory. If you have rolled a 4 three times in a row, the next one is still 1 in 6. It is not "due" for a change, and it is not "on a run". It is a small cube.
+
+So there you are, in the dark, with one black sock. For the second one, there are 9 left, and 5 of them are black. That is 5/9, a bit better than even. You take one, you run, and you catch the bus.
+
+It is only at school that you see that you left your shoes.
+* probability = a number that tells how likely something is
+* certain = sure to happen
+* impossible = not able to happen
+* likely = expected to happen
+* theoretical = worked out by thinking and not by trying
+* experimental = found by trying something out
+* chance = how likely it is that something will happen
+? What is the probability of a black sock? | 6/10 | 6/4 | 1/6 | Six out of the ten are black.
+? What is the probability of something that is certain? | 1 | 0 | 100 | It has to happen.
+? What is the chance of an even number on a die? | 1/2 | 1/6 | 2/3 | 2, 4 and 6 are three out of six.
+? The probability of rain is 3/10. What is the probability of no rain? | 7/10 | 3/10 | 10/3 | They make one whole.
+? You have rolled a 4 three times in a row. What is the chance of a 4 on the next roll? | 1/6 | 1/2 | 0 | A die has no memory.
+& Put 10 things of two colours in a bag. Work out the probability of each. Then draw one 20 times, putting it back each time. How close were you? | 7 red and 3 green. I should have had 14 reds, and I got 12.
+
+== g5-misleading | 5 | Mathematics | Patterns, coding and data | Misleading graphs
+"Look at that!" said the salesman. "Zing outsells every other drink in town!" On the poster behind him were two bars. One said "Zing", and it was as tall as a door. The other said "Fizzo", and it was about as tall as a shoe.
+
+Paloma went up close, as she had been taught to. The numbers up the side were very small. At the bottom, where there should have been a zero, it said 500. Zing had sold 520. Fizzo had sold 502.
+
+The numbers were true. The picture was not. That is the clever thing about a misleading graph. Nobody has told a lie. They have just arranged for you to tell one to yourself.
+
+The most common trick is to cut off the bottom. If the scale does not begin at zero, a small difference looks enormous. It is not always wrong. A graph of your body's temperature would be silly if it began at zero. But a bar graph asks you to compare the heights, so it should start at the floor.
+
+Another trick is a scale with uneven steps. If it goes 10, 20, 50, 100, all the same distance apart, then a steep climb can be made to look gentle.
+
+Pictures can fool you as well. Suppose that one shop sold twice as many cakes as another. Someone draws a cake that is twice as tall. But it is twice as wide, too, so it takes up four times as much of the page. Your eye goes by the area.
+
+Look at what has been left out. A graph may show you March to June, when the sales went up, and say nothing at all about the summer. A pie chart ought to add up to 100 percent. More than one on television has not.
+
+And be careful with two lines that rise together. As more ice cream is sold, more people get sunburned. That does not mean that ice cream burns you. Something else, the sun, is behind them both.
+
+So have some questions ready. Where does the scale start? Are the steps even? What is missing? Who made it, and what would they like me to do?
+
+"It starts at 500," said Paloma.
+
+The salesman looked at the poster, as if he had never seen it before. "So it does," he said. "How old are you?"
+
+"Ten," said Paloma. "But it depends where you start."
+* misleading = making you believe something that is not true
+* graph = a picture that shows numbers
+* scale = the numbers along the side of a graph
+* uneven = not all the same
+* area = how much space a flat shape covers
+* arranged = planned, or put in order
+* difference = how much two numbers are apart
+? What was wrong with the salesman's graph? | The scale started at 500 and not at zero | The numbers on it had all been made up | It showed too many different drinks at once | A small difference looked enormous.
+? How many more did Zing really sell? | 18 | 520 | 180 | 520 take away 502.
+? A picture is drawn twice as tall and twice as wide. How much more area does it cover? | Four times as much | Twice as much | Eight times as much | Two times two is four.
+? Ice cream sales and sunburns go up together. Why? | Both go up when it is hot and sunny | Eating ice cream makes your skin burn | People with sunburn sell more ice cream | Something else is behind them both.
+? Which is a good question to ask of a graph? | What has been left out? | What is my favourite colour here? | How long did it take to draw? | A graph may hide the summer.
+& Draw two graphs of the same three numbers, one fair and one misleading. Show them to somebody. What do they say? | My misleading one says that I do far more dishes than my brother. It is 11 to 10.
