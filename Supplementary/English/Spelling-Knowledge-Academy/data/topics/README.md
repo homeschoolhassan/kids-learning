@@ -19,6 +19,9 @@ Another paragraph.
 - French passages are in French. Meanings and questions are in English.
 - `plan.txt` is the full list of topics to write. A title that is ready has the same title in a `.txt` file.
 
+A topic stays off the site until its recordings are uploaded and listed in `site/voice/topics.txt`, so new
+topics can be merged before they are recorded. Run `node make.mjs` after adding rows there, too.
+
 After any change, run `node make.mjs` here, then `node tests/content.mjs`.
 `node make.mjs lines` prints every line the app can say and the topics that use it, for recording. New topics are
 recorded into Cloudflare storage: see `python record.py topics` in `site/voice/record.py`.

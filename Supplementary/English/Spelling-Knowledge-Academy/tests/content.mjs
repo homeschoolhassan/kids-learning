@@ -71,7 +71,7 @@ assert.deepEqual(
   "Run node data/topics/make.mjs",
 );
 assert(plan.length > 2000 && index.planned === plan.length);
-console.log(topics.length, "topics of", plan.length);
+console.log(order.length, "topics on the site,", topics.length, "written,", plan.length, "planned");
 
 /* The word ladder: whole levels, no word twice, and nothing that is not a plain word. */
 const seen = new Set();
