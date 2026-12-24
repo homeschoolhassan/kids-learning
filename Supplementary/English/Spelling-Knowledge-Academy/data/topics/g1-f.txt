@@ -1,0 +1,1205 @@
+== g1-count-twenty | 1 | Mathematics | Number | Counting to twenty
+One duck is in the pond. Two frogs are on a log. Three snails are on a leaf. Let us keep going! Four, five, six, seven, eight, nine, ten. You have used up all of your fingers. Now what?
+
+You can use your toes! Eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty. That is all your fingers and all your toes.
+
+Did you hear the word teen? Six and sixteen. Seven and seventeen. The teen part means ten more. So sixteen is ten and six more. Eleven and twelve do not follow the rule. They like to be different.
+
+When you count things, touch each one as you say a number. Say just one number for each thing. Do not skip any, and do not count one two times. It helps to put them in a row.
+
+Here is something good to know. The last number that you say tells you how many there are. If you count your crayons and stop at twelve, you have twelve crayons.
+
+Now mix them up. Count them again. Do you still have twelve? Yes! It does not matter which one you start with.
+
+You can count backwards, too. Five, four, three, two, one. Blast off! Can you start at twenty and go all the way back to one? It is not easy. Go slowly.
+
+Count the stairs when you go up. Count the red cars on your street. Count the peas on your plate. Then eat them, and count again. How many are left?
+* count = to say numbers in order to find how many
+* twenty = two groups of ten
+* eleven = one more than ten
+* twelve = two more than ten
+* crayons = coloured wax sticks for drawing
+* stairs = steps that go up or down
+? What does teen mean in sixteen? | Ten more | One more | A big boy | Sixteen is ten and six more.
+? What comes after nineteen? | Twenty | Eighteen | Ten | It is all your fingers and all your toes.
+? You count your crayons and stop at twelve. How many are there? | Twelve | Eleven | Thirteen | The last number tells you how many.
+? What happens if you mix them up and count again? | You get the same number | You get more | You get fewer | It does not matter which one you start with.
+? What comes next when you count back? Five, four, three | Two | Four | Six | Then comes one, and blast off!
+& Count something in your home. How many are there? | I counted the shoes by the door. There are fifteen. One of them has lost its friend!
+
+== g1-count-fifty | 1 | Mathematics | Number | Counting to fifty
+Pam has a big jar of buttons. How many are there? She tips them out. Click, click, click! She starts to count. "One, two, three." She gets to twenty. What comes next?
+
+Twenty-one! Then twenty-two, twenty-three, twenty-four. Can you hear it? We say twenty, and then we go from one to nine all over again.
+
+After twenty-nine comes a new name. It is thirty. Then we do the same thing. Thirty-one, thirty-two, thirty-three. After thirty-nine comes forty. Then after forty-nine comes fifty!
+
+It is like going up in an elevator. At each new floor, you count from one to nine, and then you go up.
+
+Pam gets to thirty-four. Then her cat jumps on the buttons. Oh, no! Where was she? She has to start again.
+
+This time, she has a plan. She puts the buttons in groups of ten. She makes one row of ten, and then one more. If the cat comes back, she will only have to count the rows.
+
+Ten, twenty, thirty, forty. There are four rows of ten. Then there are seven buttons left over. So Pam has forty-seven buttons.
+
+"I need three more to make fifty," she says. She looks under the chair. There is one! She looks in her sock. There is one! Where is the last one?
+
+The cat looks away. He is sitting on something.
+
+What do you have a lot of? Guess how many there are. Then count them, and see how close you were. You may want to shut the door first, if you have a cat.
+* fifty = five groups of ten
+* thirty = three groups of ten
+* forty = four groups of ten
+* buttons = small, round things that close a shirt or coat
+* groups = things that are put together
+* jar = a glass container with a lid
+? What comes after twenty-nine? | Thirty | Twenty-ten | Forty | It is a new name.
+? Why did Pam have to start again? | The cat jumped on the buttons | She fell asleep | She ran out of numbers | She did not know where she was.
+? What was her new plan? | Put the buttons in rows of ten | Count with her eyes shut | Give the buttons away | Then she only had to count the rows.
+? How many buttons are in four rows of ten and seven more? | Forty-seven | Seventy-four | Eleven | Ten, twenty, thirty, forty, and then seven more.
+? Where was the last button? | Under the cat | In the jar | In her hand | He was sitting on something.
+& Put some small things in groups of ten. How many groups are there, and how many are left over? | I had three groups of ten beans and six left over. That is thirty-six beans.
+
+== g1-by-twos | 1 | Mathematics | Number | Counting by twos
+Here come the ducks, two by two. How many are there? You could count them one at a time. But here is a faster way. Two, four, six, eight, ten!
+
+When you count by twos, you skip a number each time. You say two, you skip three, and you say four. It is like hopping on stones to get over a stream.
+
+You can count by twos when things come in pairs. A pair is two things that go together. Think of socks, shoes, mittens and eyes.
+
+There are five children in a room. How many ears are there? Point to each child, and count by twos. Two, four, six, eight, ten. There are ten ears! You did not even have to ask anyone to stand still.
+
+Now try it with boots by the door. There are six pairs. Two, four, six, eight, ten, twelve. That is twelve boots.
+
+The numbers that you say when you start at two and count by twos are called even numbers. They end in 2, 4, 6, 8 or 0. If you have an even number of kids, each one can have a partner. The other numbers are called odd. They end in 1, 3, 5, 7 or 9. With an odd number, there is always one left over.
+
+Here is a trick to help you. Whisper the odd numbers, and shout the even ones. One, TWO, three, FOUR, five, SIX! After a while, do not say the whispers out loud. Just think them.
+
+How far can you go? Can you get to twenty? Can you hop as you count?
+* pair = two things that go together
+* even = able to be put in twos with none left over
+* odd = not able to be put in twos
+* skip = to leave something out
+* stream = a small river
+* whisper = to speak very softly
+? What comes next? Two, four, six | Eight | Seven | Nine | You skip seven.
+? How many ears do five children have? | Ten | Five | Seven | Count by twos, five times.
+? What is a pair? | Two things that go together | Ten things | One thing | Socks come in pairs.
+? Which number is even? | 8 | 5 | 9 | Even numbers end in 2, 4, 6, 8 or 0.
+? What happens with an odd number of kids? | One has no partner | They all have a partner | They all go home | There is always one left over.
+& Find things in your home that come in pairs. Count them by twos. | I found four pairs of gloves. Two, four, six, eight. That is eight gloves.
+
+== g1-by-fives | 1 | Mathematics | Number | Counting by fives
+High five! Slap my hand. That is five fingers. Now give me the other hand. That is ten fingers. Now let us ask some friends to join in. Hold up your hands, and count. Five, ten, fifteen, twenty, twenty-five, thirty!
+
+That is counting by fives. Each time, you add five more.
+
+Listen to how the numbers end. Five, ten, fifteen, twenty, twenty-five, thirty. They end in 5, then 0, then 5, then 0. It is like a clock that goes tick, tock. If you say a number that ends in 7, you have made a wrong turn!
+
+A starfish often has five arms. If there are four starfish on a rock, how many arms are there? Count with me. Five, ten, fifteen, twenty. There are twenty arms.
+
+A nickel is a coin that is worth five cents. If you have three nickels, you can count them by fives. Five, ten, fifteen. You have fifteen cents.
+
+You can use fives to keep score, too. Make one line for each point. When you get to five, draw the last line across the other four. It looks like a little gate. Now you can count the gates. Two gates and one more line make eleven.
+
+A clock has numbers that go from 1 to 12. The space from one number to the next is five minutes. So if you start at the top and count by fives, all the way around, you get to sixty. That is one hour!
+
+How many fingers are there in your family? Ask them all to hold up their hands.
+* fifteen = five more than ten
+* starfish = a sea animal shaped like a star
+* nickel = a coin worth five cents
+* clock = something that shows the time
+* score = the points that you get in a game
+* minutes = short parts of an hour
+? What comes next? Five, ten, fifteen | Twenty | Sixteen | Thirty | Add five more.
+? What do the numbers end in when you count by fives? | 5 or 0 | 1 or 2 | 7 or 8 | It goes back and forth, like a clock.
+? How many arms do four starfish have, if each one has five? | Twenty | Nine | Fifteen | Five, ten, fifteen, twenty.
+? How much are three nickels worth? | Fifteen cents | Three cents | Eight cents | Each one is worth five cents.
+? How many minutes are there from one number on a clock to the next? | Five | One | Twelve | Count by fives, all the way around, to get to sixty.
+& How many fingers are there in your home? Count by fives. | We have four people. Five, ten, fifteen, twenty, twenty-five, thirty, thirty-five, forty. There are forty fingers.
+
+== g1-by-tens | 1 | Mathematics | Number | Counting by tens
+Mr. Chan sells eggs at the market. Today, he puts ten eggs in each box. A lady wants to know how many eggs he has. Will he open all of the boxes and count each egg? No! He just looks at the boxes. "Ten, twenty, thirty, forty, fifty," he says. "I have fifty eggs."
+
+When we count by tens, we get to big numbers fast. Ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred!
+
+Look at how we write them. 10, 20, 30, 40, 50. Each one ends in 0. The first part goes 1, 2, 3, 4, 5. It is just like counting from one to ten, with a zero on the end.
+
+It takes ten tens to make one hundred. If ten children hold up all their fingers, you can see one hundred fingers at one time.
+
+A dime is a coin that is worth ten cents. Ten dimes make a dollar. If you have six dimes, how much do you have? Ten, twenty, thirty, forty, fifty, sixty. You have sixty cents.
+
+You do not have to start at ten. What if you start at three? Three, thirteen, twenty-three, thirty-three. The end stays the same each time. It is always a three.
+
+Now back to Mr. Chan. A man buys two boxes. How many eggs are left? Start at fifty and count back by tens. Fifty, forty, thirty. There are thirty eggs left.
+
+Then a small boy comes up. "Can I have one egg?" he asks. "Just one?" says Mr. Chan. "Yes," says the boy. "I am going to sit on it."
+* eggs = round things that hens lay
+* hundred = ten groups of ten
+* market = a place where people buy and sell things
+* dime = a small coin worth ten cents
+* zero = the number that means none
+* sixty = six groups of ten
+? How many eggs are in each box? | Ten | Five | Fifty | Mr. Chan counts by tens.
+? What comes after fifty when you count by tens? | Sixty | Fifty-one | Forty | Add ten more.
+? How many tens make one hundred? | Ten | Five | One hundred | Ten children have one hundred fingers.
+? How much are six dimes worth? | Sixty cents | Six cents | Sixteen cents | Count by tens, six times.
+? A man buys two boxes of eggs. How many are left from fifty? | Thirty | Forty | Twenty | Fifty, forty, thirty.
+& Why did the boy want just one egg? What do you think will happen? | He wants it to hatch. But he is not a hen, so he may just get a mess on his pants.
+
+== g1-more-fewer | 1 | Mathematics | Number | More, fewer and the same
+"You have more!" says Dev. "No, you have more!" says Ada. They both have grapes. Who is right?
+
+Dev has a big pile. Ada has her grapes in a long line. The line looks like a lot. But looks can trick us.
+
+So they do a test. Dev puts down one grape, and Ada puts one next to it. Then they do it again. One and one. One and one. Each of Dev's grapes has a partner. In the end, Ada has no more grapes. But Dev has two that are left.
+
+So Dev has more, and Ada has fewer. More means a bigger number. Fewer means a smaller number.
+
+They can count to find out as well. Dev has nine. Ada has seven. Nine is more than seven.
+
+How can they make it fair? Dev could give one grape to Ada. Now he has eight, and she has eight. They have the same! When two groups have the same number, we say that they are equal.
+
+Look out for tricks. Five elephants and five ants are the same number. The elephants take up more room, but there are not more of them. Five is five.
+
+We say fewer when we can count the things, like grapes. For things that we do not count one by one, like milk, we say less. "I have fewer grapes and less milk."
+
+Dev and Ada look at their two neat rows. Eight and eight. "Now it is fair," says Dev. Then Ada's baby brother comes by. He has one fat fist, and he is fast. How many are left? We may never know.
+* more = a bigger number or amount
+* fewer = a smaller number of things
+* equal = the same in number or size
+* grapes = small, round fruits that grow in bunches
+* fair = treating everyone the same way
+* pile = things put on top of each other
+? Who had more grapes at first? | Dev | Ada | The baby | He had nine, and she had seven.
+? What does fewer mean? | A smaller number | A bigger number | The same number | Ada had fewer grapes than Dev.
+? How did they make it fair? | Dev gave one to Ada | Ada ate them all | They got more | Then they both had eight.
+? Are five ants fewer than five elephants? | No, they are the same number | Yes | Only if they are asleep | Five is five.
+? What does equal mean? | The same | More | None | Eight and eight are equal.
+& Put some spoons in one pile and some forks in another. Which has more? How do you know? | I put each fork next to a spoon. There were two spoons left over, so there are more spoons.
+
+== g1-number-lines | 1 | Mathematics | Number | Number lines
+Draw a long line on the sidewalk with chalk. Make a mark at one end and write 0. Take a step, make a mark, and write 1. Take a step, and write 2. Keep on going until you get to 10. Now you have a number line!
+
+A number line shows the numbers in order. Each step is the same size. When you go to the right, the numbers get bigger. When you go to the left, they get smaller.
+
+Stand on 3. Now take two hops to the right. Hop! Hop! Where are you? You are on 5. So three and two more make five. You just did some adding with your feet!
+
+Now stand on 8. Take three hops to the left. Where are you now? You are on 5 again. Eight take away three is five.
+
+A frog can help you if you can't go out. Draw a line on paper. Use a button for the frog. Make it jump. Start at 4, and jump six times to the right. Splash! It lands on 10.
+
+You can see which number is bigger, too. Find 6, and find 9. Which one is more to the right? It is 9, so 9 is bigger.
+
+There are number lines all around you. A ruler has one. So does a thermometer, but that one goes up and down. A street can be one as well. Look at the numbers on the houses as you walk by.
+
+Does a number line ever stop? Your chalk may run out. The sidewalk may run out. But the numbers never do. There is always one more!
+* line = a long, thin mark
+* chalk = a soft stick for writing on a board or sidewalk
+* adding = putting numbers together
+* ruler = a flat stick for measuring
+* bigger = more in size or number
+* right = the side that is not left
+? What does a number line show? | Numbers in order | Letters in order | How to walk | Each step is the same size.
+? You stand on 3 and take two hops to the right. Where are you? | On 5 | On 1 | On 32 | Three and two more make five.
+? What happens to the numbers as you go to the left? | They get smaller | They get bigger | They stay the same | Zero is at that end.
+? You stand on 8 and take three hops to the left. Where are you? | On 5 | On 11 | On 3 | Eight take away three is five.
+? Which of these has a number line on it? | A ruler | A spoon | A sock | It has numbers in order.
+& Make a number line and give a friend three hops to do. Where did they land? | She stood on 2. I said to hop five to the right and one to the left. She landed on 6.
+
+== g1-before-after | 1 | Mathematics | Number | Before, after and between
+The kids are in a line for the slide. Ben is first. Then comes Fay. Then comes Gus.
+
+Who is before Fay? Ben is. Who is after Fay? Gus is. Fay is between Ben and Gus. She has someone on each side, like the jam in a sandwich.
+
+Numbers stand in a line, too. Six comes before seven. Eight comes after seven. Seven is between six and eight.
+
+What comes just after 12? Count on by one. It is 13. What comes just before 12? Count back by one. It is 11. So 12 is between 11 and 13.
+
+Now here is a hard one. What number is between 19 and 21? It is 20! What comes just before 30? Count from 25 if you need to. It is 29.
+
+We use these words for time as well. You put on your socks before your boots. You brush your teeth after you eat. If you do it in the wrong order, you will have wet socks and jam on your teeth!
+
+Before and after can help you to find things. If you are on page 14 of your book, page 15 comes after it. If you want house number 8, and you can see house number 7, you are close.
+
+Do you like to play tricks? Tell a friend, "I am thinking of a number. It comes after 4. It comes before 6." There is only one number that it can be!
+
+What if you say, "It is between 4 and 8"? Now there are three. Can you name them all?
+* before = at an earlier place or time
+* after = later than something else
+* between = with one on each side
+* number = a word or sign that tells how many
+* slide = a smooth thing to go down for fun
+* socks = soft covers for your feet
+? Who is between Ben and Gus? | Fay | Ben | No one | She has someone on each side.
+? What number comes just after 12? | 13 | 11 | 14 | Count on by one.
+? What number comes just before 30? | 29 | 31 | 20 | Count back by one.
+? What number is between 19 and 21? | 20 | 22 | 18 | Nineteen, twenty, twenty-one.
+? Which numbers are between 4 and 8? | 5, 6 and 7 | 4 and 8 | 9 and 10 | There are three of them.
+& Make up a number puzzle with the words before and after. | My number comes after 9 and before 12. It is not 10. It is 11!
+
+== g1-add-story | 1 | Mathematics | Number | Adding with a story
+Three birds sit on a wire. Two more birds fly in and sit down. How many birds are on the wire now?
+
+This is a story, but it is math, too! You can see it in your head. There are three birds. Then there are two more. Let us count them all. One, two, three, four, five. There are five birds.
+
+We can write it like this. 3 + 2 = 5. The little cross means plus, or add. The two lines mean equals. They say that both sides are the same. Three plus two equals five.
+
+When you add, you put groups together. Look for words such as more, join, and in all. They may be a clue that you need to add.
+
+Try this one. Sal has four red cars. Her uncle gives her three blue ones. How many cars does she have in all? You can draw it. Make four dots, and then make three dots. Count them. Seven!
+
+You do not have to count from one each time. Start with the big number and count on. Four, and then five, six, seven. That is faster.
+
+Does it matter which one comes first? Three plus four is seven. Four plus three is seven. It is the same!
+
+Now you can make up a story. Here is one from Sal. "Six ants were at my picnic. Then their two aunts came. How many ants and aunts were there?" Six and two more make eight.
+
+What did they eat? All of it.
+* birds = animals with wings and feathers
+* add = to put numbers together
+* plus = the word for the sign that means add
+* picnic = a meal that you eat outside
+* story = something that tells what happened
+* seven = one more than six
+? How many birds are on the wire in the end? | Five | Three | Two | Three and two more make five.
+? What does the little cross mean? | Add | Take away | Stop | We say plus.
+? Sal has four red cars and three blue ones. How many is that? | Seven | Six | Eight | Four, and then five, six, seven.
+? What is a fast way to add three and four? | Start at four and count on | Start at one | Guess | Start with the big number.
+? Is three plus four the same as four plus three? | Yes | No | Only on Mondays | Both make seven.
+& Make up an adding story about something in your kitchen. | There were five plums in the bowl. Dad put in four more. Five and four make nine plums.
+
+== g1-take-away-story | 1 | Mathematics | Number | Taking away with a story
+There are seven muffins on a plate. They smell so good. Hugo eats two of them. How many are left?
+
+Put up seven fingers. Now fold two of them down. How many are still up? Five! So there are five muffins left.
+
+We can write it with numbers and signs. A short line means minus, or take away. Seven minus two equals five.
+
+When you take away, the number gets smaller. Look for words such as left, gave away, lost, or ate. They may be a clue that you need to take away.
+
+Here is one more story. Ten kids are on the bus. Four of them get off at the pool. How many are still on the bus? Start at ten and count back four. Nine, eight, seven, six. There are six.
+
+You can draw it, too. Make ten dots. Put a line through four of them. Count the ones that are left.
+
+You can check your answer with adding. If five muffins are left, and Hugo ate two, then five and two should make seven. They do! Adding and taking away are like a door. One way is in, and the other way is out.
+
+Sometimes, we take away to see how many more. Hugo has two muffins, and his sister has one. How many more does he have? Two take away one is one.
+
+Now Mom comes in. She looks at the plate. "I made seven," she says. "I see four. Hugo, how many did you eat?" "Two!" says Hugo. Hmm. Who had the other one? The dog has crumbs on his nose.
+* muffins = small, round cakes
+* plate = a flat dish for food
+* minus = the word for the sign that means take away
+* smaller = less in size or number
+* answer = what you say when you are asked something
+* crumbs = tiny bits of bread or cake
+? Hugo eats two of the seven muffins. How many are left? | Five | Nine | Two | Seven take away two is five.
+? What does the short line mean? | Take away | Add | The same as | We say minus.
+? Ten kids are on a bus, and four get off. How many are still on? | Six | Four | Fourteen | Nine, eight, seven, six.
+? How can you check your answer? | Add it back | Close your eyes | Ask the dog | Five and two make seven.
+? Mom sees four muffins. How many did the dog eat? | One | Two | Three | Five were left, and now there are four.
+& Make up a story where something is taken away. | I had eight balloons. Three of them popped, and my sister cried. I had five left, so I gave her one.
+
+== g1-add-zero | 1 | Mathematics | Number | Adding zero
+I have a box. In it, there are four toy cars. Now I will add some more. Watch! I put my hand in. I take my hand out. How many cars did I put in? None! How many cars are in the box now?
+
+There are still four. Four and zero more make four.
+
+Zero means none. It is the number for nothing at all. If you have zero cookies, your plate is empty. How sad!
+
+When you add zero to a number, the number does not change. 4 + 0 = 4. 9 + 0 = 9. What about a really big number? One hundred and zero more is still one hundred. You can add zero to any number in the world, and it will just sit there and smile.
+
+It works the other way as well. If you take away zero, the number stays the same. Six apples take away zero apples is six apples. No one ate any!
+
+What if you take away all of them? Six take away six is zero. The bowl is empty.
+
+Zero looks like a hole, or an egg. It may seem as if it does no work. But look at the number 10. It has a 1 and a 0. If you lost the 0, you would have just 1. Would you like to have ten dollars or one dollar? Then be nice to zero!
+
+A long time ago, people did not have a sign for zero. Some very clever people in India were the first to use it as a number of its own. Now we all use it.
+
+How many elephants are in your bathtub? I hope that it is zero!
+* zero = the number that means none
+* empty = with nothing in it
+* none = not any
+* change = to be different from before
+* hundred = ten groups of ten
+* bathtub = a big tub that you sit in to wash
+? What does zero mean? | None | One | Ten | It is the number for nothing at all.
+? What is 9 + 0? | 9 | 0 | 90 | The number does not change.
+? What is six take away zero? | 6 | 0 | 5 | No one ate any.
+? What is six take away six? | 0 | 6 | 12 | The bowl is empty.
+? What happens to 10 if you lose the zero? | It turns into 1 | It turns into 11 | It stays the same | Would you like ten dollars or one dollar?
+& Say three things that you have zero of. | I have zero tigers, zero moustaches and zero sisters.
+
+== g1-half-sandwich | 1 | Mathematics | Number | Half of a sandwich
+Abby has one sandwich. Her friend Lou has none. "You can have half," says Abby. She cuts it. One part is big, and one part is small. She holds out the small part.
+
+"That is not half!" says Lou.
+
+Lou is right. When we cut a thing in half, we make two parts, and both of them must be the same size. We call them equal parts. Each one is called a half. If one is bigger, they are not halves.
+
+Abby thinks. How can she cut it so that it is fair? She cuts right down the middle, from top to bottom. Now there are two long parts. They match! She could cut it from corner to corner, too. Then she would have two triangles. Those are halves as well.
+
+You can check if two parts are halves. Put one on top of the other. Do they fit just right?
+
+You can find half of a lot of things. Half of a circle looks like a slice of orange. A sheet of paper folded down the middle shows two halves. You can cut an apple in half, or fill a cup half full.
+
+What if two more friends come along? Then you can cut each half in half. Now there are four equal parts. Each one is called a fourth, or a quarter.
+
+Two halves make one whole. If you put Abby's part and Lou's part back together, you have the whole sandwich again. But you had better be quick. Lou has had a bite.
+
+Here is a good rule for sharing. One person cuts, and the other one gets to pick first. Do you see why that works?
+* half = one of two equal parts
+* equal = the same in number or size
+* whole = all of something
+* middle = the part that is the same distance from each end
+* sandwich = two slices of bread with food between them
+* quarter = one of four equal parts
+? How many equal parts do you get when you cut a thing in half? | Two | Three | Four | Both must be the same size.
+? Why was Lou cross at first? | The parts were not the same size | He was not hungry | It was cheese | They were not real halves.
+? How can you check if two parts are halves? | Put one on top of the other | Eat them both | Look at one of them | They should fit just right.
+? What do two halves make? | One whole | One quarter | Two wholes | Put them back together.
+? What do you get if you cut each half in half? | Four equal parts | Two equal parts | Ten parts | Each one is a quarter.
+& One person cuts, and the other picks first. Why is that a good rule? | The one who cuts will try hard to make the parts the same, or they will get the small one.
+
+== g1-odd-one-out | 1 | Mathematics | Number | Odd one out
+Look at these. An apple, a pear, a shoe, a plum. Which one does not belong? The shoe! You can eat the others. Please do not eat a shoe.
+
+This game is called odd one out. You look for what is the same about most of the things. Then you find the one that is different.
+
+Let us try it with numbers. 2, 4, 5, 8. Which one is odd? Try to put each number into pairs. Two makes one pair. Four makes two pairs. Eight makes four pairs. But five makes two pairs with one left over. So 5 is the odd one out.
+
+Try this. 10, 20, 30, 34, 40. The others all end in zero. So 34 does not belong.
+
+Now try some shapes. A square, a triangle, a circle, a rectangle. The circle has no corners! All of the others do.
+
+Here is the fun part. There may be more than one right answer. Look at this. A cat, a cow, a fish, a dog. You could say the fish, because it lives in water, and the others live on land. But your friend may say the cow. "A cow is the only one with horns," she says. Your brother may say the dog. "It is the only one that can fetch a stick!"
+
+They all have a reason, and they are all right. In this game, the word because matters most.
+
+Now you try. A sock, a mitten, a hat, a boot. Which is the odd one out? What is your reason? Can you find a reason for each one?
+* odd = different from the others
+* belong = to be in the right place or group
+* different = not the same
+* shapes = forms such as circles and squares
+* corners = the places where two edges meet
+* reason = something that tells why
+? Which is the odd one out? An apple, a pear, a shoe, a plum | The shoe | The pear | The plum | You can eat the others.
+? Why is 5 the odd one out of 2, 4, 5 and 8? | It can't be put into pairs | It is the biggest | It is the smallest | There is one left over.
+? Which does not belong? 10, 20, 30, 34, 40 | 34 | 10 | 40 | The others end in zero.
+? Why is the circle different from the square? | It has no corners | It is blue | It is flat | A square has four corners.
+? What matters most in this game? | Having a good reason | Being fast | Being loud | There may be more than one right answer.
+& A sock, a mitten, a hat, a boot. Which is the odd one out? Why? | The hat, because you need just one. The others come in pairs.
+
+== g1-estimate | 1 | Mathematics | Number | Estimating a handful
+There is a jar of beans on the shelf. Put your hand in, and take a handful. Do not count them! How many do you think there are? Five? Fifty? A thousand?
+
+When you make a careful guess about how many, you estimate. It is not a wild guess. You look, and you think.
+
+A thousand is silly. Your hand is not that big. Five is too few. You can see more than five. So it may be close to twenty.
+
+Now count them. One, two, three. There are twenty-three! You said twenty. That is very close. An estimate does not have to be just right. It should be near.
+
+Here is a trick that will help you. First, count out ten beans, and look at them. That is what ten looks like. Now look at your handful. Is it about one group of ten? Is it about two groups?
+
+Now let Dad take a handful. Will he have more beans or fewer? He has a bigger hand, so he will have more. How many do you think he can hold?
+
+What if you use grapes? Will you get more grapes in your hand than beans, or fewer? A grape is bigger than a bean, so you will not get as many.
+
+We estimate all the time. How many steps is it to the door? How many bites will it take to eat this apple? Do we have enough plates for all of our guests? You do not need to know the exact number. You just need to be close.
+
+Take a guess right now. How many words are on this page?
+* estimate = to make a careful guess about how many or how much
+* handful = as much as one hand can hold
+* beans = seeds that you can eat
+* guess = to say what you think may be right
+* close = near
+* enough = as much as you need
+? What does it mean to estimate? | To make a careful guess | To count each one | To close your eyes | You look, and you think.
+? You say twenty, and there are twenty-three. Is that a good estimate? | Yes, it is close | No, it is wrong | No, it is too big | It should be near.
+? Who can hold more beans? | Dad | A baby | You | He has a bigger hand.
+? Will you get more grapes or more beans in one hand? | More beans | More grapes | The same | A bean is smaller than a grape.
+? How can ten beans help you? | You can see what ten looks like | You can eat them | You can hide them | Then see how many tens are in your handful.
+& Guess how many steps it is from your bed to the kitchen. Then count. How close were you? | I guessed thirty. It was twenty-six. I was only four steps off.
+
+== g1-first-second | 1 | Mathematics | Number | First, second, third
+On your mark. Get set. Go! Five snails are in a race. They race, and they race. An hour goes by. At last, Zip is at the line! Zip is first. Next comes Gloop. Gloop is second. Here comes Dash. Dash is third. Then comes Moss, who is fourth. Last of all is Speedy. He is fifth.
+
+First, second, third, fourth and fifth tell us the order. They do not tell us how many. There are five snails, but only one of them is fifth.
+
+After that, it is easy. Sixth, seventh, eighth, ninth, tenth. Most of these words end in th. We can write them in a short way, too. 1st, 2nd, 3rd, 4th, 5th.
+
+We use these words a lot. "Turn at the second street." "My room is on the third floor." "It is her fifth birthday." "January is the first month."
+
+They help us to tell how to do things. First, put on your socks. Second, put on your boots. Third, go out and find a puddle!
+
+You have to know where to start. In a line for the bus, the first one is the one closest to the door. If they all turn around, the last one is first!
+
+Look at the word snail. The first letter is s. What is the third letter? It is a. What is the last one? It is l.
+
+Now, back to our race. Zip has won a big green leaf. What does Speedy get for being fifth? He gets there just in time for a nap. "That was fun," he says. "When is the second race?"
+* first = before all of the others
+* second = the one after the first
+* third = the one after the second
+* last = after all of the others
+* order = the way things come one after another
+* race = a game to see who is fastest
+? Which snail is first? | Zip | Gloop | Speedy | He got to the line before the others.
+? Who comes after the second snail? | Dash | Moss | Zip | Dash is third.
+? What do words like first and third tell us? | The order | How many there are | What colour it is | There are five snails, but only one is fifth.
+? What is the third letter in snail? | a | n | l | S, n, a.
+? If a line of kids turns around, who is first? | The one who was last | The one who was first | The one in the middle | The order goes the other way.
+& Tell what you do first, second and third when you wake up. | First, I yawn. Second, I look for the cat. Third, I go and see what there is to eat.
+
+== g1-bead-patterns | 1 | Mathematics | Patterns, coding and data | Patterns in beads
+Red, blue, red, blue, red, blue. Isla is making a necklace for her aunt. What colour bead comes next? It is red!
+
+How did you know? You saw the pattern. A pattern is something that comes again and again in the same way. The part that comes again is called the core. In this one, the core is red, blue.
+
+Isla makes one more. Red, red, blue, red, red, blue. Now the core is red, red, blue. It has three beads. What comes next? Red, and then one more red.
+
+You can make a pattern with shapes. Circle, square, circle, square. You can make one with sizes. Big, small, small, big, small, small. You can even make one with things to eat. Grape, cracker, grape, cracker. But it may not last for long!
+
+Oh, look. Isla has made a mistake. Red, blue, red, blue, blue, red, blue. Can you find it? There are two blue beads in a row. She takes one of them off. Now the pattern works.
+
+How can you check a pattern? Say it out loud. If it has a beat, like a song, it is right. If you trip on it, look again.
+
+People all over the world use patterns in beads. Many First Nations and Métis artists sew tiny beads into flowers and shapes. In Kenya, Maasai women make wide, bright collars.
+
+Isla ties the ends. Her aunt puts it on. "Red, blue, red, blue," says her aunt. "What comes next?" Isla gives her a kiss. "That," she says.
+* pattern = something that comes again and again in the same way
+* beads = small, round things on a string
+* necklace = something pretty that you wear around your neck
+* square = a shape with four equal sides
+* bright = having a strong, clear colour
+* mistake = something that is not right
+? What comes next? Red, blue, red, blue | Red | Blue | Green | The core is red, blue.
+? What is the core of a pattern? | The part that comes again | The last bead | The string | Red, red, blue is one with three beads.
+? What was Isla's mistake? | Two blue beads in a row | No red beads | Too short a string | She took one of them off.
+? What comes next? Big, small, small, big, small, small | Big | Small | Red | The core is big, small, small.
+? How can you check a pattern? | Say it out loud | Hide it | Cut it in half | If you trip on it, look again.
+& Make a pattern with things from your kitchen. What is the core? | Spoon, fork, fork, spoon, fork, fork. The core is spoon, fork, fork.
+
+== g1-growing-patterns | 1 | Mathematics | Patterns, coding and data | Patterns that grow
+Omar puts down one block. Next to it, he makes a tower of two. Next to that, he makes a tower of three. Then he makes one of four. It looks like stairs! How tall should the next tower be?
+
+It should be five. Each tower has one more block than the last one.
+
+Some patterns come again and again in the same way, like red, blue, red, blue. But this one does not. It gets bigger. We call it a growing pattern.
+
+To find out what comes next, find the rule. What happens each time? In Omar's pattern, the rule is add one.
+
+Look at this one. 2, 4, 6, 8. What is the rule? It is add two. So the next number is 10.
+
+Now try this. 5, 10, 15. The rule is add five. Next comes 20.
+
+You can see growing patterns in real life. Each year, you put one more candle on your cake. You grow, and so does the fire! When you roll a snowball, it gets a bit bigger with each turn.
+
+Some patterns shrink. Look at this one. 10, 9, 8, 7. The rule is take away one. What will it get to in the end?
+
+Omar wants to make more stairs. He has made towers of one, two, three, four and five. That is fifteen blocks! The next tower needs six. He looks in the box. There are only four blocks left.
+
+"What now?" he asks. His sister looks at the stairs. "Make it go down," she says. How tall will the next tower be? Does he have enough blocks for it?
+* tower = a tall, narrow building
+* block = a solid piece of wood or plastic with flat sides
+* rule = what you may do, or what happens each time
+* grow = to get bigger
+* shrink = to get smaller
+* candle = a stick of wax that gives light
+? What is the rule for Omar's towers? | Add one | Add five | Take away one | Each tower has one more block.
+? What comes next? 2, 4, 6, 8 | 10 | 9 | 12 | The rule is add two.
+? What comes next? 5, 10, 15 | 20 | 16 | 25 | The rule is add five.
+? What is the rule? 10, 9, 8, 7 | Take away one | Add one | Take away two | It is a pattern that shrinks.
+? Why can't Omar make a tower of six? | He has only four blocks left | It would fall | His sister said no | He needs six blocks.
+& Make a growing pattern with buttons or beans. What is your rule? | One, four, seven, ten. My rule is add three.
+
+== g1-music-patterns | 1 | Mathematics | Patterns, coding and data | Patterns in music
+Clap, stomp, clap, stomp, clap, stomp. Can you do it with me? What comes next? Clap!
+
+You just made a pattern with your hands and feet. A pattern does not have to be something you see. You can hear one, too.
+
+Let us try a new one. Clap, clap, snap. Clap, clap, snap. The part that comes again is clap, clap, snap. Do it four times. Can you do it with your eyes shut?
+
+Songs are full of patterns. In a lot of songs, there is a part that comes back again and again. It is called the chorus. We sing a new bit, and then the chorus. A new bit, and then the chorus. That is a pattern! It helps you to sing along, even if you do not know all of the words.
+
+A drum can play loud, soft, soft. Loud, soft, soft. That is the beat of a waltz. It makes people want to spin. Loud, soft, loud, soft is good for a march. Left, right, left, right!
+
+You can write a sound pattern down. Use a circle for a clap and a line for a stomp. Then your friend can read it and play it. You have made your own music!
+
+Listen to the world around you. A clock goes tick, tock, tick, tock. A train goes clickety clack. Wipers go swish, swish, swish. Your own heart goes lub-dub, lub-dub, all day and all night.
+
+Now make up a pattern for someone else. Do it two times, and then stop. Can they tell you what comes next? If they can, they have got it.
+* music = sounds that are put together to be enjoyed
+* stomp = to put your foot down hard
+* chorus = the part of a song that comes again and again
+* beat = the steady sound in music
+* march = to walk with strong, even steps
+* listen = to pay attention to what you hear
+? What comes next? Clap, stomp, clap, stomp | Clap | Snap | Stop | The core is clap, stomp.
+? What part comes again? Clap, clap, snap, clap, clap, snap | Clap, clap, snap | Clap, clap | Snap, snap | It has three sounds.
+? What do we call the part of a song that comes back? | The chorus | The end | The drum | It helps you to sing along.
+? Which beat is good for a march? | Loud, soft, loud, soft | Loud, soft, soft | No beat at all | Left, right, left, right!
+? How can you write a sound pattern down? | Use a sign for each sound | You can't | Use a very long word | A circle can stand for a clap.
+& Make up a sound pattern with three sounds. What is it? | Tap my knee, tap my head, say boo. Tap my knee, tap my head, say boo!
+
+== g1-robot-steps | 1 | Mathematics | Patterns, coding and data | Giving a robot steps
+Beep. Boop. I am a robot. I will do just what you say. I will not do one thing more. I can't think for myself. Can you help me to get my hat?
+
+"Go and get your hat!" you say. Beep. I do not know how. You must tell me each step.
+
+"Walk!" you say. I walk. I walk and walk, right into the wall. Bonk! You did not tell me when to stop.
+
+Let us try again. "Take three steps forward." One, two, three. "Turn left." I turn. "Take two steps forward." One, two. "Pick up the hat." I have it! "Put it on." Beep. It is on my foot. You did not say head.
+
+When you give steps to a robot or a computer, it is called coding. The list of steps is called a program. The steps must be clear, and they must be in the right order. If you tell me to pick up the hat before I get to it, I will pick up air.
+
+If something goes wrong, do not get cross. Look at your steps, one by one. Find the one that is wrong and fix it. A mistake in a program is called a bug. It does not have six legs!
+
+You can play this game with a friend. One of you is the robot. The other gives the steps. The robot must do just what it is told. Do not try to be clever, robot!
+
+Now try to make me clap five times. Will you say clap, clap, clap, clap, clap? Or is there a shorter way? You can say, "Do this five times. Clap."
+
+Beep. Boop. Thank you for my hat.
+* robot = a machine that follows steps to do a job
+* forward = toward what is in front of you
+* steps = things to do one after another, or moves of your feet
+* program = a list of steps for a computer
+* clear = easy to understand
+* computer = a machine that works with information
+? Why did the robot walk into the wall? | No one told it to stop | It could not walk | It was cross | It does just what you say.
+? What is a list of steps for a robot called? | A program | A hat | A pattern | Giving the steps is called coding.
+? What is a bug in a program? | A mistake | An insect | A robot | It does not have six legs!
+? Why did the hat end up on the robot's foot? | No one said to put it on its head | It was too small | It was a sock | The steps must be clear.
+? What is a short way to say clap, clap, clap, clap, clap? | Do this five times. Clap. | Clap. | Stop. | It tells how many times to do it.
+& Write the steps for a robot to drink a glass of water. | Hold out your hand. Close it around the glass. Lift it to your mouth. Tip it a little. Swallow. Stop when it is empty. Put it down.
+
+== g1-left-right | 1 | Mathematics | Patterns, coding and data | Left, right, forward
+Hold up your two hands with the backs facing you. Stick out your thumbs. Look at your left hand. It makes the letter L! That is how you can tell that it is your left.
+
+Left and right are the two sides of you. If you turn around, they turn with you.
+
+Now let us go on a treasure hunt. Stand with your back to the door. Take four steps forward. Forward means toward what is in front of you. Turn right. Take two steps. Now turn left. Take one step. Look down. Do you see any treasure? No? Then maybe you turned the wrong way!
+
+The opposite of forward is backward. Take one step backward. Look before you do. There may be a cat.
+
+A pirate drew a map. She used arrows. An arrow that points up means go forward. An arrow that bends to the right means turn right. An arrow that bends to the left means turn left. With just three signs, she could show how to get to her gold.
+
+You can do that, too. Hide a toy. Then write the steps to find it. How many steps forward? Which way should your friend turn? Try it out first, to make sure that it works.
+
+Look out! If someone faces you, their left is not on the same side as yours. Try it. Face a friend, and both of you put up your left hand. Did they go up on the same side? No! It is like looking at someone across a river.
+
+Now go two steps forward, turn left, and turn left again. Which way are you looking?
+* left = the side that is not right
+* forward = toward what is in front of you
+* backward = toward what is behind you
+* treasure = gold, jewels or other special things
+* pirate = a robber on a ship
+* arrow = a sign that points the way
+? Which hand makes an L when you look at the back of it? | The left | The right | Both | Stick out your thumb and see.
+? What does forward mean? | Toward what is in front of you | Toward what is behind you | Up in the air | Take four steps forward.
+? What did the pirate use on her map? | Arrows | Words | Songs | Three signs were enough.
+? What should you do with your steps before you give them to a friend? | Try them out | Hide them | Eat them | Make sure that they work.
+? If you turn left and then left again, which way do you face? | The other way | The same way | Up | You have turned halfway around.
+& Hide a toy, and write the steps to find it. | Start at the sink. Go five steps forward. Turn left. Go three steps. Look under the blue chair.
+
+== g1-equal-sides | 1 | Mathematics | Patterns, coding and data | Equal sides
+Up and down! Up and down! Two kids are on a seesaw. What if a bear gets on one side? Bump! The bear goes down, and the kid flies up. It is not balanced.
+
+In math, there is a sign that is like a seesaw. It is the equal sign. It is two short lines, one over the other. It says that both sides are the same.
+
+Look at this. 2 + 3 = 5. On one side, we have two and three. On the other side, we have five. Is it balanced? Yes! Two and three make five.
+
+Here is something fun. You can put the five first. 5 = 2 + 3. It is still true. A seesaw does not care which kid is on the left.
+
+You can have two parts on each side, too. 4 + 1 = 3 + 2. Is it true? Four and one make five. Three and two make five. Both sides are five, so it is balanced.
+
+What about this one? 6 = 4 + 1. Four and one make five, not six. The six side goes bump! It is not true.
+
+Now find the number that is hiding. Two and what make six? Think of the seesaw. There is a six on one side. On the other side, there is a two. How many more does it need? Four! So two and four make six.
+
+Try it at home with blocks. Put seven on this side and four on that side. How many must you add to make them equal? Can you do it another way? You could take some away!
+* equal = the same in number or size
+* balanced = having the same on both sides
+* seesaw = a long board that goes up and down with a child at each end
+* sign = a mark that means something
+* side = a left or right part of something
+* true = correct, or right
+? What does the equal sign tell us? | Both sides are the same | Stop here | Take away | It is like a balanced seesaw.
+? Is it true that 5 = 2 + 3? | Yes | No | Only if you turn it around | A seesaw does not care which side is first.
+? Which one is balanced? | 4 + 1 = 3 + 2 | 6 = 4 + 1 | 2 + 2 = 5 | Both sides make five.
+? Two and what number make six? | Four | Two | Eight | Count on from two to six.
+? You have seven blocks on one side and four on the other. How many must you add to the four? | Three | One | Eleven | Four and three make seven.
+& Make up a number sentence with two parts on each side. | 1 + 5 = 3 + 3. Both sides make six.
+
+== g1-sort-laundry | 1 | Mathematics | Patterns, coding and data | Sorting the laundry
+Here comes Dad with a huge pile of clean clothes. He drops it on the bed. It is all mixed up! There are socks, shirts, pants, towels, and one very small bib.
+
+"What a lot of laundry! Let us sort it," says Dad. When you sort, you put things that are alike in the same group.
+
+First, Zara sorts by who wears it. She makes a pile for Dad, a pile for herself and a pile for the baby. The towels do not belong to any one person. They get a pile of their own.
+
+"We could sort it in a new way," says Zara. She mixes it all up again. "Hey!" says Dad. This time, she sorts by colour. White things go here. Dark things go there. Bright things go by the pillow.
+
+There is a third way. She could sort by what kind of thing it is. All of the socks could go in one group, and all of the shirts in another.
+
+Each way has a rule. The rule tells you where each thing goes. If you do not know where to put something, look at your rule again. You may need a new group.
+
+Which way is the best? It depends on what you want to do. If you are putting clothes away, it helps to sort by who wears them. If you are about to wash them, it helps to sort by colour. If not, a red sock may turn your white shirt pink!
+
+Now the socks are left. Zara sorts them into pairs. Stripes with stripes. Dots with dots. At the end, there is one green sock with no friend.
+
+"Where do they go?" asks Dad. No one knows. No one has ever known.
+* sort = to put things that are alike into groups
+* laundry = clothes that need to be washed or have just been washed
+* clothes = things that you wear
+* towels = cloths for drying yourself
+* stripes = long, thin lines of colour
+* alike = the same in some way
+? What does it mean to sort? | Put things that are alike in the same group | Mix things up | Wash things | Each group has a rule.
+? How did Zara sort the first time? | By who wears it | By colour | By size | There was a pile for Dad and one for the baby.
+? Why did the towels get their own pile? | They do not belong to one person | They were wet | They were white | Look at the rule.
+? Why might you sort by colour before you wash? | A red sock could turn things pink | It is faster to dry | It smells nice | Keep white things with white things.
+? What was left at the end? | One green sock | A bib | Two towels | It had no friend.
+& Sort your toys. What is your rule? Then find a new rule. | First, I sorted by toys that have wheels and toys that do not. Then I sorted by hard and soft.
+
+== g1-pet-graph | 1 | Mathematics | Patterns, coding and data | A picture graph of pets
+"Which pet do most kids in our club have?" asks Miss Dee. "Dogs!" shouts Finn. "Cats!" shouts Rae. How can they find out? They can ask everyone, and make a graph.
+
+A graph shows us how many. A picture graph uses little pictures.
+
+Each child draws their pet on a square card. If they have no pet, they draw a smiley face. Then they put the cards on the wall. All of the dogs go in one row. All of the cats go in the next row. Then come the fish, and then the smiley faces.
+
+They start each row at the same line, and they leave the same space after each card. If they did not, a short row could look long.
+
+Now they look. There are five dogs, three cats, two fish and four smiley faces. The dog row is the longest. So most kids have a dog. Wait! Is it most? Five kids have a dog. But nine kids do not! So we can say that dogs are the pet that the club has the most of.
+
+What else can the graph tell us? There are two more dogs than cats. The row for fish is the shortest. If you add them all up, there are fourteen cards. So fourteen kids took part.
+
+The graph does not tell us all. It does not tell us the names of the pets. It does not say if the fish is happy.
+
+Then Lulu puts up her hand. "I have a snail," she says. "Where do I go?" "Let us make a new row," says Miss Dee. Now there is one snail. Lulu gives it a big smile.
+* graph = a picture that shows how many
+* row = things in a straight line
+* pet = an animal that lives with you
+* longest = having the most length
+* shortest = having the least length
+* card = a stiff piece of paper
+? What does a graph show us? | How many | How old | What time it is | A picture graph uses little pictures.
+? Which row is the longest? | Dogs | Cats | Fish | There are five dogs.
+? How many more dogs than cats are there? | Two | Five | Three | Five take away three is two.
+? Why must all the rows start at the same line? | So that we can see which is longest | So that they look pretty | So that they do not fall | If not, a short row could look long.
+? What does the graph not tell us? | The names of the pets | How many cats there are | Which row is the shortest | It only shows how many of each kind.
+& Ask five people which fruit they like best. Draw a picture graph. What did you find out? | Three like mangoes, one likes apples, and one likes pears. Mangoes got the most.
+
+== g1-will-happen | 1 | Mathematics | Patterns, coding and data | Will it happen?
+Will the sun come up tomorrow? Yes, for sure! Will a cow drive you to the park? No, never! Will it rain next week? Hmm. It may. It may not.
+
+Some things will happen for sure. We say that they are certain. If you let go of a ball, it will fall. After Monday comes Tuesday.
+
+Some things can't happen. We say that they are impossible. A stone can't sing. You can't be older than your grandpa.
+
+Lots of things are in between. They may happen. Some are likely. That means they will most often happen. It is likely that you will eat something today. Some are not likely. We say that they are unlikely. It is unlikely that you will see a moose on your street. It could happen, but it will most likely not!
+
+Let us play with a bag. I put in nine red blocks and one blue block. Shut your eyes and take one out. Which colour do you think it will be? It will likely be red, because there are so many red ones. Could it be blue? Yes! But it is unlikely.
+
+What if I put in five red and five blue? Now each colour has the same chance. You can't tell which one you will get.
+
+What if all of the blocks are red? Then you are certain to get a red one. Can you get a green one? No, that is impossible.
+
+Now you try. Say if it is certain, likely, unlikely or impossible. You will turn into a teapot. You will hear a word today. A bird will land on your head.
+* certain = sure to happen
+* impossible = not able to happen
+* likely = something that will most often happen
+* unlikely = not very likely to happen
+* chance = how likely something is
+* happen = to take place
+? Which of these is certain? | A ball that you let go will fall | It will snow tomorrow | You will find a coin | It will happen for sure.
+? Which of these is impossible? | A stone sings | You eat lunch | It rains | It can't happen.
+? There are nine red blocks and one blue one in a bag. Which will you likely pick? | Red | Blue | Green | There are so many red ones.
+? Could you pick the blue one? | Yes, but it is unlikely | No, never | Yes, for sure | There is just one of them.
+? There are five red and five blue. Which one will you get? | You can't tell | Red | Blue | They have the same chance.
+& Name one thing that is certain and one thing that is impossible for you today. | It is certain that I will blink. It is impossible that I will swim to the moon.
+
+== g1-tally | 1 | Mathematics | Patterns, coding and data | Counting with tally marks
+Tim and Bea sit on the front step. They want to find out which colour of car goes by the most. Zoom! There goes a red one. Zoom, zoom! Blue and white. They are going so fast! How can Tim and Bea keep track?
+
+They use tally marks. A tally mark is a short line. Each time a car goes by, they make one line next to its colour. One car, one line. Two cars, two lines.
+
+For the fifth one, they do something special. They draw it across the other four. It looks like a gate. Now they can see a group of five.
+
+Why do they do that? It is hard to count a long row of lines. Your eyes get mixed up! But it is easy to count by fives.
+
+Bea looks at the marks for white cars. There are two gates and three more lines. Five, ten, eleven, twelve, thirteen. That is thirteen white cars.
+
+The red row has one gate and one line. How many red cars is that? Five and one more make six. The blue row has just four lines. There is no gate yet.
+
+Which colour went by the most? White did.
+
+People have used tally marks for a very long time. Long before we had numbers like 1, 2 and 3, people cut lines in bones and sticks. They may have been counting days, or animals.
+
+Then a tractor goes by. It is green. "Do we count that?" asks Tim. Bea makes a new row. She draws one line. "One gate to go," she says. They may be there for a long time.
+* tally = a line you draw to keep count
+* marks = lines or spots on something
+* across = from one side to the other
+* group = things that are put together
+* track = to follow what happens
+* tractor = a strong farm machine
+? What does one tally mark stand for? | One thing | Five things | Ten things | One car, one line.
+? How do you draw the fifth mark? | Across the other four | Up above | In red | It looks like a gate.
+? Two gates and three more lines make what number? | 13 | 5 | 23 | Five, ten, eleven, twelve, thirteen.
+? Why do we make groups of five? | They are easy to count | They look like cars | They take up more room | Then you can count by fives.
+? What did people long ago cut lines in? | Bones and sticks | Cars | Glass | They may have been counting days.
+& Look out of the window for five minutes. Keep a tally of what goes by. What did you see the most of? | I saw one gate and two lines for people, three lines for dogs, and one line for a bus. I saw seven people.
+
+== g1-flat-shapes | 1 | Mathematics | Shape, measurement and money | Circles, squares and triangles
+Pat the wheel of a bike. It is round, with no corners at all. That is a circle. It can roll and roll!
+
+Now look at a slice of toast. It has four corners and four sides. If all of the sides are the same length, it is a square.
+
+Look at a door. It has four corners, too. But two of its sides are long, and two are short. That is a rectangle.
+
+Now look at a slice of pizza. It has three corners. It is close to a triangle, but one side has a curve in it. A real triangle has three sides, and all of them are straight. Tri means three. A tricycle has three wheels!
+
+To find out what a shape is, count its sides. Count its corners. Are the sides straight or curved? Are they the same length?
+
+You can turn a shape, and it stays the same shape. A triangle that is upside down is still a triangle. A square that stands on one corner is still a square. It may look like a diamond, but count the sides. It did not change.
+
+A shape can be big or small, thin or fat, red or green. None of that matters. A tiny triangle and a huge triangle both have three sides.
+
+You can put shapes together to make a picture. A square with a triangle on top looks like a house. A big circle with two small circles on top looks like a bear.
+
+What can you make with one square, two circles and four triangles? Draw it, and give it a name.
+* circle = a round shape with no corners
+* square = a shape with four equal sides
+* triangle = a shape with three sides
+* corner = the place where two sides meet
+* straight = with no bend or curve
+* pizza = flat bread baked with sauce and cheese on top
+? How many corners does a circle have? | None | One | Four | It can roll!
+? What shape has three straight sides? | A triangle | A square | A circle | Tri means three.
+? How is a square different from other rectangles? | All of its sides are the same length | It has five corners | It is round | A door has two long sides and two short ones.
+? What happens if you turn a triangle upside down? | It is still a triangle | It is a square | It is a circle | Count the sides again.
+? What do you get when you put a triangle on top of a square? | A picture of a house | A wheel | A slice of pizza | The triangle looks like a roof.
+& Go on a shape hunt. What shapes did you find? | My clock is a circle. The window is a rectangle. The cat's ear is a triangle!
+
+== g1-solids | 1 | Mathematics | Shape, measurement and money | Boxes, balls and cans
+Can you hold a square? You can draw one. But you can't put your hand around it, because it is flat. Now pick up a block. You can turn it, stack it and drop it on your toe. Ow! It is a solid shape.
+
+A box with square sides is called a cube. Look at the dice in a game. They are cubes. It has six flat faces. They do not have eyes and a nose. In math, a face is a flat side of a solid shape.
+
+A ball is called a sphere. It has no flat faces and no corners. It rolls any way that you push it.
+
+A can of soup is called a cylinder. It has a flat circle at the top and one at the bottom. The part in between is curved. If you put it on its side, it will roll. If you stand it up, it will stay.
+
+A party hat or an ice cream cone is called a cone. It has one flat face, which is a circle, and it comes to a point.
+
+Which ones can you stack? A cube is great for that. You can put one on top of another, all the way up. You can stack cans as well. But you can't stack balls. Try it, and see!
+
+Which ones roll? A ball does, and a can does if it is on its side. A cone rolls, too, but it goes around in a circle like a dog that wants its tail.
+
+Dip a block in paint, and press it on paper. What shape do you see? It is a square. Now dip the end of a can. What will it make?
+* solid = having a shape that you can hold
+* cube = a box shape with six square faces
+* sphere = the shape of a ball
+* cylinder = the shape of a can
+* cone = a shape with a round bottom and a point at the top
+* stack = to put things on top of each other
+? What is another name for the shape of a ball? | Sphere | Cube | Cone | It has no corners.
+? How many faces does a cube have? | Six | Four | Two | Look at a dice and count them.
+? Which shape can you stack? | A cube | A ball | A cone | It has flat faces.
+? When will a can roll? | When it is on its side | When it stands up | Never | The part in between is curved.
+? What shape will the end of a can make in paint? | A circle | A square | A triangle | A can has a flat circle at each end.
+& Find a cube, a sphere, a cylinder and a cone at home. What are they? | A block, an orange, a tin of beans and the tip of my pencil.
+
+== g1-shapes-house | 1 | Mathematics | Shape, measurement and money | Shapes in a house
+Let us go on a shape hunt! We do not need to go far. We can do it right here in the house.
+
+We will start at the front door. It is a tall rectangle. The doorknob is round, like a ball. The mat is a rectangle, too. It says HELLO.
+
+In the kitchen, there is a round clock. It is a circle. The plates are circles as well. On the wall, there are square tiles. How many can you count? The soup cans are cylinders. The sugar comes in tiny cubes.
+
+Look up! The lamp is shaped like half of a ball. The roof makes a big triangle at the end of the house. Triangles are strong, so builders like to use them.
+
+In the bathroom, the soap is an oval. An oval is like a circle that someone has sat on. The roll of paper is a cylinder with a hole in the middle.
+
+In the bedroom, the bed is a long rectangle. The pillow is almost a square. A book has six flat faces, just like a box. A kite hangs on the wall. It has four sides, but it is not a square.
+
+Now stand still, and look at one thing. How many shapes can you find in it? Take a chair. The seat is a square. The legs are long cylinders. The back is a rectangle.
+
+Why are some things round and other things flat? Think of a square wheel. Bump, bump, bump! Think of a round bed. Where would you put your feet? Shapes help things to do their jobs.
+
+What is the oddest shape in your home?
+* rectangle = a shape with four sides and four square corners
+* oval = a shape like an egg
+* tiles = thin, flat pieces that cover a wall or floor
+* kitchen = the room where food is cooked
+* pillow = something soft to put your head on
+* roof = the top of a building
+? What shape is the door? | A rectangle | A circle | A triangle | It has two long sides and two short ones.
+? What is an oval like? | A circle that someone has sat on | A square with a hole | A tall box | The soap is an oval.
+? Why do builders like triangles? | They are strong | They are cute | They can roll | The end of the roof makes a triangle.
+? What shape is a can of soup? | A cylinder | A cube | A cone | It has a circle at each end.
+? Why would a square wheel be bad? | It would go bump, bump, bump | It would be too fast | It would be too soft | Shapes help things to do their jobs.
+& What is the oddest shape in your home? Tell about it. | It is our teapot. It is like a ball with a trunk on one side and an ear on the other.
+
+== g1-longer-shorter | 1 | Mathematics | Shape, measurement and money | Longer and shorter
+"My worm is longer!" says Kofi. "No, mine is!" says Meg. The worms do not care. They just want to go home.
+
+How can Kofi and Meg find out? They put the worms side by side. But Kofi's worm starts way up here, and Meg's starts way down there. That is not fair! They must line up one end first. They put both tails at the edge of a brick. Now they can see. Meg's worm goes out past the end of Kofi's. So Meg's worm is longer. Kofi's worm is shorter.
+
+When we ask how long something is, we are asking about its length. We can use the words long, longer and longest. We can use short, shorter and shortest. For people and trees, we say tall, taller and tallest.
+
+What if you can't put two things side by side? Is your bed longer than the bath? You can't pick up a bath! But you can use a string. Hold one end of the string at the end of your bed. Cut it when you get to the other end. Now take the string to the bath. Which is longer, the string or the bath?
+
+Look out for things that bend. A curled-up string looks short. Pull it out straight, and it may be very long. A snake asleep in a ball is still a long snake.
+
+Kofi and Meg go to put the worms back. As they walk, Kofi's worm stretches. It gets long and thin. "Now mine is longer!" he says.
+
+Worms are hard to measure. Try it with pencils. Which one is the shortest?
+* longer = having more length
+* shorter = having less length
+* worm = a long, soft animal with no legs that lives in soil
+* length = how long something is
+* string = a thin rope
+* pencils = thin sticks used for writing
+? How do you find out which of two things is longer? | Line up one end and look | Guess | Ask a worm | Put both tails at the same edge.
+? Whose worm was longer at first? | Meg's | Kofi's | They were the same | It went out past the end of the other one.
+? How can you see if a bed is longer than a bath? | Use a string | Carry the bath to the bed | Sleep in the bath | The string can go from one to the other.
+? Which word do we use for the most long of three? | Longest | Longer | Long | Long, longer, longest.
+? Why did Kofi's worm get longer? | It stretched | It ate | It was a new worm | Worms are hard to measure.
+& Find something in the room that is shorter than your foot and something that is longer. | My spoon is shorter than my foot. My sock is longer, so it must be my dad's.
+
+== g1-holds-more | 1 | Mathematics | Shape, measurement and money | Which holds more?
+Jade has a tall, thin glass. Sam has a short, wide bowl. Which one holds more juice? "Mine is taller," says Jade. "So it holds more." "Mine is fatter," says Sam.
+
+How can they find out? They could fill them up and see!
+
+Jade fills her glass with water, right up to the top. Then she pours it into Sam's bowl. The bowl is not full yet. There is still room for more! So the bowl holds more than the glass.
+
+Taller does not always mean more. A thing can be tall and thin, or short and fat. You have to test it.
+
+There is one more way. You can use a small cup. How many cups of water does it take to fill the glass? Jade counts. One, two, three. How many does it take to fill the bowl? One, two, three, four, five. Five cups is more than three. Use the same cup each time. Fill it right to the top, or the test is not fair.
+
+You do not have to use water. You can do it with sand, rice or beans.
+
+Here is a trick to play on Dad. Pour one cup of water into a thin glass, and one cup into a wide dish. Ask him, "Which has more?" The water in the glass is high up. But they are the same! You put one cup in each.
+
+When you play in the bath, take in some cups and tubs. How many small cups fill the big one? Which one do you think holds the least?
+
+A bathtub holds a lot. A lake holds much more. What holds more than a lake?
+* glass = a cup made of clear, hard material
+* bowl = a deep, round dish
+* pours = makes a liquid flow out
+* full = with no room for more
+* least = the smallest amount
+* water = the clear liquid that falls as rain
+? Which holds more, Jade's glass or Sam's bowl? | The bowl | The glass | They are the same | There was room left in the bowl.
+? How many cups filled the glass? | Three | Five | One | The bowl took five.
+? Does taller always mean more? | No | Yes | Only for juice | A tall thing can be very thin.
+? What makes the test fair? | Use the same cup each time | Use a new cup each time | Fill it halfway | Fill it right to the top.
+? You put one cup of water in a glass and one cup in a dish. Which has more? | They are the same | The glass | The dish | The water just looks higher in the glass.
+& Find two cups at home. Guess which one holds more. Then test it with water. | I guessed the blue mug. I was wrong! The short jar held more.
+
+== g1-hot-cold | 1 | Mathematics | Shape, measurement and money | Hot and cold numbers
+"Do I need my coat?" asks Luz. She looks out of the window. The sun is out. It looks warm. She runs out in her T-shirt. Brrr! She runs right back in.
+
+The sun can trick you. But there is something that will not. It is called a thermometer. It tells us how hot or cold it is. We call that the temperature.
+
+There is one by the back door. It has a long, thin tube with a red line in it. When it gets warm, the line goes up. When it gets cold, the line goes down. Next to the line are numbers. Some thermometers just show you the number on a little screen.
+
+In Canada, we use degrees Celsius. Here is how to read the numbers. At 0, water turns to ice. Look out for ice on the steps! At 10, it is cool, and you need a jacket. At 20, it is nice and warm. At 30, it is hot. You can go for a swim!
+
+What if it gets colder than 0? Then the numbers go below zero. We say minus five, or minus ten. The bigger that number is, the colder it is. Minus twenty is very, very cold. Your nose will tell you so.
+
+Mom uses a small thermometer when Luz is ill. A healthy body is about 37 degrees inside. If it goes up to 38 or more, she has a fever.
+
+Now Luz looks at the thermometer first. It says 2. "Coat," she says. "Hat. Mittens. Boots." She steps out. A bit of snow falls off the roof, right down her neck. No thermometer can tell you about that!
+* thermometer = a tool that tells how hot or cold something is
+* degrees = the units we use for hot and cold
+* fever = when your body gets too hot because you are ill
+* jacket = a short coat
+* cold = not warm
+* window = an opening in a wall with glass in it
+? What does a thermometer tell us? | How hot or cold it is | What time it is | How tall we are | We call that the temperature.
+? What happens to the red line when it gets warm? | It goes up | It goes down | It turns blue | The numbers go up, too.
+? What happens to water at 0 degrees? | It turns to ice | It boils | It turns red | Look out for ice on the steps!
+? What could you do when it is 30 degrees? | Go for a swim | Make a snowman | Put on a coat | It is hot.
+? Which is colder? | Minus twenty | Minus five | Ten | It is very far below zero.
+& Find out how many degrees it is today. What should you wear? | It is minus four. I should wear my warm coat, my hat and my thick mittens.
+
+== g1-time-hour | 1 | Mathematics | Shape, measurement and money | Telling time to the hour
+Bong! Bong! Bong! The big clock rings three times. It is three o'clock. Time for a snack!
+
+A clock has a round face with the numbers 1 to 12 on it. It has two hands. They can't clap. They point.
+
+The short, fat hand is the hour hand. It goes very slowly. It tells you what hour it is. The long, thin hand is the minute hand. It goes faster.
+
+When the long hand points right up to 12, it is something o'clock. Now look at the short hand. Where does it point? If it points to 3, it is three o'clock. If it points to 8, it is eight o'clock. Easy!
+
+It takes one hour for the long hand to go all the way around. In that time, the short hand goes from one number to the next.
+
+Some clocks have no hands. They just show numbers, like this, 7:00. The number in front tells the hour. The two zeros tell you that it is right on the hour. So 7:00 is seven o'clock.
+
+What do you do at each hour? At seven o'clock, you may wake up. At twelve o'clock, you may eat lunch. At eight o'clock at night, you may go to bed.
+
+Look out! There is a seven o'clock in the morning and a seven o'clock at night. The short hand goes around two times in one day.
+
+You can make a clock from a paper plate. Write the numbers. Cut out two hands, one long and one short. Now put the long hand on 12 and the short hand on 5. What time is it? What do you do at that time?
+* clock = something that shows the time
+* hour = sixty minutes
+* minute = sixty seconds
+* lunch = the meal in the middle of the day
+* point = to show where something is
+* night = the time when it is dark
+? Which hand tells the hour? | The short one | The long one | Both | It goes very slowly.
+? The long hand is on 12, and the short hand is on 3. What time is it? | Three o'clock | Twelve o'clock | Nine o'clock | Look at where the short hand points.
+? How long does it take the long hand to go all the way around? | One hour | One day | One minute | The short hand goes to the next number.
+? What time does 7:00 show? | Seven o'clock | Seventy o'clock | Zero o'clock | The number in front tells the hour.
+? How many times does the short hand go around in one day? | Two | One | Ten | There is a seven in the morning and a seven at night.
+& What do you do at four o'clock? What do you do at nine o'clock at night? | At four o'clock, I go to the park. At nine o'clock at night, I am fast asleep.
+
+== g1-morning-noon | 1 | Mathematics | Shape, measurement and money | Morning, noon and night
+The sky turns pink. A bird sings. Yawn! It is morning. You get up, wash your face, and put on your clothes. You eat breakfast. The day has just started.
+
+The sun goes up and up. When it is twelve o'clock and the sun is high, it is noon. That is the middle of the day. Look at your shadow. It is very short. Your tummy says that it is time for lunch.
+
+After noon comes the afternoon. That is easy to remember! You may play, or read, or have a nap. Bit by bit, the sun goes down in the sky.
+
+Then it is evening. The sky may be red or gold. You eat your supper. You have a bath. Now the street lights come on.
+
+At last, it is night. It is dark, and you can see the moon and the stars. You go to sleep. But not everyone does! Owls and bats wake up. So do some people. Nurses, bakers and truck drivers may work all night long.
+
+When you are fast asleep, there is a time called midnight. It is twelve o'clock at night. One day stops, and a new day starts. Then the sky turns pink, and a bird sings. Here we go again!
+
+One day has 24 hours in it. That takes in the day and the night.
+
+When it is noon for us, it is night for people on the other side of the world. As you eat your lunch, a child in China may be having a dream. What do you think it is about?
+
+What is the best part of your day?
+* morning = the first part of the day
+* noon = twelve o'clock in the day
+* evening = the time between afternoon and night
+* midnight = twelve o'clock at night
+* shadow = a dark shape made when something blocks the light
+* breakfast = the first meal of the day
+? What is noon? | The middle of the day | The end of the day | The time when we wake up | It is twelve o'clock.
+? What comes right after the afternoon? | Evening | Morning | Noon | The street lights come on.
+? What animals wake up at night? | Owls and bats | Hens and cows | Ducks | Some people work at night, too.
+? What happens at midnight? | A new day starts | We eat lunch | The sun comes up | It is twelve o'clock at night.
+? How many hours are in one day? | 24 | 12 | 7 | That takes in the day and the night.
+& Draw your day in four pictures. What do you do in each part? | In the morning, I feed my fish. At noon, I eat soup. In the evening, I have a bath. At night, I sleep.
+
+== g1-seven-days | 1 | Mathematics | Shape, measurement and money | A week has seven days
+Nico has a pack of seven stickers. He will put one on his chart each day. When they are all gone, it will be his birthday!
+
+He starts on Sunday. That is one sticker. Then comes Monday, Tuesday, Wednesday, Thursday, Friday and Saturday. That is seven days. Seven days make one week.
+
+On Monday morning, he looks at his chart. How many stickers has he used? One. How many are left? Seven take away one is six.
+
+By Thursday morning, he has used four. He has three to go. Oh, it is so slow!
+
+"How many sleeps?" he asks each night. You can count days by counting sleeps. If it is Thursday morning, and his birthday is on Sunday, there are three sleeps. Thursday night, Friday night and Saturday night.
+
+A calendar shows us the days. It looks like a big box with little squares. Each row is one week, so each row has seven squares. If you put your finger on a Tuesday and go straight down, you will land on the next Tuesday. That is seven days later.
+
+Two weeks have fourteen days. Seven and seven make fourteen. A month has about four weeks.
+
+Some things happen each day, like brushing your teeth. Some things happen once a week, like garbage day. Some happen once a year.
+
+It is Sunday again! There are no stickers left. Nico runs into the kitchen. There is a cake! "Happy birthday!" they all shout.
+
+"How many sleeps until the next one?" asks Nico. His mom laughs. "A lot," she says. "We will need more stickers."
+* week = seven days
+* Sunday = the day before Monday
+* stickers = small pictures that stick to things
+* calendar = a chart of the days and months of a year
+* birthday = the day you were born
+* month = one of the twelve parts of a year
+? How many days are in one week? | Seven | Five | Ten | Nico has one sticker for each day.
+? Nico has used one of his seven stickers. How many are left? | Six | Seven | One | Seven take away one is six.
+? How many days are in two weeks? | Fourteen | Seven | Twelve | Seven and seven make fourteen.
+? How many squares are in each full row of a calendar? | Seven | Four | Thirty | Each row is one week.
+? Which thing happens once a year? | A birthday | Brushing your teeth | Garbage day | Nico must wait a lot of sleeps.
+& What are you waiting for? How many sleeps are there? | I am waiting for my cousin to visit. She comes on Saturday, so there are four sleeps.
+
+== g1-coins | 1 | Mathematics | Shape, measurement and money | Coins in Canada
+Clink! Rosie tips out her piggy bank. It is full of coins. Some are big, and some are small. She wants to know what they are.
+
+She picks up a silver one with a beaver on it. This is a nickel. It is worth five cents. The beaver is an animal that stands for Canada.
+
+Next, she finds a very small one with a sailing ship on it. It is a dime. It is worth ten cents. That is funny! The dime is smaller than the nickel, but it is worth more. Size does not tell you how much a coin is worth.
+
+Here is a bigger one. It has a caribou on it. It is a quarter. It is worth twenty-five cents. Four quarters make one dollar.
+
+Turn the coins over. On the other side, there is a face. Many of our coins show Queen Elizabeth. Newer ones show King Charles.
+
+Rosie finds a brown one, too. It has maple leaves on it. "That is a penny," says her granny. "It was worth one cent. We stopped making them a long time ago. Keep it for good luck!"
+
+How much is one dime and one nickel? Start with the big one. Ten, and five more. That is fifteen cents. How about two dimes and one nickel? Ten, twenty, twenty-five. That is the same as one quarter!
+
+Rosie puts all of the coins in groups. Then she counts. She has one dollar and ten cents.
+
+"What will you buy?" asks Granny. Rosie looks at the pig. It looks so thin. She puts the coins back in, one by one. Clink, clink, clink. "I will wait," she says.
+* coins = round pieces of metal used as money
+* nickel = a coin worth five cents
+* dime = a small coin worth ten cents
+* quarter = a coin worth twenty-five cents
+* beaver = an animal with a flat tail that builds dams
+* dollar = one hundred cents
+? How much is a nickel worth? | Five cents | Ten cents | Twenty-five cents | It has a beaver on it.
+? What is funny about the dime? | It is small, but it is worth more than a nickel | It has no picture | It is square | Size does not tell you how much it is worth.
+? How many quarters make one dollar? | Four | Ten | Two | Each one is worth twenty-five cents.
+? How much is one dime and one nickel? | Fifteen cents | Ten cents | Five cents | Ten, and five more.
+? Which animal is on a quarter? | A caribou | A beaver | A pig | It has big antlers.
+& How could you make twenty cents? Find two ways. | I could use two dimes. I could use four nickels.
+
+== g1-loonies | 1 | Mathematics | Shape, measurement and money | Loonies and toonies
+"That will be three dollars, please," says the man at the ice cream truck. Ravi puts out his hand. He has a gold coin and a coin with two colours. Is that enough?
+
+The gold one is a loonie. It is worth one dollar. Why is it called a loonie? Look at the bird on it. It is a loon! Loons live on lakes in Canada. They have red eyes, and they make a long, sad call. The coin has eleven sides. Can you count them?
+
+The other coin is a toonie. It is worth two dollars. The word toonie is a mix of two and loonie. It has a silver ring on the outside and a gold middle. There is a polar bear on it, standing on the ice.
+
+Now let us add. One dollar and two dollars make three dollars. Ravi has just enough!
+
+How can you pay four dollars? You could use two toonies. You could use four loonies. Or you could use one toonie and two loonies. There are lots of ways to do it.
+
+What about five dollars? You can use coins, or you can use a blue bill. A bill is money that looks like paper. In Canada, bills are really made of thin plastic. If you leave one in your pocket and it goes in the wash, it will be fine!
+
+Before 1987, there was no loonie. People used a green paper dollar. The toonie came along in 1996.
+
+Ravi gives the man his two coins. The man gives him a cone. Then he leans down. "Look after that loon," Ravi tells him. "And do not let the bear get the ice cream."
+* loonie = a coin worth one dollar
+* toonie = a coin worth two dollars
+* enough = as much as you need
+* money = coins and bills that we use to buy things
+* lakes = big areas of water with land all around
+* pocket = a small bag sewn into your clothes
+? How much is a loonie worth? | One dollar | Two dollars | Ten cents | It has a loon on it.
+? How much is a toonie worth? | Two dollars | One dollar | Five dollars | It has a polar bear on it.
+? How much did Ravi have? | Three dollars | Two dollars | Four dollars | One and two make three.
+? How can you pay four dollars? | With two toonies | With two loonies | With one toonie | Two and two make four.
+? Why is it fine to wash a five-dollar bill by mistake? | It is made of thin plastic | It is a coin | It is very old | It will not fall apart.
+& How can you make five dollars with loonies and toonies? Find two ways. | I could use two toonies and one loonie. I could use one toonie and three loonies.
+
+== g1-buy-apple | 1 | Mathematics | Shape, measurement and money | Buying an apple
+Today, Amy will buy something all by herself. Papa stands close by, but he does not say a word.
+
+There are red apples, green apples and yellow ones. A sign says, "One apple, 75 cents." Amy feels one. It has a soft, brown spot. She puts it back and picks a shiny red one with no spots.
+
+What does she have in her purse? She has one loonie. That is one dollar, or 100 cents. Is it enough? Yes! One hundred is more than seventy-five.
+
+She walks up to the counter. "One apple, please," she says. Her voice is very small. "Here you go!" says the lady. Amy hands her the loonie.
+
+The lady does not just say thank you. She gives something back. It is a quarter! When you pay more than the price, you get some money back. It is called change. The apple cost 75 cents. Amy paid 100 cents. So she gets 25 cents.
+
+Amy looks at the quarter to check that it is right. She puts it in her purse and shuts it. "Thank you!" she says. Now her voice is not small at all.
+
+People who sell things need money, too. The lady will use some of it to pay the farmer who grew the apple. She will use some to pay for the shop.
+
+What if Amy had only 50 cents? Then she could not buy the apple. She could save up, and come back when she had more.
+
+Amy takes a big bite. Crunch! "Is it good?" asks Papa. She holds it out to him. "You can have a bite," she says. "That will be ten cents, please."
+* apple = a round, crunchy fruit
+* price = how much something costs
+* change = money that you get back when you pay too much
+* purse = a small bag for money
+* cents = small units of money
+* counter = the place in a shop where you pay
+? How much does one apple cost? | 75 cents | 100 cents | 25 cents | It says so on the sign.
+? What coin does Amy have? | A loonie | A dime | A nickel | It is worth 100 cents.
+? What is change? | Money that you get back | A new apple | The price | Amy gets a quarter.
+? Why did Amy put back the first apple? | It had a soft, brown spot | It was green | It cost too much | She picked a shiny one with no spots.
+? What could she do if she had only 50 cents? | Save up and come back | Take the apple | Pay with a spoon | She would need 25 more cents.
+& Play shop with someone. What did you sell? How much did it cost? | I sold my socks for two dollars. Mom gave me a toonie, so there was no change.
+
+== g1-above-below | 1 | Mathematics | Shape, measurement and money | Above, below and beside
+Where is Mouse? Let us play a game. I will tell you where he is, and you can find him.
+
+Mouse is on the table. Now he is under the table. He is beside the lamp. He is behind the lamp. All that you can see is his tail!
+
+These words tell us where things are. Above means higher up. The clock is above the door. Below means lower down. The mat is below the clock. Beside means next to. Your fork may be beside your plate.
+
+Here are some more. In front of. Behind. Inside. Outside. Over. Under. Near. Far. Between.
+
+If you mix them up, things can go very wrong. "Put the cake on the chair" is not the same as "Put the cake under the chair." And if you sit on the cake, that is one more place that it should not be.
+
+When you draw a map, these words help you. The swings are beside the pond. The path goes between two trees. The bridge goes over the stream. Can you draw it?
+
+Where you stand can change the words. If I stand on this side of the tree, the dog is behind it. If I walk around to the other side, the dog is in front of it. The dog did not move. I did!
+
+Now look up. What is above you? Look down. What is below you? What is beside you? If you live in a tall building, there may be someone else's bed right over your head!
+
+One last thing. Where is Mouse now? He is not on the table. He is not under it. He is inside the cheese.
+* above = higher up than something
+* below = lower down than something
+* beside = next to
+* behind = at the back of something
+* inside = in something
+* table = a flat top with legs
+? What does above mean? | Higher up | Lower down | Next to | The clock is above the door.
+? What does beside mean? | Next to | Under | Inside | Your fork may be beside your plate.
+? Where does a bridge go? | Over the stream | Under the stream | Inside the stream | You walk across it.
+? How can the dog be behind the tree and then in front of it if it did not move? | You walked to the other side | The tree moved | It is two dogs | Where you stand can change the words.
+? Where is Mouse at the end? | Inside the cheese | Under the table | Behind the lamp | He must be very happy.
+& Hide a toy. Give three clues with words such as under, beside and behind. | It is near the sofa. It is behind something green. It is beside a pot. It is the frog behind the plant!
+
+== g1-matching-shapes | 1 | Mathematics | Shape, measurement and money | Shapes that match
+Fold a piece of paper in half. Cut out a shape along the fold. Now open it up. You may have a heart, a butterfly or a very odd potato. Look at the two sides. They match!
+
+When two sides of a thing match, we say that it has symmetry. The fold line goes down the middle. One side is like the other side in a mirror.
+
+Look at a butterfly. The left wing has the same spots as the right wing. Look at your own face. You have an eye on each side, and an ear on each side. It is close to a match, but not quite. One of your ears may be a bit higher!
+
+You can test it with a mirror. Draw half of a heart. Put a mirror along the straight side. What do you see? A whole heart!
+
+Letters can have symmetry, too. Fold the letter A down the middle. Both sides match. So do M, T and O. But the letter F does not match. Neither does G.
+
+There is one more kind of match. Two shapes can be just the same size and the same shape. Trace around a cookie cutter two times. Now you have two stars. Cut one out, and put it on top of the other. It fits just right. You may need to turn it or flip it first, but it is still a match.
+
+Puzzles work like that. You turn a piece this way and that way until it fits.
+
+Now look around. A leaf, a chair, a kite, a mitten. Which of them have two sides that match? Where would you put the fold?
+* match = to be the same as another
+* mirror = glass that shows you yourself
+* butterfly = an insect with big, bright wings
+* fold = to bend one part over another
+* heart = a shape that stands for love
+* puzzles = games with pieces that fit together
+? What does it mean when a shape has symmetry? | Its two sides match | It is very big | It is made of paper | One side is like the other in a mirror.
+? Which animal has wings that match? | A butterfly | A snake | A cat | The left wing has the same spots as the right.
+? Which letter has two sides that match? | A | F | G | Fold it down the middle.
+? How can you find out if two stars are the same size? | Put one on top of the other | Count to ten | Colour them | You may need to turn it first.
+? What do you see if you put a mirror beside half of a heart? | A whole heart | Nothing | A square | The mirror shows the other side.
+& Find three things at home that have two sides that match. | A pair of pants, a spoon and my teddy's face.
+
+== g1-hand-measure | 1 | Mathematics | Shape, measurement and money | Measuring with hands
+How long is the table? Eli does not have a ruler. But he has two hands! He puts one hand down flat at the end of the table. He puts the other hand right next to it. Then he moves the first one along. One hand, two hands, three hands. The table is nine hands long.
+
+"I will check," says his mother. She puts down her hands. One, two, three. "It is six hands long," she says.
+
+Nine? Six? Who is right?
+
+They both are! Mom's hands are bigger, so she does not need as many. The table is still the same table. It did not shrink!
+
+You can measure with lots of things. You can use shoes, blocks, spoons or paper clips. But there are some rules. Use things that are all the same size. Put them end to end, in a straight line. Do not leave any gaps. And do not let them overlap.
+
+Eli tries it with spoons. He leaves big gaps. "It is five spoons long!" he says. That is not right. He pushes them up so that they touch. Now it takes eight.
+
+People have measured with hands and feet for a long time. We still say how tall a horse is in hands. But since hands come in many sizes, people got mixed up. So they made rulers. A centimetre is the same length for all of us. It is about as wide as your finger.
+
+Now Eli wants to know how long the dog is. He puts down one hand. He puts down two. The dog rolls over. He licks both of Eli's hands. "He is two licks long," says Eli.
+
+How many of your hands long is your bed?
+* measure = to find the size of something
+* ruler = a flat stick for measuring
+* centimetre = a small unit for measuring length
+* gaps = small, open places between things
+* spoons = tools for eating soup
+* horse = a big animal that people ride
+? How many of Eli's hands long is the table? | Nine | Six | Two | His mother needs only six.
+? Why does his mother get a smaller number? | Her hands are bigger | The table shrank | She can't count | She does not need as many.
+? What must you not leave when you measure? | Gaps | Spoons | Hands | Put the things end to end.
+? Why did people make rulers? | Hands come in many sizes | They did not like hands | Tables got longer | A centimetre is the same for all of us.
+? About how wide is a centimetre? | As wide as your finger | As wide as a door | As long as a horse | It is a small unit.
+& Measure your bed with your hands. Then ask a grown-up to do it. What did you find out? | It was sixteen of my hands and ten of my dad's. His hands are bigger, so he needs fewer.
