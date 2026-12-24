@@ -11,18 +11,20 @@ export function leave() { tidy?.(); tidy = null; hush(); document.body.classList
 // result({ right, total }) may give back { line, next: { label, go } } for the last screen.
 export function play(view, { id, rounds, exit, result }) {
   leave(); document.body.classList.add('focus'); view.innerHTML = '';
-  let at = 0, right = 0, total = 0, run = 0;
+  let at = 0, right = 0, total = 0, run = 0; const scored = new Set();
   const dots = el('div', { class: 'dots', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': rounds.length }), box = el('div', { class: 'stage2' });
-  view.append(el('div', { class: 'player2' }, el('div', { class: 'bar2' }, el('button', { class: 'mini', type: 'button', 'aria-label': 'Close', html: ICON.close, onclick: () => { leave(); exit(); } }), dots), box));
+  const back = el('button', { class: 'mini prev', type: 'button', 'aria-label': 'Go back one game', html: ICON.back, onclick: () => { if (at > 0) { at--; show(); } } });
+  view.append(el('div', { class: 'player2' }, el('div', { class: 'bar2' }, el('button', { class: 'mini', type: 'button', 'aria-label': 'Close', html: ICON.close, onclick: () => { leave(); exit(); } }), back, dots), box));
   function show() {
     tidy?.(); tidy = null; hush(); box.innerHTML = ''; box.scrollTop = 0; const mine = ++run;
     dots.setAttribute('aria-valuenow', at); dots.innerHTML = rounds.map((_, i) => `<i class="${i < at ? 'on' : i === at ? 'now' : ''}"></i>`).join('');
+    back.hidden = !at || at >= rounds.length;
     if (at >= rounds.length) return end();
-    let scored = false;
+    const here = at;
     box.className = 'stage2 in2';
     tidy = rounds[at](box, {
       id,
-      score(ok) { if (scored || mine !== run) return; scored = true; total++; if (ok) { right++; cheer(box); } const d = store.day(); ok ? d.right++ : d.wrong++; store.save(); },
+      score(ok) { if (scored.has(here) || mine !== run) return; scored.add(here); total++; if (ok) { right++; cheer(box); } const d = store.day(); ok ? d.right++ : d.wrong++; store.save(); },
       next() { if (mine === run) { at++; show(); } }
     }) || null;
   }
@@ -30,9 +32,11 @@ export function play(view, { id, rounds, exit, result }) {
     const r = result({ right, total }) || {};
     box.append(el('div', { class: 'end2' }, lantern(r.lit !== false), el('div', { class: 'stars3', 'aria-label': (r.stars ?? 0) + ' of 3 stars', html: r.stars == null ? '' : [0, 1, 2].map(i => `<i class="${i < r.stars ? 'on' : ''}">★</i>`).join('') }),
       el('h1', { text: text(r.line) }), r.note && el('p', { text: r.note }),
-      el('div', { class: 'endrow' }, el('button', { class: 'pillb', type: 'button', onclick: () => { at = right = total = 0; if (r.again) r.again(); else show(); } }, 'Play again'),
+      el('div', { class: 'endrow' }, el('button', { class: 'pillb', type: 'button', onclick: () => { at = right = total = 0; scored.clear(); if (r.again) r.again(); else show(); } }, 'Play again'),
         el('button', { class: 'cta', type: 'button', onclick: () => r.next ? r.next.go() : (leave(), exit()) }, r.next ? r.next.label : 'Back to the path'))));
     if (r.lit !== false) { fx('win'); confetti(); }
+    // The finger that finished the last game must not press these.
+    const row = box.querySelector('.endrow'); row.inert = true; setTimeout(() => { row.inert = false; }, 900);
     await wait(700); if (at >= rounds.length && box.isConnected) say(r.line);
   }
   show();

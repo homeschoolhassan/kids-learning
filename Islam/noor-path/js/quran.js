@@ -47,10 +47,6 @@ export async function quranScreen(view, arg) {
   };
   foot.querySelector('.nextp').onclick = () => step(1);
   foot.querySelector('.prevp').onclick = () => step(-1);
-  let sx = 0;
-  box.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive: true });
-  box.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 70) step(dx < 0 ? 1 : -1); });
-
   function go(p) { if (p < 1 || p > 604) return; stopAll(); st.quran.page = p; save(); render(); }
 
   async function render() {
