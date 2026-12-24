@@ -70,7 +70,7 @@ export function word(t, { marks = [], color = '' } = {}) {
 // Follows Husary: the word glows, and its letters fill with light where their times are known.
 export function light(words, first = 1) {
   return (w, letter) => words.forEach((x, i) => {
-    const now = w === -1 || i + first === w;
+    const now = i + first === w;
     x.classList.toggle('now', now); x.classList.toggle('letters', now && letter >= -1 && x.dataset.letters === '1');
     x.spans.forEach((s, k) => s.classList.toggle('lit', now && k <= letter));
   });
@@ -344,27 +344,24 @@ const withAyah = (c, v, draw) => (box, turn) => {
 };
 const ayahBox = (words, v, cls = '') => el('div', { class: 'ayah2 ' + cls, dir: 'rtl', lang: 'ar' }, ...words.flatMap(w => [w, ' ']), v ? el('span', { class: 'ar no', text: toArabicNum(v) }) : null);
 
-// range: [first word, last word] for a part of a long ayah
-const partOf = (a, c, v, range) => { const [from, to] = range || [1, a.w.length], ws = a.w.slice(from - 1, to).map(x => word(x.t)); known(ws, c, v, from); return { ws, from, to, no: to === a.w.length ? v : 0 }; };
-
-export const follow = (c, v, range) => withAyah(c, v, (a, _, box, turn) => {
-  const { ws, from, to, no } = partOf(a, c, v, range);
-  const play = rate => say(...(rate ? [] : ['follow']), { ref: [c, v, from, to], rate, at: light(ws, from) });
+export const follow = (c, v) => withAyah(c, v, (a, _, box, turn) => {
+  const ws = a.w.map(x => word(x.t)); known(ws, c, v);
+  const play = rate => say(...(rate ? [] : ['follow']), { ref: [c, v, 1, ws.length], rate, at: light(ws) });
   const go = nextBtn(turn), hear = rate => { const p = play(rate); go.after(p); return p; };
-  ask(box, 'follow', () => hear()); box.append(ayahBox(ws, no), foot(btn('mini turtle', 'Slower', '🐢', () => hear(.7)), go));
+  ask(box, 'follow', () => hear()); box.append(ayahBox(ws, v), foot(btn('mini turtle', 'Slower', '🐢', () => hear(.7)), go));
 });
-export const tapRead = (c, v, range) => withAyah(c, v, (a, _, box, turn) => {
-  let at = 0; const go = nextBtn(turn); go.classList.add('wait'); const { ws, from, no } = partOf(a, c, v, range);
+export const tapRead = (c, v) => withAyah(c, v, (a, _, box, turn) => {
+  let at = 0; const go = nextBtn(turn); go.classList.add('wait'); const ws = a.w.map(x => word(x.t)); known(ws, c, v);
   ask(box, 'tap_read', () => say('tap_read'));
   ws.forEach((w, i) => { w.classList.add('tapw'); w.setAttribute('role', 'button'); w.tabIndex = 0; const hit = () => {
     if (i > at) { again(ws[at], 'hold'); return; }
     if (i === at) { at++; w.classList.remove('hint'); w.classList.add('done'); ws[at]?.classList.add('hint'); if (at === ws.length) { go.classList.remove('wait'); go.ready(900); turn.score(true); fx('good'); } }
-    say(listen([c, v, from + i], w));
+    say(listen([c, v, i + 1], w));
   }; w.addEventListener('click', hit); w.addEventListener('keydown', e => { if (e.key === 'Enter') hit(); }); });
-  ws[0].classList.add('hint'); box.append(ayahBox(ws, no), foot(go));
+  ws[0].classList.add('hint'); box.append(ayahBox(ws, v), foot(go));
 });
-export const order = (c, v, part) => withAyah(c, v, (a, _, box, turn) => {
-  const [lo, hi] = part || [1, a.w.length], from = lo - 1 + (Math.random() * (Math.max(0, hi - lo - 4) + 1) | 0), ws = a.w.slice(from, Math.min(from + 5, hi)).map(x => x.t), range = [c, v, from + 1, from + ws.length];
+export const order = (c, v) => withAyah(c, v, (a, _, box, turn) => {
+  const from = Math.random() * (Math.max(0, a.w.length - 5) + 1) | 0, ws = a.w.slice(from, from + 5).map(x => x.t), range = [c, v, from + 1, from + ws.length];
   let at = 0, wrong = 0, over = false; const line = el('div', { class: 'ayah2 line', dir: 'rtl' });
   ask(box, 'order', () => say('order', { ref: range }));
   let idx = shuffle(ws.map((_, i) => i)); if (idx.every((x, i) => x === i)) idx.reverse();
@@ -380,7 +377,7 @@ export const order = (c, v, part) => withAyah(c, v, (a, _, box, turn) => {
 });
 
 // Record, then hear both. The app never judges the reading: the child compares, and a grown-up can check it under Parents.
-export const echo = (c, v, range, keep = !range) => withAyah(c, v, (a, _, box, turn) => {
+export const echo = (c, v, range) => withAyah(c, v, (a, _, box, turn) => {
   const [from, to] = range || [1, a.w.length], ws = a.w.slice(from - 1, to).map(x => word(x.t)); known(ws, c, v, from);
   const husary = { ref: [c, v, from, to], at: light(ws, from) }, player = new Audio(), go = nextBtn(turn); let url = '', on = false, dead = false, t0 = 0;
   ask(box, 'echo', () => say('echo'));
@@ -395,16 +392,16 @@ export const echo = (c, v, range, keep = !range) => withAyah(c, v, (a, _, box, t
     }
     on = false; rec.classList.remove('on'); rec.innerHTML = ICON.mic; const blob = await stopRec();
     if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); player.src = url; mine.hidden = false; turn.score(true); go.ready(1500);
-    if (keep) store.addRecording({ c, v, ...(range && { words: range }), date: store.today(), time: Date.now(), secs: Math.round((Date.now() - t0) / 1000), blob, status: 'new' }).catch(() => {});
+    if (!range) store.addRecording({ c, v, date: store.today(), time: Date.now(), secs: Math.round((Date.now() - t0) / 1000), blob, status: 'new' }).catch(() => {});
     if (dead || !await say('echo_done')) return;
     player.onended = () => { player.onended = null; if (!dead) say(husary); }; player.play().catch(() => {});
   });
-  box.append(ayahBox(ws, keep && to === a.w.length ? v : 0), el('div', { class: 'echo' }, his, canRecord() ? rec : null, mine), foot(go));
+  box.append(ayahBox(ws, range ? 0 : v), el('div', { class: 'echo' }, his, canRecord() ? rec : null, mine), foot(go));
   return () => { dead = true; player.pause(); if (on) stopRec(); if (url) URL.revokeObjectURL(url); };
 });
 export const readAlone = (c, list) => (box, turn) => {
   let gone = false; ask(box, 'read_alone', () => say('read_alone')); const all = el('div', { class: 'stack' }), go = nextBtn(turn); box.append(all, foot(go));
-  audio.getSurah(c).then(s => { if (gone) return; go.ready(Math.min(15000, 700 * list.reduce((n, p) => n + p.to - p.from + 1, 0))); list.forEach(p => { const { ws, from, to, no } = partOf(s.v[p.v - 1], c, p.v, [p.from, p.to]), row = ayahBox(ws, no, 'check'); row.setAttribute('role', 'button'); row.tabIndex = 0; row.addEventListener('click', () => say({ ref: [c, p.v, from, to], at: light(ws, from) })); all.append(row); }); });
+  audio.getSurah(c).then(s => { if (gone) return; go.ready(Math.min(15000, 700 * list.reduce((n, v) => n + s.v[v - 1].w.length, 0))); list.forEach(v => { const ws = s.v[v - 1].w.map(x => word(x.t)), row = ayahBox(ws, v, 'check'); known(ws, c, v); row.setAttribute('role', 'button'); row.tabIndex = 0; row.addEventListener('click', () => say({ ref: [c, v, 1, ws.length], at: light(ws) })); all.append(row); }); });
   return () => { gone = true; };
 };
 
