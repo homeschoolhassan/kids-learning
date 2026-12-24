@@ -1,0 +1,513 @@
+== g2-to-200 | 2 | Mathematics | Number | Numbers to two hundred
+Gus has a jar of buttons. "How many are there?" he asks. He starts to count. One, two, three. When he gets to sixty-one, his sister asks him what is for lunch. He forgets where he was!
+
+"There must be a better way," says Gus.
+
+He tips the buttons out. This time, he makes piles of ten. When he has ten piles, he puts a string around them. That is one hundred! He keeps going until he runs out. He has one group of a hundred, six piles of ten, and four buttons left over. So how many are there? One hundred and sixty-four!
+
+When a number is more than ninety-nine, it needs three digits. Look at 164. The 1 stands for one hundred. The 6 stands for six tens, and the 4 stands for four ones.
+
+What comes after 164? That is easy, 165. What comes after 169? The ones are full, so we go to the next ten. It is 170. What about 199? The ones are full, and the tens are full. So the next number is 200. Two whole hundreds!
+
+Look out for numbers with a zero in them. One hundred and five is 105, not 1005. The zero holds the place of the tens, because there are none.
+
+Where do you see numbers this big? They are on doors and buses, and at the back of thick books. A grown-up may be about 170 centimetres tall. A blue jay weighs less than 100 grams, and a hamster may weigh about 150.
+
+You can count up to 200 by ones, but it will take you a few minutes. You can count by tens in just twenty jumps. Try it by hundreds. One hundred, two hundred. Done!
+
+Gus puts the buttons back in the jar. He writes 164 on the lid. The next day, there are 163 in it.
+
+His sister has a new eye on her sock puppet.
+* hundred = the number that is ten tens
+* digits = the signs from 0 to 9 that we use to write numbers
+* buttons = small, round things that close a shirt
+* number = a word or sign that tells how many
+* count = to say numbers in order to find how many
+* string = a long, thin piece of thread
+* weigh = to have a certain amount of heaviness
+? How many buttons did Gus have at first? | 164 | 61 | 641 | One hundred, six tens and four ones.
+? What number comes after 199? | 200 | 190 | 1100 | The ones and the tens are full.
+? How do you write one hundred and five? | 105 | 1005 | 150 | The zero holds the place of the tens.
+? What does the 6 in 164 stand for? | Six tens | Six ones | Six hundreds | It is the same as sixty.
+? Why is it better to count in piles of ten? | You will not lose your place | You will get more buttons | You will not need to add | Gus forgot where he was at sixty-one.
+& Guess how many steps it takes to walk around your home. Then count them. How close were you? | I said 90, but it was 134. I have small feet, so I took a lot of steps.
+
+== g2-hundreds-tens-ones | 2 | Mathematics | Number | Hundreds, tens and ones
+Three friends share one house. Their names are Hundred, Ten and One. Each has a room of their own, and they never swap beds.
+
+One has the room on the right. Ten has the room in the middle. Hundred has the big room on the left. When a digit comes to stay, its room tells you what it is worth.
+
+Let us say that 3 comes to visit. If it sleeps in One's room, it is worth three. If it sleeps in Ten's room, it is worth thirty. If it sleeps in Hundred's room, it is worth three hundred! It is the same 3, but the place has changed what it is worth. This is called place value.
+
+Look at the number 253. The 2 is in the hundreds place, so it is 200. The 5 is in the tens place, so it is 50. The 3 is in the ones place, so it is just 3. If you put it all together, you get 200 and 50 and 3. That is called expanded form, because you have stretched the number out.
+
+Now turn the digits around. In 352, the 3 is in the big room. That is a lot more! And 523 is more than both of them.
+
+You can show a number with blocks. A big, flat square is a hundred. A long stick is a ten. A tiny cube is a one. For 253, you need two squares, five sticks and three cubes.
+
+What if a room is empty? Then zero sleeps there. In 208, there are no tens. If zero did not hold the place, the 2 would slide over, and we would have just 28.
+
+Ten ones can swap for one ten. Ten tens can swap for one hundred. Everyone in this house lives by tens!
+
+A number came to the door last night. It said, "I have four hundreds, no tens and nine ones. Who am I?" Do you know?
+
+It was 409, and it went right to bed.
+* value = how much something is worth
+* expanded = made bigger or stretched out
+* place = the spot where something is
+* worth = having a certain value
+* cube = a solid shape with six square sides
+* empty = with nothing inside
+* square = a flat shape with four sides that are the same length
+? What is the 5 in 253 worth? | Fifty | Five | Five hundred | It is in the tens place.
+? Which of these is the biggest number? | 523 | 253 | 352 | It has the most hundreds.
+? What is 208 in expanded form? | 200 and 8 | 20 and 8 | 200 and 80 | There are no tens.
+? How many tens can swap for one hundred? | Ten | One | Five | Everyone in the house lives by tens.
+? What number has four hundreds, no tens and nine ones? | 409 | 49 | 490 | The zero holds the tens place.
+& Pick three digits. What is the biggest number you can make? What is the smallest? | I picked 7, 1 and 4. The biggest is 741, and the smallest is 147.
+
+== g2-skip-counting | 2 | Mathematics | Number | Skip counting
+A frog has to cross a long log. It has twenty marks on it. If she steps on each mark, it will take her all day. So she skips! Two, four, six, eight, ten. She lands on every second mark, and she gets to the end in just ten hops.
+
+That is skip counting. You do not say every number. You add the same amount each time.
+
+You can skip count by twos. It is great for things that come in pairs, such as shoes, eyes and mittens. The numbers end in 2, 4, 6, 8 or 0.
+
+You can skip count by fives. Five, ten, fifteen, twenty. Look at the ends. Five, zero, five, zero! This is good for fingers, for nickels, and for the minutes on a clock.
+
+You can skip count by tens. Ten, twenty, thirty. That one is very fast. It is good for dimes and toes.
+
+Can you go by twenty-fives? Twenty-five, fifty, seventy-five, one hundred. That is how you count quarters.
+
+You do not have to start at zero. Try to count by tens from 7. It goes 7, 17, 27, 37, 47. The last digit stays the same all the way!
+
+You can go backwards, too. A rocket could count down by twos. Ten, eight, six, four, two, blast off!
+
+Why is it so useful? It is much faster than counting by ones, and it helps you later on. If you can skip count by fives, you already know most of your five times table. Six fives? Hold up a finger for each jump. 5, 10, 15, 20, 25, 30. There you go!
+
+Skip counting makes a pattern. If you colour in the numbers on a hundreds chart, you will see stripes.
+
+On the far side of the log sits a big, old toad. "I can do it in two hops," he says. "How?" asks the frog. "I go by tens," says the toad.
+* skip = to jump over or leave out
+* pattern = something that repeats in a way you can guess
+* backwards = going from the end to the start
+* pairs = sets of two
+* nickels = coins that are worth five cents
+* minutes = parts of an hour, with sixty in each hour
+* toad = an animal like a frog with dry, bumpy skin
+? What do you do when you skip count? | Add the same amount each time | Say the numbers very loudly | Leave out all of the big numbers | The frog went up by two.
+? What comes next? 5, 10, 15, 20 | 25 | 21 | 30 | We are going up by fives.
+? What is a good way to count shoes? | By twos | By fives | By tens | Shoes come in pairs.
+? Count by tens from 7. What comes after 47? | 57 | 48 | 50 | The last digit stays the same.
+? How did the toad cross in two hops? | He went by tens | He had a boat | He went by twos | Ten, twenty, done!
+& What could you count by fives at home? How many did you find? | I counted fingers. There are six people in my home, so I got to 30.
+
+== g2-add-two-digit | 2 | Mathematics | Number | Adding two-digit numbers
+There are 27 kids in Room 4 and 35 kids in Room 5. They are all going on one bus. How many seats do they need?
+
+You could count them all, one by one. But they will not stand still! Let us add.
+
+First, pull the numbers apart. 27 is 20 and 7. 35 is 30 and 5. Now add the tens. 20 and 30 make 50. Next, add the ones. 7 and 5 make 12. Then put them back together. 50 and 12 make 62. They need 62 seats.
+
+Here is a new way to show it. Write one number under the other. Make sure that the ones line up with the ones and the tens line up with the tens. Start on the right. 7 and 5 make 12. That is too many ones to fit in one place! So we take ten of them and swap them for one ten. We write the 2 in the ones place, and we put a small 1 at the top of the tens. Then we add the tens. 1 and 2 and 3 make 6. It is 62 again!
+
+When we swap ten ones for a ten, it is called regrouping.
+
+You can use a number line as well. Start at 27. Jump 30 to get to 57. Then jump 3 to get to 60, and 2 more to get to 62.
+
+Which way is best? It is the one that makes sense to you. If you do it two ways, and you get the same answer, you can be sure that you are right.
+
+It helps to guess first. 27 is close to 30, and 35 is close to 40. So the answer should be a bit under 70. If you get 512, stop and look again!
+
+The bus has 60 seats. "Oh, dear," says the driver. "Can two of you sit with a teacher?"
+
+A small hand goes up. "I can sit on the roof," says Dee.
+* seats = places to sit
+* regrouping = swapping ten ones for one ten, or one ten for ten ones
+* answer = what you get when you work something out
+* driver = a person who drives a car, truck or bus
+* guess = to say what you think when you are not sure
+* number = a word or sign that tells how many
+* line = to put things in a row
+? How many kids are going on the bus? | 62 | 52 | 512 | 27 and 35 make 62.
+? What is 27 when you pull it apart? | 20 and 7 | 2 and 7 | 70 and 2 | It has two tens and seven ones.
+? What do you do with 12 ones? | Swap ten of them for one ten | Throw two of them away | Write them all in the tens | That is called regrouping.
+? Why is it good to guess first? | You can tell if your answer makes sense | You do not have to add after that | You can use a pen in place of a pencil | 512 kids would not fit on a bus!
+? How many more seats do they need? | 2 | 12 | 6 | The bus has 60 seats for 62 kids.
+& Make up an adding story with two big numbers. What is the answer? | I had 46 rocks, and my cousin gave me 38. Now I have 84 rocks, and my mom says that is too many.
+
+== g2-subtract-two-digit | 2 | Mathematics | Number | Taking away two-digit numbers
+Mrs. Bun has made 52 buns. By noon, she has sold 27. How many are left?
+
+We have to take 27 away from 52. That is called subtracting.
+
+One way is to jump back on a number line. Start at 52. Jump back 20. That is 32. Now jump back 7 more. Jump 2 to get to 30, and then 5 to get to 25. There are 25 buns left.
+
+Here is a different way. Write 52 at the top and 27 under it, with the ones in line. Start on the right. Can you take 7 ones from 2 ones? You do not have enough! So go next door to the tens, and ask for help. There are 5 tens. Break one up into ten ones. Now you have 4 tens and 12 ones. It is still 52! It is just sorted in a new way. 12 take away 7 is 5. 4 tens take away 2 tens is 2 tens. The answer is 25.
+
+A lot of people forget to do that. They say, "7 take away 2 is 5," and turn it upside down. That does not work. You can't sell a bun that you do not have!
+
+You can count up, too. Start at 27, and see how far it is to 52. 3 more gets you to 30. 20 more gets you to 50. 2 more gets you to 52. 3 and 20 and 2 make 25. Shop keepers used to give change that way.
+
+How can you check? Add it back up. If you sold 27, and you have 25 left, then 27 and 25 should make 52. Does it? Yes!
+
+Taking away and adding undo each other. They are like putting on a sock and pulling it off.
+
+Mrs. Bun looks at her shelf. She counts the buns. There are 24, not 25. She counts again. Then she looks at Mr. Bun. He has jam on his nose.
+
+"I was just checking the math," he says.
+* subtracting = taking one number away from another
+* sold = gave something for money
+* change = the money that you get back when you pay too much
+* shelf = a flat board for putting things on
+* enough = as much as you need
+* forget = to not remember
+* check = to look again to see if something is right
+? How many buns should be left? | 25 | 35 | 79 | 52 take away 27.
+? What can you do if you do not have enough ones? | Break up a ten | Turn the numbers upside down | Take away less | One ten is the same as ten ones.
+? Which is the same as 52? | 4 tens and 12 ones | 5 tens and 12 ones | 2 tens and 5 ones | It is just sorted in a new way.
+? How can you check a subtracting question? | Add it back up | Take away again | Use a red pen | 27 and 25 make 52.
+? Where did the last bun go? | Mr. Bun ate it | It rolled under the shelf | It was never made | He has jam on his nose!
+& Make up a take away story with numbers over 20. | There were 41 birds on the wire. A truck honked, and 18 of them flew off. 23 stayed, because they were not scared of trucks.
+
+== g2-mental-math | 2 | Mathematics | Number | Mental maths tricks
+"What is 9 and 6?" asks Zadie. "15," says her brother Kofi, as quick as a wink. "What is 49 and 6?" "55." "How do you do that with no paper?" says Zadie. "Do you want to know my secrets?" says Kofi.
+
+Doing math in your head is called mental math. It is not magic. You just need a few good tricks.
+
+Trick one is to make a ten. Tens are easy to add. For 9 and 6, take 1 from the 6 and give it to the 9. Now it is 10 and 5. That is 15! For 49 and 6, give 1 to the 49. Now it is 50 and 5.
+
+Trick two is to add too much and then give some back. To add 9, add 10 and take away 1. So 34 and 9 is 44 take away 1, which is 43. To add 99, add 100, and take away 1.
+
+Trick three is to swap them. If you have to add 3 and 28, turn it around. 28 and 3 is much easier to count on. 29, 30, 31. You will get the same answer both ways. This works for adding, but not for taking away!
+
+Trick four is to look for friends. Some pairs make ten. 1 and 9. 2 and 8. 3 and 7. 4 and 6. 5 and 5. If you have to add 7 and 5 and 3, find the friends first. 7 and 3 make 10, and then 5 more makes 15.
+
+Trick five is to go from left to right. For 42 and 36, do the tens first. 70. Then do the ones. 8. That is 78.
+
+You do not have to be fast. Speed comes by itself when you do it a lot. If you need your fingers, use them. They are always with you!
+
+"My turn," says Zadie. "What is 19 and 8?" She shuts one eye. She gives 1 to the 19. "27!" she says.
+
+Kofi is still looking for a pencil.
+* mental = done in your mind
+* math = work with numbers and shapes
+* tricks = clever ways of doing things
+* secrets = things that you do not tell others
+* pairs = sets of two
+* quick = fast
+* pencil = a thin stick that you use to write or draw
+? What is mental math? | Math that you do in your head | Math that you do with a machine | Math that makes you very cross | It is not magic!
+? How can you make a ten from 9 and 6? | Give 1 from the 6 to the 9 | Give 6 from the 9 to the 1 | Take 1 from both of them | Then it is 10 and 5.
+? What is a quick way to add 9? | Add 10 and take away 1 | Add 1 and take away 10 | Add 8 and take away 1 | 34 and 9 is 43.
+? Which pair makes ten? | 3 and 7 | 3 and 6 | 5 and 6 | They are friends.
+? What is 19 and 8? | 27 | 11 | 26 | 20 and 7 make 27.
+& Which trick do you like best? Use it to add 29 and 7. | I like to make a ten. I give 1 to the 29. Now it is 30 and 6, so it is 36.
+
+== g2-equal-groups | 2 | Mathematics | Number | Equal groups
+There are four nests in the old tree. In each nest, there are three eggs. How many eggs are there?
+
+You could climb up and count them, but Mother Bird would not like that. You could add. 3 and 3 and 3 and 3 make 12.
+
+These are equal groups. Equal means the same. Each nest has the same number of eggs. If one nest had five and one had two, they would not be equal groups.
+
+When you add the same number again and again, it is called repeated addition. There is a shorter way to say it. "4 groups of 3 is 12." Or you can say, "4 times 3 is 12." That is called multiplying. The word "times" tells you how many times you have that group.
+
+Look around, and you will see equal groups all over the place. A tricycle has three wheels. How many wheels are on five tricycles? 5 groups of 3 make 15. A dog has four legs. How many legs do three dogs have? 3 groups of 4 make 12.
+
+You can set things out in rows. Think of an egg box with 2 rows of 6. That is called an array. Now turn the box the other way. It has 6 rows of 2. It is still 12! So 2 times 6 and 6 times 2 give you the same answer. You did not have to count again.
+
+Skip counting helps as well. For 5 groups of 2, go 2, 4, 6, 8, 10.
+
+What about groups of nothing? If there are six nests with no eggs in them, 6 times 0 is 0. And if there is one nest with six eggs, 1 times 6 is 6.
+
+Not all things come in equal groups. Peas in a pod do not. Kids in a car do not.
+
+Crack! Crack! There is a lot of noise in the old tree now. There are twelve open mouths. Mother Bird looks at them. "4 groups of 3," she sighs. She goes to find 12 worms.
+* equal = the same in size or number
+* groups = sets of things that are together
+* repeated = done again and again
+* array = things set out in even rows
+* multiplying = adding the same number again and again in a quick way
+* rows = lines of things side by side
+* nest = a place where a bird lays eggs
+? What makes groups equal? | They have the same number in them | They are all in the same tree | They are made of the same thing | Each nest has three eggs.
+? What is 4 groups of 3? | 12 | 7 | 43 | 3 and 3 and 3 and 3.
+? How many legs do three dogs have? | 12 | 7 | 34 | 3 groups of 4.
+? What do you get if you turn 2 rows of 6 the other way? | 6 rows of 2 | 2 rows of 2 | 6 rows of 6 | There are still 12.
+? What is 6 times 0? | 0 | 6 | 60 | Six nests with no eggs in them.
+& What comes in equal groups in your home? How many are there in all? | There are 4 chairs with 4 legs each. That is 16 legs, and one of them is wobbly.
+
+== g2-sharing-groups | 2 | Mathematics | Number | Sharing into groups
+Three pirates have found a chest. In it are 15 gold coins. "They are all mine!" says Red Beard. "No, mine!" says Black Boots. "Let us be fair," says Little Pete, "or we will be here all day."
+
+How can they share the coins fairly? They sit in a ring. "One for you, one for you, one for me," says Little Pete. He goes around and around until there are no more coins. Each pirate has 5.
+
+When you split a number into equal groups, it is called dividing. 15 shared by 3 is 5.
+
+There are two kinds of sharing questions. In the first, you know how many groups there are. There are 3 pirates. How many coins does each one get? In the second, you know how many go in each group. They have 12 apples, and they want to put 4 in each bag. How many bags do they need? 4, 8, 12. They need 3 bags.
+
+Do you see that dividing undoes multiplying? If 3 groups of 5 make 15, then 15 in 3 groups makes 5 in each. If you know one, you know the other.
+
+Sometimes, it does not come out even. If they had 16 coins, each pirate would get 5, and there would be 1 left over. That is called a remainder. What do you do with it? It depends what it is! You can cut a cookie. You can't cut a goldfish. You could give the extra coin to someone who needs it.
+
+Sharing equally does not always mean the same as fair. If one friend has had no lunch, it may be fair to give them more.
+
+You can use small things to try it out, such as beans or buttons. Put out some plates, and deal out the beans like cards.
+
+The pirates shut the chest. Then they hear a squawk. It is the parrot. "What about me?" he says.
+
+Little Pete counts again. 15 coins and 4 of them. "Oh, bother," he says.
+* share = to give some to each person
+* dividing = splitting a number into equal groups
+* remainder = what is left over when you divide
+* coins = round pieces of metal money
+* pirates = people who rob ships at sea
+* fair = treating everyone the same way
+* parrot = a bright bird that can copy words
+? How many coins does each pirate get? | 5 | 3 | 15 | 15 shared by 3 is 5.
+? What is dividing? | Splitting into equal groups | Adding up all of the groups | Giving it all to one person | It undoes multiplying.
+? How many bags do you need for 12 apples, with 4 in each? | 3 | 4 | 8 | 4, 8, 12.
+? What is a remainder? | The part that is left over | The first coin you give out | The name of the biggest pirate | 16 coins would leave 1.
+? How many coins would be left if 4 of them shared 15? | 3 | 0 | 4 | Each gets 3, and that uses 12.
+& You have 10 cookies and 3 people. What would you do with the one left over? | Each of us gets 3. I would break the last one into three bits, and the crumbs would go to the dog.
+
+== g2-pizza-fractions | 2 | Mathematics | Number | Fractions of a pizza
+Mmm! The pizza is here. It is round and hot, and it smells of cheese. There are two people. How do we cut it?
+
+One cut down the middle makes two parts. If both of them are the same size, each part is one half. A half is a fraction. A fraction is a part of a whole.
+
+Ding dong! Here come two more friends. Now there are four of you. Cut it again, the other way. There are four equal parts. Each one is a fourth. You can also call it a quarter.
+
+Ding dong! Four more people! Cut each slice in half. Now there are eight. Each one is an eighth.
+
+Look at your slice. It is getting smaller and smaller! Here is the odd thing about fractions. Eight is more than two. But an eighth is less than a half. The more parts you cut, the smaller each part will be.
+
+The parts have to be equal. If one part is tiny and one part is huge, you have two parts, but you do not have halves. Your brother may tell you that it is half. Look at it well!
+
+What if you eat three of the eight slices? You have had three eighths. There are five eighths left. If you eat two of the four quarters, you have had two fourths. That is the same as one half! Put them side by side, and see.
+
+If you eat all eight eighths, you have had the whole thing, and you will need to lie down.
+
+You can find fractions in more than just pizza. A half can be half of a sandwich, half of an hour, or half of a class. Half of 10 kids is 5 kids.
+
+Ding dong! Who is it now? It is the pizza man. "I think that you have the wrong one," he says. "That one was for number 12."
+
+They all look at the box. There is one eighth left. It is cold.
+* fraction = a part of a whole
+* pizza = a flat, round bread with cheese and sauce on top
+* half = one of two equal parts
+* quarter = one of four equal parts
+* eighth = one of eight equal parts
+* whole = all of something
+* slice = a thin piece cut from something
+? What is a fraction? | A part of a whole | A kind of cheese | A very big number | A half is one.
+? What is one of four equal parts called? | A quarter | A half | An eighth | You can call it a fourth, too.
+? Which slice is the biggest? | A half | A fourth | An eighth | The more parts you cut, the smaller they are.
+? Which is the same as two fourths? | One half | One fourth | Two eighths | Put them side by side and see.
+? What must be true about halves? | Both parts are the same size | One part is a bit bigger | They both have to be round | The parts have to be equal.
+& You have one pie and six people. How would you cut it? Draw it. | I would cut it in half, and then cut each half into three. Each person gets a sixth. My uncle would ask for two.
+
+== g2-comparing | 2 | Mathematics | Number | Comparing numbers
+Who has more? Bella has 47 stickers. Finn has 74. They have the same two digits, 4 and 7. So is it a tie?
+
+No! Look at the tens. Bella has 4 tens, and Finn has 7 tens. 7 tens is more. So 74 is greater than 47.
+
+To compare is to look at two things and see how they are the same or not the same. When we compare numbers, we start with the biggest place. If there are hundreds, look at those first. If the hundreds are the same, look at the tens. If the tens are the same, look at the ones.
+
+Try 136 and 163. The hundreds are the same. The tens are not. 6 tens beats 3 tens, so 163 is greater. Now try 98 and 102. 98 has a big 9 in it, but it has no hundreds at all. So 102 is greater.
+
+We have a sign for this. It looks like the open mouth of a hungry crocodile. He always wants to eat the bigger number! So his mouth opens to the big side, and the point is next to the small one. If both sides are the same, we use the equal sign. It is two flat lines, one over the other.
+
+You can say it both ways. 74 is greater than 47. 47 is less than 74.
+
+You can put more than two numbers in order. Take 58, 85 and 80. From least to greatest, it is 58, 80, 85. On a number line, the greater number is always on the right.
+
+We compare all day long. Which line is shorter? Who has the lower price? Is it colder today than it was last night?
+
+You do not have to know the exact number to compare. If you match your stickers up, one to one, the person with some left over has more.
+
+"I have more than you!" says Finn. Bella looks at her sheet. "Mine are bigger," she says.
+* compare = to see how things are the same or not the same
+* greater = bigger or more
+* least = the smallest amount
+* crocodile = a big animal with sharp teeth that lives in rivers
+* stickers = pictures with glue on the back
+* exact = just right
+* price = how much something costs
+? Who has more stickers? | Finn | Bella | It is a tie | 74 is greater than 47.
+? Which place do you look at first? | The biggest place | The ones place | It does not matter | If there are hundreds, start there.
+? Which number is greater, 98 or 102? | 102 | 98 | They are equal | 98 has no hundreds.
+? Which way does the crocodile's mouth open? | To the bigger number | To the smaller number | To the left side | He is hungry!
+? Which list goes from least to greatest? | 58, 80, 85 | 85, 80, 58 | 80, 58, 85 | Look at the tens first.
+& Find three prices on a flyer or at a shop. Put them in order from least to greatest. | The apple was 1 dollar, the soup was 3 dollars, and the cheese was 8 dollars.
+
+== g2-doubles | 2 | Mathematics | Number | Doubles and near doubles
+When you look in a mirror, you see two of you. If you hold up 4 fingers, there are 4 in the glass, too. 4 and 4 make 8. That is a double!
+
+A double is a number added to itself. Some of them are all around you. 1 and 1 is 2, like your eyes. 2 and 2 is 4, like the wheels on a car. 3 and 3 is 6, like the legs on a bug. 4 and 4 is 8, like the legs on a spider. 5 and 5 is 10, like your fingers. 6 and 6 is 12, like a box of eggs.
+
+Then we get to the big ones. 7 and 7 is 14, which is the number of days in two weeks. 8 and 8 is 16. That is two spiders! 9 and 9 is 18, and 10 and 10 is 20.
+
+Do you see a pattern? 2, 4, 6, 8, 10, 12. All of the doubles are even numbers.
+
+Now, if you know your doubles, you get a lot more facts for free. What is 6 and 7? It is not a double. But it is very close to 6 and 6, which is 12. 7 is just one more than 6. So 6 and 7 is one more than 12. That is 13! It is called a near double.
+
+Try 8 and 9. Double 8 is 16, and one more is 17. You can go down as well. Double 9 is 18, and one less is 17. You get to the same place.
+
+It works with big numbers, too. If 3 and 3 is 6, then 30 and 30 is 60. What is 30 and 31? 61!
+
+To halve a number is to undo a double. Half of 14 is 7.
+
+A king once told a clever man that he could have a gift. "I want one grain of rice today," said the man, "and double that each day." The king laughed. But one turns into two, and two into four. By day thirty, the king owed him more than 500 million grains!
+* double = two of the same amount
+* mirror = a piece of glass that shows what is in front of it
+* even = a number that you can split into two equal parts
+* halve = to split into two equal parts
+* spider = a small animal with eight legs
+* grain = a tiny, hard seed
+* clever = quick to learn and think
+? What is a double? | A number added to itself | A number that is very big | A number with two digits | 4 and 4 is one.
+? What is double 7? | 14 | 77 | 9 | It is the days in two weeks.
+? How can you work out 6 and 7? | Double 6 and add 1 | Double 7 and add 1 | Double 6 and take away 1 | It is 13.
+? What kind of numbers are all doubles? | Even | Odd | Small | 2, 4, 6, 8, 10, 12.
+? What happened to the king? | He owed a huge amount of rice | He ran out of gold on the first day | He ate one grain and fell asleep | Doubles grow very fast!
+& Find a double at home and one at school. What are the numbers? | At home, there are 2 rows of 6 tiles, so that is 12. At school, two tables have 5 kids each, so that is 10.
+
+== g2-fact-families | 2 | Mathematics | Number | Fact families
+Three numbers live in a small house with a pointy roof. At the top is 12. Down below are 5 and 7. They are a family, and there are only four things that they ever say.
+
+"5 and 7 is 12," they say. "7 and 5 is 12." "12 take away 5 is 7." "12 take away 7 is 5." Then they go to bed.
+
+This is called a fact family. It is a set of facts that use the same three numbers. Two of them are adding facts, and two of them are taking away facts. The biggest number is the total, so it goes on the roof.
+
+Why is it so useful? If you know one fact, you get three more for free! If someone asks, "What is 12 take away 7?" you do not have to count back. Just think, "7 and what makes 12?" It is 5.
+
+Try it with 8, 6 and 14. 8 and 6 is 14. 6 and 8 is 14. 14 take away 8 is 6. 14 take away 6 is 8. All four are there!
+
+What about 4, 4 and 8? That house is a bit too quiet. 4 and 4 is 8. 8 take away 4 is 4. There are only two facts, because the two small numbers are twins.
+
+Not every three numbers make a family. 3, 5 and 9 do not. 3 and 5 make 8, so 9 has to go and live somewhere else.
+
+You can make a triangle card to help you. Write the total at the top, and put the two parts in the other corners. Cover one corner with your thumb. Can your friend tell you what is hidden?
+
+You will meet more families later on. 3, 4 and 12 are a times family. 3 times 4 is 12, and 12 shared by 3 is 4.
+
+There is a new sign on the lawn next door. The house has 20 on the roof and 9 on the first floor. "One room to rent," it says.
+
+Who should move in?
+* facts = things that are true
+* family = a group of things that belong together
+* total = how much there is in all
+* triangle = a shape with three sides
+* twins = two things that are just the same
+* corner = the place where two sides meet
+* roof = the top of a building
+? How many facts does the family of 5, 7 and 12 have? | Four | Three | Twelve | Two for adding and two for taking away.
+? Where does the biggest number go? | On the roof | In the garden | On the first floor | It is the total.
+? Which three numbers make a fact family? | 8, 6 and 14 | 3, 5 and 9 | 2, 4 and 7 | 8 and 6 is 14.
+? Why does 4, 4 and 8 have only two facts? | The small numbers are the same | The big number is too small | The house has no roof | They are twins.
+? Who should move in with 20 and 9? | 11 | 10 | 29 | 9 and 11 is 20.
+& Make a fact family with 15 on the roof. Write all of its facts. | 9 and 6 is 15. 6 and 9 is 15. 15 take away 9 is 6. 15 take away 6 is 9.
+
+== g2-past-100 | 2 | Mathematics | Number | Counting past one hundred
+"Ninety-seven, ninety-eight, ninety-nine, one hundred!" says Yuki. She is bouncing a ball. "One hundred and one, one hundred and two." She does not want to stop. No one has ever got this far!
+
+What comes after one hundred? You start all over again. The numbers go from 1 to 99 once more, but each one has "one hundred" in front of it. So if you can count to one hundred, you already know how to count to two hundred!
+
+There are some tricky spots. The first is at 109. What comes next? It is 110, not 200. Think of it like this. After 9 comes 10, so after 109 comes 110. The next is at 119. After 19 comes 20, so after 119 comes 120.
+
+It gets hard at 199, too. After 99 comes 100. So after 199 comes 200. Then you start again. 201, 202, 203.
+
+You can count back as well. 103, 102, 101, 100, 99. Did you slow down at the end? A lot of people do.
+
+It is good to know how to write them. "One hundred and twelve" is 112. Do not write what you hear, or you will put 10012! That is much, much bigger. It would be ten thousand and twelve.
+
+How far do numbers go? They never stop. After 999 comes one thousand. After a lot of thousands comes a million. Whatever number you say, I can say one more. If you counted one number each second, day and night, a million would take you more than eleven days!
+
+People count big things in a lot of ways. The people who count birds in a flock do not count each one. They count ten or a hundred, and then they see how many groups like that would fit.
+
+"One hundred and thirty-eight, one hundred and thirty-nine," says Yuki. Her arm hurts. Then the ball hits a stone. It goes off down the hill.
+
+She runs after it. "One hundred and forty!" she calls.
+* bouncing = making something go up and down
+* thousand = the number that is ten hundreds
+* million = a very big number that is a thousand thousands
+* tricky = hard to get right
+* flock = a group of birds
+* second = a very short time
+* hundred = the number that is ten tens
+? What comes after 109? | 110 | 200 | 1010 | After 9 comes 10.
+? How do you write one hundred and twelve? | 112 | 10012 | 121 | Do not write just what you hear.
+? What comes just before 100? | 99 | 101 | 90 | Count back. 102, 101, 100, 99.
+? What is the biggest number of all? | There is no biggest number | One million | Nine hundred and ninety-nine | You can always say one more.
+? How do people count a big flock of birds? | They count a group and see how many groups there are | They ask the birds to stand in a line and stay still | They count each bird two times and then add them up | It is fast, and it is close enough.
+& How high can you count while you hop on one foot? What was the hardest part? | I got to 118. The hardest part was 109, because I had to think and hop at the same time.
+
+== g2-zero | 2 | Mathematics | Number | Zero, the hero
+"I am nothing," said Zero. He sat on the curb with his chin in his hands. "2 is a pair. 4 has legs on every table. But no one ever says, 'Look, I have zero ducks!'"
+
+"Cheer up," said 1. "Come and stand by me." So Zero got up and stood on the right side of 1. All at once, they were 10! "Wow," said Zero. "Did I do that?" Then one more zero came along. They were 100!
+
+Zero may be nothing by itself, but it has a very big job. It holds a place. It tells you that there are no ones here, or no tens. With no zero, how could you tell 5 from 50 or 500? They would all just be a 5.
+
+People did not always have a zero. The Romans had none. They wrote ten as X and a hundred as C. It was very hard to do sums! More than a thousand years ago, people in India began to use zero as a number, just like we do. The idea went to the Arab world, and then it went on to Europe. The Maya, in Central America, had a sign for zero as well. It looked like a shell.
+
+Zero has some funny rules. If you add zero, nothing changes. 7 and 0 is 7. If you take away zero, nothing changes, either. But if you multiply by zero, watch out! Six groups of zero cookies is still no cookies.
+
+Zero is on the thermometer. In Canada, zero degrees is when water turns to ice. It is the start of a ruler and of a race. "Three, two, one, zero!" And 0 is an even number, too.
+
+A zero looks like the letter O, but they are not the same. One is a number, and one is a letter. Try not to mix them up when you type.
+
+Zero went home that night with his head up. "I had a good day," he told his mom. "What did you do?" she asked.
+
+"Nothing," said Zero. He grinned. "And it made all the difference."
+* zero = the number that means none
+* nothing = not one thing
+* shell = the hard cover of a snail or sea animal
+* thermometer = a tool that tells how hot or cold it is
+* multiply = to add the same number again and again in a quick way
+* ruler = a tool for measuring how long something is
+* difference = the way that things are not the same
+? What big job does zero have? | It holds a place | It ends each number | It makes sums shorter | It shows that there are no ones or no tens.
+? Where did people first use zero as a number the way we do? | India | Canada | Rome | It was more than a thousand years ago.
+? What is 7 and 0? | 7 | 0 | 70 | If you add zero, nothing changes.
+? What happens at zero degrees in Canada? | Water turns to ice | Water boils | The sun goes out | You can see it on the thermometer.
+? What is six groups of zero? | 0 | 6 | 60 | Six groups of no cookies is no cookies.
+& Name three things that you have zero of. | I have zero elephants, zero moustaches, and zero cookies left, because I ate them.
+
+== g2-add-three | 2 | Mathematics | Number | Adding three numbers
+Bam, bam, bam! Three darts hit the board. They land on 8, 5 and 2. "What is my score?" asks Imani.
+
+She has three numbers to add. Do you have to do it in the order that they came? No! You can add in any order you like, and you will get the same total. So look for the easy way.
+
+"8 and 2 make 10," says Imani. "Then 5 more is 15." That was quick! If she had gone in order, she would have said, "8 and 5 is, um, 13. And 2 is 15." It is the same answer, but it is a bit more work.
+
+So the first thing to look for is a pair that makes ten. In 6, 9 and 4, it is 6 and 4. In 7, 3 and 8, it is 7 and 3. Draw a loop around them.
+
+The second thing to look for is a double. In 6, 6 and 3, start with 6 and 6. That is 12, and 3 more is 15.
+
+What if there is no ten and no double? Take 9, 5 and 7. Start with the biggest one, because it is easier to count on. Or make a ten. 9 takes 1 from the 5. Now you have 10, 4 and 7. That is 10 and 11, which makes 21.
+
+You can do it with big numbers, too. 20, 45 and 30. Add the tens first. 20 and 30 is 50, and 45 more is 95.
+
+You do this more often than you think. How much are a bun, a juice and an apple? How many points did you get in three rounds? How many people live on your street?
+
+To check, add them again, but start from the other end. If you get the same total, you are most likely right.
+
+Now it is Dad's turn. He shuts one eye. Bam! 1. Bam! 1. Bam! The last one hits the wall.
+
+"What is my score?" he asks. Imani looks for a double. "Two," she says. "And a hole."
+* score = how many points each person has
+* total = how much there is in all
+* double = two of the same amount
+* order = the way that things come one after another
+* points = what you win in a game
+* loop = a line that goes around and meets itself
+* easier = not as hard
+? What is Imani's score? | 15 | 13 | 852 | 8 and 2 is 10, and 5 more is 15.
+? In what order can you add numbers? | Any order you like | Only from left to right | Only from small to big | The total will be the same.
+? Which pair should you add first in 6, 9 and 4? | 6 and 4 | 6 and 9 | 9 and 4 | They make ten.
+? What is 6 and 6 and 3? | 15 | 12 | 9 | Start with the double.
+? How can you check your total? | Add from the other end | Take one away | Ask the darts | You should get the same answer.
+& Roll three dice or pick three cards. What is the total? How did you add them? | I got 5, 5 and 6. I did the double first. 10 and 6 is 16.
