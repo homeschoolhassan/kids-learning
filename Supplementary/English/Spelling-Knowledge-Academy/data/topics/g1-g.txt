@@ -23,7 +23,7 @@ You are alive! How do you know? Name three things that you can do and a rock can
 * grow = to get bigger
 * wooden = made from trees
 ? Which one is alive? | A tree | A rock | A toy truck | It grows, and it needs water.
-? What do living things need? | Food, water and air | Wheels | Batteries | They grow and change, too.
+? What do living things need? | Food, water and air | Wheels and a battery | Rocks, paint and glue | They grow and change, too.
 ? Why is a toy truck not alive, even if it moves? | It does not eat or grow | It is too small | It is red | It can't have baby trucks.
 ? What happens when you plant a seed and water it? | A green shoot comes up | It turns to stone | Nothing at all | It was alive all the time.
 ? What was a wooden chair once part of? | A tree | A sheep | A rock | It is not alive now.
@@ -55,11 +55,11 @@ You are a bit like Hop. You need food, water, air and a safe place to sleep. Do 
 * shelter = a safe place to stay
 * breathes = takes air in and lets it out
 * bush = a plant like a small tree
-? What does Hop eat in winter? | Twigs and bark | Fish | Ice | In summer, she eats grass and leaves.
+? What does Hop eat in winter? | Twigs and bark | Fish and ice | Apples and corn | In summer, she eats grass and leaves.
 ? What is shelter? | A safe place to stay | A kind of food | A cold drink | Hop hides under a thick bush.
 ? Why does the fox not see Hop? | Her fur looks like the soil | She is very loud | She is up a tree | She sits very still.
 ? Where does a fish get its air? | From the water | From the sky | From a leaf | Animals get what they need in different ways.
-? Why do pets need us? | They can't go out and find what they need | They can't walk | They do not eat | Give them fresh water and food.
+? Why do pets need us? | They can't go out and find what they need | They like it when we wear hats | They never eat or drink at all | Give them fresh water and food.
 & Pick an animal. What does it eat, and where does it stay safe? | A squirrel eats nuts and seeds. It stays safe in a nest high up in a tree.
 
 == g1-plants-need | 1 | Science | Living things | What plants need
@@ -181,8 +181,8 @@ Would you like to sleep until spring? You would miss a lot of hot chocolate.
 * den = the home of a wild animal
 * spring = the season after winter
 * thaw = to go from frozen to soft or wet
-? What is hibernation? | A very long winter sleep | A kind of snow | A big meal | Some animals sleep until spring.
-? Why do some animals sleep in winter? | There is not much to eat | They are bored | It is too hot | It takes a lot of food to stay warm.
+? What is hibernation? | A very long winter sleep | A very big winter storm | A meal before bed | Some animals sleep until spring.
+? Why do some animals sleep in winter? | There is not much to eat | It is too hot to play | The days are too long | It takes a lot of food to stay warm.
 ? What does the groundhog do before winter? | He eats a lot | He flies away | He buys a coat | His fat is his food for the winter.
 ? What happens to his heart when he hibernates? | It beats very slowly | It beats very fast | It gets big | He takes just a few breaths each minute, too.
 ? What should you do if you find an animal asleep in winter? | Leave it alone | Wake it up | Take it home | If it wakes up, it uses up its fat too soon.
@@ -212,9 +212,9 @@ Then a new animal comes. It is grey, with a big, bushy tail. It hangs upside dow
 * beak = the hard mouth of a bird
 * cardinal = a bird with bright red feathers
 * watch = to look at something for a time
-? Why do Nora and her grandma feed the birds in winter? | It is hard for birds to find food | The birds are cold | They want eggs | They fill the feeder with seeds.
+? Why do Nora and her grandma feed the birds in winter? | It is hard for birds to find food | The birds are not able to fly | They want to eat the eggs | They fill the feeder with seeds.
 ? Which bird sings its own name? | The chickadee | The blue jay | The cardinal | Chick-a-dee-dee-dee!
-? What is the woodpecker looking for? | Bugs under the bark | Seeds | A nest | His beak is like a tiny drill.
+? What is the woodpecker looking for? | Bugs under the bark | A nest to steal | Seeds in the snow | His beak is like a tiny drill.
 ? Why should you keep a feeder clean? | So that the birds do not get ill | So that it looks new | So that it smells nice | Dirty seeds can make birds sick.
 ? What is the grey animal at the end? | A squirrel | An owl | A blue jay | It has a big, bushy tail.
 & Look out of the window for ten minutes. What birds or animals did you see? What were they doing? | I saw two crows. They were pulling a bag out of the trash.
@@ -246,7 +246,7 @@ Would you like to have some pets that eat your garbage?
 * helpers = people or things that help
 * wet = covered with water
 ? How do a worm's tunnels help plants? | Air and water can get to the roots | They keep the plants warm | They hide the seeds | Then the plants can grow well.
-? What does a worm eat? | Dead leaves and old plants | Small birds | Stones | It turns them into good soil.
+? What does a worm eat? | Dead leaves and old plants | Small birds and mice | Stones and bits of glass | It turns them into good soil.
 ? How does a worm breathe? | Through its skin | Through its nose | Through its ears | That is why it must stay wet.
 ? What can a worm tell with no eyes? | Light from dark | Red from blue | You from me | It does not like the sun.
 ? How can you help a worm on a dry sidewalk? | Put it on soft soil | Put it in your pocket | Leave it in the sun | Wet your hands first, and be gentle.
@@ -280,7 +280,7 @@ Lin leans on the oak. "I am six," she tells it. "How old are you?" An acorn drop
 ? What is special about the needles of a pine? | They stay on all winter | They turn red | They have wings | The tree is green all year.
 ? What grows on an oak tree? | Acorns | Cones | Apples | Squirrels love them.
 ? What does one ring inside a tree show? | One year | One day | One leaf | You can count them to find out how old it is.
-? What do trees do for us? | They give us shade and help to clean the air | They make rain stop | They give us milk | Birds have homes in them, too.
+? What do trees do for us? | They give us shade and help to clean the air | They stop the rain and make the wind blow | They give us milk and eggs to eat | Birds have homes in them, too.
 & Find a tree near your home. What are its leaves and its bark like? | It has small, heart-shaped leaves. The bark is grey and smooth, with a carving of a star.
 
 == g1-squirrel-ready | 1 | Science | Living things | How a squirrel gets ready
@@ -305,9 +305,9 @@ Hmm. Where did she put it?
 * hides = puts where no one can see
 * paws = the feet of an animal such as a cat or dog
 * nest = a home that an animal makes
-? Why does Squirrel hide nuts in the fall? | There will be no nuts on the trees in winter | She does not like them | She is playing a game | She will need them when the snow comes.
-? How does she trick another squirrel? | She makes believe that she is hiding a nut | She sings | She gives it a stone | The nut is still in her mouth.
-? What helps her to find the nuts? | She remembers, and she can smell them | She has a map | A bird tells her | She can smell them even under the snow.
+? Why does Squirrel hide nuts in the fall? | There will be no nuts on the trees in winter | She does not like the way that they taste | She wants to play a game with the kids | She will need them when the snow comes.
+? How does she trick another squirrel? | She makes believe that she is hiding a nut | She gives it a stone that looks like a nut | She sings until it falls asleep | The nut is still in her mouth.
+? What helps her to find the nuts? | She remembers, and she can smell them | She has a map, and she can read it | A bird sits up high and tells her | She can smell them even under the snow.
 ? What may happen to the nuts that she forgets? | They may grow into trees | They turn to stone | They melt | Squirrels plant forests!
 ? Does a tree squirrel sleep all winter? | No | Yes | Only at school | On sunny days, she comes down to dig.
 & How do you get ready for winter? | We get out our boots and coats. My dad puts the snow shovel by the door.
@@ -336,7 +336,7 @@ What do you think the ice looks like from below?
 * tail = the part at the end of an animal's body
 ? How does a fish push itself along? | It swings its tail | It kicks its feet | It flaps its wings | Its fins help it to turn and stop.
 ? What does a fish use to breathe? | Gills | A nose | Scales | They are on the sides of its head.
-? What is a heron? | A tall bird that eats fish | A kind of fish | A small bug | It stands very still, and then, snap!
+? What is a heron? | A tall bird that eats fish | A small fish with stripes | A bug that lives in mud | It stands very still, and then, snap!
 ? Who guards the eggs of a sunfish? | The father | The heron | The mother | He makes the nest, too.
 ? Where do the fish go in winter? | Down deep in the pond | Up on the ice | To the sea | The water below does not freeze.
 & Draw a pond. What lives on top of the water, in the water, and at the bottom? | Ducks sit on top. Fish swim in the middle. Snails crawl in the mud at the bottom.
@@ -367,7 +367,7 @@ It is late now. Kim is in bed. Squeak, squeak, squeak goes the wheel. "Good nigh
 * carrot = an orange root that you can eat
 * grumpy = a bit cross
 * vet = a doctor for animals
-? What does Kim give Nut to eat? | Seeds and a bit of carrot | Chocolate | Candy | Candy could make him very ill.
+? What does Kim give Nut to eat? | Seeds and a bit of carrot | Chocolate and candy | Fish and a bit of ice | Candy could make him very ill.
 ? When do hamsters sleep? | In the day | At night | Never | They play at night.
 ? What does Kim do after she holds Nut? | She washes her hands | She eats a snack | She wakes him up | It keeps germs away.
 ? What is a vet? | A doctor for animals | A kind of pet | A wheel | Take a pet there if it is ill.
@@ -617,7 +617,7 @@ Now, where did it land?
 ? What is inside a wind-up toy? | A spring | Water | A mouse | It gets tight as you turn the key.
 ? What makes a kite move? | The wind | A battery | A spring | A pinwheel uses it, too.
 ? Why does the car stop sooner on a rug? | The rug rubs on the wheels | The rug is wet | The car is tired | A smooth floor lets it roll.
-? What pushed the balloon? | Air coming out of the back | A hand | A string | The balloon went forward.
+? What pushed the balloon? | Air coming out of the back | A hand from below | A string on the end | The balloon went forward.
 & Pick a toy that moves. What gives it energy? | My yo-yo. I give it energy when I throw it down, and then it climbs back up.
 
 == g1-strong-tower | 1 | Science | Matter, energy and structures | Building a strong tower
@@ -744,7 +744,7 @@ Well, you would never get hungry in the rain.
 * boots = strong shoes that cover your ankles
 * handle = the part that you hold
 ? What is wrong with a teapot made of chocolate? | It would melt | It is too heavy | It is too loud | Hot tea would melt it.
-? Why is glass good for a window? | You can see through it | It is soft | It is cheap | It lets in light and keeps out the wind.
+? Why is glass good for a window? | You can see through it | It is soft and warm | It will never break | It lets in light and keeps out the wind.
 ? Why may a metal pot have a wooden handle? | So that you do not burn your hand | So that it floats | So that it looks old | Metal gets very hot.
 ? Why is a baby's book made of thick card or cloth? | Babies like to chew books | Babies can't see paper | Card is quiet | Thin paper would rip.
 ? What should you ask before you pick a material? | What is it for? | What colour is it? | Who made it? | Boots must keep out water.
@@ -772,7 +772,7 @@ Teddy is back on the pillow. He has seen a lot. Now he can see it in green.
 * needle = a thin, sharp tool for sewing
 * garbage = things that people throw away
 * puppet = a doll that you move with your hand
-? What was wrong with Teddy? | He had lost an eye, and his ear was coming off | He was wet | He was too big | Some of his stuffing was out, too.
+? What was wrong with Teddy? | He had lost an eye, and his ear was coming off | He was wet, and he smelled like old socks | He was too big to fit on the bed | Some of his stuffing was out, too.
 ? What did Jo use for his new eye? | A green button | A black bead | A coin | She found it in a jar.
 ? Why is it good to fix things? | It makes less garbage | It takes no time | New things are bad | It saves money as well.
 ? What can you do with an old sock? | Make a puppet | Eat it | Plant it | You can use it to dust, too.
@@ -805,10 +805,10 @@ Uh-oh. It is the flashlight.
 * shower = a spray of water that you wash under
 * clues = things that help you find an answer
 * fridge = a cold box for keeping food
-? What was wrong in the bathroom? | The light was on, but no one was there | The tap was cold | The door was shut | Dot turned it off.
+? What was wrong in the bathroom? | The light was on, but no one was there | The tap was cold, but the bath was hot | The door was shut, and it was dark | Dot turned it off.
 ? Why should you not leave the fridge door open? | The cold gets out | The food gets cross | The light is too bright | Then the fridge must work hard to get cold again.
 ? What can you do if you are a bit cold? | Put on a sweater | Open a window | Leave the door open | That saves heat.
-? Why does a long shower waste energy? | It takes energy to heat the water | It makes a noise | It is wet | Dot counted ten songs!
+? Why does a long shower waste energy? | It takes energy to heat the water | It makes a lot of noise | It gets the floor all wet | Dot counted ten songs!
 ? Why is it good to use less power? | The air is cleaner | It gets dark | The cat is happy | It costs less money as well.
 & Be a detective at home. What did you find? What did you do about it? | I found a phone charger that was plugged in with no phone on it. I asked my mom to unplug it.
 
@@ -838,10 +838,10 @@ Which season is it where you are right now? How can you tell?
 * autumn = the season after summer
 * winter = the coldest season of the year
 * flowers = the pretty parts of plants
-? What does the apple tree have in spring? | Pink and white flowers | Red apples | Snow | Bees buzz all around it.
+? What does the apple tree have in spring? | Pink and white flowers | Red and gold apples | Snow on each branch | Bees buzz all around it.
 ? Which season comes after summer? | Fall | Spring | Winter | Some people say autumn.
 ? Is the tree dead in winter? | No, it is resting | Yes | Only at night | It will have flowers again in spring.
-? Why do we have seasons? | The Earth leans as it goes around the sun | The sun goes out | The moon gets big | When our part leans toward the sun, we have summer.
+? Why do we have seasons? | The Earth leans as it goes around the sun | The sun goes out for a part of the year | The moon gets in the way of the light | When our part leans toward the sun, we have summer.
 ? What is it like near the middle of the Earth? | Warm all year | Cold all year | Dark all year | There may be a wet season and a dry season.
 & What do you like best about each season? | In spring, I like puddles. In summer, I like corn. In fall, I like leaves. In winter, I like skating.
 
@@ -869,7 +869,7 @@ Abe picks out the best ones. He puts them in a thick book, to keep them flat. Th
 * frozen = turned to ice
 * ground = the land under your feet
 * rake = to pull leaves into a pile with a tool
-? Why is a leaf green in summer? | It has green stuff that helps it to make food | It is painted | It is wet | The green hides the other colours.
+? Why is a leaf green in summer? | It has green stuff that helps it to make food | It gets green when bugs walk on it | The rain washes the red paint off | The green hides the other colours.
 ? What happens to the green in autumn? | It goes away | It gets darker | It turns blue | Then we can see yellow and orange.
 ? Why does the tree drop its leaves? | To save water and rest | To feed the birds | Because it is cross | In winter, the ground is frozen, and the tree can't drink.
 ? Why can a pine keep its needles? | They do not lose much water | They are very big | They are red | They are thin and waxy.
@@ -901,7 +901,7 @@ Nina takes a cup of snow into the house. She puts it on the table. She has some 
 ? How many arms does a snowflake have? | Six | Four | Ten | It is like a tiny star.
 ? What is ice? | Frozen water | White sand | Cold air | Water freezes at 0 degrees.
 ? When is snow good for snowballs? | When it is only a bit cold | When it is very cold | At night | Then the snow is damp, and it packs well.
-? How can snow keep a mouse warm? | It is full of air, like a blanket | It is hot | It has salt in it | Mice make tunnels under it.
+? How can snow keep a mouse warm? | It is full of air, like a blanket | It is hot, like a cup of soup | It has a lot of salt in it | Mice make tunnels under it.
 ? What happened to the cup of snow? | It melted | Someone ate it | It flew away | There was a little water left.
 & Fill a cup with snow or ice. How long does it take to melt? | My ice cube took fifty minutes on the table. On a sunny window sill, it took only thirty.
 
@@ -929,7 +929,7 @@ Now the rain is not so hard. The sun peeks out. Everything is shining. There is 
 * seeds = small parts of plants that can grow into new plants
 * umbrella = something you hold over you in the rain
 * tulip = a spring flower shaped like a cup
-? Why do frogs love the rain? | They can lay eggs in the new ponds | They like to be dry | They can sleep | Peep, peep, peep!
+? Why do frogs love the rain? | They can lay eggs in the new ponds | They like to be warm and dry | They can sleep in the clouds | Peep, peep, peep!
 ? What does the rain do for seeds? | It helps them to start to grow | It washes them away | It turns them red | They have been waiting in the soil.
 ? What does the robin pull out of the lawn? | A worm | A seed | A frog | That is his lunch.
 ? Where does rain come from? | Clouds | Rivers | The sun | Tiny drops join up and get heavy.
@@ -960,9 +960,9 @@ Now Mom comes out with a tray. She has frozen grapes! They are like tiny, cold c
 * shade = a cool place out of the sun
 * sweat = water that comes out of your skin when you are hot
 * tongue = the soft part in your mouth that moves
-? Why does sweat help to cool you? | It takes away heat as it dries | It smells nice | It is made of ice | That is why a fan feels so good.
+? Why does sweat help to cool you? | It takes away heat as it dries | It makes you smell nice | It is made of tiny bits of ice | That is why a fan feels so good.
 ? What do you need to do when you sweat a lot? | Drink water | Put on a coat | Run faster | You lose water when you sweat.
-? How does a dog cool down? | It pants with its tongue out | It puts on a hat | It eats grapes | A pig rolls in the mud.
+? How does a dog cool down? | It pants with its tongue out | It puts on a coat and a hat | It eats a big bowl of grapes | A pig rolls in the mud.
 ? Why must you never stay in a parked car on a hot day? | It gets very hot, very fast | It may drive off | It is too dark | It can be dangerous in just a few minutes.
 ? Why can Rex not have a grape? | Grapes can make dogs ill | He is too hot | He does not like fruit | He can have an ice cube.
 & What do you do to stay cool on a hot day? | I fill a tub with water, and I put my feet in it while I read.
@@ -995,7 +995,7 @@ He takes the ball. He gives it a big spin. Day, night, day, night, day, night! "
 ? Why do we have day and night? | The Earth turns | The sun goes to bed | Clouds hide the sun | It spins around one time each day.
 ? How long does it take the Earth to turn once? | 24 hours | One hour | One week | That is one day and one night.
 ? When it is day for us, what is it on the other side of the Earth? | Night | Day | Noon | A child there may be asleep.
-? Why did Grandpa say that he was a week older? | Ari made the ball spin many times | It was his birthday | He was tired | Each spin is one day.
+? Why did Grandpa say that he was a week older? | Ari made the ball spin many times | He had to wait a long time for lunch | He was tired and went to bed | Each spin is one day.
 & Try it with a ball and a lamp. Stick on a bit of tape for your home. What did you see? | When the tape was on the far side, it was dark. I had to turn the ball halfway to get back to day.
 
 == g1-moon-night | 1 | Science | Seasons and sky | The moon at night
@@ -1023,7 +1023,7 @@ What does the moon look like tonight? Draw it. Then draw it again next week.
 * crescent = a thin, curved shape like the new moon
 * rock = a hard piece of stone
 ? Why does the moon shine? | The sun shines on it | It is on fire | It has a lamp | It has no light of its own.
-? What is a full moon? | When we see all of the bright side | When we can't see it | When it is thin | It is big and round, like a plate.
+? What is a full moon? | When we see all of the bright side | When we can't see it in the sky | When it is just a thin curve | It is big and round, like a plate.
 ? How long is it from one new moon to the next? | About one month | One day | One year | The moon goes around the Earth.
 ? What made the craters? | Big rocks hit the moon | People dug them | Rain fell | It was a long time ago.
 ? Why are the footprints still there? | There is no wind or rain | They are made of stone | Someone guards them | There is no air there.
@@ -1055,11 +1055,11 @@ Oh, look. The shoe has turned into a dragon.
 * thunder = the loud sound that comes after lightning
 * cotton = a soft material that comes from a plant
 * fog = a cloud that is close to the ground
-? What is a cloud made of? | Tiny drops of water or ice | Cotton | Smoke | They are so light that they float.
-? What do white, puffy clouds tell us? | It will most likely stay dry | A storm is here | It is night | You see them on nice days.
+? What is a cloud made of? | Tiny drops of water or ice | Cotton from a plant | Smoke from big fires | They are so light that they float.
+? What do white, puffy clouds tell us? | It will most likely stay dry | A big storm is here | It is time for bed | You see them on nice days.
 ? What should you do if you see a dark, very tall cloud? | Go inside | Fly a kite | Take a nap outside | It may bring thunder and lightning.
 ? What is fog? | A cloud on the ground | A kind of rain | A warm wind | You can walk in it.
-? How do clouds help us at night? | They help to keep the Earth warm | They make it light | They sing | They are like a blanket.
+? How do clouds help us at night? | They help to keep the Earth warm | They make the sky bright | They tell the birds to sing | They are like a blanket.
 & Look at the sky. What kind of clouds do you see? What will the weather be? | I see a grey blanket with no gaps. I think that it will rain before supper.
 
 == g1-wind | 1 | Science | Seasons and sky | The wind
@@ -1118,9 +1118,9 @@ Toby smiles. He pulls up the end of his sweater, just a bit. There is a shark.
 * mittens = warm covers for the hands
 * raincoat = a coat that keeps you dry
 ? What does Toby want to wear in the snow? | A swimsuit | A raincoat | Slippers | It has sharks on it.
-? Why are pale clothes good on a hot day? | They bounce back the light | They are thick | They are new | Dark ones soak it up.
-? What are layers? | A few things, one on top of the other | One thick sock | A kind of hat | Warm air gets trapped in between.
-? Why are mittens warmer than gloves? | Your fingers can share their heat | They are always red | They have holes | In gloves, each finger is alone.
+? Why are pale clothes good on a hot day? | They bounce back the light | They are thick and heavy | They soak up the light | Dark ones soak it up.
+? What are layers? | A few things, one on top of the other | One very thick sock with no holes | A hat that ties under your chin | Warm air gets trapped in between.
+? Why are mittens warmer than gloves? | Your fingers can share their heat | They are always red or blue | They have holes to let air in | In gloves, each finger is alone.
 ? What did Toby have on under his sweater? | His swimsuit | His pyjamas | A raincoat | There was a shark!
 & What is the weather today? What are you wearing for it? | It is cold and sunny. I have on a wool hat, two layers, a coat and sunglasses.
 
@@ -1148,7 +1148,7 @@ The rain stops. The sky gets dry. Bit by bit, the rainbow fades. Where did it go
 ? Which colour is on the outside? | Red | Green | Violet | It is always in that order.
 ? What is the light of the sun made of? | All of the colours | Only white | Only yellow | A drop of rain splits it up.
 ? Why can't you get to the end of a rainbow? | It moves as you move | It is too hot | It is in space | It is only light.
-? How can you make your own rainbow? | Spray water on a sunny day | Paint the grass | Shut your eyes | Stand with your back to the sun.
+? How can you make your own rainbow? | Spray water on a sunny day | Paint the grass at night | Shut your eyes and spin | Stand with your back to the sun.
 & What would you like to find at the end of a rainbow? | I would like to find a slide that goes all the way home.
 
 == g1-longer-days | 1 | Science | Seasons and sky | Longer days and shorter days
@@ -1239,7 +1239,7 @@ Plip. Plop. Gil looks up. A drop lands on his nose. "Welcome back," he says.
 * water = the clear liquid that falls as rain
 ? What happened to Gil's puddle? | It went into the air | A dog drank it | Someone swept it up | The sun warmed the water.
 ? What does evaporate mean? | Turn into a gas | Turn into ice | Fall as rain | Wet socks dry in the same way.
-? What did Gil draw around the puddle? | A line with chalk | A duck | A map | He did it each hour.
+? What did Gil draw around the puddle? | A line with chalk | A duck and a boat | A map of the yard | He did it each hour.
 ? What helps a puddle to dry up fast? | Sun and wind | Cold and fog | More rain | A wide, thin one goes fast.
 ? Where does the water go in the end? | Into clouds, and then down as rain | Into the ground for ever | To the moon | It goes around and around.
 & Put a spoonful of water on a plate and one in a cup. Which one dries up first? | The one on the plate dried first. It was wide and thin, so more of it could go into the air.
