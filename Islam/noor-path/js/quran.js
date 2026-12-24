@@ -3,9 +3,9 @@ import { h, ICON, tutor, setSay, stopAll, toast } from './ui.js';
 import * as audio from './audio.js';
 import * as store from './store.js';
 import { features } from './arabic.js';
-import { isGold, state, save } from './store.js';
+import { state, save } from './store.js';
 import { wordHTML, openWordSheet, recordButton, toArabicNum } from './reader.js';
-import { unitById } from './lessons.js';
+import { unitById, isLit } from './path.js';
 
 const FEATURE_UNIT = { pieces: 'j5', sukun: 's2', shadda: 's3', long: 's4', tanween: 's5', quiet: 's6', wasl: 's6' };
 const RULE_NAME = { g: 'Ghunnah', ik: 'Ikhfa', iks: 'Ikhfa (Meem)', ig: 'Idgham with ghunnah', iw: 'Idgham', is: 'Idgham (Meem)', iql: 'Iqlab', q: 'Qalqalah', l: 'Sun letters', mo: 'Madd 4 to 5', mp: 'Madd 2 to 5', mn: 'Madd 6' };
@@ -114,11 +114,11 @@ export async function quranScreen(view, arg) {
   function readiness(page) {
     const need = new Set(), rules = new Set();
     page.ayahs.forEach(([c, v, w]) => w.forEach(x => { features(x.t).forEach(f => FEATURE_UNIT[f] && need.add(FEATURE_UNIT[f])); (x.j || []).forEach(s => Array.isArray(s) && RULE_NAME[s[1]] && rules.add(RULE_NAME[s[1]])); }));
-    const missing = [...need].filter(u => !isGold(u));
+    const missing = [...need].filter(u => !isLit(u));
     ready.innerHTML = '';
     const r = h(`<div class="card" style="padding:10px 14px"></div>`);
     if (!missing.length) r.innerHTML = `<span class="pill pill-green">✓ Ready</span> <span class="small">You've learned the foundations on this page.</span>`;
-    else r.innerHTML = `<span class="pill pill-gold">Learn first</span> ${missing.map(u => `<a href="#lesson/${u}" class="pill pill-soft" style="text-decoration:none">${unitById(u).title}</a>`).join(' ')}`;
+    else r.innerHTML = `<span class="pill pill-gold">Learn first</span> ${missing.map(u => `<a href="#step/${u}" class="pill pill-soft" style="text-decoration:none">${unitById(u).title}</a>`).join(' ')}`;
     if (rules.size) r.innerHTML += `<div class="small muted" style="margin-top:6px">Tajweed on this page: ${[...rules].join(', ')}</div>`;
     ready.append(r);
   }
