@@ -1,8 +1,9 @@
 // Word tuples: spelling, meaning, example, syllable count, part of speech.
 // Question tuples: prompt, correct choice, distractor, distractor, explanation.
+import { enoughToWrite } from "../logic.mjs";
 import more1 from "./more-1.mjs";
 import more2 from "./more-2.mjs";
-export default [
+const lessons = [
   {
     id: "seed",
     grade: 1,
@@ -354,3 +355,4 @@ export default [
   ...more1,
   ...more2,
 ];
+export default lessons.map((l) => ({ ...l, dictation: enoughToWrite(l.dictation, l.text) }));

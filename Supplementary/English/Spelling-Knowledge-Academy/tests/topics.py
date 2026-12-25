@@ -57,9 +57,9 @@ with sync_playwright() as pw:
 
     # The chooser can show one subject.
     grade(4)
-    tile("library"); n=page.locator(".kl-card").count()
-    page.locator(".kinds button",has_text="French").click()
-    assert 0<page.locator(".kl-card").count()<n
+    tile("library"); assert page.locator(".kl-card").count()<9
+    page.locator(".kl-card",has_text="French").click()
+    page.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)")
     page.locator(".kl-card",has_text="Ma famille").click()
     page.wait_for_selector("article")
     page.evaluate("device.length=0"); asked.clear(); click("Read to me")

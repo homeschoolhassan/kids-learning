@@ -29,4 +29,5 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .picks { font-size: 21px; line-height: 2.1; } .pick button { font: inherit; padding: 4px 3px; border: 0; border-radius: 8px; background: none; } .pick button:hover { background: var(--tint); } .pick button.on { padding: 4px 8px; background: var(--c); color: #fff; font-weight: 700; }
 .mean { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; margin-top: 16px; }
 .log { list-style: none; margin: 16px 0 0; padding: 0; } .log li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 12px 0; border-top: 2px solid var(--line); } .log small { display: block; color: var(--soft); font-size: 15px; } .log .kl-row { margin-top: 0; gap: 8px; }
-.kinds { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; } .kinds .kl-opt { width: auto; padding: 8px 16px; min-height: 48px; }
+.subjects .kl-card > span:last-child { flex: 1; } .subjects .kl-prog { margin: 8px 0 0; }
+.kl-seg + .kl-more, .kl-seg + .kl-cards, .kl-seg + .kl-soft { margin-top: 20px; }

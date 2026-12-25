@@ -46,7 +46,7 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 9. Progress with scores, practice time, streaks and first milestones.
 10. Parent dashboard with profile management, practice assignments, daily plan, voice settings, backups and reading reset.
 
-11. Choose a passage: new ones first, then ones read before.
+11. Choose a passage: pick a subject, then “To do” (grouped by strand) or “Done” (with the day, score and writing). My progress opens the same lists.
 12. Add your own passage (`#add`): a parent types a passage, picks spelling words and may add meanings.
 
 13. Word ladder (`#ladder`): ten words a day at the child's level, heard or scrambled.
@@ -56,7 +56,7 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 
 - Reading is ticked when a passage is passed and the day's reading minutes are used. Until then the next new passage is offered (`d.extra`). Writing and games stay on the day's topic (`d.lesson`).
 - `topic.times` counts finished readings and `topic.asked` the questions asked, oldest first. Each check takes five, unseen ones first, so ten questions give two fully different checks.
-- `topic.wrote` does the same for dictation sentences.
+- Each writing sitting is 90 to 100 words (`writing` in `logic.mjs`), whether it starts with sentences or with the spelling words. `topic.wrote` puts sentences not written yet first. A sitting is checked once all of it is written, and it is kept if the child stops halfway. A parent's own short passage gives all it has.
 - The reading log under My progress shows the date, which reading it was, the time and the score.
 
 ### Capitals and punctuation
@@ -67,7 +67,7 @@ Dictation steps are words. The marks around a word are shown with it and never s
 
 Saved as `{id, title, text, words}` in `db.own`, and included in backups. With child accounts (`site/family.js`) each child has a separate `academy-v1`, so "Give to …" copies a passage into another child's. `own.mjs` turns one into a lesson: parts of up to 60 words, sentences to write, and missing-word questions. They are spoken by the device's voice, because recordings are made in advance. All of this text must go through `esc()` before it reaches the page.
 
-These are initial implementations. Daily time targets are advisory. One reviewed sentence can count as a dictation activity. A plan selects the first unfinished topic in library order and keeps it for the day. Parents can explicitly assign another topic. No grade advancement or certificates are awarded.
+These are initial implementations. Daily time targets are advisory. A plan selects the first unfinished topic in library order and keeps it for the day. Parents can explicitly assign another topic. No grade advancement or certificates are awarded.
 
 ## Storage and operation
 

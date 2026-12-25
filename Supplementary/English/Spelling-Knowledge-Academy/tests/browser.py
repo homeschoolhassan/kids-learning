@@ -85,9 +85,16 @@ with sync_playwright() as pw:
     assert page.evaluate('spoken.slice(-2)')==[clip('seed'),clip('A bean is a seed.')]
     assert not page.evaluate("spoken.some(x=>/full-stop|capital/.test(x))")
     assert page.evaluate('device.length')==0
+    # Every sitting is 90 to 100 words, and it is checked when all of it is written.
+    assert page.get_by_role("button",name="Finish and check my work").count()==0
+    while page.get_by_role("button",name="Next sentence",exact=True).count():
+        click("Next sentence"); page.wait_for_timeout(30); click("Start writing")
+        while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
+        page.wait_for_timeout(100)
     click("Finish and check my work")
-    click("bean · not checked")
-    click("bean · right")
+    assert 90<=page.locator(".marks button").count()<=100
+    page.locator(".marks button",has_text="bean").first.click()
+    page.locator(".marks button",has_text="bean").first.click()
     click("Save")
     assert state()['bank']['bean']['wrong']==1
     print("Dictation sequence and manual review")
