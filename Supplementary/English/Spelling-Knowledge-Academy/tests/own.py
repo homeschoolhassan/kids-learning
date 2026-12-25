@@ -56,7 +56,9 @@ with sync_playwright() as pw:
     # The same passage on a later day is marked, and asks other questions.
     page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']),p=d.profiles[0];p.topics.seed.completedOn='2020-01-01';p.results.forEach(r=>r.day='2020-01-01');p.days={};localStorage['academy-v1']=JSON.stringify(d)}")
     go(); assert "How long is our bridge?" in page.inner_text(".kl-hero")
-    go("library"); assert "Read once" in page.inner_text("main"); shot("library")
+    go("library"); shot("library"); main=page.inner_text("main"); assert " done" in main
+    done=page.locator(".kl-card",has_not_text="0 of").first; done.click(); page.get_by_role("button",name=re.compile("^Done")).click()
+    assert "read once" in page.inner_text("main") and "right" in page.inner_text("main"); shot("library-done")
     page.get_by_role("button",name=re.compile("A garden in a cup")).click()
     assert "read this once" in page.locator(".tag").inner_text()
     read(); second=answer(); assert not set(first)&set(second)
@@ -95,10 +97,17 @@ with sync_playwright() as pw:
     go("write"); click("Hear the word"); page.wait_for_function("device.includes('Full stop')")
     go("parents"); page.get_by_label("Capitals and marks").select_option("hide")
     go("write"); assert page.locator(".mark-row").count()==0 and "Does it need" in page.inner_text("main")
-    # Only the spelling words.
+    # The spelling words, then sentences.
     page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']);Object.values(d.profiles[0].topics).forEach(t=>delete t.dict);localStorage['academy-v1']=JSON.stringify(d)}")
-    go("write"); click("Just the words"); shot("own-just-words")
+    go("write"); click("Spelling words first"); shot("own-just-words")
     while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
+    click("Now the sentences")
+    while True:
+        page.get_by_role("button",name="Start writing",exact=True).and_(page.locator(":enabled")).wait_for(); click("Start writing")
+        while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
+        page.wait_for_function("[...document.querySelectorAll('button')].some(b=>/^(Next sentence|Finish and check my work)$/.test(b.textContent.trim()))")
+        if not page.get_by_role("button",name="Next sentence",exact=True).count(): break
+        click("Next sentence")
     click("Finish and check my work"); click("All of it is right"); assert "100% right" in page.inner_text("main"); shot("own-check"); click("Save")
     # The backup carries it to another browser, and a bad one is refused.
     go("parents")

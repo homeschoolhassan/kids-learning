@@ -1,3 +1,4 @@
+import { topics } from "../data/topics/make.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
@@ -11,6 +12,7 @@ import {
   sentences,
   pickQuestions,
   pickSentences,
+  written,
   scramble,
   correct,
 } from "../logic.mjs";
@@ -64,8 +66,22 @@ test("a second reading asks questions the child has not seen", () => {
     assert.equal(new Set([...first, ...second]).size, 10);
     // Passed before questions were remembered: those were the first five.
     assert(pickQuestions(l, { passed: true }).every((i) => i > 4));
-    assert.equal(pickSentences(l, {}).length, 12);
   }
+});
+test("a sitting is 90 to 100 words, and new sentences come first", () => {
+  for (const l of [...lessons, ...topics])
+    for (const before of [0, written(l.words.map((w) => w[0]))]) {
+      const t = {};
+      for (let n = 0; n < 3; n++) {
+        const pick = pickSentences(l, t, before),
+          total = before + written(pick.map((i) => l.dictation[i]));
+        assert(total >= 90 && total <= 100, `${l.id}: ${total}`);
+        assert.equal(new Set(pick).size, pick.length);
+        t.wrote = [...(t.wrote || []).filter((i) => !pick.includes(i)), ...pick];
+      }
+    }
+  // A short passage gives all it has.
+  assert.deepEqual(pickSentences({ dictation: ["One two three.", "Four five."] }), [0, 1]);
 });
 test("a parent's passage becomes a whole lesson", () => {
   const text = tidy(

@@ -28,6 +28,7 @@ import {
   timesRead,
   pickQuestions,
   pickSentences,
+  written,
   pace,
 } from "./logic.mjs";
 import { clip } from "./voice.mjs";
@@ -458,6 +459,9 @@ function show(i = -1) {
   choose();
   lastTime = Date.now();
   if (moved) openMore = false;
+  // Opened from another page, the passages start at the list of subjects.
+  if (moved && i === 10 && !opened) only = "";
+  opened = false;
   // Coming back to the ladder starts a new word, not the last answer.
   if (moved && i === 12 && ladder().reply !== undefined) dropWord();
   if (i === 0 && from === -1 && l && toRead() !== l) {
@@ -483,13 +487,13 @@ function show(i = -1) {
               ? climb()
               : i === 13
                 ? contest()
+            : i === 10 && topicsBySubject().length
+              ? chooser()
             : !l
               ? panel(
                 "<h2>No passages here yet</h2><p>Passages for this choice are still being written. Choose another grade or subject in Parent settings, or add your own passage. The word ladder works for every grade.</p>" +
                   row(go(9, "Open parent settings", main1), go(11), go(12)),
               )
-              : i === 10
-                ? chooser()
             : [reader, dictation, game, game, game, quiz, game, assessment][
                 i
               ]();
@@ -580,7 +584,7 @@ ${more(
           },
         )
       : "",
-    go(8, "See progress"),
+    go(8, "See progress and topics done"),
     go(9),
     go(7, "Find the right grade"),
   ),
@@ -702,12 +706,13 @@ function reader() {
     )
   );
 }
-/* What is being written: whole sentences, or only the spelling words. */
+/* What is being written: sentences, or the spelling words and then sentences. Both come to 90 to 100 words. */
 const justWords = (r) => r.kind === "words";
-const items = (r) =>
-  justWords(r)
-    ? l.words.map((w) => w[0])
-    : (r.order || l.dictation.map((_, i) => i)).map((i) => l.dictation[i]);
+const spellings = (r) => (justWords(r) ? l.words.map((w) => w[0]) : []);
+const items = (r) => [
+  ...spellings(r),
+  ...(r.order || (justWords(r) ? [] : l.dictation.map((_, i) => i))).map((i) => l.dictation[i]),
+];
 /* Parents choose whether marks and capitals are shown (usual), said as well, or left for the child to work out. */
 const markWay = () => p.marks || "show";
 function playDict(slow = false) {
@@ -775,13 +780,15 @@ const newWriting = (kind) => ({
   auto: false,
   marks: [],
   finished: false,
-  ...(kind === "words" ? { kind } : { order: pickSentences(l, t) }),
+  ...(kind === "words" ? { kind } : {}),
+  order: pickSentences(l, t, written(spellings({ kind }))),
+  full: true,
 });
 const kinds = () =>
   l.words.length && l.dictation.length
     ? `<div class="kl-seg" role="group" aria-label="What to write">${[
         ["sentences", "Whole sentences"],
-        ["words", "Just the words"],
+        ["words", "Spelling words first"],
       ]
         .map(([k, name]) =>
           button(
@@ -796,15 +803,24 @@ const kinds = () =>
         )
         .join("")}</div>`
     : "";
-/* A spelling list: hear a word, write it, go on. */
+/* How much there is to write, said at the start. */
+const amount = (r, list) => (r.index ? "" : ` · ${written(list)} words to write in all`);
+/* The spelling words: hear a word, write it, go on. The sentences come after them. */
 function wordDictation(r, list) {
   const entry = l.words[r.index],
+    count = l.words.length,
     last = r.index === list.length - 1;
   const next = () => {
     if (last) {
       r.finished = r.review = true;
       r.count = list.length;
       show(1);
+    } else if (r.index === count - 1) {
+      r.index++;
+      r.pos = -1;
+      r.heard = r.finished = false;
+      show(1);
+      playDict();
     } else {
       r.index++;
       show(1);
@@ -812,7 +828,7 @@ function wordDictation(r, list) {
     }
   };
   return (
-    `<h1>Write in your notebook</h1>${r.index ? "" : kinds()}<p class="kl-soft" id="goal">Word ${r.index + 1} of ${list.length}</p>${progress(r.index, list.length)}` +
+    `<h1>Write in your notebook</h1>${r.index ? "" : kinds()}<p class="kl-soft" id="goal">Word ${r.index + 1} of ${count}${amount(r, list)}</p>${progress(r.index, list.length)}` +
     panel(
       `<h2>Listen, then write the word</h2>${isCapital(entry[0]) ? markHint({ word: entry[0], before: "", after: "" }) : ""}` +
         row(
@@ -834,19 +850,19 @@ function wordDictation(r, list) {
             plain,
           )
         : "",
-      button(last ? "Finish and check my work" : "Next word", next, main1),
+      button(last ? "Finish and check my work" : r.index === count - 1 ? "Now the sentences" : "Next word", next, main1),
     )
   );
 }
 function dictation() {
-  let r = (t.dict ??= newWriting(
-    (p.write === "words" && l.words.length) || !l.dictation.length
-      ? "words"
-      : "",
-  ));
+  const kind = (p.write === "words" && l.words.length) || !l.dictation.length ? "words" : "";
+  // Writing saved before each one had 90 to 100 words starts again if it was not begun, or had no sentences.
+  if (t.dict && !t.dict.full && !t.dict.review && (!t.dict.order || (!t.dict.index && t.dict.pos < 0 && !t.dict.heard))) delete t.dict;
+  let r = (t.dict ??= newWriting(kind));
   if (r.review) return review();
-  const list = items(r);
-  if (justWords(r)) return wordDictation(r, list);
+  const list = items(r),
+    before = spellings(r).length;
+  if (r.index < before) return wordDictation(r, list);
   let s = list[r.index],
     a = steps(s);
   r.pos = Math.min(r.pos, a.length); // marks used to be steps of their own
@@ -861,7 +877,7 @@ function dictation() {
   };
   const toReview = () => {
     r.review = true;
-    r.count = r.index + Number(r.finished);
+    r.count = list.length;
     show(1);
   };
   const [title, note] = r.finished
@@ -872,7 +888,7 @@ function dictation() {
         ? [`Write word ${r.pos + 1} of ${a.length}`, "Write it in your notebook, then tap Next word."]
         : ["Listen one more time", "Check that you wrote every word."];
   return (
-    `<h1>Write in your notebook</h1>${r.index || r.heard || r.pos >= 0 ? "" : kinds()}<p class="kl-soft" id="goal">Sentence ${r.index + 1} of ${list.length}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}` +
+    `<h1>Write in your notebook</h1>${r.index || r.heard || r.pos >= 0 ? "" : kinds()}<p class="kl-soft" id="goal">Sentence ${r.index - before + 1} of ${list.length - before}${amount(r, list)}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}` +
     panel(
       `<h2>${title}</h2><p>${note}</p>${word ? markHint(a[r.pos], r.pos === 0) : ""}<div class="dots" aria-hidden="true">${a.map((_, i) => `<i class="${i < r.pos ? "past" : i === r.pos ? "at" : ""}"></i>`).join("")}</div>` +
         row(
@@ -896,9 +912,7 @@ function dictation() {
     ) +
     foot(
       r.pos > 0 && word ? button("Back a word", () => move(-1), plain) : "",
-      r.index || r.finished
-        ? button("Finish and check my work", toReview, r.finished && last ? main1 : plain)
-        : "",
+      r.finished && last ? button("Finish and check my work", toReview, main1) : "",
       r.finished && !last
         ? button(
             "Next sentence",
@@ -1010,11 +1024,10 @@ function reviewBody() {
           all.forEach((w, i) => {
             if (r.marks[i]) record(p.bank, w, r.marks[i] === 1, 1, l);
           });
-          if (r.order)
-            t.wrote = [
-              ...(t.wrote || []).filter((i) => !r.order.slice(0, r.count).includes(i)),
-              ...r.order.slice(0, r.count),
-            ];
+          if (r.order) {
+            const done = r.order.slice(0, Math.max(0, r.count - spellings(r).length));
+            t.wrote = [...(t.wrote || []).filter((i) => !done.includes(i)), ...done];
+          }
           delete t.dict;
           finish(1, right, n);
           show();
@@ -1573,60 +1586,104 @@ function log() {
     })
     .join("")}</ul>`;
 }
-/* Every passage the child can read, new ones first. `only` is the subject they are looking at. */
-let only = "";
+/* Every passage the child can read, one subject at a time. `only` is the subject that is open ("" shows the list of
+   subjects), and `finished` says whether it shows what is done or what is still to do. */
+let only = "",
+  finished = false;
+const kindName = (v) => (v === "Your own" ? "Your own passages" : subjectName(v));
+/* A passage stays under "Done" when the child moves to another grade. */
+const topicsBySubject = () => {
+  const here = new Set(shelf()),
+    all = lessons.filter((x) => here.has(x) || !isNew(x));
+  return ["Your own", ...subjects.slice(1).map(([v]) => v)]
+    .map((v) => {
+      const list = all.filter((x) => x.subject === v);
+      return { v, list, done: list.filter((x) => !isNew(x)) };
+    })
+    .filter((x) => x.list.length);
+};
+let opened = false;
+function openSubject(v, done) {
+  opened = true;
+  only = v;
+  finished = done;
+  show(10);
+  window.scrollTo(0, 0);
+}
+const subjectCards = (done) =>
+  `<ul class="kl-cards subjects">${topicsBySubject()
+    .map(
+      (x) =>
+        `<li>${button(
+          `<span class="kl-num" aria-hidden="true">${x.done.length || "–"}</span><span><strong>${kindName(x.v)}</strong><small>${x.done.length} of ${x.list.length} done</small>${progress(x.done.length, x.list.length)}</span>`,
+          () => openSubject(x.v, done && x.done.length > 0),
+          "kl-card",
+        )}</li>`,
+    )
+    .join("")}</ul>`;
+const niceDay = (s) =>
+  new Date(s + "T12:00").toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" });
+/* What a grown-up wants to know about a finished passage. */
+function doneNote(x) {
+  const own = p.results.filter((r) => r.lesson === x.id),
+    read = own.filter((r) => r.mode === 0).at(-1),
+    when = p.topics[x.id].completedOn || read?.day;
+  return [
+    x.grade && x.grade !== p.grade ? `Grade ${x.grade}` : "",
+    when ? esc(niceDay(when)) : "",
+    read?.total ? `${read.score} of ${read.total} right` : "",
+    `read ${often(timesRead(p.topics[x.id]))}`,
+    own.some((r) => r.mode === 1) ? "writing done" : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
+}
 function chooser() {
-  const list = (items, note) =>
-    `<ul class="kl-cards">${items
-      .map(
-        (x, n) =>
-          `<li>${button(
-            `<span class="kl-num" aria-hidden="true">${isNew(x) ? (x.own ? "★" : n + 1) : "✓"}</span><span><strong>${esc(x.title)}</strong><small>${note(x)}</small></span>`,
-            () => {
-              pickTopic(x.id);
-              show(0);
-            },
-            "kl-card" + (isNew(x) ? "" : " done"),
-          )}</li>`,
-      )
-      .join("")}</ul>`;
-  const kinds = subjects.filter(([v]) => v !== "All" && shelf().some((x) => x.subject === v));
-  if (!kinds.some(([v]) => v === only)) only = "";
-  const here = shelf().filter((x) => !only || x.subject === only),
-    fresh = here.filter(isNew).sort((a, b) => !!b.own - !!a.own),
-    old = here.filter((x) => !isNew(x));
-  const chip = (v, name) =>
-    button(
-      name,
+  const kinds = topicsBySubject(),
+    now = kinds.find((x) => x.v === only);
+  if (!now) {
+    only = "";
+    return "<h1>Choose a passage</h1>" + part("Pick a subject", subjectCards(false), "Each one shows how many topics are done.");
+  }
+  const item = (x, sign, note) =>
+    `<li>${button(
+      `<span class="kl-num" aria-hidden="true">${sign}</span><span><strong>${esc(x.title)}</strong><small>${note}</small></span>`,
       () => {
-        only = v;
-        show(10);
+        pickTopic(x.id);
+        show(0);
       },
-      "kl-opt" + (only === v ? " on" : ""),
-    );
+      "kl-card" + (isNew(x) ? "" : " done"),
+    )}</li>`;
+  const list = (items) => `<ul class="kl-cards">${items.join("")}</ul>`,
+    fresh = now.list.filter(isNew),
+    lastDay = (x) => p.topics[x.id].completedOn || p.results.filter((r) => r.lesson === x.id).at(-1)?.day || "",
+    tab = (name, done) => button(name, () => openSubject(only, done), finished === done ? "on" : "");
+  // The part of the subject each new passage belongs to, such as Number or Life systems.
+  const strands = {};
+  for (const x of fresh) (strands[(x.strand || "").replace(/^[A-Z] • /, "")] ??= []).push(x);
+  const groups = Object.entries(strands);
   return (
-    "<h1>Choose a passage</h1>" +
-    (kinds.length > 1
-      ? `<div class="kinds">${chip("", "All")}${kinds.map(([v]) => chip(v, v === "Arts" ? "The Arts" : v)).join("")}</div>`
-      : "") +
-    part(
-      "New",
-      fresh.length
-        ? list(fresh.slice(0, 30), (x) => `${subjectName(x.subject)} · ${about0(x)}`) +
-          (fresh.length > 30 ? `<p class="kl-soft">And ${fresh.length - 30} more. They appear as you read these.</p>` : "")
-        : `<p class="kl-soft">You have read every passage here. A grown-up can add one or choose another grade.</p>${row(go(11, names[11], main1), go(9, "Choose a grade"))}`,
-    ) +
-    (old.length
-      ? part(
-          "Read before",
-          list(
-            old,
-            (x) =>
-              `Read ${often(timesRead(p.topics[x.id]))}${p.topics[x.id].completedOn ? ", last on " + esc(p.topics[x.id].completedOn) : ""}`,
-          ),
-          "Reading one again helps you read smoothly. The questions will be different.",
-        )
-      : "")
+    row(button("‹ All subjects", () => openSubject("", false), plain)) +
+    `<h1>${kindName(now.v)}</h1>${progress(now.done.length, now.list.length)}` +
+    `<div class="kl-seg" role="group" aria-label="Which topics">${tab(`To do (${fresh.length})`, false)}${tab(`Done (${now.done.length})`, true)}</div>` +
+    (finished
+      ? now.done.length
+        ? part(
+            "Topics done",
+            list([...now.done].sort((a, b) => lastDay(b).localeCompare(lastDay(a))).map((x) => item(x, "✓", doneNote(x)))),
+            "The newest is first. Tap one to read it again. The questions will be different.",
+          )
+        : '<p class="kl-soft">Topics are listed here when they are finished.</p>'
+      : fresh.length
+        ? groups
+            .map(([name, items], n) => {
+              const inside = list(items.map((x, k) => item(x, x.own ? "★" : k + 1, about0(x))));
+              return groups.length === 1
+                ? inside
+                : `<details class="kl-more" ${n ? "" : "open"}><summary>${esc(name)} (${items.length})</summary>${inside}</details>`;
+            })
+            .join("")
+        : `<p class="kl-soft">You have done every topic here. A grown-up can add one or choose another grade.</p>${row(go(11, names[11], main1), go(9, "Choose a grade"))}`)
   );
 }
 /* A parent's own passage: type it, choose the words, save. */
@@ -1852,6 +1909,9 @@ function stats() {
     .join("");
   return (
     `<h1>${esc(p.name)}’s progress</h1><div class="facts">${tiles.map(([a, b]) => `<div><b>${a}</b>${b}</div>`).join("")}</div>` +
+    (passed()
+      ? part("Topics done", subjectCards(true), "Tap a subject to see what is finished, with the day and the score.")
+      : "") +
     part(
       "Reading log",
       log() || '<p class="kl-soft">Each passage is listed here when it is finished.</p>',

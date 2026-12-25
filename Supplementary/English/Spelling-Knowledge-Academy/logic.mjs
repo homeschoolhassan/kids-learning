@@ -131,16 +131,43 @@ export function pickQuestions(lesson, t) {
     .sort((a, b) => seen.indexOf(a) - seen.indexOf(b) || a - b)
     .slice(0, perCheck);
 }
-/* Sentences for one sitting: ones not written yet come first. */
-export const pickSentences = (lesson, t) =>
-  lesson.dictation
-    .map((_, i) => i)
-    .sort(
-      (a, b) =>
-        (t.wrote || []).indexOf(a) - (t.wrote || []).indexOf(b) || a - b,
-    )
-    .slice(0, 12)
-    .sort((a, b) => a - b);
+/* How much a child writes in one sitting, in words. */
+export const writing = { least: 90, most: 100 };
+export const written = (list) => list.reduce((n, s) => n + steps(s).length, 0);
+/* Sentences for one sitting, as places in lesson.dictation. Together with `before` words written already they
+   come to 90 to 100 words. Ones not written yet come first, then the ones written longest ago.
+   A passage too short for that gives as much as it has. */
+export function pickSentences(lesson, t = {}, before = 0) {
+  const done = t.wrote || [],
+    best = [{ cost: 0, pick: [] }]; // the best choice for each number of words
+  lesson.dictation.forEach((s, i) => {
+    const size = steps(s).length,
+      cost = done.includes(i) ? 1 + done.indexOf(i) : i / 1000;
+    for (let n = writing.most - before; n >= size; n--) {
+      const from = best[n - size];
+      if (from && (!best[n] || from.cost + cost < best[n].cost))
+        best[n] = { cost: from.cost + cost, pick: [...from.pick, i] };
+    }
+  });
+  const enough = best.slice(Math.max(0, writing.least - before)).filter(Boolean);
+  return (enough.length ? enough.reduce((a, b) => (b.cost < a.cost ? b : a)) : best.filter(Boolean).at(-1)).pick;
+}
+/* Adds sentences of the passage until there are enough to write. The first ones keep their places, because
+   progress is saved by place. */
+export function enoughToWrite(dictation, passage) {
+  const list = [...dictation],
+    more = passage.flatMap(sentences).filter((s) => !list.includes(s)).sort((a, b) => a.length - b.length);
+  const fits = (before) => {
+    const n = before + written(pickSentences({ dictation: list }, {}, before).map((i) => list[i]));
+    return n >= writing.least && n <= writing.most;
+  };
+  // Up to eight words of spelling practice may come before the sentences.
+  while (more.length && ![0, 5, 6, 7, 8].every(fits)) {
+    const s = more.shift();
+    if (steps(s).length > 2 && !list.includes(s)) list.push(s);
+  }
+  return list;
+}
 /* Reading aloud speeds, in words a minute, until the child's own pace is known. */
 export const pace = (p) =>
   p.wpm
