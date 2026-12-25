@@ -184,6 +184,34 @@ c What should follow "I think it is sad"? | "because…" | "the end" | "goodbye"
 3 Many buildings of worship use patterns and not pictures of people. What do the patterns do? | Make the place beautiful in their own way | Hide mistakes | Tell the time | Show the price
 g Ask "What makes you say that?" It works for art, books and arguments.
 
+# d9 | Signs and symbols | D2.3
+! A symbol is a picture, shape or colour that stands for an idea.
+- A **sign** tells you what to do or where to go: a red **stop** sign, a bathroom sign.
+- A **symbol** stands for something. A **heart** stands for love. A **maple leaf** stands for Canada.
+- **Colours** carry meaning. In Canada, red often means stop. In China, red means good luck.
+- The same colour can mean different things in different places, so **ask** and don't guess.
+~ show:🛑❤️🍁🕊️
+= Read a picture with no words | I see a dove holding a leaf. | A dove is a bird that often stands for peace. | The picture is saying "peace".
+w symbol : something that stands for an idea
+w sign : a mark or picture that tells you something
+? Go for a walk and count the signs that you can read without any words.
+> match | What does it stand for? | a heart = love; a maple leaf = Canada; a dove = peace; a green traffic light = go; an arrow = this way
+L draw:Draw a flag for your family. Choose colours and symbols that say something about you.
+c What does a symbol do? | It stands for an idea | It makes a noise | It costs money
+c What does a red traffic light mean? | Stop | Go | Turn
+c What does a maple leaf stand for? | Canada | Rain | School
+1 A heart stands for… | love | lunch
+1 An arrow tells you… | which way to go | what time it is
+1 A picture of a bike on a road sign tells you about… | bikes | boats
+2 In China, what does red often stand for? | Good luck | Bedtime | Cold weather
+2 A sign shows a picture of a cup with a line through it. What does it mean? | No drinks here | Free drinks | Wash your cup
+2 Which one is a symbol of peace? | A dove | A drum | A shoe
+3 Why do many signs use pictures and not words? | People who speak any language can understand them | Pictures are cheaper | Words are too loud | Nobody can read
+3 You make a symbol for a library. Which one works best? | An open book | A pizza | A blue square | A cloud
+3 Red can mean stop, love or good luck. How do you know which one? | Look at where it is and what is around it | It always means stop | Count the letters | Guess
+3 An artist paints a green shoot growing out of snow. What might it stand for? | Hope and a new start | A shopping trip | A loud noise | A broken toy
+g Ask, "How do you know what that sign means?" Children read symbols long before they read words.
+
 # c1 | Beat and rhythm | C1
 ! The beat is steady, like a clock. The rhythm is the pattern of long and short sounds.
 - Tap the **beat** with your foot. Clap the **rhythm** of the words.
@@ -351,7 +379,7 @@ w mime : acting without words
 w tableau : a frozen picture made by people
 ? Mime eating something hot, sticky or sour. Can someone guess?
 > order | Mime making toast | Take the bread out of the bag; Put it in the toaster; Push the lever down; Wait; Jump when it pops up; Spread the butter; Take a crunchy bite
-c What do you NOT use in mime? | Words | Your face | Your hands
+c What do you leave out in mime? | Words | Your face | Your hands
 c What is a tableau? | A frozen picture | A loud song | A table
 c You mime a heavy box. What do you do? | Bend your knees and move slowly | Throw it up | Hold it with one finger
 1 In a tableau you… | freeze | run

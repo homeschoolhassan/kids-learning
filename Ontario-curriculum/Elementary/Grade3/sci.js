@@ -100,7 +100,7 @@ c Why are leaves green? | They have chlorophyll | They are painted by rain | The
 3 Why is a forest sometimes called "the lungs of the Earth"? | Trees give off oxygen | Trees can cough | Trees breathe loudly | Trees are pink
 3 Which gas do leaves take in to make food? | Carbon dioxide | Helium | Oxygen only | Steam
 3 A leaf is covered with black tape for two weeks. What will most likely happen? | The covered part turns pale | It grows faster | It turns blue | Nothing
-3 Which one can NOT make its own food? | A mushroom | A maple tree | Grass | A sunflower
+3 Which one has to get its food from other living things? | A mushroom | A maple tree | Grass | A sunflower
 g Some plants, such as Indian pipe, don't photosynthesize. The curriculum says "most plants" for that reason.
 
 # b5 | From seed to seed | B2.3
@@ -168,7 +168,7 @@ c What is cotton used for? | Clothes | Windows | Pencil lead
 2 What does the squash do? | Shades the soil with big leaves | Holds up the beans | Makes nitrogen
 2 Where does wild rice grow? | In shallow lakes and rivers | On mountains | In caves
 3 Why is planting the Three Sisters together a smart idea? | Each plant helps the others | It looks tidy | They taste the same | They grow in the dark
-3 Which thing in a classroom did NOT come from a plant? | A steel ruler | A wooden desk | Paper | A cotton sweater
+3 Three of these come from plants. Which one is made from rock dug out of the ground? | A steel ruler | A wooden desk | Paper | A cotton sweater
 3 Why should we protect wild plants? | Some may give us food or new medicine | They cost money | They grow in rows | They don't need water
 g Never taste or use a wild plant as medicine without an expert. Many look alike, and some are poisonous.
 

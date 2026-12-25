@@ -150,7 +150,7 @@ c Is more medicine better? | No | Yes | On Mondays
 2 What does a vaccine do? | Helps your body fight a sickness | Makes you taller | Gives you a cold on purpose
 3 It looks like candy, and there is no package. What should you do? | Ask an adult before you touch it | Smell it | Lick it | Share it
 3 Your tummy hurts before a test. What might help first? | Slow breaths and talking about it | Someone's pills | A whole cake | Hiding
-3 Which one is NOT a healthy way to deal with a cough? | Using your sister's old medicine | Drinking warm water | Resting | Telling an adult
+3 You have a cough. Which one could make you sicker? | Using your sister's old medicine | Drinking warm water | Resting | Telling an adult
 g Don't call medicine candy, even to get it down.
 
 # d8 | How people grow | D1
@@ -172,7 +172,7 @@ c Two friends are the same age, but one is taller. Is that all right? | Yes | No
 2 Which one can older adults do well? | Share what they know | Grow new baby teeth | Become toddlers
 3 What do all stages need? | Food, sleep and care | School every day | A bottle | A driver's licence
 3 What would you say to someone teased for being small? | Bodies grow at their own speed. | Eat more. | It's true. | Hide.
-3 Which one can you NOT control? | How tall your family is | Going to bed on time | Being active | Drinking water
+3 Three of these are choices you can make. Which one just happens? | How tall your family is | Going to bed on time | Being active | Drinking water
 g Mark heights on a door frame once or twice a year. Celebrate new skills on the same day.
 
 # d9 | Teeth and clean habits | D1, D2
@@ -408,7 +408,7 @@ c How can you tell that someone is sad? | Look at their face and body | Look at 
 2 Finish it: "I feel angry when…" | you take my things | you are bad | go away
 3 Which word is the most exact for "You broke a promise, and I hoped so much"? | disappointed | happy | hungry | silly
 3 Your friend says "I'm fine," but her arms are crossed and she looks down. What could you do? | Ask kindly if she wants to talk | Say "Great!" | Walk away | Tell a joke about her
-3 Feeling jealous is all right. Which action is NOT? | Breaking your friend's toy | Taking a breath | Telling Mom | Drawing it
+3 You feel jealous. Which action would hurt someone? | Breaking your friend's toy | Taking a breath | Telling Mom | Drawing it
 g Share your own: "I felt left out today." Children learn feeling words from hearing them.
 
 # a2 | Calm down and bounce back | A1

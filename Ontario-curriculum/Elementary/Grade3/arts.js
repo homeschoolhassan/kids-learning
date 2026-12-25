@@ -48,7 +48,7 @@ c Which shape is organic? | A leaf | A square | A circle
 2 Which letter is symmetrical? | A | F | G
 2 Why do artists start with simple shapes? | To get the sizes right first | To finish early | To save colour
 3 A mask has matching sides, but one eye is closed. Is it symmetrical? | No, not quite | Yes, always | Yes, because it is a mask | No, masks can't be
-3 How many triangles do you need to cover a square cut from corner to corner once? | 2 | 1 | 4 | 3
+3 You cut a square in one straight line from corner to corner. How many triangles do you get? | 2 | 1 | 4 | 3
 g Real faces are not perfectly symmetrical. Hold a mirror down the middle of a photo to see it.
 
 # d3 | Near and far | D1.2
@@ -189,6 +189,35 @@ c Which is the best reason? | It feels cold because of the blue and grey | It is
 3 A mural shows a river turning from blue to grey near a factory. What might the message be? | Take care of the water | Buy a boat | Grey is pretty | Fish are grey
 3 Which is the kindest helpful comment on a friend's art? | "The dark sky works well. What if the moon were brighter?" | "It's bad." | "Mine is better." | "It's nice."
 g Ask "What makes you say that?" It is the best art question there is.
+
+# d9 | Signs, symbols and logos | D2.3
+! Artists and companies use shapes, letters and colours to send a message quickly.
+- A **logo** is a simple mark that stands for a company, team or group. A good one is easy to remember.
+- **Letters have feelings.** Thick, sharp letters shout. Thin, curly letters whisper.
+- **Animals** can be symbols. An owl can stand for wisdom, and a lion for courage. The meaning depends on who is telling the story.
+- Inuit build an **inuksuk** from stones. It can show the way, or mark a good place for hunting or fishing.
+- In many First Nations, a **clan animal** shows which family group a person belongs to. A clan animal belongs to the clan, so we don't copy it for ourselves.
+~ show:🦉🦁🍁♻️
+= Design a logo for a bike shop | What is the main idea? Bikes and speed. | Use one simple shape: a wheel. Lean the letters to look fast. | Check it: Is it clear when it is very small?
+w logo : a simple mark that stands for a company or group
+w font : a style of letters
+? Look at five things in your kitchen. Which logo can you draw from memory? What makes it easy to remember?
+> match | Which lettering fits the message? | thick, jagged letters = a scary movie; thin, curly letters = a wedding card; round, bouncy letters = a baby toy; tall, straight letters = a bank; letters that lean forward = a race
+L draw:Invent a logo for a club that you would like to start. Use one shape and two colours.
+c What is a logo? | A mark that stands for a company or group | A long story | A kind of paint
+c What can an inuksuk do? | Show the way | Play music | Tell the time
+c What makes a good logo? | It is simple and easy to remember | It has many tiny details | It uses every colour
+1 A lion often stands for… | courage | sleep
+1 Which letters look loud? | Big, thick letters | Tiny, thin letters
+1 What is an inuksuk made of? | Stones | Paper
+2 Why do companies make logos? | So people know them quickly | To use up paint | To hide their name
+2 A movie poster has dripping green letters. What kind of movie is it? | Spooky | A wedding story | A cooking show
+2 What does a clan animal show in many First Nations? | Which family group a person belongs to | A favourite pet | What is for dinner
+3 A logo looks great on a wall, but on a pencil it is just a smudge. What is wrong? | It has too much detail | It is too simple | The pencil is too long | The wall is too big
+3 A snake means danger in one story and healing in another. What does this show? | A symbol's meaning can change | Snakes are not symbols | One story is wrong | All animals mean danger
+3 You are painting a poster about saving a forest. Which symbol fits best? | A hand holding a small tree | A race car | A bag of money | A television
+3 You like a clan animal that you saw in a museum. What is the respectful thing to do? | Learn about it, and make a symbol of your own | Use it as your logo | Say you invented it | Sell copies
+g Cover the words on a package. If your child still knows the brand, ask what gave it away.
 
 # c1 | Beat and metre | C1.1, C1.2
 ! Music has a steady beat, and beats come in groups.
@@ -332,7 +361,7 @@ c What is form in music? | Its plan | Its loudness | Its title
 2 Which song is often sung as a round? | Row, Row, Row Your Boat | O Canada | Happy Birthday
 3 Why might a composer bring back part A at the end? | It feels familiar and finished | They forgot it | It saves the singers | It makes it louder
 3 What must singers do well to keep a round together? | Keep a steady beat | Sing as loud as they can | Speed up | Stop when lost
-3 You have 3 dance moves and use them clap, spin, clap. What form is it? | ABA | AB | ABC | AAB
+3 A dance goes clap, spin, clap. What form is it? | ABA | AB | ABC | AAB
 g Pop songs are great for form. Hold up one finger for a verse and two for the chorus.
 
 # b1 | Step into a role | B1.1, B1.3
@@ -346,7 +375,7 @@ w role : a character you pretend to be
 w gesture : a movement that shows a meaning
 ? Say "It's you!" as a detective, a grandmother and a robot.
 > match | Who is it? | tiptoes and looks behind = a thief; bends low and walks slowly = a very old person; stands tall with chin up = a proud queen; bounces and talks fast = an excited child
-c What is a role? | A character you pretend to be | A bread | A stage light
+c What is a role? | A character you pretend to be | A kind of bread | A stage light
 c How can you show that you are tired without words? | Drooping shoulders and slow steps | A big jump | A loud song
 c What helps you play a character? | Knowing what they want | Knowing the ticket price | A new pencil
 1 A giant's voice is probably… | deep and loud | tiny

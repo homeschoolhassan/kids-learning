@@ -191,7 +191,7 @@ w double : two of the same number
 m times:2,5,10
 c What is 2 × 9? | 18 | 11 | 29
 c What is 10 × 7? | 70 | 17 | 107
-c Which number is NOT an answer in the 5 times table? | 42 | 35 | 20 > Answers in the 5 times table end in 0 or 5.
+c Count by 5s. Which number will you skip? | 42 | 35 | 20 > Answers in the 5 times table end in 0 or 5.
 g Aim for quick recall of these by the end of Grade 3. Five minutes a day works better than one long session.
 
 # b11 | Times tables: 3, 4 and 6 | B2.6
@@ -351,7 +351,7 @@ w equivalent : worth the same amount
 L fracs
 c Which fraction is the same as 1/2? | 5/10 | 1/5 | 2/3 > 5 is half of 10.
 c 1/4 = ?/8 | 2 | 1 | 4 > Each fourth is two eighths.
-c Which one is NOT the same as one whole? | 3/4 | 4/4 | 8/8
+c Which one is less than one whole? | 3/4 | 4/4 | 8/8
 1 Are 1/2 and 2/4 the same amount? [[frac:1/2,2/4]] | Yes | No
 1 Which is the same as 1/3? [[frac:1/3,2/6]] | 2/6 | 3/6
 1 Which one is a whole? | 5/5 | 1/5

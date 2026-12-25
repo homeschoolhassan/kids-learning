@@ -152,7 +152,7 @@ c What covers most of the Earth? | Water | Land | Roads
 2 Which continent is covered in ice? | Antarctica | Africa | Asia
 3 You fly from Toronto to London, England. Which ocean do you cross? | Atlantic | Pacific | Indian | Southern
 3 Why do we use maps if a globe is more exact? | Maps are flat, and easy to carry | Maps are round | Maps have more water | Globes are not real
-3 Which one is NOT a continent? | Canada | Africa | Europe | South America
+3 Which one is a country? | Canada | Africa | Europe | South America
 g A song for the continents sticks better than a list. Point to each one while you sing.
 
 # b2 | Hot places, cold places | B1, B3

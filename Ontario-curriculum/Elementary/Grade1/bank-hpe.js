@@ -173,7 +173,7 @@ G1.bank = [
 ["Staying calm during an emergency helps you think more clearly.", "True", ["False"], "", "", "c", 3],
 ["Eating a ___ breakfast helps you focus at school.", "healthy", ["large", "late", "skipped"], "", "", "c", 2],
 ["Why should you stay home from school when you are sick?", "To prevent spreading illness to classmates", ["Because school is boring", "Because there is no cure", "Because teachers want fewer students"], "", "", "c", 3],
-["Which is NOT a sign that you may be getting sick?", "Feeling hungry", ["Fever", "Sore throat", "Runny nose"], "Hunger is a normal healthy signal, not a sickness symptom.", "", "c", 3],
+["Which one is normal when you are healthy?", "Feeling hungry", ["Fever", "Sore throat", "Runny nose"], "Hunger is a normal healthy signal, not a sickness symptom.", "", "c", 3],
 ["The best way to dry your hands after washing is ___.", "With a clean paper or cloth towel", ["On your pants", "With a used tissue", "By shaking them in the air only"], "", "", "c", 3],
 ["The heart pumps blood around the body every day.", "True", ["False"], "", "", "c", 3],
 ["Your body has over 200 bones.", "True", ["False"], "Adults have 206 bones; babies have more.", "", "c", 3],
