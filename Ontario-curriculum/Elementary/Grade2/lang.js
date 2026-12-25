@@ -92,7 +92,7 @@ c Which has a long o? | cold | clock | drop
 2 Which y sounds different? | fly | bunny | silly
 3 Type the word: it rhymes with "cold" and it is a yellow metal. | gold
 3 Type the word: birds do this in the sky. It ends in y. | fly
-3 Which word does NOT follow the pattern? | lost | post | ghost | most
+3 Three words have a long o sound. Which one has a short o? | lost | post | ghost | most
 g "Wind" can be read in two ways: the wind blows, and you wind a clock. Use the sentence to decide.
 
 # b5 | Vowel teams in the right spot | B2.2
@@ -132,7 +132,7 @@ c Which helps you when you are sick? | doctor | docter | doctar
 1 Which one shines at night? | star | stir
 1 Which one do you eat with? | fork | fark
 2 Which word sounds like "her" in the middle? | turn | torn | tarn
-2 Which word does NOT have the /air/ sound? | ear | pear | hair
+2 Two words rhyme. Which word sounds different? | ear | pear | hair
 3 Type the word: you sit on it. It ends in "air". | chair
 3 Type the word: 100 cents make one of these. | dollar
 3 Which two sound the same but mean different things? | bear and bare | bar and bear | her and here | fur and four
@@ -244,7 +244,7 @@ c Which means "not fair"? | unfair | refair | prefair
 2 If you dislike peas, you… | do not like them | like them again | like them first
 3 Type one word that means "not safe". | unsafe
 3 Type one word that means "to fill again". | refill
-3 In which word is "un" NOT a prefix? | under | unhappy | unwrap | unsafe
+3 In three words, "un" means "not" or "the opposite". Which word is different? | under | unhappy | unwrap | unsafe
 g If you can take the front off and a real word is left, it is probably a prefix.
 
 # b12 | Word parts at the end | B2.3
@@ -433,7 +433,7 @@ c Which word tells where the cat is? "The cat is under the bed." | under | cat |
 2 Which is the best word for a day with lots of snow? | snowy | snowly | snowed
 3 Type the adverb you make from "quick". | quickly
 3 Which sentence paints the best picture? | The rusty gate creaked slowly. | The gate moved. | It was a gate. | The gate was good.
-3 Which word is NOT an adjective? | sing | purple | round | seven
+3 Which word is an action? | sing | purple | round | seven
 3 Type the adverb you make from "slow". | slowly
 3 Which word tells WHEN? "We will eat later." | later | eat | will | we
 g Collect "wow words" from books on the fridge. Use one a day.
@@ -456,7 +456,7 @@ c Which date is right? | July 1, 2026 | july 1 2026 | July, 1 2026
 3 How many capitals are missing? "sam and i saw leo in march." Type the number. | 4 > Sam, I, Leo, March
 3 Which is the best way to begin a letter? | Dear Aunt Hana, | dear aunt hana | Dear, Aunt Hana | Dear aunt hana.
 3 Which list is right? | Bring a pen, a book and a snack. | Bring a pen a book, and a snack. | Bring, a pen, a book, a snack | bring a pen, a book and a snack.
-3 Which word should NOT have a capital here? | winter | Canada | Tuesday | Nadia
+3 Which word stays small in the middle of a sentence? | winter | Canada | Tuesday | Nadia
 g Your child may add a comma before the last "and". That is fine as long as it is done the same way each time.
 
 # b22 | Who owns it, and who said it | B3.3
@@ -634,7 +634,7 @@ c Which one is a simile? | as light as a feather | a light feather | feathers fl
 3 "Her smile was like sunshine." What does it mean? | Her smile was warm and bright | She was hot | She was yellow | It was noon
 3 Type a word from the poem that rhymes with "top". | drop
 3 Which line would fit next to "The cat sat in the sun" and rhyme? | and dreamed that she could run | and dreamed about a mouse | and dreamed of fish | and then she slept
-3 Which one is NOT a simile? | The dog is brown. | The dog is as big as a bear. | He runs like the wind. | Her hands are as cold as ice.
+3 Which sentence tells about colour, and has no simile? | The dog is brown. | The dog is as big as a bear. | He runs like the wind. | Her hands are as cold as ice.
 g Read poems aloud twice. The second time, clap or tap the beat.
 
 # c7 | Who is telling the story? | C1.6
@@ -678,7 +678,7 @@ c Who is the audience for a card to Grandma? | Grandma | The teacher | The mail 
 1 What do you do first? | Pick a topic | Fix spelling
 2 The topic is "My dog". Which idea fits? | He hides my socks | Fish live in water | I like math
 2 You are stuck. What can you do? | Look at a photo or talk about it | Give up | Copy a book
-3 The topic is "winter fun". Which idea does NOT belong? | We picked strawberries | We built a fort | We went skating | We drank hot chocolate
+3 The topic is "winter fun". Which idea is about something else? | We picked strawberries | We built a fort | We went skating | We drank hot chocolate
 3 Which topic is small enough for one page? | How I learned to skate | Everything about the world | All animals | My whole life
 g Talk first. A child who can say it can write it.
 
@@ -699,7 +699,7 @@ c Which is a linking word? | also | owl | wing
 2 Which is a good first sentence? | Bees do an important job. | They also dance. | That is all about bees.
 2 Which detail fits "Winter is cold"? | Water turns to ice. | I like red. | Bikes have wheels.
 3 Which is a good ending for a text about bees? | We need bees more than we know. | First, bees fly. | Bees have six legs. | What is a bee?
-3 Which sentence does NOT belong in a text about owls? | My bike is new. | Owls eat mice. | Owl eyes are large. | Many owls sleep by day.
+3 Your text is about owls. Which sentence should you take out? | My bike is new. | Owls eat mice. | Owl eyes are large. | Many owls sleep by day.
 3 Which one is an opinion, not a fact? | Owls are the cutest birds. | Owls have feathers. | Owls lay eggs. | Owls can fly.
 3 Which linking words help you give an example? | For example | The end | Once upon a time | Goodbye
 g Let your child be the expert. Ask questions, and the answers become the next sentences.

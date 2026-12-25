@@ -633,7 +633,7 @@ v 2:222 | Allah loves people who say sorry to Him and keep clean.
 - ✂️ | He also taught us to cut our nails, to wash well and to keep our hair tidy.
 - 💚 | There are two kinds of clean: a clean body and a clean heart. A clean heart has no lies, no jealousy and no showing off.
 3 What is a siwak? | A twig to clean teeth | A kind of soap | A towel
-3 What does a clean heart NOT have? | Jealousy | Love | Hope
+3 What does a clean heart let go of? | Jealousy | Love | Hope
 3 Which one did the Prophet ﷺ teach us? | Cutting our nails | Painting walls | Growing long nails
 ~ Sahih al-Bukhari 887 (siwak), 5889 (nails)
 
@@ -705,7 +705,7 @@ h earth | The earth was made clean for us, to pray on and to use for tayammum.
 - 🔁 | Tayammum ends with the same things that end wudu. It also ends when you can use water again.
 3 What was lost when the verse came down? | A necklace | A camel | A shoe
 3 What did people think about it afterwards? | It was a blessing | It was a waste | It was a joke
-3 What ends tayammum, but not wudu? | Being able to use water again | Eating | Walking
+3 You did tayammum because you had no water. What ends it? | Being able to use water again | Eating | Walking
 ~ Sahih al-Bukhari 334 (the necklace)
 
 == adhan | The call to prayer | 📢 | The adhan tells us it is time
@@ -1496,7 +1496,7 @@ h makeeasy | Make things easy and not hard. Give people good news, and don't sca
 - 📏 | Easy doesn't mean leaving out our prayers. It means that we don't make Islam harder than Allah made it.
 3 What did the Prophet ﷺ do about the man in the mosque? | He explained it kindly | He hit him | He shouted at him
 3 Which choice did the Prophet ﷺ take? | The easier one, if it was not wrong | Always the hardest | The one people liked
-3 What does making it easy NOT mean? | Leaving out our prayers | Being gentle | Explaining well
+3 Islam is easy. Which one goes too far? | Leaving out our prayers | Being gentle | Explaining well
 ~ Sahih al-Bukhari 220 (the man in the mosque), 3560 (the easier choice)
 
 == promise | Keep your promise | 🤞 | Three bad signs
@@ -1701,7 +1701,7 @@ v 24:27 | Don't go into other people's homes until you have asked and said salam
 1 You want your friend's toy. What do you do? | 🗣️ ask first | 🤏 take it | 🙈 hide it
 2 Nobody says come in. What do you do? | Go away and come back later | Open the door | Shout loudly
 2 What do we say when we go into a home? | salam | where is the food? | nothing
-3 Which one is not good manners? | listening at a door | knocking first | giving a toy back
+3 Which one is bad manners? | listening at a door | knocking first | giving a toy back
 @ Knock on every closed door today.
 ~ Quran 24:28 (if you are told to go back, then go back), 49:12 (don't spy)
 +

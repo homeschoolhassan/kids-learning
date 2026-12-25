@@ -302,7 +302,7 @@ c What is your heart? | A muscle | A bone | A lung
 2 How do you know you are working hard? | You breathe fast and feel warm | You feel cold | You are asleep
 3 After 6 weeks of running, Mia's heart slows down faster after a race. What does this show? | Her heart is getting stronger | She ran the wrong way | She is sick | Her heart is smaller
 3 Which goal is the clearest? | I will skip for 5 minutes every day this week. | I will be fit. | I will try more. | I will be the best.
-3 Who should NOT keep going hard? | Someone who feels dizzy | Someone who is warm | Someone who is breathing faster | Someone who is having fun
+3 Who should stop and rest? | Someone who feels dizzy | Someone who is warm | Someone who is breathing faster | Someone who is having fun
 g If your child has asthma or a heart condition, agree on a plan with the doctor and share it with coaches.
 
 # b3 | Play it safe | B3.1, B3.2

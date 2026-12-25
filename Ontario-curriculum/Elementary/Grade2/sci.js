@@ -220,7 +220,7 @@ c Which is a useful mixture? | Cement | A single rock | Plain water
 2 How can you get sand out of water? | Pour it through a cloth | Stir it more | Add sugar
 3 Salt water sits in the sun until it is dry. What is left? | Salt | Nothing | Sugar | Sand
 3 Your lemonade is not sweet, and there is sugar at the bottom. What should you do? | Stir it | Add ice | Pour it out | Add salt
-3 Which one is NOT a mixture? | A gold coin | Salad | Mud | Lemonade
+3 Which one is made of only one thing? | A gold coin | Salad | Mud | Lemonade
 g Dry the salt water in a shallow dish on a window sill. The crystals take a few days and look lovely up close.
 
 # c4 | Float, sink, soak or bead | C2.6

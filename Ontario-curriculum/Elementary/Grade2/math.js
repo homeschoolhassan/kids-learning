@@ -42,7 +42,7 @@ c Which number is one hundred five? | 105 | 1005 | 15
 1 Which number is sixteen? | 16 | 61
 1 Which number is one hundred ten? | 110 | 101
 2 What number comes before 150? | 149 | 151 | 140
-2 Which one does NOT make 100? | 60 + 30 | 50 + 50 | 90 + 10
+2 Which one makes 90? | 60 + 30 | 50 + 50 | 90 + 10
 2 Which words match 118? | one hundred eighteen | one hundred eighty | eleven eight
 2 Which number names a place? | House number 82 | 82 grapes | 82 cm
 3 Type the missing number: 75 = 70 + ____ | 5
@@ -257,7 +257,7 @@ c 26 + 0 = ? | 26 | 0 | 260
 c 7 + 15 is the same as… | 15 + 7 | 15 − 7 | 7 + 5
 1 If 4 + 6 = 10, then 10 − 6 = ? | 4 | 6
 1 9 + 2 is the same as… | 2 + 9 | 9 − 2
-2 Which is NOT in the family of 5, 7 and 12? | 7 − 5 = 2 | 5 + 7 = 12 | 12 − 5 = 7
+2 The fact family is 5, 7 and 12. Which fact is from another family? | 7 − 5 = 2 | 5 + 7 = 12 | 12 − 5 = 7
 2 35 − 0 = ? | 35 | 0 | 34
 2 If 30 + 45 = 75, then 75 − 45 = ? | 30 | 45 | 120
 3 Type the missing number: 14 − ____ = 6 | 8
@@ -448,7 +448,7 @@ c Rules: "can swim" and "has fur". Which goes in the middle? | An otter | A fish
 3 Rules: "ends in 5" and "less than 20". Which goes outside both circles? | 32 | 15 | 25 | 8
 3 A Venn diagram has 4 in A only, 3 in both and 2 in B only. Type how many are in circle A. | 7
 3 The same diagram has 4 in A only, 3 in both and 2 in B only. Type how many things there are. | 9
-3 Which two rules could never share the middle? | "Even" and "odd" | "Red" and "round" | "Big" and "soft" | "Bird" and "can fly"
+3 For which two rules will the middle always be empty? | "Even" and "odd" | "Red" and "round" | "Big" and "soft" | "Bird" and "can fly"
 g Hula hoops on the floor make a giant Venn diagram.
 
 # d2 | Tally two things | D1.2
@@ -612,7 +612,7 @@ c Two circles have different sizes. Are they congruent? | No | Yes | Only if the
 2 In a rectangle, which sides are the same length? | The ones across from each other | None | The ones that touch
 3 Type how many lines of symmetry a square has. | 4
 3 Which shape has too many lines of symmetry to count? | A circle | A square | A rectangle | A star with 5 points
-3 A rectangle that isn't a square has how many lines of symmetry? Type the number. | 2
+3 How many lines of symmetry does a long, thin rectangle have? Type the number. | 2
 3 Two squares both have sides of 3 cm. Are they congruent? | Yes, they are the same size and shape | No | Only if they touch | We can't tell
 g A small mirror on the line shows the other half at once.
 

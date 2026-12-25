@@ -293,7 +293,7 @@ c Which province is east of Ontario? | Quebec | Manitoba | Alberta
 c How many provinces does Canada have? | 10 | 3 | 50
 1 Is Ontario a province or a country? | A province | A country
 1 Which city is the capital of Canada? | Ottawa | Toronto
-2 Which Great Lake does NOT touch Ontario? | Michigan | Huron | Erie
+2 Which Great Lake is only in the United States? | Michigan | Huron | Erie
 2 Which way would you go from Ontario to Manitoba? | West | East | South
 3 Put these from largest to smallest: city, country, province. | country, province, city | city, province, country | province, country, city | country, city, province
 3 You fly from Toronto to Hudson Bay. Which way do you go? | North | South | East | West
@@ -531,6 +531,6 @@ c Which is the worst place for a school? | Beside a noisy factory | Near homes |
 2 20 of 30 people want a library. What can you say? | Most people want a library | Nobody wants a library | Everyone wants a pool
 3 Which is the strongest reason for a new bus route? | 400 people live there with no way to get to work | The bus is a nice colour | My friend lives there | Buses are big
 3 A survey asks only adults about a playground. What is wrong? | It leaves out the children | It is too short | Adults can't answer | Nothing
-3 Where should houses NOT be built? | On land that floods every spring | On flat dry land | Near a school | Beside a road
+3 Which is the worst place to build a house? | On land that floods every spring | On flat dry land | Near a school | Beside a road
 g Give your child a real choice from your area, such as a closed shop. What should it become, and who should decide?
 `);

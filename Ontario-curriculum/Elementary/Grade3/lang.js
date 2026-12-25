@@ -66,7 +66,7 @@ c Which word is spelled right? | dolphin | dolfin | dollphin
 2 In which word does c say /s/? | cent | cat | cold
 2 Which word has a silent w? | wrap | water | window
 3 In which word does gh say /f/? | enough | night | ghost | daughter
-3 Which word does NOT have a silent letter? | plant | climb | knife | sign
+3 In which word can you hear every letter? | plant | climb | knife | sign
 3 Type the word: You ____ a letter with a pencil. | write
 g These words are easier to remember in groups. Make a wall list for each team and add words as you meet them.
 
@@ -359,7 +359,7 @@ c Which preposition tells when? "We rest during the storm." | during | rest | st
 2 Which one is written correctly? | Wow! That is high. | Wow that is high | wow. That is high.
 3 How many prepositions are there? "The ball rolled down the hill and into the pond." Type the number. | 2 > down and into
 3 Which preposition fits? "The river runs ____ the two hills." | between | among | inside | during
-3 Which word is NOT a preposition? | quickly | above | near | without
+3 Which word tells HOW someone moves? | quickly | above | near | without
 g A useful test: a preposition is often anything a squirrel can do to a tree. It can go up, around, behind, near or into it.
 
 # b18 | Capitals and commas | B3.3
@@ -397,6 +397,64 @@ c Where does the comma go? | "I am here," said Kofi. | "I am here", said Kofi. |
 c A new person speaks. What do you do? | Start a new line | Use a new colour | Write in capitals
 3 Which word could replace "said" to show that someone was quiet? | whispered | shouted | asked | laughed
 g Comic strips are a good bridge. The words in the bubble are the words in the quotation marks.
+
+# b20 | Speak and read with feeling | B1.4, B1.5, B2.5
+! Your voice, face and hands help people understand your words.
+- **Expression** is the feeling in your voice. "You came!" can sound happy, surprised or cross.
+- Your **body** talks too: a nod, a shrug, a smile, folded arms.
+- When you read aloud, let the marks guide you. **Pause** at a comma. **Stop** at a period. Go **up** at the end of most yes or no questions.
+- Read in groups of words, not one word at a time. That is **fluency**.
+- Choose exact words when you speak. "The tall blue cup" is clearer than "that thing".
+= Read this aloud: "Where is my hat?" asked Ben. | The question mark tells me that Ben is asking. | He has lost his hat, so he sounds worried. | I read it as Ben, with a worried voice.
+w expression : the feeling you put into your voice or face
+w gesture : a move of the hand, head or body that has a meaning
+? Say "I can't believe it" in three ways: happy, angry and sad. Can someone guess which is which?
+> match | What does the body say? | a nod = yes; a shrug = I don't know; a wave = hello or goodbye; a finger on the lips = please be quiet; a big yawn = I am tired
+L write:b20;Write three short lines for two people who find a lost puppy. Then read them aloud with feeling.;I used a question mark or an exclamation mark;I read each line in the right voice;I paused at the commas;I stopped at the periods
+c What is expression? | The feeling in your voice | How fast you run | The name of a book
+c What do you do at a comma? | Pause for a moment | Shout | Skip a line
+c Your friend shrugs. What does your friend mean? | I don't know | I am hungry | Come here
+1 A nod means… | yes | no
+1 How should you read "Hooray!"? | With a happy voice | With a sleepy voice
+1 What tells you to stop when you read? | A period | A capital letter
+2 "Shh, the baby is asleep." How should you read this? | In a soft voice | In a loud voice | In an angry voice
+2 Which one is the clearest thing to say? | Please pass the small red scissors. | Pass that. | Give me the thing.
+2 You read each word by itself, like a robot. What should you try? | Read the words in groups | Read more quietly | Leave out words
+3 Mia says "I'm fine", but she looks down and her voice shakes. What do you know? | She may be upset | She is very happy | She is joking for sure | She wants to sing
+3 "You ate the whole cake?" How does this person sound? | Surprised | Sleepy | Bored | Thankful
+3 Why might you point to a map while you talk about a trip? | It helps people see what you mean | It makes the trip longer | It hides your face | It makes your voice louder
+3 You tell your class about a game that they have never played. What helps them most? | Exact words and showing the moves | Talking very fast | Saying "you know" a lot | Looking at the floor
+g Take turns reading one page each. Children pick up expression by hearing it, so ham it up.
+
+# b21 | More word parts | B2.3
+! Know one word part, and you can unlock many new words.
+- **trans-** means across: transport. **inter-** means between: international.
+- **anti-** means against: antifreeze. **mid-** means in the middle: midnight.
+- **under-** can mean below or not enough: underground, undercooked.
+- **-al** and **-ic** make describing words: music, musical. Hero, heroic.
+- **-ive** makes describing words too: act, active. Create, creative.
+= What does "midday" mean? | mid- means in the middle. | Day is a word that I know. | Midday is the middle of the day, about noon.
+w prefix : a word part added to the front
+w suffix : a word part added to the end
+w base word : the main word that you add parts to
+? Find five long words in a book. Cover the front or the end. Is there a word you know inside?
+> match | Match the word to its meaning | underground = below the earth; midnight = the middle of the night; international = between countries; transport = carry across from one place to another; antifreeze = something that works against ice
+L spell:musical,active,midnight,heroic,transport,underground
+c What does "mid-" mean? | in the middle | again | against
+c Which word means "like a hero"? | heroic | heroes | hero
+c What does "inter-" mean? | between | under | before
+1 Which word means "good at music"? | musical | musics
+1 Where is an underground train? | Below the street | In the sky
+1 What does "midsummer" mean? | the middle of summer | after summer
+2 Which word comes from "create"? | creative | crate | cream
+2 A cake is undercooked. What happened? | It was not cooked long enough | It was cooked too long | It was cooked under a table
+2 An ocean ship makes a transatlantic trip. Where does it go? | Across the Atlantic Ocean | Under the Atlantic Ocean | Around one small island
+3 Type a word that means "the middle of the day". It has the word "day" in it. | midday
+3 Add -ive to "act". Type the new word. | active
+3 "The game was interrupted by rain." What did the rain do? | Broke in between the start and the end | Started the game | Won the game | Made the game longer than a day
+3 Which word has the base word "nature"? | natural | nation | nurture | neat
+3 "He was very active today." What was he like? | He moved a lot | He slept a lot | He was quiet | He was late
+g Point out word parts in real life, such as "international" on a sign. One a day is plenty.
 
 # c1 | Kinds of texts | C1.1, C1.2
 ! Writers choose a form that fits their purpose.
@@ -439,7 +497,7 @@ c What does a caption do? | Explains a picture | Names the author | Ends the boo
 3 A page shows a frog's life in a circle with arrows. What is it? | A diagram | An index | A heading | A glossary
 g Before reading, flip through and look only at the features. Ask, "What do you think you will learn?"
 
-# c3 | Predict and check | C2.1, C2.2, C2.3
+# c3 | Predict and check | C2.1, C2.3, C2.4
 ! Good readers think before, during and after they read.
 - **Before**: Look at the title and pictures. What do you already know? What might happen?
 - **During**: Stop and check. Does it make sense? If not, read it again.
@@ -462,7 +520,7 @@ c You read a page and it makes no sense. What should you do? | Read it again | S
 3 What does "knelt" mean? | went down on her knees | ran away | called out loud | jumped back
 g There is no wrong prediction if it fits the clues. Ask "What makes you think so?"
 
-# c4 | Characters, setting and plot | C1.2, C3.2
+# c4 | Characters, setting and plot | C1.2, C3.3
 ! Every story has someone, somewhere, and something that goes wrong.
 - **Characters** are who the story is about. We learn about them from what they say, do and think.
 - The **setting** is where and when it happens.
@@ -484,7 +542,7 @@ c What did Kofi learn? | Fly a kite away from trees | Kites are boring | Never m
 3 What does "gust" mean? | a sudden strong wind | a small bird | a long string | a tall tree
 g If your child retells everything, ask, "What was the problem?" The rest of the plot hangs on that.
 
-# c5 | Main idea and details | C2.5, C2.6
+# c5 | Main idea and details | C2.6, C3.3
 ! The main idea is what a text is mostly about. Details tell more about it.
 - Ask: What is this **mostly** about? That is the **main idea**.
 - **Details** are facts and examples that support it.
@@ -503,10 +561,10 @@ c What makes a good summary? | It is short and tells the key ideas | It copies e
 2 What is a lodge? | A beaver's home | A kind of tree | A deep river
 2 Which title also fits this text? | The Animal That Builds | All About Wolves | How to Swim
 3 Which detail supports "Beaver ponds help other animals"? | Frogs, ducks and fish move in | Beavers have strong teeth | The door is under water | Dams are made of mud
-3 Which sentence does NOT belong in this text? | My favourite colour is brown | Beavers work mostly at night | Beavers eat bark | Dams can be very long
+3 This text is about beavers. Which sentence is about something else? | My favourite colour is brown | Beavers work mostly at night | Beavers eat bark | Dams can be very long
 g If your child gives a detail as the main idea, ask, "Is the whole text about that?"
 
-# c6 | Read between the lines | C2.4
+# c6 | Read between the lines | C3.2
 ! Sometimes the author doesn't tell you. You put clues together to work it out.
 - An **inference** is a smart conclusion: what the text says **plus** what you know.
 - "Leo put on his helmet and strapped on his skates." The text doesn't say where he is going, but you can infer it.
@@ -528,7 +586,7 @@ c Why did Noah look at the door? | To see if anyone was coming | He wanted to go
 3 Which is an inference, not something the text says? | Noah felt guilty | The plate was empty | Grandpa came in | There was icing on his chin
 g Accept any inference that has a clue behind it. The clue is the important part.
 
-# c7 | Fact or opinion | C3.1, C3.3
+# c7 | Fact or opinion | C3.3, C3.5
 ! A fact can be checked. An opinion is what someone thinks or feels.
 - **Fact**: Lake Superior is the largest of the Great Lakes. You can look it up.
 - **Opinion**: Lake Superior is the most beautiful lake. People may disagree.
@@ -544,7 +602,7 @@ c Which word is an opinion clue? | should | seven | Ontario
 c How can you check a fact? | Look in a trusted source | Ask how it feels | Take a vote
 g A false statement such as "Spiders have six legs" is not an opinion. It is a mistake, because it can be checked.
 
-# c8 | Compare two texts | C1.6, C2.7
+# c8 | Compare two texts | C2.5, C3.3
 ! Comparing helps you see what is the same and what is different.
 - Think about the topic, the purpose, the characters and the message.
 - Use **both**, **alike** and **also** for things that are the same.
@@ -586,6 +644,122 @@ c Which line has alliteration? | Big bears bake bread | The cat sat down | My ha
 3 Finish the simile in the best way: as light as… | a feather | a brick | a bus | a piano
 g Read poems aloud twice. The first time is for the sound, the second for the pictures.
 
+# c10 | Who is telling the story? | C1.6, D2.4
+! The narrator tells the story, and the narrator decides what we see.
+- In **first person**, someone in the story tells it. Look for **I**, **me**, **my** and **we**.
+- In **third person**, someone outside the story tells it. Look for **he**, **she**, **they** and names.
+- Look at the storytelling, not the words inside quotation marks.
+- A different narrator changes the story. A cat and a mouse would tell the same chase in different ways!
+" The Muddy Floor | I only wanted to say hello. I ran in from the garden and jumped up on everyone. My tail knocked over a cup. | "Biscuit! Look at my clean floor!" cried Mom. | I looked. The floor had lovely brown paw prints all over it. I was very proud.
+= Who tells "The Muddy Floor"? | I see "I" and "my" in the storytelling. | The narrator has a tail and paws. | Biscuit the dog tells it, in first person.
+~ table:Point of view,Words to look for;First person,I me my we;Third person,he she they and names
+w narrator : the one who tells the story
+w point of view : who is telling the story, and how they see it
+? Tell "The Muddy Floor" again, but let Mom be the narrator. What changes?
+> sort | Which point of view is it? | First person: I hid behind the door.; We found my kite.; My heart was beating fast. | Third person: Leo hid behind the door.; They found his kite.; Her heart was beating fast.
+L write:c10;Write four sentences about losing something. Use first person. Then write them again in third person.;I used I or my the first time;I used he, she or a name the second time;The same things happen both times
+c Who tells "The Muddy Floor"? | The dog | Mom | A neighbour
+c Which word is a clue for first person? | my | she | they
+c What does a narrator do? | Tells the story | Draws the pictures | Sells the book
+1 "I lost my mitten." Which point of view is it? | First person | Third person
+1 "Sara lost her mitten." Which point of view is it? | Third person | First person
+1 How does Biscuit feel about the paw prints? | Proud | Sorry
+2 How does Mom feel about the paw prints? | Upset | Proud | Sleepy
+2 "We raced to the top of the hill." Who tells this? | Someone in the race | Someone outside the story | The hill
+2 Change it to third person: "I fed my fish." | Omar fed his fish. | I fed the fish. | We fed our fish.
+3 Mom tells "The Muddy Floor". Which sentence would she say? | I had just washed that floor! | I love to jump on people. | My tail is so long. | The cup tasted good.
+3 Omar said, "I am ready." Then he opened the door. Which point of view is it? | Third person | First person
+3 Why does Biscuit think the paw prints are lovely? | He sees things the way a dog does | He cleaned the floor | Mom told him so | He can't see brown
+3 A wolf and a pig tell the same story. What will be different? | How each one sees what happened | The name of the book | The number of pages | Nothing at all
+g Try it with a real event from today. Each person tells it as "I". Notice what each one leaves out.
+
+# c11 | How a text is put together | C1.3, C1.4
+! Writers choose a pattern, and signal words show you which one.
+- **Cause and effect**: one thing makes another happen. Look for **because**, **so** and **as a result**.
+- **Order of time**: what comes first, next and last. Look for **first**, **then**, **after**.
+- **Order of importance**: the biggest reason comes first or last. Look for **most of all**.
+- **Compare**: how things are the same or different. Look for **both** and **but**.
+- **Pictures, maps and charts** give facts too. Ask what each one adds to the words.
+" Why the River Flooded | It rained for five days. The ground was already wet, so it could not hold more water. As a result, the river rose over its banks. | The bridge had to close because water covered the road. Neighbours helped each other fill sandbags.
+= "The bridge had to close because water covered the road." | "Because" is a signal word for cause. | Cause: water covered the road. | Effect: the bridge had to close.
+~ flow:Rain for five days>Wet ground>The river rises>The bridge closes
+w cause : why something happens
+w effect : what happens because of it
+? Play "because". One person says an effect, such as "The ice cream melted". The other says a cause.
+> match | Match each cause to its effect | the power went out = the lights turned off; nobody watered the plant = the leaves turned brown; it snowed all night = school buses were cancelled; she studied every day = she knew all the words; the ice melted = the path had puddles
+c Which word shows a cause? | because | first | but
+c Why did the bridge close? | Water covered the road | It was too old | It was painted
+c What is an effect? | What happens because of something | The name of a book | A kind of map
+1 "First, crack the egg. Then stir." Which pattern is it? | Order of time | Compare
+1 What rose over its banks? | The river | The bridge
+1 What can a map add to a story about a trip? | It shows where the places are | It tells a joke
+2 "Frogs and toads both hop, but toads have drier skin." Which pattern is it? | Compare | Order of time | Cause and effect
+2 What was the effect of wet ground? | It could not hold more water | It stopped raining | It turned to ice
+2 Finish it: "I forgot my umbrella, so…" | I got wet | I like red | it is Monday
+3 "Most of all, helmets save lives." What does "most of all" tell you? | This is the most important reason | This happened first | This is the last page | This is a joke
+3 Which one is the cause? "Tim was late as a result of the storm." | The storm | Tim | Being late | The clock
+3 A page tells how tall five trees are. Which picture helps the most? | A bar graph of the heights | A photo of a leaf | A drawing of a bird | A map of a city
+3 What happened just after the river rose? | The bridge closed | It rained for five days | The ground got wet | The sun came out
+g Ask "Why did that happen?" and "What happened because of it?" about any story or news item.
+
+# c12 | What do they think? What do I think? | C3.4, C3.5, C3.6, C3.8
+! Every writer sees the world in their own way. You can agree, disagree or wonder.
+- A **perspective** is how someone sees or feels about something.
+- Sometimes the writer says it: "I think the park should stay." Sometimes you find it in the words they choose.
+- Ask: Whose voice do I hear? **Whose voice is missing?**
+- Look for clues about **culture**, such as food, words, clothes, celebrations and what people care about.
+- Say what **you** think, and point to the part that made you think so.
+" The Empty Lot | "It's just an empty lot," said Mr. Dean. "We could park twenty cars there." | Priya shook her head. "It's where Nani and I pick mint for our tea," she said. "Last week we saw a rabbit." | The two of them looked at the lot. They did not see the same place.
+= What is Mr. Dean's perspective? | He says "just" an empty lot. | He talks about parking cars. | He sees a place that nobody is using.
+w perspective : how a person sees or feels about something
+w culture : the way of life that a group of people share
+? Read a story together. Pick someone who does not get to talk. What would they say?
+> match | Who might say this about a snow day? | a child with a new sled = "Hooray, it's snowing!"; a bus driver = "The roads will be slippery."; a snowplow driver = "I will be busy all night."; a bird = "It is hard to find seeds."; a teacher = "The class trip has to wait."
+L write:c12;What should happen to the empty lot? Write what you think and why.;I say what I think;I give a reason;I point to something in the story;I think about someone who disagrees
+c What is a perspective? | How someone sees or feels about something | A kind of pencil | The end of a story
+c What does Mr. Dean want the lot for? | Parking cars | Picking mint | Watching rabbits
+c What should you give with your opinion? | A reason | A price | A drawing
+1 Who picks mint in the lot? | Priya and Nani | Mr. Dean
+1 What did Priya see last week? | A rabbit | A car
+1 Can two people see the same place in different ways? | Yes | No
+2 Which word shows that Mr. Dean thinks the lot is not special? | just | twenty | cars
+2 "Nani" is a word for Grandma in some South Asian families. What does it tell us? | Something about Priya's culture | The price of tea | The time of day
+2 Whose voice is missing from this story? | The people who live next to the lot | Priya | Mr. Dean
+3 "They did not see the same place." What does this mean? | They care about different things there | They went to two different lots | One of them had closed eyes | It was too dark to see
+3 Which answer gives a reason from the story? | Keep the lot, because Nani picks mint there. | Keep the lot. | I like lots. | Cars are fast.
+3 An ad says, "Everyone loves this toy!" What is a good question? | Who wants me to think that? | What colour is Tuesday? | How do I spell toy? | Is it noon?
+3 You changed your mind after you read it again. What helped you? | Rereading and thinking about the clues | Closing the book | Guessing quickly | Skipping the ending
+g You don't have to agree with your child's opinion. Ask, "What in the story makes you say that?"
+
+# c13 | Books by First Nations, Métis and Inuit creators | C1.7, C3.7, A3.3
+! First Nations, Métis and Inuit writers and artists tell their own stories.
+- There are many nations, and each has its own **languages, stories and art**. No one book speaks for all of them.
+- **Michael Kusugak** is an Inuit storyteller from Nunavut. He writes about growing up in the Arctic.
+- **Julie Flett** is a Cree-Métis artist and author. Her book **Birdsong** is about a girl and an older neighbour who makes art.
+- **The Water Walker** is by **Joanne Robertson**. It tells about **Josephine Mandamin**, an Anishinaabe grandmother who walked around the Great Lakes to protect the water.
+- **When We Were Alone** is by **David A. Robertson**, a Swampy Cree author. A grandmother tells about a school where children were not allowed to speak Cree, and how they kept hold of who they were.
+- Messages are told in other ways, too. A **wampum belt** uses shell beads to remember a promise between nations.
+= What can a book about water walking teach me? | It is about a real person: Josephine Mandamin. | It shows what she cares about: clean water. | It connects to today, because people still walk for the water.
+w creator : a person who makes a book, song or work of art
+w wampum : beads made from shells
+? Visit the library and choose a book by a First Nations, Métis or Inuit author. Find out which nation or community the author is from.
+> match | Match the creator to the work | Michael Kusugak = stories about growing up in the Arctic; Julie Flett = the book Birdsong; Joanne Robertson = the book The Water Walker; David A. Robertson = the book When We Were Alone
+L write:c13;Write about a book by a First Nations, Métis or Inuit author. What did you learn from it?;I name the book and the author;I tell one thing that I learned;I tell how it made me feel;I write a question that I still have
+c Why did Josephine Mandamin walk around the Great Lakes? | To protect the water | To win a race | To sell books
+c What is a wampum belt made with? | Shell beads | Snow | Glass bottles
+c Is there one book that speaks for all First Nations? | No, there are many nations | Yes, one is enough
+1 What did Josephine Mandamin want to protect? | Water | Toys
+1 Where does Michael Kusugak come from? | The Arctic | A desert
+1 Who wrote Birdsong? | Julie Flett | Michael Kusugak
+2 What can a wampum belt help people remember? | A promise between nations | A shopping list | A phone number
+2 Why is it good to read a story by someone from that community? | They know it from the inside | It is always shorter | It has no pictures
+2 In When We Were Alone, what were the children not allowed to do? | Speak their own language | Eat lunch | Look at the sky
+3 A grandmother in a story wears bright colours because she once was not allowed to. What does this tell you? | Being herself is important to her | She is going to a party | She can't find her coat | She works in a shop
+3 How does The Water Walker connect to today? | People still need clean water | Lakes are all gone | Nobody walks now | Water comes only from shops
+3 You want to tell a class about a book. What should you name with it? | The author and the author's nation | The price | The weight | Your favourite food
+3 Which question shows respect? | What does this story mean to the people who tell it? | Why is it so strange? | Can I say that I made it up? | Is it finished yet?
+g When We Were Alone opens a gentle talk about residential schools. Read it yourself first, and follow your child's questions.
+
 # d1 | Plan before you write | D1.1, D1.2, D1.3
 ! Writers think, collect ideas and make a plan first.
 - Decide your **topic**, your **purpose** and your **audience**.
@@ -604,7 +778,7 @@ c Who is your audience if you write a note to Grandma? | Grandma | You | Your te
 c How should you write notes from a book? | In your own words | By copying whole pages | In a secret code
 1 What is a topic? | What the writing is about | The last sentence
 1 Which tool helps collect ideas? | An idea web | An eraser
-2 Which idea does NOT belong in a plan about bikes? | How bread is made | How to use brakes | How to wear a helmet
+2 Your plan is about bikes. Which idea is about something else? | How bread is made | How to use brakes | How to wear a helmet
 2 Your purpose is to teach someone a game. What should you write? | Steps | A poem | A thank-you note
 3 You are writing for people who know nothing about hockey. What must you do? | Explain the special words | Use lots of player names | Leave out the rules | Write as little as you can
 3 Which source is best for facts about polar bears? | A book by a wildlife scientist | A cartoon | An ad for ice cream | A joke book
@@ -624,7 +798,7 @@ w paragraph : a group of sentences about one idea
 > order | Build the paragraph | Making a snow fort is fun and easy.; First, pack snow into big blocks.; Next, stack the blocks in a circle.; Then fill the gaps with more snow.; Now you have a cozy place to play!
 L write:d2;Write a paragraph about your favourite place. Say why you like it.;It starts with a topic sentence;It has three details;It has a closing sentence;I used a linking word
 c What does a topic sentence do? | Tells the main idea | Ends the paragraph | Asks for help
-c Which sentence does NOT belong in a paragraph about dogs? | My bike has a flat tire. | Dogs need walks. | Puppies chew things.
+c Your paragraph is about dogs. Which sentence should you take out? | My bike has a flat tire. | Dogs need walks. | Puppies chew things.
 c Which is a linking word? | also | table | purple
 1 Where does the topic sentence usually go? | At the start | At the very end
 1 A paragraph is about… | one idea | every idea
@@ -698,7 +872,7 @@ c How does Yusuf end his letter? | With "Yours truly" and his name | With a joke
 3 Which ending asks the reader to act? | Please sign our card today. | That is all. | I like recess. | The end.
 g Children love to persuade. Use real things they want, and ask for reasons before you answer.
 
-# d6 | Make it better, then fix it | D2.2, D3.1, D3.2
+# d6 | Make it better, then fix it | D2.5, D2.6, D3.1
 ! Revising makes your ideas better. Editing fixes the mistakes.
 - **Revise** first: add, take out, move or change words.
 - **Edit** next: check capitals, end marks, spelling and grammar.
@@ -714,6 +888,64 @@ c What do you do first? | Revise the ideas | Make a good copy | Check the commas
 c How many mistakes? "we went too the zoo" | 3 | 1 | 2 > We needs a capital, too should be to, and it needs a period.
 c Why read your work aloud? | To hear what is missing | To finish faster | To make it longer
 g Choose just one or two things to edit at a time. A page full of red marks teaches very little.
+
+# d7 | Start writing in cursive | D2.2
+! In cursive, the letters in a word hold hands.
+- Most words are written **without lifting** your pencil. Go back at the end to dot the i and cross the t.
+- Every letter sits on the **baseline**. Short letters, such as **a** and **e**, go halfway up.
+- **Tall** letters, such as **l** and **h**, almost touch the top line. Letters such as **g** and **y** have **tails** that go below.
+- Lean all your letters the same way, and leave the same small **space** between words.
+- Learn letters in families: **i, t, u, w** begin with an upswing. **a, c, d, g, o, q** begin like a c. **e, l, h, k, b, f** have loops. **n, m, v, x, y, z** begin with a hump.
+= Write "it" in cursive | Start on the baseline and swing up. Come down for the i. | Don't lift. Swing up tall for the t, and come down. | Finish with a little tail. Now dot the i and cross the t.
+w cursive : writing where the letters join together
+w baseline : the line that letters sit on
+? Look at an old card or a signature. Can you find letters that join?
+> sort | How tall is the cursive letter? | Short: a; e; o; u | Tall: l; h; k; b | Has a tail: g; y; j; q
+L draw:Draw two lines. Between them, write a row of joined e's and a row of joined l's. Then write your name.
+c What is special about cursive? | The letters join | The letters are all capitals | It uses no lines
+c When do you dot the i? | At the end of the word | Before you start | Never
+c What is the baseline? | The line that letters sit on | The top of the page | The name of a font
+1 Which letter is tall? | l | a
+1 Which letter has a tail that goes below the line? | g | e
+1 In cursive, do you lift your pencil after each letter? | No | Yes
+2 Which letter begins like a c? | a | l | t
+2 Which two letters have a tall loop? | l and h | a and o | i and u
+2 Your words are all squashed together. What should you fix? | The space between words | The colour | The title
+3 One letter leans left, and the next one leans right. What should you do? | Lean them all the same way | Make them bigger | Write in capitals | Use a pen
+3 What comes last when you write "tin"? | Cross the t and dot the i | Write the n | Start on the baseline | Swing up for the t
+3 Which word uses only short letters? | sun | leg | hat | yes
+3 Why do people write in cursive? | It can be quick and smooth | It uses no ink | It makes words shorter | Nobody can read it
+g Ten minutes with a sharp pencil beats an hour. Practise one letter family a week, then real words.
+
+# d8 | Share, listen and look back | D1.5, D2.5, D3.3
+! Other people's ideas help your writing grow, and so does looking back.
+- Read your draft to someone. Ask one clear question: "Which part was hard to follow?"
+- Good **feedback** is kind and exact. Say one thing that works, one question and one idea.
+- You are the writer. **You decide** which ideas to use.
+- After you finish, **look back**: What helped me? What will I do next time?
+- Keep old writing in a folder. It shows how much you have grown.
+" Ravi's Draft | We went to the lake. It was fun. We saw something in the water. Then we went home. | Lena said, "I like that you saw something. What was it? I want to know!" | Ravi added: "A long grey fish swam under our boat. I held my breath until it was gone."
+= How did Lena help Ravi? | She told him what she liked. | She asked an exact question: "What was it?" | Ravi added details, and now we can see the fish.
+~ flow:Share>Listen>Choose>Change>Look back
+w feedback : what people tell you to help you do better
+w strategy : a plan or trick that helps you do something
+? Read your child's draft. Say one thing that you like and ask one question. Then trade: let them do it for something you wrote.
+> sort | Will this feedback help the writer? | Helps: "I could see the snow in my mind."; "What did the dog do next?"; "This word is used four times." | Doesn't help: "It's bad."; "It's good."; "Whatever."
+L write:d8;Find a piece of your writing. What helped you to write it? What will you try next time?;I tell what I did well;I tell what helped me;I name one thing to try next time
+c What is feedback? | What people say to help you do better | The last page | A kind of pencil
+c What did Lena ask? | What was it? | Are you tired? | Is it lunch time?
+c Who decides which ideas to use? | The writer | The friend | Nobody
+1 What did Ravi add? | A long grey fish | A red kite
+1 Which one is kind feedback? | "I like your first line." | "This is boring."
+1 Why keep old writing? | To see how you have grown | To fill the drawer
+2 Which question gets the most useful answer? | Which part was hard to follow? | Is it good? | Are you done?
+2 What was missing from Ravi's first draft? | Details about what he saw | Capital letters | An animal's name on each line
+2 A web helped you to find ideas. What should you do next time? | Use a web again | Never plan | Copy a friend
+3 A friend's idea does not fit your story. What can you do? | Say thank you, and keep your own idea | Throw the story out | Get angry | Change it all
+3 Which one is looking back? | "Reading aloud helped me find missing words." | "I'm done!" | "Here is my draft." | "What is the topic?"
+3 Which feedback is the most exact? | "Tell me what the cave smelled like." | "Add more." | "Nice job." | "Fix it."
+3 You got the same feedback three times: "Your endings are too short." What is a good goal? | Write a stronger ending next time | Write shorter endings | Stop sharing | Use a new pen
+g Children hear feedback best when it starts with something true and good. Then ask one question and stop.
 
 # a1 | Think about media | A2.2, A2.3, A2.5
 ! Someone made every message you see, and they made choices.

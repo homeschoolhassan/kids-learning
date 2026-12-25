@@ -88,8 +88,8 @@ function linkOf(k) {
 
 /* ---------- how far a child is in a course, from what the course saves ---------- */
 const LESSONS = { 'g1-language': ['lang', 51], 'g1-math': ['math', 34], 'g1-science': ['sci', 61], 'g1-social': ['ss', 16], 'g1-arts': ['arts', 32], 'g1-health': ['hpe', 23], 'g1-french': ['fr', 36],
-  'g2-language': ['g2-lang', 38], 'g2-math': ['g2-math', 35], 'g2-science': ['g2-sci', 27], 'g2-social': ['g2-ss', 14], 'g2-arts': ['g2-arts', 20], 'g2-health': ['g2-hpe', 21], 'g2-french': ['g2-fr', 15],
-  'g3-language': ['g3-lang', 37], 'g3-math': ['g3-math', 42], 'g3-science': ['g3-sci', 29], 'g3-social': ['g3-ss', 23], 'g3-arts': ['g3-arts', 20], 'g3-health': ['g3-hpe', 22], 'g3-french': ['g3-fr', 21] };
+  'g2-language': ['g2-lang', 38], 'g2-math': ['g2-math', 35], 'g2-science': ['g2-sci', 27], 'g2-social': ['g2-ss', 14], 'g2-arts': ['g2-arts', 21], 'g2-health': ['g2-hpe', 21], 'g2-french': ['g2-fr', 15],
+  'g3-language': ['g3-lang', 45], 'g3-math': ['g3-math', 42], 'g3-science': ['g3-sci', 29], 'g3-social': ['g3-ss', 23], 'g3-arts': ['g3-arts', 21], 'g3-health': ['g3-hpe', 22], 'g3-french': ['g3-fr', 21] };
 const some = (n, word) => n ? `${n} ${word}${n > 1 ? 's' : ''}` : '';
 const of = (done, total, word) => ({ done, total, text: done ? `${done} of ${total} ${word}` : '' });
 const values = o => Object.values(o || {});

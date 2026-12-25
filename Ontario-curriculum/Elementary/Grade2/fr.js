@@ -393,6 +393,6 @@ c Where do many people speak French? | Quebec | Only in France | Nowhere in Cana
 2 The sign says «Fermé». Can you go in? | No | Yes | Only with a hat
 3 Which country in Africa has many French speakers? | Senegal | Japan | Brazil | Mexico
 3 Why do cereal boxes in Canada have two sides that look alike? | One is in English and one is in French | To use more paint | One is for adults | It is a mistake
-3 Which one is NOT a place where many people speak French? | Japan | Haiti | France | Quebec
+3 What is the same about Haiti, France and Quebec? | Many people speak French there | They are all in Canada | They are all cities | It snows there every day
 g Franco-Ontarian Day is September 25. The flag is green and white, with a trillium and a fleur-de-lis.
 `);
