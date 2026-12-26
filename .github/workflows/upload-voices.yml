@@ -1,0 +1,33 @@
+# Temporary: puts recordings in the Cloudflare R2 bucket. Removed before this branch is merged.
+# Starts when .github/voices/start changes. Needs the repository secrets R2_ACCOUNT_ID, R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY.
+name: Upload spelling voices
+on:
+  push:
+    branches: [claude/voices-382]
+    paths: [.github/voices/start]
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+    steps:
+      - run: test -n "$AWS_ACCESS_KEY_ID" && test -n "$AWS_SECRET_ACCESS_KEY" && test -n "$R2_ACCOUNT_ID"
+      - uses: actions/checkout@v4
+      - run: |
+          git fetch -q --depth=1 origin +refs/heads/main:refs/remotes/origin/main
+          git fetch -q --depth=20 --filter=blob:none origin claude/project-thread-8qb2ry
+          bash .github/voices/pack.sh /tmp/work /tmp/out
+      - run: aws s3 sync /tmp/out/topics s3://kids-learning-voices/topics --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" --only-show-errors
+      - name: Check that the site can read every file
+        run: |
+          cd /tmp/out
+          find topics -name '*.bin' | xargs -P 8 -I{} sh -c 'curl -sSf --retry 5 --retry-all-errors "https://pub-701fee99b6e246f8b589ed3c07a79eb6.r2.dev/{}" | cmp -s - "{}" && echo ok || echo "BAD {}"' > /tmp/check
+          sort /tmp/check | uniq -c; ! grep -q BAD /tmp/check
