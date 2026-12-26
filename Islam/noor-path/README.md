@@ -17,7 +17,8 @@ To test it on your own computer, run `python3 -m http.server` inside this folder
 
 | Tab | What it does |
 |---|---|
-| Path | 763 lanterns: 8 places from the first letter to all of Juz Amma with tajwid, then the other 29 juz, about a page at a time, until the whole Quran is read. Tap the glowing one and play |
+| Today | One lesson a day, always in the same order: review what was missed, learn one tajweed rule, take its test (80% to pass), then read. Tajweed joins in once the child can join letters. Below it is the path: 763 lanterns: 8 places from the first letter to all of Juz Amma with tajwid, then the other 29 juz, about a page at a time, until the whole Quran is read. Tap the glowing one and play |
+| Tajweed | 50 lessons in 8 units (js/tajweed.js), a test for each lesson and unit, a big test, a mixed review and a rule book. A lesson teaches a rule, shows it in three ayat, practises it and lets the child record it |
 | Play | Games to play again with what the child already knows |
 | Quran | All 114 surahs, ayah by ayah or as the 604 Madani pages. The ayah stays in view while the panel at the bottom plays Husary, shows a tapped word letter by letter with its tajwid, slows down, repeats, records, or hides the words to read from memory |
 | Parents | Progress, recordings to check (Good or Practise again), where to start, settings, backups |
@@ -35,6 +36,8 @@ The app never judges a child's reading. The child records, then hears both readi
 - Letter names, short sounds and picture words: Islam/Arabic/voice, see the README there. No computer voice reads the Quran or shows a tajwid rule.
 
 `data/rules.json` says where each rule happens in Al-Fatiha and Juz Amma, as `[surah, ayah, word, first letter, last letter, (next word, first letter, last letter)]`. The rules were read from the marks of the mushaf, and an example was kept only where Quran.com's tajweed data has the same rule in the same word. Quran.com has no data for heavy and light letters, the two Laams or clear Noon and Meem, so those follow the marks alone, and Raa is used only where it has its own vowel.
+
+`data/tajweed.json` holds the examples for the Tajweed lessons, from the whole Quran. `node data/tajweed.mjs` builds it: rules are read from the marks of the mushaf, an example is dropped where Quran.com's data does not agree, and an example that joins two words is used only where Husary joins them. `node data/tajweed.mjs look` lists samples to check by eye, and `compare` compares it with `rules.json`. `site/tests/tajweed.cjs` plays every lesson and test. Passing a tajweed lesson also lights the older rule lantern that teaches the same rule.
 
 `data/t/NNN.json` says when Husary recites each word and letter of surah NNN, by ayah, as `[start, end, [[letter, time], ...], word]` in milliseconds. The word number is there only where he repeats a phrase. The times were measured from the recording with a speech model (wav2vec2-large-xlsr-53-arabic, forced alignment), and pauses were found from the loudness. Letters that were not heard clearly light together with the one before them, and where a word's letters are left out only the word lights up.
 

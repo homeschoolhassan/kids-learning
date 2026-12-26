@@ -23,6 +23,7 @@ const fresh = () => ({
   reading: { c: 114, v: 1 }, // next ayah to read in the Reading path
   readDone: {},              // "c:v": date first read with recording
   quizzes: [],               // {date, kind, score, total}
+  tajweed: {},               // lesson or unit test id: {learned, best, passed: date, goes, miss: [question...]}
   settings: { tajweed: true, slow: false }
 });
 

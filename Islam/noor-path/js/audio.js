@@ -72,6 +72,8 @@ export const getTiming = async c => {
   if (!times.has(c)) times.set(c, getIndex().then(i => (i.timed || []).includes(c) ? getJSON(`data/t/${String(c).padStart(3, '0')}.json`) : {}).catch(() => { times.delete(c); return {}; }));
   return times.get(c);
 };
+let course = null;
+export const getTajweed = () => (course ||= getJSON('data/tajweed.json'));
 export const getRules = () => (rules ||= getJSON('data/rules.json'));
 
 // visits: the words in the order he says them. checked: whether the times were measured. If not, they are the times that

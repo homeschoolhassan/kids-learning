@@ -2,6 +2,7 @@ import { $, $$, HILAL, stopAll } from './ui.js';
 import * as store from './store.js';
 import { pathScreen, juzScreen, stepScreen, playScreen, parentsScreen } from './screens.js';
 import { leave } from './play.js';
+import { tajweedScreen, lessonScreen, testScreen, bookScreen } from './tajscreens.js';
 import { quranScreen } from './quran.js';
 
 $('#hilal-top').innerHTML = HILAL;
@@ -17,6 +18,11 @@ async function route() {
   if (tab === 'step' && arg) await stepScreen(view, arg);
   else if (tab === 'juz') { document.body.dataset.tab = 'path'; $('#tabs .tab').classList.add('on'); juzScreen(view, +arg); }
   else if (tab === 'play') playScreen(view);
+  else if (tab === 'tajweed') {
+    document.body.dataset.tab = 'play'; // the same night sky
+    const [kind, id] = (arg || '').split('.');
+    if (kind === 'learn') await lessonScreen(view, id); else if (kind === 'test') await testScreen(view, id); else if (kind === 'book') await bookScreen(view); else tajweedScreen(view);
+  }
   else if (tab === 'quran') await quranScreen(view, arg);
   else if (tab === 'parents') await parentsScreen(view);
   else { document.body.dataset.tab = 'path'; $('#tabs .tab').classList.add('on'); pathScreen(view); }
