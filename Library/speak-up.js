@@ -6,7 +6,7 @@
   const pick = s => s.replace(/\{([^{}|]+)\/([^{}|]+)\}/g, (all, girl, his) => boy() ? his : girl);
   /* What the page shows, and what the recorded voice reads. */
   const shown = s => pick(s.replace(/\{N(’s)?(\|[^}]*)?\}/g, (all, of) => name() + (of || '')));
-  const spoken = s => pick(s.replace(/, \{N\}\./g, '.').replace(/\{N(?:’s)?\|([^}]*)\}/g, (all, x) => x.includes('/') ? `{${x}}` : x));
+  const spoken = s => pick(s.replace(/, \{N\}([.!?,])/g, '$1').replace(/\{N(?:’s)?\|([^}]*)\}/g, (all, x) => x.includes('/') ? `{${x}}` : x));
   const cut = s => s.split(/(?<=[.!?][”’]*) +(?=[“‘{]*[A-Z{])/);
   const pic = spec => `<div class="su-pic">${Scene.draw(spec.replace(/\bhero\b/g, boy() ? 'boy' : 'girl'))}</div>`;
   const line = s => cut(s).map(x => `<span class="su-line" data-say="${esc(spoken(x))}">${esc(shown(x))}</span>`).join(' ');
@@ -29,9 +29,9 @@
         }) },
       ...st.after.map(page),
       ...st.ways.map(([icon, how]) => ({ html: `<span class="su-tag">Your power words</span><div class="su-power">${st.power.map(line).join('<br>')}</div><div class="su-text kl-center" style="text-align:center"><p style="font-size:80px;line-height:1">${icon}</p><p>${line(how)}</p></div>`, next: 'I said it!' })),
-      ...st.act.map(([they, you, tip], i) => ({ html: `<span class="su-tag">Act it out, ${i + 1} of ${st.act.length}</span>${pic('class; hero 190,250 200 calm out; owen 460,250 200 cross point')}
+      ...st.act.map(([they, you, tip], i) => ({ html: `<span class="su-tag">Act it out, ${i + 1} of ${st.act.length}</span>${pic(st.actPic || 'class; hero 190,250 200 calm out; owen 460,250 200 cross point')}
           <div class="su-says"><div class="su-bub"><b>They say</b>${line('“' + they + '”')}</div><div class="su-bub you"><b>Stand up. Now you say</b>“${esc(shown(you))}”</div><p class="kl-soft">${esc(tip)}</p></div>`, next: 'I said it!', act: true })),
-      { html: `<span class="su-tag">${esc(st.truth[0])}</span>${pic('room; hero 250,240 220 sad heart; teacher 440,215 270 calm; pen 330,300 60')}<div class="su-text"><p>${line(st.truth[1])}</p></div>` },
+      { html: `<span class="su-tag">${esc(st.truth[0])}</span>${pic(st.truthPic || 'room; hero 230,240 220 calm heart; mama 430,215 270 calm out')}<div class="su-text"><p>${line(st.truth[1])}</p></div>` },
       { html: `<span class="su-tag">Your mission this week</span>${pic('room; hero 320,215 270 happy up; ⭐ 160,110 80 ~float; ⭐ 490,240 60 ~float')}<div class="su-text"><p>${line(st.mission)}</p></div>`, next: 'I’ll do it!' },
     ];
   }
@@ -55,7 +55,7 @@
     app.querySelectorAll('[data-who]').forEach(b => { b.onclick = () => { saved.who = b.dataset.who; save(); then(); }; });
   }
   function home() {
-    app.innerHTML = `<div class="kl-page kl-narrow"><h1>Speak Up, ${esc(name())}!</h1><p class="su-text" style="min-height:0">You are the hero. Read, choose, and practise your power words.</p>${pic(STORIES[0].cover)}
+    app.innerHTML = `<div class="kl-page kl-narrow"><h1>Speak Up, ${esc(name())}!</h1><p class="su-text" style="min-height:0">You are the hero. Read, choose, and practise your power words.</p>${pic((STORIES.find(s => !saved.done[s.id]) || STORIES[0]).cover)}
       <ul class="su-list">${STORIES.map((s, i) => `<li><a class="kl-card${saved.done[s.id] ? ' done' : ''}" href="#${s.id}/1"><span class="kl-num">${saved.done[s.id] ? '✓' : i + 1}</span><span><strong>${esc(s.title)}</strong><small>${esc(s.about)}</small></span></a></li>`).join('')}</ul>
       <p style="margin-top:22px"><button class="kl-btn-2" id="su-change">Change the hero’s picture</button></p></div>`;
     document.getElementById('su-change').onclick = () => who(home);
