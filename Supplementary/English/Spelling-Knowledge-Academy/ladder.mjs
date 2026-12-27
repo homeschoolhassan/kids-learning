@@ -1,4 +1,5 @@
 // The word ladder: levels of 100 words, easiest and most useful first. data/words/make.py builds the files.
+import { fetchText } from "./topics.mjs";
 export const topLevel = 2329;
 const perFile = 10;
 const files = new Map();
@@ -19,10 +20,7 @@ export const parseWords = (text) =>
 export async function levelWords(level) {
   const n = fileOf(level);
   if (files.has(n)) return;
-  const r = await fetch(new URL(`data/words/${n}.txt`, import.meta.url));
-  // The site answers an unknown address with its home page.
-  if (!r.ok || /html/.test(r.headers.get("content-type") || "")) throw Error("No words");
-  files.set(n, parseWords(await r.text()));
+  files.set(n, parseWords(await fetchText(new URL(`data/words/${n}.txt`, import.meta.url))));
 }
 const within = (level) => Math.min(topLevel, Math.max(1, level));
 /* Where a child in each grade starts. The ladder soon finds their own place. */

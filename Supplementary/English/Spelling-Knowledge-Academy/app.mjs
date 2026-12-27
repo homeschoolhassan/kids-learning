@@ -431,6 +431,12 @@ function needs(i) {
 }
 const crumb = () =>
   `<div class="kl-crumb">${button("‹ Today’s plan", () => show(), "")}<span>${p.name === "Explorer" ? "" : esc(p.name)}</span></div>`;
+/* Asks the site for this page again instead of using the device's saved copy. */
+async function refresh() {
+  const files = ["./", ...["app", "topics", "ladder", "logic", "own"].map((f) => f + ".mjs"), "data/topics/index.json"];
+  await Promise.allSettled(files.map((f) => fetch(new URL(f, import.meta.url), { cache: "reload" })));
+  location.reload();
+}
 function opening(i, wait) {
   main.className = "kl-page kl-narrow";
   main.innerHTML = crumb() + panel("<p role=\"status\">Opening…</p>", "kl-center");
@@ -440,8 +446,8 @@ function opening(i, wait) {
       if (mode !== i) return;
       actions = [];
       main.innerHTML = crumb() + panel(
-        "<h1>This page could not open</h1><p>Check the internet, then try again.</p>" +
-          row(button("Try again", () => show(i), main1), button("Today’s plan", () => show(), plain)),
+        `<h1>This page could not open</h1><p>${navigator.onLine === false ? "This device is not on the internet. Connect it, then try again." : "Refresh the page to get the newest copy. Your work is saved."}</p>` +
+          row(button("Refresh the page", refresh, main1), button("Try again", () => show(i), plain), button("Today’s plan", () => show(), plain)),
         "kl-center",
       );
     },
@@ -1221,7 +1227,8 @@ const gap = (sentence, word) =>
     .map((x) => (x.toLowerCase() === word.toLowerCase() ? "____" : x))
     .join("");
 const spelled = () => bank().filter(([, w]) => w.level > 0).length;
-const ladder = () => (p.ladder ??= newLadder(p.grade));
+/* A level that was saved wrongly would open no words, so it starts again from the grade. */
+const ladder = () => (p.ladder?.level >= 1 && p.ladder.jump >= 1 ? p.ladder : (p.ladder = newLadder(p.grade)));
 const clue = ([word, meaning, example]) =>
   meaning || example
     ? `<div class="kl-say">${esc([meaning && meaning[0].toUpperCase() + meaning.slice(1) + ".", example && `“${gap(example, word)}”`].filter(Boolean).join(" "))}</div>`
