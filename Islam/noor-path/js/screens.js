@@ -7,22 +7,36 @@ import * as store from './store.js';
 import * as audio from './audio.js';
 import { say } from './sound.js';
 import { speak, text } from './voice.js';
+import { nextLesson, canReview } from './tajscreens.js';
+import { lessonById, COURSE, LESSONS } from './tajweed.js';
 
 export const go = hash => { if (location.hash === hash) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = hash; };
 const busy = async (view, make) => { view.innerHTML = '<p class="center muted" style="margin-top:30vh">Loading…</p>'; try { return await make(); } catch (e) { console.error(e); view.innerHTML = ''; view.append(h('<div class="card center" style="margin-top:20vh"><p>This needs the internet. Please check the connection.</p></div>'), Object.assign(h('<button class="cta">Try again</button>'), { onclick: () => location.reload() })); return null; } };
 const childName = () => window.KL?.child?.name || store.state().name || '';
 
 // ---------- the path ----------
+/* One lesson a day, always in the same order: review, learn a rule, take its test, read. Tajweed joins in once letters can be read together. */
+function today() {
+  const d = store.day().done, next = nextStep(), rule = nextLesson(), ready = STAGES[1].steps.every(u => isLit(u.id));
+  const read = { id: 'read', title: next ? `Read: ${next.title}` : 'Read a page of the Quran', note: next?.stage.juz || next?.kind === 'surah' ? 'Listen, then read it yourself' : 'The next lantern on your path', done: !!d.read2, to: next ? '#step/' + next.id : '#quran' };
+  if (!ready) return [read];
+  const taught = d.taj || d.tajtest || rule?.id, l = taught && lessonById(taught);
+  return [canReview() && (d.review || !d.taj) && { id: 'review', title: 'Review', note: 'Ten questions on rules you met before', done: !!d.review, to: '#tajweed/test.mix' },
+    l && { id: 'learn', title: `Learn: ${l.title}`, note: 'One new rule, with real ayat', done: !!d.taj, to: '#tajweed/learn.' + l.id },
+    l && { id: 'test', title: 'Take the test', note: '80% to pass', done: !!d.tajtest, to: '#tajweed/test.' + l.id }, read].filter(Boolean);
+}
+function todayCard() {
+  const plan = today(), at = plan.find(x => !x.done), name = childName(), n = plan.filter(x => x.done).length;
+  return el('section', { class: 'today' }, el('div', { class: 'today-h' }, el('span', { class: 'moon', html: HILAL }), el('div', {}, el('h1', { text: name ? `Salaam, ${name}!` : 'Salaam!' }), el('p', { text: at ? (n ? `Today’s lesson: ${n} of ${plan.length} done` : 'Today’s lesson') : 'You finished today’s lesson. MashaAllah!' })),
+    el('button', { class: 'ear', type: 'button', 'aria-label': 'Hear Hilal', html: ICON.spk, onclick: () => say(at ? 'hello' : 'good2') })),
+    el('ol', { class: 'today-l' }, ...plan.map((x, i) => el('li', { class: x.done ? 'done' : x === at ? 'now' : '' }, el('button', { type: 'button', 'data-step': x.id, onclick: () => go(x.to) }, el('span', { class: 'tick', 'aria-hidden': 'true', text: x.done ? '✓' : i + 1 }), el('span', {}, el('b', { text: x.title }), el('small', { text: x.note })))))),
+    el('button', { class: 'cta big', type: 'button', html: ICON.play + `<span>${at ? (n ? 'Go on' : 'Start') : 'Do a little more'}</span>`, onclick: () => go(at ? at.to : nextStep() ? '#step/' + nextStep().id : '#quran') }));
+}
 export function pathScreen(view) {
   const st = store.state(); view.innerHTML = '';
   if (!st.started) return startScreen(view);
-  const next = nextStep(), name = childName();
-  const hello = next ? 'hello' : 'all_lit';
-  const hero = el('button', { class: 'hero', type: 'button', onclick: () => next ? go('#step/' + next.id) : go('#play') },
-    el('span', { class: 'moon', html: HILAL }), el('span', { class: 'hero-t' }, el('b', { text: name ? `Salaam, ${name}!` : 'Salaam!' }), el('span', { text: next ? next.title : 'You lit every lantern' })),
-    next ? glyph(next.c ? '' : next.ar, 'hero-ar') : null, el('span', { class: 'cta big', html: ICON.play + '<span>Play</span>' }));
-  if (next?.c) audio.getIndex().then(i => { hero.querySelector('.hero-ar').textContent = i.surahs[next.c - 1].ar; });
-  view.append(el('div', { class: 'night' }, hero, el('button', { class: 'ear', type: 'button', 'aria-label': 'Hear Hilal', html: ICON.spk, onclick: () => say(hello, next && 'tap_lantern') })));
+  const next = nextStep();
+  view.append(todayCard());
   // The place after this one is always drawn too, so nobody thinks that the path is over.
   const places = STAGES.filter(s => !s.juz), here = places.findIndex(s => s.steps.includes(next));
   places.forEach((s, k) => {
@@ -35,7 +49,6 @@ export function pathScreen(view) {
   const open = canRead();
   view.append(el('section', { class: 'whole-q' }, el('h2', { text: 'The whole Quran' }), el('p', { text: open ? 'Pick any juz. Each lantern is about a page.' : 'After the letters and signs, every juz opens.' }),
     el('div', { class: 'juzgrid' }, ...JUZ.map(s => { const lit = s.steps.filter(u => isLit(u.id)).length; return el('button', { class: 'juz' + (s.steps.includes(next) ? ' now' : '') + (open ? '' : ' shut'), type: 'button', style: { '--c': s.color, '--w': lit / s.steps.length }, onclick: () => open ? go('#juz/' + s.juz) : say('locked') }, el('b', { text: s.title }), el('span', { text: s.about }), el('small', { text: lit ? `${lit} of ${s.steps.length} lit` : `${s.steps.length} lanterns` }), el('i', { class: 'bar' })); }))));
-  requestAnimationFrame(() => { const n = view.querySelector('.stop.now'); if (n && UNITS.indexOf(next) > 5) n.scrollIntoView({ block: 'center' }); });
 }
 
 function road(s, next, k = 0) {
@@ -85,7 +98,7 @@ export async function stepScreen(view, id) {
   const wasLit = isLit(id), home = u.stage.juz ? '#juz/' + u.stage.juz : '#path';
   const again = () => { if (part) { store.state().at[id] = part.at; store.save(); } stepScreen(view, id); };
   play(view, { id, rounds, exit: () => go(home), result: ({ right, total }) => {
-    store.markDone('lesson');
+    store.markDone('lesson'); store.markDone('read2');
     if (part) {
       part.ayat.forEach(n => { store.state().readDone[`${u.c}:${n}`] ||= store.today(); });
       if (part.last) delete store.state().at[id]; else store.state().at[id] = part.next;
@@ -95,7 +108,7 @@ export async function stepScreen(view, id) {
     store.recordUnitScore(id, right, total);
     const lit = isLit(id), n = u.stage.juz ? nextIn(u.stage) || nextStep() : nextStep();
     return { lit, stars: store.stars(id), line: !lit ? 'nearly_lit' : u.kind === 'surah' ? 'surah_done' : wasLit ? 'lit_again' : 'lit', again,
-      note: lit && store.stars(id) < 3 ? 'Come back another day for the next star.' : '', next: !lit ? { label: 'Try again', go: () => stepScreen(view, id) } : n && { label: 'Next lantern', go: () => go('#step/' + n.id) } };
+      note: lit && store.stars(id) < 3 ? 'Come back another day for the next star.' : '', next: !lit ? { label: 'Try again', go: () => stepScreen(view, id) } : n && { label: 'Next lantern', go: () => go('#step/' + n.id) }, more: { label: 'Today', go: () => go('#path') } };
   } });
 }
 
@@ -136,6 +149,9 @@ export async function parentsScreen(view) {
   view.append(rbox, h('<h2>Progress</h2>'));
   STAGES.forEach(s => view.append(h(`<details class="card"><summary><b>${s.title}</b> <span class="muted">${s.about} · ${s.steps.filter(u => isLit(u.id)).length} of ${s.steps.length}</span></summary><table class="t"><tr><th>Step</th><th>Stars</th><th>Right first time</th></tr>${s.steps.map(u => { const r = st.units[u.id]; return `<tr><td>${u.title}</td><td>${starsHTML(store.stars(u.id))}${r?.skipped ? ' <span class="pill pill-soft">started later</span>' : ''}</td><td>${r?.tries ? Math.round(100 * r.right / r.tries) + '%' : '-'}</td></tr>`; }).join('')}</table></details>`)));
 
+  const taj = st.tajweed || {}, pc = x => x?.best == null ? '-' : Math.round(100 * x.best) + '%', weakest = LESSONS.filter(l => taj[l.id]?.miss?.length).map(l => l.title);
+  view.append(h('<h2>Tajweed</h2>'), h(`<div class="card small">${LESSONS.filter(l => taj[l.id]?.passed).length} of ${LESSONS.length} lessons passed. ${weakest.length ? `Needs more practice: ${weakest.slice(0, 5).join('; ')}. The daily review brings these back.` : 'Missed questions are listed here, and the daily review brings them back.'}</div>`));
+  COURSE.forEach((u, i) => view.append(h(`<details class="card"><summary><b>${u.title}</b> <span class="muted">${u.lessons.filter(l => taj[l.id]?.passed).length} of ${u.lessons.length} · unit test ${pc(taj[u.id])}</span></summary><table class="t"><tr><th>Lesson</th><th>Best score</th><th>Tests taken</th></tr>${u.lessons.map(l => `<tr><td>${l.title}</td><td>${pc(taj[l.id])}${taj[l.id]?.passed ? ' ✓' : ''}</td><td>${taj[l.id]?.goes || 0}</td></tr>`).join('')}</table></details>`)));
   view.append(h('<h2>Settings</h2>'));
   const set = h(`<div class="card path">
     <label class="row">Start at: <select class="at">${STAGES.map((s, i) => `<option value="${i}" ${next && s === next.stage ? 'selected' : ''}>${s.title}: ${s.about}</option>`).join('')}</select></label>
