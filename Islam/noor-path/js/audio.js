@@ -72,6 +72,8 @@ export const getTiming = async c => {
   if (!times.has(c)) times.set(c, getIndex().then(i => (i.timed || []).includes(c) ? getJSON(`data/t/${String(c).padStart(3, '0')}.json`) : {}).catch(() => { times.delete(c); return {}; }));
   return times.get(c);
 };
+let course = null;
+export const getTajweed = () => (course ||= getJSON('data/tajweed.json'));
 export const getRules = () => (rules ||= getJSON('data/rules.json'));
 
 // visits: the words in the order he says them. checked: whether the times were measured. If not, they are the times that
@@ -109,6 +111,13 @@ export async function playWords(c, n, { from = 1, to = 0, rate = 1, at } = {}) {
   el.defaultPlaybackRate = el.playbackRate = 1;
   at && at(0, -1);
   return ok !== false;
+}
+// Some letters of a word, from Husary's own recitation, slowed down. a, b: the first and last letter. half: only the first part of the last one.
+export async function playLetters(c, n, k, a, b, half) {
+  stop(); const mine = token, { src, visits } = await wordTimes(c, n), x = visits.findLast(x => x.w === k); if (mine !== token || !x) return false;
+  const l = x.letters || [], start = l.findLast(y => y[0] <= a)?.[1] ?? x.start, next = l.find(y => half ? y[0] >= b : y[0] > b)?.[1];
+  el.defaultPlaybackRate = el.playbackRate = .6; el.preservesPitch = true;
+  const ok = await playRange(src, Math.max(0, start - 30), next ? next + (half ? 80 : -10) : x.end, null); el.defaultPlaybackRate = el.playbackRate = 1; return ok !== false;
 }
 export const playAyah = (c, n, onWord) => playWords(c, n, { at: w => onWord && onWord(w) });
 

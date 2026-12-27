@@ -21,17 +21,17 @@ export function el(tag, props = {}, ...kids) {
   e.append(...kids.flat().filter(x => x != null && x !== false));
   return e;
 }
-const btn = (cls, label, html, onclick) => el('button', { class: cls, type: 'button', 'aria-label': label, html, onclick });
+export const btn = (cls, label, html, onclick) => el('button', { class: cls, type: 'button', 'aria-label': label, html, onclick });
 // The Quran font leaves out the dots of a Yaa that stands alone, so that one letter comes from the other font.
 export const glyph = (t, cls = '') => el('span', { class: 'ar g ' + (/(^|\s)ي(\s|$)/.test(t) ? 'dotted ' : '') + cls, lang: 'ar', dir: 'rtl', text: t });
-const again = (e, cls) => { e.classList.remove(cls); void e.offsetWidth; e.classList.add(cls); };
+export const again = (e, cls) => { e.classList.remove(cls); void e.offsetWidth; e.classList.add(cls); };
 const GOOD = ['good1', 'good2', 'good3'];
 const sample = (a, n) => shuffle(a).slice(0, n);
 const uniq = a => [...new Set(a)];
 export const nameOf = c => (LETTER_NAME[c] || c).replace(/ \(.*/, '');
 
 // Hilal's line, with an ear to hear it again.
-function ask(box, line, repeat, extra) {
+export function ask(box, line, repeat, extra) {
   const head = el('div', { class: 'ask' }, btn('friend', 'Hear it again', HILAL + ICON.spk, () => repeat()), el('p', { text: text(line) }), extra);
   box.append(head);
   head.said = repeat();
@@ -58,7 +58,7 @@ export function nextBtn(go, label = 'Next') {
   b.rest = () => { clearTimeout(b.waking); b.waking = 0; ready = false; b.classList.add('later'); b.setAttribute('aria-label', label + '. Press and hold to skip'); return b; };
   return b;
 }
-const foot = (...x) => el('div', { class: 'foot' }, ...x);
+export const foot = (...x) => el('div', { class: 'foot' }, ...x);
 
 // ---------- words and ayat that light up ----------
 // A Quran word with one span for each letter. marks: [first letter, last letter] to colour, with a colour name.
@@ -75,7 +75,7 @@ export function light(words, first = 1) {
     x.spans.forEach((s, k) => s.classList.toggle('lit', now && k <= letter));
   });
 }
-async function known(words, c, v, first = 1) { for (let i = 0; i < words.length; i++) words[i].dataset.letters = await audio.hasLetters(c, v, first + i) ? '1' : '0'; }
+export async function known(words, c, v, first = 1) { for (let i = 0; i < words.length; i++) words[i].dataset.letters = await audio.hasLetters(c, v, first + i) ? '1' : '0'; }
 const wordOf = async ([c, v, w]) => (await audio.getSurah(c)).v[v - 1].w[w - 1].t;
 const listen = (ref, w, rate) => ({ ref, rate, at: w && light([].concat(w), ref[2]) });
 
@@ -342,7 +342,7 @@ const withAyah = (c, v, draw) => (box, turn) => {
   Promise.all([audio.getSurah(c), audio.getRules()]).then(([s, rules]) => { if (!gone) tidy = draw(s.v[v - 1], rules, box, turn); }, () => toast('Check the internet connection and try again.'));
   return () => { gone = true; tidy?.(); };
 };
-const ayahBox = (words, v, cls = '') => el('div', { class: 'ayah2 ' + cls, dir: 'rtl', lang: 'ar' }, ...words.flatMap(w => [w, ' ']), v ? el('span', { class: 'ar no', text: toArabicNum(v) }) : null);
+export const ayahBox = (words, v, cls = '') => el('div', { class: 'ayah2 ' + cls, dir: 'rtl', lang: 'ar' }, ...words.flatMap(w => [w, ' ']), v ? el('span', { class: 'ar no', text: toArabicNum(v) }) : null);
 
 // range: [first word, last word] for a part of a long ayah
 const partOf = (a, c, v, range) => { const [from, to] = range || [1, a.w.length], ws = a.w.slice(from - 1, to).map(x => word(x.t)); known(ws, c, v, from); return { ws, from, to, no: to === a.w.length ? v : 0 }; };
@@ -410,9 +410,9 @@ export const readAlone = (c, list) => (box, turn) => {
 
 // ---------- tajwid ----------
 // An example is [surah, ayah, word, first letter, last letter, (next word, first letter, last letter)].
-const lastWord = x => x[5] || x[2];
-const phrase = (x, a, color) => { const out = []; for (let k = x[2]; k <= lastWord(x); k++) out.push(word(a.w[k - 1].t, { color, marks: [k === x[2] && [x[3], x[4]], k === x[5] && [x[6], x[7]]].filter(Boolean) })); return out; };
-const letterRow = (r, color) => r.letters ? el('div', { class: 'rowl r-bg-' + color, dir: 'rtl' }, ...[...r.letters].map(c => el('button', { type: 'button', 'aria-label': nameOf(c), onclick: () => say({ ar: c }) }, glyph(c)))) : null;
+export const lastWord = x => x[5] || x[2];
+export const phrase = (x, a, color) => { const out = []; for (let k = x[2]; k <= lastWord(x); k++) out.push(word(a.w[k - 1].t, { color, marks: [k === x[2] && [x[3], x[4]], k === x[5] && [x[6], x[7]]].filter(Boolean) })); return out; };
+export const letterRow = (r, color) => r.letters ? el('div', { class: 'rowl r-bg-' + color, dir: 'rtl' }, ...[...r.letters].map(c => el('button', { type: 'button', 'aria-label': nameOf(c), onclick: () => say({ ar: c }) }, glyph(c)))) : null;
 
 export const learnRule = (r, list) => (box, turn) => {
   let i = 0, gone = false; const card = el('button', { class: 'build phrase', type: 'button', 'aria-label': 'Hear it again' }), dots = el('div', { class: 'dots2' }), go = nextBtn(() => { if (++i < list.length) show(true); else turn.next(); });

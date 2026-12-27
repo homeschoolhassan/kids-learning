@@ -31,9 +31,10 @@ export function play(view, { id, rounds, exit, result }) {
   async function end() {
     const r = result({ right, total }) || {};
     box.append(el('div', { class: 'end2' }, lantern(r.lit !== false), el('div', { class: 'stars3', 'aria-label': (r.stars ?? 0) + ' of 3 stars', html: r.stars == null ? '' : [0, 1, 2].map(i => `<i class="${i < r.stars ? 'on' : ''}">★</i>`).join('') }),
-      el('h1', { text: text(r.line) }), r.note && el('p', { text: r.note }),
-      el('div', { class: 'endrow' }, el('button', { class: 'pillb', type: 'button', onclick: () => { at = right = total = 0; scored.clear(); if (r.again) r.again(); else show(); } }, 'Play again'),
-        el('button', { class: 'cta', type: 'button', onclick: () => r.next ? r.next.go() : (leave(), exit()) }, r.next ? r.next.label : 'Back to the path'))));
+      el('h1', { text: text(r.line) }), r.note && el('p', { text: r.note }), r.extra,
+      el('div', { class: 'endrow' }, el('button', { class: 'pillb', type: 'button', onclick: () => { at = right = total = 0; scored.clear(); if (r.again) r.again(); else show(); } }, r.againLabel || 'Play again'),
+        r.more && el('button', { class: 'pillb', type: 'button', onclick: r.more.go }, r.more.label),
+        el('button', { class: 'cta', type: 'button', onclick: () => r.next ? r.next.go() : (leave(), exit()) }, r.next ? r.next.label : r.back || 'Back to the path'))));
     if (r.lit !== false) { fx('win'); confetti(); }
     // The finger that finished the last game must not press these.
     const row = box.querySelector('.endrow'); row.inert = true; setTimeout(() => { row.inert = false; }, 900);
