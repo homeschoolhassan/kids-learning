@@ -38,3 +38,19 @@ body.reading{background:#FBF6EA}body.reading #top,body.reading #tabs{display:non
 .pgs{display:inline-flex;align-items:center;gap:4px}.pnum{width:74px;height:52px;text-align:center;border:1px solid var(--line-2);border-radius:14px;background:var(--card);font:inherit;font-weight:750}
 @media (max-width:620px){.rbar:has(.pgs) .rt{display:none}.rbar:has(.pgs){justify-content:space-between}.qb{min-width:46px;height:48px}.keys,.lkeys{gap:6px}.keys .main{width:64px;height:56px}.rt b{font-size:16px}.rt .ar{display:none}.qb.wide{padding:0 10px}.qa{padding:2px 8px 4px}.ltile{min-width:58px}.ltile .g{font-size:36px}.rbar{gap:5px}.pnum{width:56px}.pgs .qb{min-width:40px}.pgs{gap:2px}}
 @media (max-height:640px){.ltile .g{font-size:34px;line-height:1.6}.ltile small{font-size:12px}.where{font-size:14px;margin-bottom:2px}.qa{line-height:2}.lnote{min-height:32px;margin-bottom:4px}.keys .main{height:52px}}
+
+/* English letters under each word of the ayah being read */
+.qa.here .wd[data-en]{display:inline-block;text-align:center;line-height:1.9}
+.qa.here .wd[data-en]::after{content:attr(data-en);display:block;direction:ltr;font:700 clamp(15px,.44em,24px)/1.3 Nunito,"Segoe UI",sans-serif;color:#3b5b86;padding-bottom:6px}
+.noen .qa.here .wd::after,.noen.qtext .wd::after,.hidden2 .wd:not(.peek):not(.now)::after{content:none!important}
+/* The word panel: letters in the pieces they are said in */
+.wline{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 14px;font-size:18px;margin-bottom:6px}.wline .en{font-size:25px;letter-spacing:.01em}.wline span{color:var(--ink-2)}
+.lrow{gap:12px;align-items:stretch}
+.piece{flex:none;display:grid;grid-template-rows:1fr auto;gap:6px;background:#F3EAD6;border-radius:22px;padding:6px}
+.ptiles{display:flex;gap:5px;justify-content:center}.piece .ltile{min-width:62px;border-radius:16px;padding:0 6px 5px}.piece .ltile .g{line-height:1.7}
+.ltile .en{font-size:18px;line-height:1.2;direction:ltr}.ltile.k-quiet{opacity:.55}.ltile.k-quiet .en,.ltile.k-long .en{font-size:14px;color:var(--ink-2)}.ltile.k-twice{border-style:dashed}
+.piece-b{display:flex;align-items:center;justify-content:center;gap:7px;direction:ltr;min-height:44px;border:0;border-radius:16px;background:var(--blue,#2F6FC4);color:#fff;font-weight:800;font-size:20px;cursor:pointer;touch-action:manipulation;padding:2px 14px}.piece-b svg{width:20px;height:20px;fill:currentColor}
+.piece-b.on{background:#C24E00;transform:scale(1.04)}
+.why{margin:0;max-width:62ch;text-align:center}.why-b{min-width:44px;height:44px}.sout{background:#FFE9A8}
+@media (max-width:620px){.piece .ltile{min-width:50px}.lrow{gap:8px}.wline{font-size:16px}.wline .en{font-size:21px}.sout{font-size:14px}}
+@media (max-height:640px){.ltile small{display:none}.piece-b{min-height:38px;font-size:17px}}

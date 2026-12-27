@@ -43,6 +43,8 @@ The app never judges a child's reading. The child records, then hears both readi
 
 `timed` in `data/index.json` lists the surahs that have such a file. In every other surah the whole ayah lights up, because its word times have not been checked against the recording. The same goes for a single ayah that is not in its surah's file. Add a surah to the list when you add its file.
 
+Tapping a word opens it in pieces: نَسۡتَعِينُ is nas, ta, ᶜeen. `js/say.js` works out the pieces and the English letters from the marks of the mushaf; it was compared with Quran.com's transliteration for all 77,429 words. The pieces are cut from Quran.com's word-by-word recitation, where each word is said slowly by itself (audio.qurancdn.com). `data/w/NNN.json` has each word's meaning (Quran.com) and the times of the cuts, measured with the same speech model. A word with no cuts yet (-1) uses Husary's own letter times. `data/w-words.py`, `w.mjs`, `w.py` and `w-pack.py` make the files, in that order.
+
 `js/portions.js` cuts the juz before Juz Amma into lanterns. A long ayah is read in parts, cut at the mushaf's own pause marks where there are any.
 
 ## The tutor's voice

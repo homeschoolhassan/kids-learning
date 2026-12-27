@@ -4,11 +4,12 @@ import { el, glyph, nameOf } from './games.js';
 import { h, ICON, HILAL, stopAll, toast, unitPills } from './ui.js';
 import * as audio from './audio.js';
 import * as store from './store.js';
-import { analyse } from './arabic.js';
+import { analyse, WASL } from './arabic.js';
 import { startRec, stopRec, canRecord, toArabicNum } from './reader.js';
 import { unitById, isLit } from './path.js';
 import { text } from './voice.js';
 import { say } from './sound.js';
+import { sounds, pieces, spell, wordInfo } from './say.js';
 
 const PAGES = 604, BISMILLAH = [1, 1];
 const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
@@ -72,6 +73,21 @@ function wordSpan(w, k) {
   return Object.assign(el('span', { class: 'wd', 'data-k': k, role: 'button', tabindex: 0 }, ...spans), { units, spans, t: w.t });
 }
 
+// ---------- why a letter sounds the way it does ----------
+const TIP = { 'ع': 't_ayn', 'ح': 't_hha', 'خ': 't_kha', 'غ': 't_ghayn', 'ق': 't_qaf', 'ص': 't_sad', 'ض': 't_dad', 'ط': 't_tah', 'ظ': 't_zah', 'ث': 't_tha', 'ذ': 't_dhal', 'ء': 't_hamza', 'أ': 't_hamza', 'إ': 't_hamza', 'ؤ': 't_hamza', 'ئ': 't_hamza' };
+const label = i => i.kind === 'quiet' ? 'quiet' : i.kind === 'long' ? 'long' : i.kind === 'open' ? i.own : i.kind === 'name' ? i.en : i.en.slice(0, i.hold ? i.c.length : undefined);
+function why(i, p) {
+  const name = nameOf(i.b), q = t => `“${t}”`, at = p.items.indexOf(i), before = p.items.slice(0, at).map(x => x.en).join(''), first = !p.items.slice(0, at).some(x => x.kind === 'open'), tip = TIP[i.b] ? [TIP[i.b]] : [];
+  if (i.b === WASL) return { words: i.v ? `Alif: ${q(i.v)}.` : 'Alif.', lines: ['w_wasl'] };
+  if (i.kind === 'quiet') return { words: `${name}.`, lines: [i.held ? 'w_stop' : 'w_quiet'] };
+  if (i.kind === 'name') return { words: `${name}: ${q(i.en)}.`, lines: ['w_name'] };
+  if (i.kind === 'long') return { words: `${q(p.en)}.`, lines: ['w_long'] };
+  if (i.kind === 'twice') return { words: `${q(before)} and ${name} make ${q(before + i.c)}.`, lines: ['w_twice', ...tip] };
+  if (i.kind === 'close') return first ? { words: `${name}: ${q(i.c)}.`, lines: ['w_onset', ...tip] } : { words: `${q(before)} and ${q(i.c)} make ${q(before + i.c)}.`, lines: [i.cut ? 'w_stop' : 'w_close', ...tip] };
+  const sign = { a: 'fatha', i: 'kasra', u: 'damma' }[i.v];
+  return { words: `${name} with ${i.tan ? 'two ' + sign + 's' : sign}: ${q(i.own)}.`, lines: [...(i.tan ? ['w_tan'] : i.long && !i.far ? ['w_small'] : []), ...tip] };
+}
+
 // ---------- the panel ----------
 // One panel for both pages. page: { idx, find(c, v) -> the ayah's words on the screen, next(c, v, step) -> [c, v] or null, show(c, v), root }
 function panel(page) {
@@ -125,20 +141,53 @@ function panel(page) {
     }
     if (my === turn) { playing = false; clear(); paint(); }
   }
-  // A word: he reads it, and its letters open below with what to do on each.
-  function pickWord(nc, nv, k) {
+  // A word: he reads it, and it opens below in the pieces a child can say: nas, ta, ᶜeen. Each letter and each piece can be heard.
+  async function pickWord(nc, nv, k) {
     quiet(); if (nc !== c || nv !== v) choose(nc, nv, false);
     const x = ws().find(x => +x.dataset.k === k); if (!x) return;
     word = k; root.querySelectorAll('.wd.sel').forEach(e => e.classList.remove('sel')); x.classList.add('sel');
-    const total = page.count(c, v), tiles = x.units.map((u, i) => { const code = x.spans[i].dataset.r, t = el('button', { class: 'ltile', type: 'button', onclick: () => { tiles.forEach(e => e.classList.toggle('on', e === t)); explain(u, code); } }, glyph(u.s, code ? 't-' + code : ''), el('small', { text: nameOf(u.b) })); return t; });
+    const mine2 = turn, total = page.count(c, v), info = await wordInfo(c, v, k); if (gone || mine2 !== turn || word !== k) return;
+    const items = sounds(x.t, { start: true, stop: k === total }), list = pieces(items), cut = info.cut?.at.length === items.length ? info.cut : null;
+    const said = items.filter(i => i.kind !== 'quiet'), after = i => { const n = said[said.indexOf(i) + 1]; return n ? cut.at[items.indexOf(n)] : cut.end; }, from = i => cut.at[items.indexOf(i)];
+    // Where a slow recording has not been cut yet, the sounds come from Husary's recitation.
+    const lets = s => ({ lets: [c, v, k, s[0].u, s.at(-1).u, s.at(-1).kind === 'twice'] });
+    const whole = p => { const s = p.items.filter(i => i.kind !== 'quiet'); return !s.length ? null : !cut ? lets(s) : { cut: cut.ref, from: from(s[0]), to: after(s.at(-1)) }; };
+    const tiles = [], buttons = [], on = (t, p) => { tiles.forEach(e => e.el.classList.toggle('on', e.el === t)); buttons.forEach((b, i) => b.classList.toggle('on', i === p)); };
+    const byWord = () => ({ ref: [c, v, k], rate: .6 });
+    // One letter: its own sound. A letter with no vowel cannot be said alone, so it is said with the piece it belongs to.
+    const letterSound = (i, p) => {
+      if (i.kind === 'quiet') return null;
+      if (i.kind === 'open' || i.kind === 'name') return !cut ? lets([i]) : { cut: cut.ref, from: from(i), to: after(i) };
+      const s = p.items.filter(y => y.kind !== 'quiet'); return !cut ? lets([s[0], i]) : { cut: cut.ref, from: from(s[0]), to: after(i) };
+    };
     const note = el('div', { class: 'lnote' });
-    const explain = (u, code) => { note.innerHTML = ''; note.append(el('b', { text: u ? nameOf(u.b) : '' })); if (u) note.append(h(`<span class="row" style="gap:6px">${unitPills(u)}</span>`)); if (code && RULE[code]) chip(code); };
     const chip = code => { const [t, id] = RULE[code], known = isLit(id); note.append(el(known ? 'a' : 'span', { class: 'rchip t-' + code, href: known ? '#step/' + id : null, text: t })); };
+    const codeOf = i => x.spans[i.u]?.dataset.r;
+    const explain = (i, p) => {
+      const { words, lines } = why(i, p); note.innerHTML = '';
+      note.append(el('p', { class: 'why' }, el('b', { text: words }), ' ', lines.map(text).join(' '))); if (lines.length) note.append(pic(ICON.spk, 'Hear why', () => { quiet(); say(...lines); }, 'why-b'));
+      const code = codeOf(i); if (code && RULE[code]) chip(code);
+    };
+    const groups = list.map((p, n) => {
+      const row = p.items.map(i => {
+        const code = codeOf(i), t = el('button', { class: 'ltile k-' + i.kind, type: 'button', 'data-u': i.u, 'aria-label': `${nameOf(i.b)}, ${i.own || i.en || i.kind}`, onclick: () => { quiet(); on(t, n); explain(i, p); const s = letterSound(i, p); if (s) say(s); } },
+          glyph(i.s, code ? 't-' + code : ''), el('b', { class: 'en', text: label(i) }), el('small', { text: nameOf(i.b) }));
+        tiles.push({ el: t, u: i.u }); return t;
+      });
+      const b = el('button', { class: 'piece-b', type: 'button', 'aria-label': 'Hear ' + p.en, onclick: () => { quiet(); on(null, n); say(whole(p) || byWord()); } }, h(ICON.spk), el('span', { text: p.en })); buttons.push(b);
+      return el('div', { class: 'piece' }, el('div', { class: 'ptiles' }, ...row), b);
+    });
     const codes = [...new Set(x.spans.map(s => s.dataset.r).filter(r => r && RULE[r]))]; codes.forEach(chip);
-    if (!codes.length) note.append(el('span', { text: 'Tap a letter to see its name and sign.' }));
-    const hear = rate => { quiet(); const my = turn; audio.playWords(c, v, { from: k, to: k, rate, at: (w, l) => { if (my !== turn) return; const lit = w === -1 ? k : w; light(ws())(lit, l); tiles.forEach((t, i) => t.classList.toggle('lit', lit === k && i <= l)); } }); };
-    letters.replaceChildren(el('div', { class: 'lrow', dir: 'rtl' }, ...tiles), note, el('div', { class: 'lkeys' },
-      pic(I.prev, 'Word before', () => pickWord(c, v, k - 1), k > 1 ? '' : 'off'), pic('🐢', 'Slowly', () => hear(.6), 'wide'), pic(ICON.spk, 'Hear the word', () => hear(1), 'wide hearw'), pic(I.next, 'Next word', () => pickWord(c, v, k + 1), k < total ? '' : 'off'),
+    if (!codes.length) note.append(el('span', { text: 'Tap a letter, or tap the sound under it.' }));
+    const hear = rate => { quiet(); on(null, -1); const my = turn; audio.playWords(c, v, { from: k, to: k, rate, at: (w, l) => { if (my !== turn) return; const lit = w === -1 ? k : w; light(ws())(lit, l); tiles.forEach(t => t.el.classList.toggle('lit', lit === k && t.u <= l)); } }); };
+    // Piece by piece, and then the whole word.
+    const soundOut = async () => {
+      quiet(); const my = turn;
+      for (let n = 0; n < list.length; n++) { on(null, n); if (!await say(whole(list[n]), { wait: 550 }) || my !== turn) return; }
+      on(null, -1); buttons.forEach(b => b.classList.add('on')); await say(cut ? { cut: cut.ref, from: 0, to: 1e6 } : byWord()); if (my === turn) on(null, -1);
+    };
+    letters.replaceChildren(el('div', { class: 'wline' }, el('b', { class: 'en', text: list.map(p => p.en).join('·') }), info.means && el('span', { text: `means “${info.means}”` })), el('div', { class: 'lrow', dir: 'rtl' }, ...groups), note, el('div', { class: 'lkeys' },
+      pic(I.prev, 'Word before', () => pickWord(c, v, k - 1), k > 1 ? '' : 'off'), pic('🐢', 'Slowly', () => hear(.6), 'wide'), pic(ICON.spk, 'Hear the word', () => hear(1), 'wide hearw'), pic('<span>Sound it out</span>', 'Say it piece by piece', soundOut, 'wide sout'), pic(I.next, 'Next word', () => pickWord(c, v, k + 1), k < total ? '' : 'off'),
       pic(ICON.close, 'Close the letters', () => { quiet(); letters.hidden = true; box.classList.remove('open'); x.classList.remove('sel'); word = 0; })));
     letters.hidden = false; box.classList.add('open'); page.reveal(x); hear(q.slow ? .6 : 1);
   }
@@ -163,9 +212,11 @@ function topBar(view, title, ar, root, { onBook, extra, redraw }) {
   const look = el('div', { class: 'looks', hidden: true },
     el('div', { class: 'row' }, el('b', { text: 'Text size' }), pic('A', 'Smaller', () => size(-.15)), pic('<b style="font-size:26px">A</b>', 'Bigger', () => size(.15))),
     el('label', { class: 'row' }, Object.assign(el('input', { type: 'checkbox', onchange: e => { st.settings.tajweed = e.target.checked; store.save(); root.classList.toggle('notaj', !e.target.checked); } }), { checked: st.settings.tajweed }), el('b', { text: 'Tajwid colours' })),
+    el('label', { class: 'row' }, Object.assign(el('input', { type: 'checkbox', onchange: e => { q.en = e.target.checked; store.save(); root.classList.toggle('noen', !q.en); } }), { checked: q.en !== false }), el('b', { text: 'English letters under the ayah' })),
+    el('p', { class: 'small muted', text: 'A dot under a letter (ḥ ṣ ḍ ṭ ẓ) means a strong or heavy sound. ᶜ is Ayn. aa, ee and oo are long.' }),
     el('div', { class: 'key2' }, ...['g', 'ik', 'ig', 'iw', 'iql', 'q', 'mo', 'mn', 'mp', 'm2', 'l'].map(k => el('span', { class: 'rchip t-' + k, text: RULE[k][0] }))));
   const size = d => { q.size = clamp(Math.round((q.size + d) * 100) / 100, .7, 1.9); store.save(); root.style.setProperty('--z', q.size); redraw?.(); };
-  root.classList.toggle('notaj', !st.settings.tajweed); root.style.setProperty('--z', q.size);
+  root.classList.toggle('notaj', !st.settings.tajweed); root.classList.toggle('noen', q.en === false); root.style.setProperty('--z', q.size);
   const hide = pic(I.eye, 'Hide the words and read from memory', () => { const on = root.classList.toggle('hidden2'); hide.classList.toggle('on', on); root.querySelectorAll('.peek').forEach(e => e.classList.remove('peek')); if (on) toast('Read from memory. Tap a word to see it.'); }, 'tog');
   view.append(el('div', { class: 'rbar' }, pic(ICON.close, 'All surahs', () => go('')), el('div', { class: 'rt' }, el('b', { text: title }), el('span', { class: 'ar', text: ar })), extra, hide, pic(I.book, 'Change between ayat and Mushaf page', onBook, 'bk'), pic(I.look, 'Size and colours', () => { look.hidden = !look.hidden; })), look);
 }
@@ -182,7 +233,7 @@ async function reader(view, idx, c, v) {
   const root = el('div', { class: 'qtext', dir: 'rtl', lang: 'ar' }), blocks = new Map();
   topBar(view, `${c}. ${meta.en}`, meta.ar, root, { onBook: () => go('/p' + s.v[p.at[1] - 1].p) });
   if (meta.bis) root.append(el('div', { class: 'ar bis', text: bismillah((await audio.getSurah(1)).v[0].w) }));
-  const fill = b => { if (b.words) return b.words; const a = s.v[b.v - 1]; b.words = a.w.map((w, i) => { const x = wordSpan(w, i + 1); x.dataset.c = c; x.dataset.v = b.v; return x; }); b.replaceChildren(...b.words.flatMap(x => [x, ' ']), el('button', { class: 'ar no', type: 'button', 'data-c': c, 'data-v': b.v, 'aria-label': 'Listen to ayah ' + b.v, text: toArabicNum(b.v) })); b.classList.add('full'); return b.words; };
+  const fill = b => { if (b.words) return b.words; const a = s.v[b.v - 1]; b.words = a.w.map((w, i) => { const x = wordSpan(w, i + 1); x.dataset.en = spell(w.t, { start: !i, stop: i === a.w.length - 1 }); x.dataset.c = c; x.dataset.v = b.v; return x; }); b.replaceChildren(...b.words.flatMap(x => [x, ' ']), el('button', { class: 'ar no', type: 'button', 'data-c': c, 'data-v': b.v, 'aria-label': 'Listen to ayah ' + b.v, text: toArabicNum(b.v) })); b.classList.add('full'); return b.words; };
   // A long surah has thousands of words. Each ayah is plain text until it comes near the screen.
   const seen = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { fill(x.target); seen.unobserve(x.target); } }), { rootMargin: '900px' });
   s.v.forEach(a => { const b = Object.assign(el('div', { class: 'ar qa' + (st.readDone[`${c}:${a.n}`] ? ' done' : ''), text: a.w.map(w => w.t).join(' ') }), { v: a.n }); blocks.set(a.n, b); root.append(b); seen.observe(b); });

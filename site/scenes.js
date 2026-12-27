@@ -3,7 +3,7 @@
    The first part is the place: meadow, field (a meadow with no sun), sky, pond, room, class, night, plain. Then come the things in it, back to front:
      name x,y size = label ~move     name is one of THINGS below, or any emoji. x,y is its middle, on a page of 640 by 360.
                                      move is float, wiggle, pop or grow. All are optional.
-     girl|boy x,y size mood arm      a child. mood: happy sad worried calm cross oops. arm: down up point out heart book
+     girl|boy|owen|maya|tess|leo|zara|teacher|mama|baba|nana x,y size mood arm      a person. mood: happy sad worried calm cross oops. arm: down up point out heart book
      > x,y x,y                       an arrow
      o x,y size                      a round window, for something seen close up
      "Words x,y size                 words on the picture. "say x,y 60 = Words" is a speech bubble with its tail 60 to the right   */
@@ -18,6 +18,8 @@ window.Scene = (() => {
     field: '<rect width="640" height="360" fill="#cfeafb"/>' + hills('#a9d98b', '#86c56b'),
     room: '<rect width="640" height="360" fill="#fde9cf"/><rect y="280" width="640" height="80" fill="#d9a878"/><rect x="450" y="50" width="130" height="110" rx="6" fill="#bfe3fa" stroke="#fff" stroke-width="10"/><path d="M515 50v110M450 105h130" stroke="#fff" stroke-width="6"/>',
     class: '<rect width="640" height="360" fill="#e6f0fa"/><rect y="285" width="640" height="75" fill="#c99e6f"/><rect x="190" y="30" width="260" height="118" rx="6" fill="#2f6b57" stroke="#b98652" stroke-width="9"/><g fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"><path d="M220 66h70M220 92h110M220 118h84"/><circle cx="395" cy="90" r="24"/></g><g><rect x="30" y="50" width="100" height="74" fill="#fff" stroke="#d6dfeb" stroke-width="3"/><path d="M42 112l26-36 18 22 12-14 20 28z" fill="#86c56b"/><circle cx="108" cy="68" r="8" fill="#ffd75e"/></g>',
+    yard: '<rect width="640" height="360" fill="#cfeafb"/><circle cx="70" cy="56" r="28" fill="#ffd75e"/><path d="M0 200h640v160H0z" fill="#9bd07c"/><g stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M0 172h640M0 198h640"/><path d="M30 150v66M110 150v66M190 150v66M270 150v66M350 150v66M430 150v66M510 150v66M590 150v66"/></g>',
+    stage: '<rect width="640" height="360" fill="#3a2350"/><path d="M320 0L130 360h380z" fill="#fff3c4" fill-opacity=".35"/><path d="M0 285h640v75H0z" fill="#b9804f"/><path d="M0 0h110q14 150-34 290H0zM640 0H530q-14 150 34 290h76z" fill="#c23a4b"/><path d="M0 0h640v44q-40 26-80 0t-80 0-80 0-80 0-80 0-80 0-80 0-80 0z" fill="#a82c3d"/>',
     night: '<rect width="640" height="360" fill="#22305f"/><g fill="#ffe9a8"><circle cx="80" cy="60" r="3"/><circle cx="200" cy="110" r="3"/><circle cx="330" cy="50" r="3"/><circle cx="430" cy="130" r="3"/><circle cx="590" cy="150" r="3"/></g>' + hills('#33467f', '#2a3a6c'),
   };
   /* Each thing is drawn in a box of 100 by 100. */
@@ -33,6 +35,10 @@ window.Scene = (() => {
     shelf: '<path d="M4 8h92v72H4z" fill="#c98d55" ' + line + '/><path d="M10 14h80v26H10zM10 46h80v28H10z" fill="#8a5a31"/><g ' + line + '><path d="M14 18h9v22h-9z" fill="#e0662b"/><path d="M24 22h8v18h-8z" fill="#1e63d6"/><path d="M34 17h10v23H34z" fill="#2a8f4c"/><path d="M60 20h9v20h-9z" fill="#ffc43d"/><path d="M16 50h10v24H16z" fill="#8a46b4"/><path d="M28 54h9v20h-9z" fill="#ffc43d"/><path d="M58 50h9v24h-9z" fill="#c23a6b"/><path d="M69 53h9v21h-9z" fill="#1e63d6"/></g><path d="M8 80v14M92 80v14" ' + line + '/>',
     dragon: '<rect x="2" y="14" width="96" height="72" rx="4" fill="#fff" ' + line + '/><path d="M14 64q10-22 26-14 8-20 20-10l10-4-4 10q0 12-14 16-20 8-26-4-6 12-12 6z" fill="#7cc79a" stroke="#2c7a55" stroke-width="2"/><circle cx="60" cy="44" r="2.500"/><path d="M36 48l4-10 5 8 5-9 4 8" fill="none" stroke="#2c7a55" stroke-width="2"/>',
     dragonfire: '', magnifier: '<circle cx="42" cy="42" r="30" fill="#dff1fb" fill-opacity=".6" stroke="' + INK + '" stroke-width="6"/><path d="M64 64l28 28" stroke="#c98d55" stroke-width="11" stroke-linecap="round"/>',
+    gate: '<g fill="none" stroke="#4b5568" stroke-width="5" stroke-linecap="round"><path d="M6 98V8M94 98V8M50 92V10M20 92V16M35 92V12M65 92V12M80 92V16M6 24h88M6 80h88"/></g><rect x="40" y="46" width="20" height="17" rx="3" fill="#ffc43d" ' + line + '/><path d="M44 46v-6a6 6 0 0 1 12 0v6" fill="none" ' + line + '/>',
+    swing: '<path d="M14 98L30 6h40l16 92M30 6l-6 92M70 6l6 92" fill="none" stroke="#c0562f" stroke-width="5" stroke-linecap="round"/><path d="M40 8v58M60 8v58" stroke="#6b7280" stroke-width="2.500"/><rect x="34" y="64" width="32" height="7" rx="3" fill="#1e63d6" ' + line + '/>',
+    vase: '<path d="M36 8h28c0 12-8 14-4 24 6 12 20 20 20 38 0 14-10 24-30 24S20 84 20 70c0-18 14-26 20-38 4-10-4-12-4-24z" fill="#5d95e6" ' + line + '/><path d="M22 64q28 14 56 0" fill="none" stroke="#fff" stroke-width="4"/>',
+    broken: '<g fill="#5d95e6" ' + line + '><path d="M4 92l10-26 20 12-6 16zM36 94l6-30 18 6 4 24zM68 92l4-22 20 4 4 20zM22 62l14-14 10 14z"/></g>',
     roots: '<path d="M-260-14h640v180h-640z" fill="#a9744a"/><path d="M50-12C50 14 48 40 50 88M50 0C38 24 22 34 8 66M50 4c12 22 30 28 42 60M49 34C40 52 32 60 26 84M51 36c10 16 16 26 20 46" fill="none" stroke="#f4e3c3" stroke-width="6" stroke-linecap="round"/>',
   };
   /* Base ten blocks: ten loose ones, a stick of ten, ten sticks and a hundred. */
@@ -52,7 +58,9 @@ window.Scene = (() => {
     cross: ['', 'M42 62h16', 'M35 38l10 5M65 38l-10 5'],
     oops: ['', 'M46 61a4 4 0 1 0 8 0 4 4 0 1 0-8 0', 'M35 38q4-3 8 0M57 38q4-3 8 0'],
   };
-  const LOOK = { girl: { skin: '#a9714b', top: '#e0567f', legs: '#5a4fc4' }, boy: { skin: '#a9714b', top: '#1e8f8a', legs: '#33467f', hair: '#1f1512' }, owen: { skin: '#f0c7a0', top: '#f0a63a', legs: '#3c6db0', hair: '#c96f2c' }, teacher: { skin: '#e2b088', top: '#4d6fa8', legs: '#444f66', hair: '#5a4636', beard: true } };
+  /* scarf: a hijab of that colour. long: long hair. */
+  const LOOK = { girl: { skin: '#a9714b', top: '#e0567f', legs: '#5a4fc4', scarf: '#ffc43d' }, mama: { skin: '#a9714b', top: '#2a8f8a', legs: '#2a8f8a', scarf: '#c9b6f2' }, nana: { skin: '#a9714b', top: '#7a5aa8', legs: '#7a5aa8', scarf: '#f3ead6', glasses: true }, baba: { skin: '#a9714b', top: '#f3ead6', legs: '#5f6b86', hair: '#1f1512', beard: true },
+    maya: { skin: '#d9a37a', top: '#37a06b', legs: '#33467f', hair: '#3a2417', long: true }, tess: { skin: '#f0c7a0', top: '#6b57c9', legs: '#3b3f5c', hair: '#d9a441', long: true }, leo: { skin: '#c98f66', top: '#d1493f', legs: '#2f3b57', hair: '#2a1a12' }, zara: { skin: '#8a5a3c', top: '#f0a63a', legs: '#2f6b57', scarf: '#37a06b' }, boy: { skin: '#a9714b', top: '#1e8f8a', legs: '#33467f', hair: '#1f1512' }, owen: { skin: '#f0c7a0', top: '#f0a63a', legs: '#3c6db0', hair: '#c96f2c' }, teacher: { skin: '#e2b088', top: '#4d6fa8', legs: '#444f66', hair: '#5a4636', beard: true } };
   function person(who, mood, arm) {
     const c = LOOK[who], m = MOOD[mood] || MOOD.happy, skin = c.skin, sleeve = d => `<path d="${d}" fill="none" stroke="${INK}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c.top}" stroke-width="10.500" stroke-linecap="round" stroke-linejoin="round"/>`;
     const hand = (x, y) => `<circle cx="${x}" cy="${y}" r="6.500" fill="${skin}" ${line}/>`;
@@ -63,12 +71,12 @@ window.Scene = (() => {
       out: [sleeve('M29 90L8 108') + hand(3, 104), sleeve('M71 90L92 108') + hand(97, 104)],
       heart: [sleeve('M29 90L20 126') + hand(19, 133), sleeve('M71 90L78 112 56 102') + hand(50, 100)],
     }, a = A[arm] || A.down;
-    const girl = who === 'girl';
+    const girl = !!c.scarf;
     return `<path d="M38 130v48M62 130v48" stroke="${INK}" stroke-width="17" stroke-linecap="round"/><path d="M38 130v48M62 130v48" stroke="${c.legs}" stroke-width="12" stroke-linecap="round"/><path d="M26 187h20M56 187h20" stroke="${INK}" stroke-width="10" stroke-linecap="round"/>
       ${a[0]}${a[1].includes('56 102') ? '' : a[1]}<path d="${girl ? 'M32 78h36l12 74H20z' : 'M30 78h40l4 60H26z'}" fill="${c.top}" ${line}/>${a[1].includes('56 102') ? a[1] : ''}
-      ${girl ? `<path d="M50 10C24 10 17 32 20 54c2 16 2 24-1 32 16 10 46 10 62 0-3-8-3-16-1-32 3-22-4-44-30-44z" fill="#ffc43d" ${line}/><ellipse cx="50" cy="49" rx="22" ry="23" fill="${skin}" ${line}/><path d="M30 38q20-14 40 0" fill="none" stroke="#e09c12" stroke-width="3"/>`
-        : `<circle cx="24" cy="51" r="5" fill="${skin}" ${line}/><circle cx="76" cy="51" r="5" fill="${skin}" ${line}/><circle cx="50" cy="47" r="27" fill="${skin}" ${line}/><path d="M23 45C20 18 40 14 52 14s30 6 25 31c-4-10-9-14-14-14-12 4-24 2-32 1-4 3-6 7-8 13z" fill="${c.hair}" ${line}/>`}
-      ${c.beard ? `<path d="M25 56q4 20 25 20t25-20q-8 8-15 1-10-4-20 0-7 7-15-1z" fill="${c.hair}"/>` : ''}
+      ${girl ? `<path d="M50 10C24 10 17 32 20 54c2 16 2 24-1 32 16 10 46 10 62 0-3-8-3-16-1-32 3-22-4-44-30-44z" fill="${c.scarf}" ${line}/><ellipse cx="50" cy="49" rx="22" ry="23" fill="${skin}" ${line}/><path d="M30 38q20-14 40 0" fill="none" stroke="#16243f" stroke-opacity=".25" stroke-width="3"/>`
+        : `${c.long ? `<path d="M50 12C22 12 16 36 18 60c1 14 0 22-4 30 12 5 60 5 72 0-4-8-5-16-4-30 2-24-4-48-32-48z" fill="${c.hair}" ${line}/>` : ''}<circle cx="24" cy="51" r="5" fill="${skin}" ${line}/><circle cx="76" cy="51" r="5" fill="${skin}" ${line}/><circle cx="50" cy="47" r="27" fill="${skin}" ${line}/><path d="M23 45C20 18 40 14 52 14s30 6 25 31c-4-10-9-14-14-14-12 4-24 2-32 1-4 3-6 7-8 13z" fill="${c.hair}" ${line}/>`}
+      ${c.glasses ? `<g fill="#fff" fill-opacity=".35" stroke="${INK}" stroke-width="2.500"><circle cx="40" cy="48" r="8"/><circle cx="60" cy="48" r="8"/><path d="M48 48h4"/></g>` : ''}${c.beard ? `<path d="M25 56q4 20 25 20t25-20q-8 8-15 1-10-4-20 0-7 7-15-1z" fill="${c.hair}"/>` : ''}
       ${m[0] ? '' : '<circle cx="40" cy="48" r="3.200" fill="#16243f"/><circle cx="60" cy="48" r="3.200" fill="#16243f"/>'}<path d="${m[0]}${m[1]}${m[2]}" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>${mood === 'worried' || mood === 'sad' || mood === 'cross' ? '' : '<g fill="#e0567f" fill-opacity=".35"><circle cx="34" cy="56" r="4.500"/><circle cx="66" cy="56" r="4.500"/></g>'}`;
   }
 
