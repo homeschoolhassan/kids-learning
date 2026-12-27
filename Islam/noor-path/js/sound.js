@@ -1,6 +1,7 @@
 // Letter names (a real person's recordings), small game sounds, and a way to say several things in a row.
 import { speak, stopVoice } from './voice.js';
 import * as audio from './audio.js';
+import { wordClip } from './say.js';
 
 let ctx = null;
 export function context() {
@@ -52,6 +53,19 @@ async function clip(text) {
     });
   } catch { return false; }
 }
+// Part of a slowly recited word, from one time to another in ms.
+async function part(ref, from, to) {
+  const c = context(), mine = turn; if (!c) return;
+  try {
+    const buffer = await wordClip(ref, c); if (mine !== turn) return;
+    const len = Math.max(.05, Math.min(buffer.duration, to / 1000) - from / 1000);
+    await new Promise(done => {
+      const g = c.createGain(), t = c.currentTime + .01; source = c.createBufferSource(); source.buffer = buffer; source.connect(g).connect(c.destination);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(1, t + .012); g.gain.setValueAtTime(1, t + Math.max(.02, len - .045)); g.gain.linearRampToValueAtTime(0, t + len);
+      source.onended = done; source.start(t, from / 1000, len); setTimeout(done, len * 1000 + 400);
+    });
+  } catch { return; }
+}
 export function hush() {
   turn++; stopVoice(); audio.stop();
   try { source?.stop(); } catch { /* already over */ }
@@ -64,6 +78,8 @@ export async function say(...parts) {
     if (typeof p === 'string') await speak(p);
     else if (p.ar) await clip(p.ar);
     else if (p.ref) { const [c, v, from, to] = p.ref; await audio.playWords(c, v, { from, to: to || from, rate: p.rate, at: p.at }); }
+    else if (p.lets) await audio.playLetters(...p.lets);
+    else if (p.cut) await part(p.cut, p.from, p.to);
     else if (p.wait) await new Promise(r => setTimeout(r, p.wait));
     if (mine !== turn) return false;
   }
