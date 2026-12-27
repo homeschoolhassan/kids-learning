@@ -113,7 +113,7 @@ const SIZES = { ipad: [1180, 688], tall: [820, 1030], phone: [390, 660], small: 
   }
   /* 3. Starting, and starting further on */
   if (!ONLY.length) {
-    for (const size of Object.keys(SIZES)) { const p = await open(size); await p.waitForSelector('.choices'); await snap(p, 'start'); await p.click('.choice2 >> nth=0'); await p.waitForSelector('.stop.now[data-id=l1]'); await snap(p, 'path'); await p.click('.hero'); await p.waitForSelector('.bigletter'); await p.click('.bar2 .mini'); await p.waitForSelector('.road'); await p.click('[data-tab=play]'); await p.waitForSelector('.gamecard'); await snap(p, 'play'); await p.click('[data-tab=parents]'); await p.waitForSelector('.at'); await snap(p, 'parents'); await p.context().close(); }
+    for (const size of Object.keys(SIZES)) { const p = await open(size); await p.waitForSelector('.choices'); await snap(p, 'start'); await p.click('.choice2 >> nth=0'); await p.waitForSelector('.stop.now[data-id=l1]'); await snap(p, 'path'); await p.click('.today .cta'); await p.waitForSelector('.bigletter'); await p.click('.bar2 .mini'); await p.waitForSelector('.road'); await p.click('[data-tab=play]'); await p.waitForSelector('.gamecard'); await snap(p, 'play'); await p.click('[data-tab=parents]'); await p.waitForSelector('.at'); await snap(p, 'parents'); await p.context().close(); }
     const p = await open('ipad'); await p.click('.choice2 >> nth=2'); await solve(p, 'check'); await p.click('.cta'); await p.waitForFunction(() => location.hash === '#step/r1'); await p.context().close();
     console.log('starting: new, and further on, work');
   }
