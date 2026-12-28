@@ -62,7 +62,7 @@ const SUBJECTS = [
   { id: 'english', name: 'English', color: '#0b7f78',
     about: 'Spelling, reading, writing and grammar.',
     courses: [
-      { id: 'spelling', name: 'Spelling and Knowledge Academy', icon: 'abc', path: 'Supplementary/English/Spelling-Knowledge-Academy/index.html', about: 'Read, spell and write along in a notebook' },
+      { id: 'spelling', name: 'Spelling and Knowledge Academy', icon: 'abc', path: 'Supplementary/English/Spelling-Knowledge-Academy/index.html', about: 'Listen, write it on paper, then check your spelling' },
       { id: 'grammar', name: 'Grammar Quest', icon: '“ ”', path: 'Supplementary/grammar-quest.html', about: 'Eleven grammar worlds, from nouns to sentences' },
     ] },
   { id: 'quran', name: 'Islam', color: '#2f7a3a',

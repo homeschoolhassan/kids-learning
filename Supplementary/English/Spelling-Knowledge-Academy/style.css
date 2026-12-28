@@ -43,7 +43,8 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 @keyframes hear { 50% { box-shadow: 0 0 0 14px color-mix(in srgb, var(--c) 35%, transparent); } }
 .paper + .speak { margin: 18px 0 6px; } .paper + .speak svg { width: 72px; height: 72px; padding: 17px; } .paper + .speak button { grid-auto-flow: column; align-items: center; }
 .next { position: sticky; bottom: 0; display: flex; justify-content: center; gap: 14px; margin-top: 26px; padding: 14px 0 max(18px, env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--bg) 14px); }
-.next button { min-height: 72px; font-size: 24px; border-radius: 22px; } .next .kl-btn { flex: 1; max-width: 420px; background: #ffd24a; color: #16243f; box-shadow: 0 5px 0 #d9a51e; }
+.next button { min-height: 72px; font-size: 24px; border-radius: 22px; } .won ~ .next { flex-wrap: wrap-reverse; } .won ~ .next button { flex: 1 1 300px; }
+.next .kl-btn { flex: 1; max-width: 420px; background: #ffd24a; color: #16243f; box-shadow: 0 5px 0 #d9a51e; }
 .won svg { width: 120px; height: 120px; padding: 24px; margin-top: 20px; border-radius: 50%; background: #1b7a37; color: #fff; }
 .start > p:first-child { font-size: 24px; font-weight: 700; margin: 0; } .start h1 { margin-top: 4px; } .start .kl-btn { min-height: 76px; padding: 14px 40px; font-size: 28px; border-radius: 24px; }
 .how { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; } .how li { display: flex; align-items: center; gap: 14px; } .how svg { flex: none; width: 60px; height: 60px; padding: 14px; border-radius: 50%; background: var(--c-soft); color: var(--c-ink); }
@@ -52,7 +53,7 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 
 .three { grid-template-columns: repeat(3, minmax(0, 1fr)); } @media (max-width: 620px) { .three { grid-template-columns: 1fr; } }
 /* Nothing else to look at while writing. */
-body:has(main.dictating) > nav[aria-label="Keep learning"], body:has(main.dictating) .kl-after { display: none; }
+body:has(main.dictating) kl-next { display: none; }
 
 /* Handwriting paper, drawn to fit the letters of Andika, a free typeface made for children who learn to write.
    Its colours are fixed, so the ink is dark on light paper in the light and the dark theme. */
