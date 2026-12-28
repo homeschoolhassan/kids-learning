@@ -32,3 +32,4 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .subjects .kl-card > span:last-child { flex: 1; } .subjects .kl-prog { margin: 8px 0 0; }
 .kl-seg + .kl-more, .kl-seg + .kl-cards, .kl-seg + .kl-soft { margin-top: 20px; }
 .gone-on{margin-bottom:16px}
+.wrote{font-size:20px;line-height:1.7;padding-left:1.4em}

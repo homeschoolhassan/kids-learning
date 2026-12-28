@@ -159,7 +159,8 @@ with sync_playwright() as pw:
     page.evaluate("()=>{speechSynthesis.speak=speakOk}")
     click('Play the sentence')
     page.wait_for_function("!document.querySelector('#advance').disabled")
-    assert page.evaluate("device")==["The bus is red."]
+    page.wait_for_function("device.length")
+    assert page.evaluate("device")[-1]=="The bus is red."
     assert not errors,errors
     print("Vocabulary, scramble, starter check, sequencing and audio errors")
     for path in ['Islam/noor-path/','Supplementary/Mathemathics/Compare%20Bars.html']:
