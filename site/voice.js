@@ -187,5 +187,5 @@ window.Voice = window.Voice || (() => {
   }
   addEventListener('pagehide', stop);
 
-  return { say, stop, pause, resume, topic, speaker, choose, get playing() { return playing; } };
+  return { say, find, stop, pause, resume, topic, speaker, choose, get playing() { return playing; } };
 })();
