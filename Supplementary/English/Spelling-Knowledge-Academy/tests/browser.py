@@ -32,14 +32,14 @@ with sync_playwright() as pw:
     clip=lambda text,slow=False: page.evaluate("async([t,s])=>(await import('/Supplementary/English/Spelling-Knowledge-Academy/voice.mjs')).clip(t,s)",[text,slow])
     def click(label):
         page.get_by_role("button",name=label,exact=True).first.click()
-    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add","ladder","contest"]
+    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add","ladder","contest","written","more"]
     def tile(n):
         page.goto("http://127.0.0.1:8031/Supplementary/English/Spelling-Knowledge-Academy/index.html#"+slugs[n])
         page.wait_for_selector(".kl-crumb")
     def state():
         return page.evaluate("JSON.parse(localStorage['academy-v1']).profiles[0]")
     def home():
-        click("‹ Today’s plan")
+        page.locator(".kl-crumb button").first.click()
     for width in [375,768,1280]:
         page.set_viewport_size({"width":width,"height":900})
         for i in range(len(slugs)):
@@ -65,49 +65,18 @@ with sync_playwright() as pw:
     print("Reading recovery and assessment")
     home()
     tile(1)
-    # First the idea and its words, then the same paragraph from dictation.
-    assert "A seed needs water to start to grow." in page.inner_text("main") and "A little wet" in page.inner_text("main")
-    click("I am ready to write")
-    page.wait_for_timeout(100)
-    assert page.evaluate("spoken.at(-1)")==clip("Why use wet paper?")
-    click("Start writing")
-    click("Next word")
-    click("Back a word")
-    click("Hear the word")
-    assert page.evaluate('spoken.slice(-2)')==[clip('why')]*2
-    assert 'Start with a capital letter' in page.inner_text("main")
-    click("Say it slowly")
-    assert page.evaluate('spoken.at(-1)')==clip('why',True)
-    for _ in range(4):
-        assert 'paper' not in page.inner_text("main")
-        assert ('Question mark after it' in page.inner_text("main"))==(_==3)
-        click("Next word")
-    page.wait_for_timeout(100)
-    # The mark is shown with the last word and never said.
-    assert page.evaluate('spoken.slice(-2)')==[clip('paper'),clip('Why use wet paper?')]
-    assert not page.evaluate("spoken.some(x=>/full-stop|capital/.test(x))")
-    assert page.evaluate('device.length')==0
-    # Every sitting is 90 to 100 words, and it is checked when all of it is written.
-    assert page.get_by_role("button",name="Done, all of it is written").count()==0
-    # Each sentence is shown on handwriting lines and checked. A word tapped here is a word to practise.
-    assert "Why use wet paper?" in page.inner_text(".ruled")
-    page.locator(".marks button",has_text="wet").click()
-    while page.get_by_role("button",name="Next sentence",exact=True).count():
-        click("Next sentence"); page.wait_for_timeout(30); click("Start writing")
-        while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
-        page.wait_for_timeout(100)
-    click("Done, all of it is written")
-    assert "Your best handwriting" in page.inner_text("main")
-    click("I wrote it neatly")
-    while page.locator(".kl-opt").count():
-        page.locator(".kl-opt").first.click()
-        click("Continue")
-    click("Check my writing")
-    assert 90<=page.locator(".marks button").count()<=100
-    assert page.locator(".marks .wrong").count()==1
-    click("Save")
+    # The dictation has its own checks in dictation.cjs. Here it is only written, with one word to fix.
+    words=0
+    for _ in range(400):
+        if page.get_by_role("button",name="Finish",exact=True).count(): break
+        for b in ["Next sentence","Check my sentence","Next word","Start writing"]:
+            if page.get_by_role("button",name=b,exact=True).count(): click(b); break
+        if words==0 and page.locator(".paper").count():
+            words=1; page.locator(".paper button",has_text="wet").click()
+    click("Finish"); click("Show me the word"); click("Yes, it is")
+    assert "Well done" in page.inner_text("main")
     assert state()['bank']['wet']['wrong']==1 and state()['bank']['bean']['right']>=1
-    print("Dictation sequence and manual review")
+    print("Dictation")
     tile(2)
     # It was in the paragraph just written, so it is tested at once.
     assert page.locator(".word").count()==0
@@ -160,22 +129,8 @@ with sync_playwright() as pw:
     assert 'bridge' in page.inner_text('main')
     home()
     tile(1)
-    click("I am ready to write")
-    # The way on never waits for a sound.
-    assert page.locator("#advance").is_enabled()
-    # A recording that can't load falls back to the device's voice, and says so if that fails too.
-    page.evaluate("()=>{window.broken=true;window.speakOk=speechSynthesis.speak;speechSynthesis.speak=u=>u.onerror()}")
-    page.locator('main button',has_text=re.compile('Play the sentence|Hear it again')).first.click()
-    page.wait_for_function("document.querySelector('aside').textContent.includes('Could not play')")
-    # The way on never waits for a sound.
-    assert page.locator("#advance").is_enabled()
-    page.evaluate("()=>{speechSynthesis.speak=speakOk}")
-    page.locator('main button',has_text=re.compile('Play the sentence|Hear it again')).first.click()
-    page.wait_for_function("!document.querySelector('#advance').disabled")
-    page.wait_for_function("device.length")
-    assert page.evaluate("device")[-1]=="Sam puts a row of red blocks across the mat."
     assert not errors,errors
-    print("Vocabulary, scramble, starter check, sequencing and audio errors")
+    print("Vocabulary, scramble, starter check, and sequencing")
     for path in ['Islam/noor-path/','Supplementary/Mathemathics/Compare%20Bars.html']:
         page.goto("http://127.0.0.1:8031/"+path)
         page.wait_for_timeout(500)

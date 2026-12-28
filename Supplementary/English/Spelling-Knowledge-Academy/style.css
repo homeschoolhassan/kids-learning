@@ -34,12 +34,34 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .gone-on{margin-bottom:16px}
 .wrote{font-size:20px;line-height:1.7;padding-left:1.4em}
 
-/* Handwriting lines, drawn to fit the letters of Andika, a free typeface made for children who learn to write. */
-@font-face{font-family:Andika;src:url(andika.woff2) format("woff2");font-display:block}
-.ruled{font-family:Andika,sans-serif;font-size:clamp(28px,5vw,38px);line-height:2em;margin:14px 0 18px;padding:0 12px;text-align:left;background-color:var(--card,#fff);background-size:100% 2em;background-image:
-linear-gradient(transparent 0.634em,var(--line) 0.634em,var(--line) calc(0.634em + 1.5px),transparent calc(0.634em + 1.5px)),
-linear-gradient(transparent 1.415em,var(--c-ink) 1.415em,var(--c-ink) calc(1.415em + 2.5px),transparent calc(1.415em + 2.5px)),
-linear-gradient(transparent 0.907em,var(--line) 0.907em,var(--line) calc(0.907em + 1.5px),transparent calc(0.907em + 1.5px));border-radius:10px}
-.learn{font-size:22px;line-height:1.75}.learn b{background:var(--mark);color:#1b2440;border-radius:5px;padding:0 4px}
-.know{list-style:none;padding:0;margin:0;display:grid;gap:10px}.know li{display:flex;align-items:center;gap:14px;font-size:19px}.know button{min-width:130px;flex:none}
-.way{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px;counter-reset:w}.way li{counter-increment:w;padding:6px 14px;border:2px solid var(--line);border-radius:99px;font-weight:700}.way li::before{content:counter(w) ". "}.way .at{border-color:var(--c-ink)}
+/* Dictation: one thing to do on each screen, big enough for small hands. */
+.dictating { text-align: center; } .dictating h1 { margin: 18px 0 0; font-size: clamp(32px, 6vw, 46px); } .dictating .kl-crumb { text-align: left; }
+.dictating > p { font-size: 20px; margin: 8px auto 0; max-width: 32em; } .dictating .where { margin: 4px auto 10px; color: var(--soft); font-weight: 700; } .dictating .note { min-height: 1.5em; color: var(--soft); }
+.speak { margin: 26px 0 18px; } .speak button { display: inline-grid; justify-items: center; gap: 12px; padding: 0; border: 0; background: none; color: var(--ink); font: 600 21px/1.2 Fredoka, Nunito, sans-serif; cursor: pointer; touch-action: manipulation; }
+.speak svg { width: 148px; height: 148px; padding: 34px; border-radius: 50%; background: var(--c); color: #fff; box-shadow: 0 6px 0 color-mix(in srgb, var(--c) 70%, #000); }
+.speak button:active svg { transform: translateY(4px); box-shadow: none; } .speak .on svg { animation: hear 1s ease-in-out infinite; } .speak .wait svg { opacity: .55; } .speak .tap svg { background: #ffd24a; color: #16243f; }
+@keyframes hear { 50% { box-shadow: 0 0 0 14px color-mix(in srgb, var(--c) 35%, transparent); } }
+.paper + .speak { margin: 18px 0 6px; } .paper + .speak svg { width: 72px; height: 72px; padding: 17px; } .paper + .speak button { grid-auto-flow: column; align-items: center; }
+.next { position: sticky; bottom: 0; display: flex; justify-content: center; gap: 14px; margin-top: 26px; padding: 14px 0 max(18px, env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--bg) 14px); }
+.next button { min-height: 72px; font-size: 24px; border-radius: 22px; } .won ~ .next { flex-wrap: wrap-reverse; } .won ~ .next button { flex: 1 1 300px; }
+.next .kl-btn { flex: 1; max-width: 420px; background: #ffd24a; color: #16243f; box-shadow: 0 5px 0 #d9a51e; }
+.won svg { width: 120px; height: 120px; padding: 24px; margin-top: 20px; border-radius: 50%; background: #1b7a37; color: #fff; }
+.start > p:first-child { font-size: 24px; font-weight: 700; margin: 0; } .start h1 { margin-top: 4px; } .start .kl-btn { min-height: 76px; padding: 14px 40px; font-size: 28px; border-radius: 24px; }
+.how { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; } .how li { display: flex; align-items: center; gap: 14px; } .how svg { flex: none; width: 60px; height: 60px; padding: 14px; border-radius: 50%; background: var(--c-soft); color: var(--c-ink); }
+.how strong { display: block; font: 600 22px/1.2 Fredoka, Nunito, sans-serif; } .how small { font-size: 16px; color: var(--soft); }
+@media (prefers-reduced-motion: reduce) { .speak .on svg { animation: none; box-shadow: 0 0 0 10px color-mix(in srgb, var(--c) 35%, transparent); } }
+
+.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } @media (max-width: 620px) { .three { grid-template-columns: 1fr; } }
+/* Nothing else to look at while writing. */
+body:has(main.dictating) kl-next { display: none; }
+
+/* Handwriting paper, drawn to fit the letters of Andika, a free typeface made for children who learn to write.
+   Its colours are fixed, so the ink is dark on light paper in the light and the dark theme. */
+@font-face { font-family: Andika; src: url(andika.woff2) format("woff2"); font-display: block; }
+.dictating .paper { max-width: none; font-family: Andika, sans-serif; font-size: clamp(30px, 6vw, 44px); line-height: 2em; margin: 20px 0 0; padding: 0 16px; text-align: left; border-radius: 14px; border: 2px solid #cbbf9c; color: #14203a; background-color: #fffdf4; background-size: 100% 2em; background-image:
+  linear-gradient(transparent 0.634em, #a9c3e6 0.634em, #a9c3e6 calc(0.634em + 1.5px), transparent calc(0.634em + 1.5px)),
+  linear-gradient(transparent 1.415em, #d0564c 1.415em, #d0564c calc(1.415em + 2px), transparent calc(1.415em + 2px)),
+  repeating-linear-gradient(90deg, #fffdf4 0 7px, transparent 7px 14px),
+  linear-gradient(transparent 0.907em, #a9c3e6 0.907em, #a9c3e6 calc(0.907em + 1.5px), transparent calc(0.907em + 1.5px)); }
+.paper > span { white-space: nowrap; } .paper button { font: inherit; color: inherit; height: 2em; padding: 0 3px; margin: 0 -3px; border: 0; border-radius: 10px; background: none; vertical-align: baseline; cursor: pointer; touch-action: manipulation; }
+.paper .wrong { color: #a3180f; background: #ffd9d4b3; box-shadow: inset 0 0 0 3px #c22d22; }
