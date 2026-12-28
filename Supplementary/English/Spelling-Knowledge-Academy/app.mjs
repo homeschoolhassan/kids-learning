@@ -321,7 +321,36 @@ function resume() {
 function allowed() {
   return !db.pin || prompt("Parent PIN") === db.pin;
 }
-const isNew = (x) => !timesRead(p.topics[x.id]);
+/* A topic is behind the child when it was read and checked, or when it was written or spelled and they went on. */
+const isNew = (x) => !timesRead(p.topics[x.id]) && !p.topics[x.id]?.moved;
+const worked = (x, modes = [1, 2, 3, 4, 5]) => p.results.some((r) => r.lesson === x.id && modes.includes(r.mode));
+/* Topics written on an earlier day don't come back by themselves. "" means the child chose to do it again. */
+function leaveWritten() {
+  for (const { mode, lesson, day: on } of p.results) {
+    const x = mode === 1 && on < day() && p.topics[lesson];
+    if (!x || timesRead(x) || x.moved !== undefined || x.dict) continue;
+    x.moved = on;
+    if (p.assigned === lesson) p.assigned = "";
+  }
+}
+/* The next topic, from the plan, the notebook or the Spelling Bee. `to` is the activity to go on with. */
+function goOn(to = -1) {
+  const next = nextNew(l.id);
+  if (!next) return show(10);
+  t.moved = day();
+  delete t.dict;
+  delete p.games[l.id + 2];
+  if (p.assigned === l.id) p.assigned = "";
+  d.moved = true;
+  d.done = d.done.filter((i) => i > 5);
+  pickTopic(next.id);
+  show(to);
+  window.scrollTo(0, 0);
+}
+const nextTopic = (to, cls = main1) => {
+  const next = nextNew(l.id);
+  return button(next ? `Next topic: ${esc(next.title)}` : "Choose another topic", () => goOn(to), cls);
+};
 const topicOf = (id) =>
   (p.topics[id] ??= { para: 0, read: false, passed: false, seconds: 0 });
 const minutesFor = (x) => Math.max(1, Math.round((x.count ?? countWords(x)) / pace(p)));
@@ -356,6 +385,7 @@ const readingTime = () => (d.time[0] || 0) + (d.time[5] || 0);
 function choose() {
   p = db.profiles[db.active];
   d = p.days[day()] ??= { done: [], time: {}, lesson: "" };
+  if (!d.lesson) leaveWritten();
   const pool = shelf(),
     find = (id) => pool.find((x) => x.id === id);
   l = find(p.assigned) || find(d.lesson) || nextNew() || (pool.length ? oldest() : null);
@@ -387,6 +417,7 @@ function readAgain(t) {
 /* A child or parent picked this passage: it becomes the topic for reading, writing and games. */
 function pickTopic(id) {
   if (p.topics[id]?.completedOn) readAgain(p.topics[id]);
+  if (p.topics[id]) p.topics[id].moved = "";
   d.lesson = id;
   d.chosen = true;
   p.assigned = "";
@@ -513,13 +544,14 @@ function show(i = -1) {
 }
 function streak() {
   let n = 0,
-    start = p.days[day()]?.done.length ? 0 : 1;
-  while (p.days[day(-start - n)]?.done.length) n++;
+    busy = (x) => x?.done.length || x?.moved,
+    start = busy(p.days[day()]) ? 0 : 1;
+  while (busy(p.days[day(-start - n)])) n++;
   return n;
 }
 const bank = () => Object.entries(p.bank),
   due = () => bank().filter(([, w]) => w.due <= day());
-const passed = () => lessons.filter((x) => !isNew(x)).length;
+const passed = () => lessons.filter((x) => timesRead(p.topics[x.id])).length;
 const often = (n) => (n === 1 ? "once" : n === 2 ? "twice" : n + " times");
 const about0 = (x) => `about ${minutesFor(x)} ${minutesFor(x) === 1 ? "minute" : "minutes"}`;
 const mastered = () => bank().filter(([, w]) => w.level >= 4).length;
@@ -555,7 +587,7 @@ function home() {
   );
   return `<section class="kl-hero"><h1>${esc(p.name === "Explorer" ? "Spelling and Knowledge Academy" : "Hello, " + p.name + "!")}</h1>
 <p>${l ? (left.length ? `Today’s topic is “${esc(l.title)}”.` : "You finished today’s plan. Well done!") : "Choose a grade that has lessons to begin."}</p>
-${l ? go(left[0] ?? 2, left.length ? begun ? "Carry on" : "Start today’s plan" : "Play the Spelling Bee", main1) : go(9, "Choose a grade", main1)}
+${l ? go(left[0] ?? 2, left.length ? begun ? "Carry on" : "Start today’s plan" : "Play the Spelling Bee", main1) + (worked(l) || !left.length ? " " + nextTopic(-1, plain) : "") : go(9, "Choose a grade", main1)}
 ${streak() || mastered() || passed() ? `<div class="kl-stats"><span><b>${streak()}</b>days in a row</span><span><b>${mastered()}</b>words mastered</span><span><b>${passed()}</b>${passed() === 1 ? "passage" : "passages"} read</span></div>` : ""}${window.VILLAGE?.english || ""}</section>
 <div class="kl-page">${
     l
@@ -744,7 +776,6 @@ function playDict(slow = false) {
       if (r.pos === -1) {
         r.heard = true;
         save();
-        if ($("#advance")) $("#advance").disabled = false;
       }
       if (r.pos === a.length) {
         r.finished = true;
@@ -762,6 +793,8 @@ function move(step) {
     steps(items(r)[r.index]).length,
     Math.max(-1, r.pos + step),
   );
+  // The way on never waits for a sound, in case the device can't play it.
+  r.finished = r.pos === steps(items(r)[r.index]).length;
   show(1);
   playDict();
 }
@@ -893,8 +926,9 @@ function dictation() {
       : word
         ? [`Write word ${r.pos + 1} of ${a.length}`, "Write it in your notebook, then tap Next word."]
         : ["Listen one more time", "Check that you wrote every word."];
+  const over = !r.index && r.pos < 0 && worked(l, [1]) ? panel(`<p>You have written this topic before. Write it again, or go on.</p>${row(nextTopic(1, plain))}`, "kl-center gone-on") : "";
   return (
-    `<h1>Write in your notebook</h1>${r.index || r.heard || r.pos >= 0 ? "" : kinds()}<p class="kl-soft" id="goal">Sentence ${r.index - before + 1} of ${list.length - before}${amount(r, list)}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}` +
+    `<h1>Write in your notebook</h1>${over}${r.index || r.heard || r.pos >= 0 ? "" : kinds()}<p class="kl-soft" id="goal">Sentence ${r.index - before + 1} of ${list.length - before}${amount(r, list)}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}` +
     panel(
       `<h2>${title}</h2><p>${note}</p>${word ? markHint(a[r.pos], r.pos === 0) : ""}<div class="dots" aria-hidden="true">${a.map((_, i) => `<i class="${i < r.pos ? "past" : i === r.pos ? "at" : ""}"></i>`).join("")}</div>` +
         row(
@@ -909,7 +943,7 @@ function dictation() {
                 r.pos < 0 ? "Start writing" : "Next word",
                 () => move(1),
                 main1,
-                r.pos < 0 && !r.heard,
+                false,
                 "advance",
               )
             : "",
@@ -966,6 +1000,19 @@ function review() {
   return reviewBody();
 }
 
+/* The writing is saved: go on to a new topic, or to the rest of the plan. */
+function written1() {
+  show();
+  mode = 1;
+  actions = [];
+  main.className = "kl-page kl-narrow";
+  main.innerHTML = crumb() + panel(
+    `<h1>Well done!</h1><p>You finished writing “${esc(l.title)}”.</p>` +
+      row(nextTopic(1), go(2, "Spell its words"), button("Today’s plan", () => show(), plain)),
+    "kl-center",
+  );
+  window.scrollTo(0, 0);
+}
 function renderReview() {
   actions = [];
   main.innerHTML =
@@ -1036,7 +1083,7 @@ function reviewBody() {
           }
           delete t.dict;
           finish(1, right, n);
-          show();
+          written1();
         },
         main1,
         !right && !bad.length,
@@ -1485,6 +1532,12 @@ function game() {
       (feedback ? foot(next) : "")
     );
   }
+  if (feedback && mode === 2 && l.words.every((w) => known(w)?.sources.includes(2)))
+    return (
+      title + result +
+      panel(`<h2>You have spelled every word in “${esc(l.title)}”!</h2>${row(nextTopic(2), button("Practise these again", () => { p.games[k] = { index: g.index + 1 }; show(mode); }, plain))}`, "kl-center") +
+      foot(hear)
+    );
   if (feedback) return title + result + foot(hear, next);
   const { tiles, box, draft } = speller(g, word, mode === 4, submit);
   return (
@@ -1634,12 +1687,13 @@ const niceDay = (s) =>
 function doneNote(x) {
   const own = p.results.filter((r) => r.lesson === x.id),
     read = own.filter((r) => r.mode === 0).at(-1),
-    when = p.topics[x.id].completedOn || read?.day;
+    when = p.topics[x.id].completedOn || read?.day || p.topics[x.id].moved;
   return [
     x.grade && x.grade !== p.grade ? `Grade ${x.grade}` : "",
     when ? esc(niceDay(when)) : "",
     read?.total ? `${read.score} of ${read.total} right` : "",
-    `read ${often(timesRead(p.topics[x.id]))}`,
+    timesRead(p.topics[x.id]) ? `read ${often(timesRead(p.topics[x.id]))}` : "not read yet",
+    own.some((r) => r.mode === 2) ? "spelling done" : "",
     own.some((r) => r.mode === 1) ? "writing done" : "",
   ]
     .filter(Boolean)

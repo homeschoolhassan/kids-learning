@@ -31,3 +31,4 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .log { list-style: none; margin: 16px 0 0; padding: 0; } .log li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 12px 0; border-top: 2px solid var(--line); } .log small { display: block; color: var(--soft); font-size: 15px; } .log .kl-row { margin-top: 0; gap: 8px; }
 .subjects .kl-card > span:last-child { flex: 1; } .subjects .kl-prog { margin: 8px 0 0; }
 .kl-seg + .kl-more, .kl-seg + .kl-cards, .kl-seg + .kl-soft { margin-top: 20px; }
+.gone-on{margin-bottom:16px}

@@ -148,12 +148,14 @@ with sync_playwright() as pw:
     assert 'bridge' in page.inner_text('main')
     home()
     tile(1)
-    assert page.locator("#advance").is_disabled()
+    # The way on never waits for a sound.
+    assert page.locator("#advance").is_enabled()
     # A recording that can't load falls back to the device's voice, and says so if that fails too.
     page.evaluate("()=>{window.broken=true;window.speakOk=speechSynthesis.speak;speechSynthesis.speak=u=>u.onerror()}")
     click('Play the sentence')
     page.wait_for_function("document.querySelector('aside').textContent.includes('Could not play')")
-    assert page.locator("#advance").is_disabled()
+    # The way on never waits for a sound.
+    assert page.locator("#advance").is_enabled()
     page.evaluate("()=>{speechSynthesis.speak=speakOk}")
     click('Play the sentence')
     page.wait_for_function("!document.querySelector('#advance').disabled")
