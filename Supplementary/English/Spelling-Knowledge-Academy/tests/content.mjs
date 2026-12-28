@@ -85,11 +85,23 @@ for (let n = 0; n * 10 < topLevel; n++) {
 }
 console.log(seen.size, "ladder words");
 
+// Words that are only in the passages are with the site's other recordings.
+const shared = readFileSync(new URL("../../../../site/voice/index-en.txt", import.meta.url), "utf8")
+  .split("\n").flatMap((row) => row.match(/.{6}/g) || []);
+const nameOf = (text) => {
+  let h = 5381;
+  for (let i = 0; i < text.length; i++) h = (Math.imul(h, 33) ^ text.charCodeAt(i)) >>> 0;
+  return (h % 36 ** 6).toString(36).padStart(6, "0");
+};
+const missing = [];
 for (const { file, text } of phrases)
-  for (const folder of ["", "man/"])
+  if (shared.includes(nameOf(text))) continue;
+  else if (!existsSync(new URL("../voice/" + file, import.meta.url))) missing.push(text);
+  else for (const folder of ["", "man/"])
     assert(
       existsSync(new URL("../voice/" + folder + file, import.meta.url)),
       `No ${folder}recording of "${text}". Run voice/make.py.`,
     );
+assert(!missing.length, `${missing.length} words have no recording: ${missing.slice(0, 20)}`);
 assert.equal(new Set(phrases.map((x) => x.file)).size, phrases.length);
 console.log(phrases.length, "recordings");

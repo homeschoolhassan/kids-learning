@@ -174,7 +174,7 @@ const wireChips = (box, redraw) => box.querySelectorAll('[data-kid]').forEach(b 
 /* ---------- timetable ---------- */
 function timetable(box, f) {
   const c = f.children.find(x => x.id === shownChild), mine = f.classes.filter(k => k.kids.includes(c.id)), t = new Date().getDay();
-  box.innerHTML = `${chips(f)}<div class="t-top"><h2>${esc(c.name)}’s week</h2><a class="btn" href="#/parents/timetable/new">Add a class</a></div>
+  box.innerHTML = `${chips(f)}${Sync.load() ? '' : '<div class="panel"><strong>Progress is saved on this device only</strong><p>Clearing the browser would erase it. Turn on syncing and it is kept online too, so you can bring it back or see it on your phone.</p><a class="btn" href="#/parents/settings">Keep it online</a></div>'}<div class="t-top"><h2>${esc(c.name)}’s week</h2><a class="btn" href="#/parents/timetable/new">Add a class</a></div>
     ${mine.length ? `<ol class="week">${WEEK.map(d => { const on = mine.filter(k => k.days.includes(d)).sort((a, b) => F.minuteOf(a.start) - F.minuteOf(b.start));
       return `<li${d === t ? ' class="is-today"' : ''}><h3>${DAYS[d]}</h3>${on.length ? on.map(k => { const x = F.courseOf(k); return `<a href="#/parents/timetable/${k.id}" style="--c:${x ? x.color || x.subject.color : '#5a4fc4'}"><strong>${esc(k.title)}</strong><span>${F.clock(F.minuteOf(k.start))}</span><span>${F.long(k.mins)}</span></a>`; }).join('') : '<p>Free</p>'}</li>`; }).join('')}</ol><p class="hint">Choose a class to change or remove it.</p>`
     : `<p class="lead">Nothing here yet. Add what ${esc(c.name)} should learn, on which days and for how long.</p>`}

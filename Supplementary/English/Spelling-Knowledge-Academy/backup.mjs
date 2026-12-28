@@ -87,6 +87,9 @@ export function validateProfile(c, lessons = library) {
       number(r.pos + 1, steps(list[r.index]).length + 4);
       check(Array.isArray(r.marks));
       if (r.review) number(r.count, list.length);
+      if (r.step !== undefined) check(["", "neat", "ask"].includes(r.step));
+      if (r.asked !== undefined) number(r.asked, 3);
+      if (r.knew !== undefined) number(r.knew, 3);
     }
   }
   for (const [, g] of entries(c.games)) {
@@ -100,5 +103,6 @@ export function validateProfile(c, lessons = library) {
     number(r.score);
     number(r.total);
     number(r.mode, 13);
+    if (r.of !== undefined) number(r.knew, r.of);
   }
 }

@@ -86,7 +86,8 @@ with sync_playwright() as pw:
     # Writing: marks are shown, never said.
     go("write"); shot("own-write")
     def write(until):
-        click("Play the sentence"); click("Start writing"); seen=[]
+        if page.get_by_role("button",name="I am ready to write",exact=True).count(): click("I am ready to write")
+        click("Start writing"); seen=[]
         for _ in range(40):
             seen.append(page.inner_text(".mark-row") if page.locator(".mark-row").count() else "")
             if until in seen[-1]: return seen
@@ -99,16 +100,19 @@ with sync_playwright() as pw:
     go("write"); assert page.locator(".mark-row").count()==0 and "Does it need" in page.inner_text("main")
     # The spelling words, then sentences.
     page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']);Object.values(d.profiles[0].topics).forEach(t=>delete t.dict);localStorage['academy-v1']=JSON.stringify(d)}")
-    go("write"); click("Spelling words first"); shot("own-just-words")
+    go("write"); click("Spelling words first"); shot("own-just-words"); click("I am ready to write")
     while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
     click("Now the sentences")
     while True:
         page.get_by_role("button",name="Start writing",exact=True).and_(page.locator(":enabled")).wait_for(); click("Start writing")
         while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
-        page.wait_for_function("[...document.querySelectorAll('button')].some(b=>/^(Next sentence|Finish and check my work)$/.test(b.textContent.trim()))")
+        page.wait_for_function("[...document.querySelectorAll('button')].some(b=>/^(Next sentence|Done, all of it is written)$/.test(b.textContent.trim()))")
         if not page.get_by_role("button",name="Next sentence",exact=True).count(): break
         click("Next sentence")
-    click("Finish and check my work"); click("All of it is right"); assert "100% right" in page.inner_text("main"); shot("own-check"); click("Save")
+    click("Done, all of it is written"); click("I wrote it neatly")
+    while page.locator(".kl-opt").count(): page.locator(".kl-opt").first.click(); click("Continue")
+    if page.get_by_role("button",name="Check my writing").count(): click("Check my writing")
+    click("All of it is right"); assert "100% right" in page.inner_text("main"); shot("own-check"); click("Save")
     # The backup carries it to another browser, and a bad one is refused.
     go("parents")
     with page.expect_download() as out: click("Download a backup")
