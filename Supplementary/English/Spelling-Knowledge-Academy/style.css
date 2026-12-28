@@ -33,3 +33,13 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .kl-seg + .kl-more, .kl-seg + .kl-cards, .kl-seg + .kl-soft { margin-top: 20px; }
 .gone-on{margin-bottom:16px}
 .wrote{font-size:20px;line-height:1.7;padding-left:1.4em}
+
+/* Handwriting lines, drawn to fit the letters of Andika, a free typeface made for children who learn to write. */
+@font-face{font-family:Andika;src:url(andika.woff2) format("woff2");font-display:block}
+.ruled{font-family:Andika,sans-serif;font-size:clamp(28px,5vw,38px);line-height:2em;margin:14px 0 18px;padding:0 12px;text-align:left;background-color:var(--card,#fff);background-size:100% 2em;background-image:
+linear-gradient(transparent 0.634em,var(--line) 0.634em,var(--line) calc(0.634em + 1.5px),transparent calc(0.634em + 1.5px)),
+linear-gradient(transparent 1.415em,var(--c-ink) 1.415em,var(--c-ink) calc(1.415em + 2.5px),transparent calc(1.415em + 2.5px)),
+linear-gradient(transparent 0.907em,var(--line) 0.907em,var(--line) calc(0.907em + 1.5px),transparent calc(0.907em + 1.5px));border-radius:10px}
+.learn{font-size:22px;line-height:1.75}.learn b{background:var(--mark);color:#1b2440;border-radius:5px;padding:0 4px}
+.know{list-style:none;padding:0;margin:0;display:grid;gap:10px}.know li{display:flex;align-items:center;gap:14px;font-size:19px}.know button{min-width:130px;flex:none}
+.way{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 16px;counter-reset:w}.way li{counter-increment:w;padding:6px 14px;border:2px solid var(--line);border-radius:99px;font-weight:700}.way li::before{content:counter(w) ". "}.way .at{border-color:var(--c-ink)}

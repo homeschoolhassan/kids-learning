@@ -1,6 +1,6 @@
 // Topics live in data/topics/*.txt, several to a file, and open one file at a time.
 // data/topics/make.mjs lists them in index.json, which is all the app reads when it starts.
-import { countWords, enoughToWrite, sentences } from "./logic.mjs";
+import { countWords, enoughToWrite, sentences, withPassage } from "./logic.mjs";
 import { has, parts, pieces, questions, size } from "./own.mjs";
 
 const spread = (list, most) =>
@@ -50,6 +50,7 @@ export function parseTopics(text) {
         questions: [...asked, ...questions(all, words.map((w) => w[0])).slice(0, 5)],
         reflect,
       };
+      lesson.dictation = withPassage(lesson.dictation, lesson.text);
       lesson.count = countWords(lesson);
       return lesson;
     });

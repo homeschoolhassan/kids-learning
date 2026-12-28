@@ -11,6 +11,7 @@ import {
   plainWord,
   sentences,
   pickQuestions,
+  pickParagraph,
   pickSentences,
   written,
   scramble,
@@ -171,3 +172,17 @@ test("reject incompatible restore", () =>
       results: [],
     }),
   ));
+
+test("a writing lesson is one paragraph of the passage, and the next time a different part", () => {
+  for (const l of lessons) {
+    const all = l.text.flatMap(sentences),
+      first = pickParagraph(l),
+      lines = first.map((i) => l.dictation[i]),
+      at = all.findIndex((s, i) => lines.every((x, k) => all[i + k] === x));
+    assert(at >= 0, l.id);
+    const n = written(lines);
+    assert(n >= 90 && n <= 100, `${l.id}: ${n}`);
+    const again = pickParagraph(l, { wrote: first });
+    assert(again.filter((i) => first.includes(i)).length < first.length, l.id);
+  }
+});
