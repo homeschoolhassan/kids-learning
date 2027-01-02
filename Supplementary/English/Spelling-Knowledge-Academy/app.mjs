@@ -1,5 +1,7 @@
 import { validateProfile } from "./backup.mjs";
+import extended from "./data/extended.mjs";
 import first from "./data/lessons.mjs";
+import timing from "./data/timing.mjs";
 import { listTopics, loadTopic } from "./topics.mjs";
 import { answer, isReady, levelWords, newLadder, nextWord, topLevel } from "./ladder.mjs";
 import {
@@ -196,15 +198,18 @@ const opts = (a) => a.map((v) => [v, v]);
 const voices = () =>
   audio?.getVoices().filter((v) => /^en/i.test(v.lang)) || [];
 let playing = false,
-  shared = false; // the shared player is reading
+  shared = false, // the shared player is reading
+  fetched = ""; // a long recording that had to be fetched whole
 function stop() {
   speechId++;
   if (shared) window.Voice.stop();
   shared = false;
   clearTimeout(autoTimer);
   playing = false;
-  player.onended = player.onerror = null;
+  player.onended = player.onerror = player.onloadedmetadata = player.ontimeupdate = null;
   player.pause();
+  if (fetched) URL.revokeObjectURL(fetched);
+  fetched = "";
   audio?.cancel();
   audio?.resume();
   paused = false;
@@ -424,6 +429,7 @@ function readAgain(t) {
   t.seconds = 0;
   t.times = timesRead(t);
   t.again = true;
+  delete t.long;
   delete t.quiz;
   delete t.completedOn;
 }
@@ -453,7 +459,7 @@ setInterval(() => {
     return;
   }
   d.time[mode] = (d.time[mode] || 0) + elapsed;
-  if (mode === 0) t.seconds += elapsed;
+  if (mode === 0 && !t.long) t.seconds += elapsed; // listening says nothing about how fast a child reads
   save();
 }, 500);
 /* Each activity has its own address, so the browser's Back button works. */
@@ -658,9 +664,105 @@ function read(i = 0) {
     fetch(recording(parts[i + 1])).catch(() => {}); // ready in time, so there is no gap
   setListening("on");
 }
+/* Three passages also have a 15-minute lesson: the passage, then more to hear, in one recording (audio/).
+   `t.long` is set while a child follows it, and data/timing.mjs says when each sentence starts. */
+const parts = () => (t.long ? [...l.text, ...(extended[l.id] || [])] : l.text);
+const light = (i) => {
+  const all = document.querySelectorAll("article span");
+  all.forEach((el, j) => el.classList.toggle("now", j === i));
+  const box = all[i]?.getBoundingClientRect();
+  if (box && (box.top < 0 || box.bottom > innerHeight)) all[i].scrollIntoView({ block: "center" });
+};
+/* Shows the part being heard without stopping the sound. */
+function turnTo(i) {
+  t.para = i;
+  actions = [];
+  main.innerHTML = crumb() + reader();
+  setListening("on");
+  save();
+}
+function heardAll() {
+  light(-1);
+  setListening("");
+  tell("You reached the end! Finish reading to try the questions.");
+}
+/* The device's voice reads the whole lesson when a parent chose it or the recording can't load. */
+function lessonByDevice(i = 0) {
+  const list = sentences(parts()[t.para]);
+  if (i < list.length) {
+    light(i);
+    setListening("on");
+    return speakDevice(list[i], () => lessonByDevice(i + 1));
+  }
+  if (t.para === parts().length - 1) return heardAll();
+  turnTo(t.para + 1);
+  lessonByDevice();
+}
+function listenLong() {
+  stop();
+  if (p.device) return lessonByDevice();
+  const id = speechId,
+    starts = timing[l.id],
+    from = starts[t.para][0];
+  let placed = false,
+    last = -1;
+  const fail = (e) => {
+    if (id !== speechId || !playing || e?.name === "AbortError") return;
+    stop();
+    lessonByDevice();
+  };
+  const start = () => !paused && player.play().catch(fail);
+  playing = true;
+  player.onerror = fail;
+  player.onended = () => {
+    if (id !== speechId) return;
+    playing = false;
+    heardAll();
+  };
+  player.onloadedmetadata = async () => {
+    if (id !== speechId) return;
+    player.playbackRate = p.rate;
+    // Some hosts can't send part of a file. Then it is fetched whole, or it would always start from the beginning.
+    if (from && !fetched && !(player.seekable.length && player.seekable.end(0))) {
+      player.pause();
+      try {
+        const r = await fetch(player.src);
+        if (!r.ok) throw Error("No recording");
+        const blob = await r.blob();
+        if (id !== speechId) return;
+        fetched = URL.createObjectURL(blob);
+        player.src = fetched;
+        start();
+      } catch (e) {
+        fail(e);
+      }
+      return;
+    }
+    if (from) player.currentTime = from;
+    placed = true;
+  };
+  player.ontimeupdate = () => {
+    if (id !== speechId || !placed || player.seeking) return;
+    const now = player.currentTime + 0.01,
+      part = starts.findLastIndex((a) => a[0] <= now);
+    if (part < 0) return;
+    if (part !== t.para) {
+      turnTo(part);
+      last = -1;
+    }
+    const i = starts[part].findLastIndex((n) => n <= now);
+    if (i !== last) light((last = i));
+  };
+  player.src = new URL(`audio/${l.id}.mp3`, import.meta.url).href;
+  player.volume = p.volume;
+  player.defaultPlaybackRate = player.playbackRate = p.rate;
+  setListening("on");
+  start();
+}
 function reader() {
-  let end = t.para === l.text.length - 1;
-  let content = sentences(l.text[t.para])
+  const text = parts();
+  let end = t.para === text.length - 1;
+  let content = sentences(text[t.para])
     .map(
       (s) =>
         "<span>" +
@@ -678,7 +780,7 @@ function reader() {
   const n = timesRead(t),
     done = t.completedOn === day();
   return (
-    `<h1>${esc(l.title)}</h1><p class="kl-soft">${n && !done ? `<span class="tag">You have read this ${often(n)}</span> ` : n ? "" : '<span class="tag new">New</span> '}Part ${t.para + 1} of ${l.text.length} · ${about0(l)}</p>${progress(t.para + 1, l.text.length)}` +
+    `<h1>${esc(l.title)}</h1><p class="kl-soft">${n && !done ? `<span class="tag">You have read this ${often(n)}</span> ` : n ? "" : '<span class="tag new">New</span> '}Part ${t.para + 1} of ${text.length} · ${t.long ? "15-minute lesson" : about0(l)}</p>${progress(t.para + 1, text.length)}` +
     row(
       button(
         "Read to me",
@@ -689,12 +791,26 @@ function reader() {
           } else if (listening === "off") {
             resume();
             setListening("on");
-          } else read();
+          } else if (t.long) listenLong();
+          else read();
         },
         main1,
         false,
         "listen",
       ),
+      !extended[l.id]
+        ? ""
+        : t.long
+          ? button("Short reading", () => {
+              t.long = false;
+              if (t.para >= l.text.length) t.para = 0;
+              show(0);
+            }, plain)
+          : button("15-minute lesson", () => {
+              t.long = true;
+              show(0);
+              listenLong();
+            }, plain),
     ) +
     `<article style="font-size:${p.size}px">${content}</article><div class="kl-say" id="gloss" aria-live="polite">${l.words.length ? "Tap an underlined word to find out about it." : "Listen, then read it yourself."}</div>` +
     foot(
@@ -1171,9 +1287,9 @@ function passedReading(score, total) {
   d.read = (d.read || 0) + 1;
   if (p.assigned === l.id) p.assigned = "";
   // What a parent needs to judge a second reading: which time it was, and how long it took.
-  finish(0, score, total, { times: n, seconds: t.seconds });
+  finish(0, score, total, { times: n, ...(t.long ? {} : { seconds: t.seconds }) });
   const rate = (countWords(l) * 60) / Math.max(1, t.seconds);
-  if (t.seconds >= 60 && rate <= 250) p.wpm = Math.round(rate);
+  if (!t.long && t.seconds >= 60 && rate <= 250) p.wpm = Math.round(rate);
 }
 /* After a passage: another one, or back to the dictation. */
 function afterReading() {
@@ -1214,7 +1330,7 @@ function quiz() {
         "kl-center",
       ) +
       panel(
-        `<h2>Talk about it together</h2><p>${l.reflect[0]}</p><details class="kl-more"><summary>One possible answer</summary><p>${l.reflect[1]}</p></details>`,
+        `<h2>Talk about it together</h2><p>${l.reflect[0]}</p><details class="kl-more"><summary>One possible answer</summary><p>${l.reflect[1]}</p></details>${t.long && l.listenPrompt ? `<p>${l.listenPrompt[0]}</p><details class="kl-more"><summary>One possible answer</summary><p>${l.listenPrompt[1]}</p></details>` : ""}`,
         "tint",
       )
     );

@@ -6,6 +6,10 @@ import more2 from "./more-2.mjs";
 const lessons = [
   {
     id: "seed",
+    listenPrompt: [
+      "Why did Maya draw an arrow on the pot?",
+      "She could check that the pot stayed still while the stem bent towards the light.",
+    ],
     grade: 1,
     subject: "Science",
     strand: "B • Life systems",
@@ -117,6 +121,10 @@ const lessons = [
   },
   {
     id: "steps",
+    listenPrompt: [
+      "Why keep the paper strip if Sam can use his feet again?",
+      "His feet can grow. The strip keeps the original length for next time.",
+    ],
     grade: 1,
     subject: "Mathematics",
     strand: "E • Spatial sense",
@@ -234,6 +242,10 @@ const lessons = [
   },
   {
     id: "water",
+    listenPrompt: [
+      "How could fixing a bin lid help a lake?",
+      "The lid keeps litter from blowing out and washing into storm drains that lead to the lake.",
+    ],
     grade: 2,
     subject: "Science",
     strand: "E • Earth and space systems",

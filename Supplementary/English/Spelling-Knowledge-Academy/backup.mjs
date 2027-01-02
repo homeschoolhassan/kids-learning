@@ -1,3 +1,4 @@
+import extended from "./data/extended.mjs";
 import library from "./data/lessons.mjs";
 import { topLevel } from "./ladder.mjs";
 import { steps } from "./logic.mjs";
@@ -65,7 +66,7 @@ export function validateProfile(c, lessons = library) {
       continue;
     }
     check(lesson);
-    number(t.para, lesson.text.length - 1);
+    number(t.para, lesson.text.length + (t.long ? extended[id]?.length || 0 : 0) - 1);
     number(t.seconds);
     if (t.times !== undefined) number(t.times);
     if (t.completedOn !== undefined)

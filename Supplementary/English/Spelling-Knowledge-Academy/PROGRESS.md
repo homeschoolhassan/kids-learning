@@ -59,6 +59,10 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 - Each writing sitting is 90 to 100 words (`writing` in `logic.mjs`), whether it starts with sentences or with the spelling words. `topic.wrote` puts sentences not written yet first. A sitting is checked once all of it is written, and it is kept if the child stops halfway. A parent's own short passage gives all it has.
 - The reading log under My progress shows the date, which reading it was, the time and the score.
 
+### 15-minute lessons
+
+“A garden in a cup”, “How long is our bridge?” and “Where did the puddle go?” also have a 15-minute lesson, opened with a button in the reader. It is the passage followed by `data/extended.mjs`, in one recording of about 7.2 MB at `audio/<id>.mp3`, made with Kokoro (`af_heart`). `data/timing.mjs` holds the second at which each sentence starts, so keep text, recording and times in step. Listening can stop at any part and go on from there, and its time is not used to work out reading pace. If the recording can't load, the device's voice reads the lesson. `node --test tests/audio.mjs` checks lengths and times (needs ffprobe), and `python tests/lesson.py` plays one in a browser.
+
 ### Capitals and punctuation
 
 Dictation steps are words. The marks around a word are shown with it and never spoken, unless a parent picks "Show them and say them". "Hide them" shows neither. Set per child in `p.marks`.
