@@ -50,7 +50,7 @@ The lessons are plain lines in `Islam/studies/lessons.js`, explained at its top.
 
 ## Speak Yoruba
 
-The lessons are plain lines in `Yoruba/speak/levels-*.js` and `culture.js`, explained at the top of `lines.js`. Never change a unit's id: progress is saved under it. When the number of steps changes, change it in `site/family.js` too.
+The lessons are plain lines in `Yoruba/speak/levels-*.js`, `more-*.js` (units added between the others) and `culture.js`, explained at the top of `lines.js`. `words.js` has more words for each unit, `gym.js` makes the sentence drills from the actions in the lessons, and `home.js` is the home plan for parents. Never change a unit's id: progress is saved under it. When the number of steps changes, change it in `site/family.js` too.
 
 Every Yoruba line has a recording in `Yoruba/speak/voice/`, made by a computer with Meta's `mms-tts-yor` model. Its licence (CC BY-NC 4.0) doesn't allow commercial use. After changing a line, follow the notes at the top of `voice/record.py`. It measures the pitch of every syllable and keeps the try that fits the accents best, but it can't replace a Yoruba speaker's ear: `voice/check.txt` lists the lines to listen to first, and the course marks them on its page for grown-ups. A parent can record any line there, and that recording is used instead. Ìjàpá's Yoruba uses the same voice.
 

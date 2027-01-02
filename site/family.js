@@ -103,7 +103,7 @@ const COURSES = {
   'place-value'(r) { return { more: some(r('place-value-quest-v1')?.points, 'point') }; },
   'compare-bars'(r) { return { more: some(values(r('cb-stars')).reduce((a, n) => a + (+n || 0), 0), 'star') }; },
   spelling(r) { const d = r('academy-v1'), p = d?.profiles?.[d.active] || d?.profiles?.[0]; return { more: [some(values(p?.topics).filter(t => t.passed).length, 'reading') && `${some(values(p.topics).filter(t => t.passed).length, 'reading')} passed`, some(values(p?.bank).filter(w => w.level >= 4).length, 'word') && `${some(values(p.bank).filter(w => w.level >= 4).length, 'word')} mastered`].filter(Boolean).join(', ') }; },
-  'yoruba-speak'(r) { const s = r('yoruba-speak-v1'); return { ...of(values(s?.done).filter(Boolean).length, 298, 'steps'), more: some(s?.shells, 'shell') }; },
+  'yoruba-speak'(r) { const s = r('yoruba-speak-v1'); return { ...of(values(s?.done).filter(Boolean).length, 963, 'steps'), more: some(s?.shells, 'shell') }; },
   ijapa(r) { const n = values(r('ijapa-yo')?.kids).reduce((a, k) => a + values(k.acts).filter(Boolean).length, 0); return { more: n ? `${n} ${n > 1 ? 'activities' : 'activity'} done` : '' }; },
 };
 function progress(id, c) {

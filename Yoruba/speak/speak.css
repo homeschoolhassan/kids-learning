@@ -30,6 +30,8 @@
 .tile { min-height: 54px; padding: 8px 18px; border: 2px solid var(--line); border-bottom-width: 5px; border-radius: 14px; background: var(--bg); color: var(--ink); font-size: 22px; font-weight: 700; } .line .tile { border-color: var(--good); background: var(--good-bg); } .shake { animation: shake .3s; } @keyframes shake { 25% { transform: translateX(-7px); } 75% { transform: translateX(7px); } }
 mark { background: var(--pick); color: inherit; border-radius: 8px; padding: 0 8px; } .chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 18px 0; } .chips .on { border-color: var(--c-ink); background: var(--c-soft); }
 
+.who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; } .who button { min-height: 92px; border: 2px solid var(--line); border-radius: 18px; background: var(--bg); color: var(--ink); font-size: 38px; line-height: 1.2; } .who small { display: block; font-size: 15px; font-weight: 700; } .who .on { border-color: var(--c-ink); background: var(--c-soft); }
+
 /* speaking */
 .say .kl-row { justify-content: center; } .mic.live { background: #b3322a; animation: beat 1s infinite; } @keyframes beat { 50% { box-shadow: 0 0 0 12px #b3322a33; } } .mic.again { background: var(--bg); color: var(--ink); border: 2px solid var(--line); box-shadow: none; }
 .tunes { text-align: center; margin-top: 14px; } .tunes svg { width: min(100%, 420px); background: var(--tint); border-radius: 14px; } .tunes path { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; } path.them { stroke: #3d6bd8; } path.me { stroke: #e0533d; } b.them { color: #3d6bd8; } b.me { color: #e0533d; }

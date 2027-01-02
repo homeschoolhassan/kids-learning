@@ -1,5 +1,5 @@
 /* The Yoruba speaking course. The lessons are in levels-*.js and culture.js, and lines.js explains how to write them.
-   Addresses: #  the journey,  #u/<unit>  a unit,  #u/<unit>/<step>  a step,  #practice,  #passport,  #voices/<unit>
+   Addresses: #  the journey,  #u/<unit>  a unit,  #u/<unit>/<step>  a step,  #practice,  #passport,  #voices/<unit>,  #home
    Progress is kept in yoruba-speak-v1: { done: { '<unit>.<step>': stars }, box: { line: [times right, next day] }, shells, days } */
 (() => {
 const C = window.YoCourse, V = window.YoVoice, app = document.getElementById('app'), SAVE = 'yoruba-speak-v1';
@@ -19,14 +19,17 @@ const STEPS = {
   words: ['👂🏾', 'Hear the words', 'Listen and catch them'],
   say: ['🗣️', 'Say it', 'Whole sentences, out loud'],
   swap: ['🔁', 'Make it yours', 'Change a sentence to say more'],
+  gym: ['🏋🏾', 'Sentence gym', 'I, you, she, we: now, before and later'],
   story: ['📖', 'Story', 'Listen, then answer'],
   talk: ['💬', 'Conversation', 'Talk with someone in Yoruba'],
+  basket: ['🧺', 'Word basket', 'More words to take home'],
   culture: ['🥁', 'Culture stop', 'Earn a passport stamp'],
   turn: ['🌟', 'Your turn', 'Your own words, and a mission at home'],
 };
-const stepsOf = u => Object.keys(STEPS).filter(s => s !== 'story' || u.story);
+const stepsOf = u => Object.keys(STEPS).filter(s => s === 'story' ? u.story : s === 'culture' ? u.culture : s === 'basket' ? u.basket.length : true);
 const isDone = (u, s) => P.done[`${u.id}.${s}`] > 0;
 const unitDone = u => stepsOf(u).every(s => isDone(u, s));
+const stops = us => us.filter(u => u.culture);
 const stamps = () => C.units.filter(u => isDone(u, 'culture'));
 const nextUnit = () => C.units.find(u => !unitDone(u));
 const nextStep = u => stepsOf(u).find(s => !isDone(u, s));
@@ -34,7 +37,7 @@ const nextStep = u => stepsOf(u).find(s => !isDone(u, s));
 /* Sentences come back after 1, 3, 7, 16 and 35 days, or the next day when they were hard. */
 const GAPS = [0, 1, 3, 7, 16, 35];
 const all = new Map();
-for (const u of C.units) for (const x of [...u.lines, ...u.swaps.flatMap(s => s.all), ...u.talk.turns.filter(t => t.me)]) if (!x.yo.includes('…') && !all.has(V.key(x.yo))) all.set(V.key(x.yo), { ...x, unit: u });
+for (const u of C.units) for (const x of [...u.lines, ...u.swaps.flatMap(s => s.all), ...u.talk.turns.filter(t => t.me), ...u.gym]) if (!x.yo.includes('…') && !all.has(V.key(x.yo))) all.set(V.key(x.yo), { ...x, unit: u });
 function learned(x) { const k = V.key(x.yo); if (all.has(k)) P.box[k] ||= [1, today() + 1]; }
 function rate(x, good) { const k = V.key(x.yo); if (!all.has(k)) return; const n = good ? Math.min(5, (P.box[k]?.[0] || 0) + 1) : 1; P.box[k] = [n, today() + GAPS[n]]; }
 const due = () => Object.keys(P.box).filter(k => all.has(k) && P.box[k][1] <= today()).sort((a, b) => P.box[a][0] - P.box[b][0]).map(k => all.get(k));
@@ -188,8 +191,8 @@ const recall = (x, { note = 'How do you say it in Yoruba?' } = {}) => async (sta
 };
 /* Put the words of a sentence in order. */
 const build = x => async (stage, off) => {
-  const words = x.yo.replace(/[.!?]$/, '').split(' ');
-  stage.innerHTML = `<div class="kl-center"><p class="kl-soft">Build the sentence</p><h2>${esc(x.en)}</h2><div class="kl-row">${hear(x.yo)}</div></div><div class="line" aria-label="Your sentence"></div><div class="tiles">${mix(words.map((w, i) => [w, i])).map(([w]) => `<button class="tile" type="button" lang="yo">${esc(w)}</button>`).join('')}</div>`;
+  const words = x.yo.replace(/[.!?]$/, '').split(' '), tiles = [...words, ...(x.extra || [])];
+  stage.innerHTML = `<div class="kl-center"><p class="kl-soft">Build the sentence</p><h2>${esc(x.en)}</h2><div class="kl-row">${hear(x.yo)}</div></div><div class="line" aria-label="Your sentence"></div><div class="tiles">${mix(tiles).map(w => `<button class="tile" type="button" lang="yo">${esc(w)}</button>`).join('')}</div>`;
   const line = $('.line', stage); let at = 0, clean = true;
   return new Promise(ok => { for (const b of $$('.tile', stage)) b.onclick = async () => {
     if (b.textContent !== words[at]) { clean = false; b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); V.effect('no'); return; }
@@ -252,6 +255,16 @@ const PLAN = {
       await tapped(stage, '[data-go]'); s.all.forEach(learned); return null; },
     ...mix(s.all).slice(0, 3).map(x => recall(x)),
   ]), ...mix([...u.lines, ...u.swaps.flatMap(s => s.all)].filter(x => x.yo.split(' ').length > 2 && x.yo.split(' ').length < 9 && !/[…“]/.test(x.yo))).slice(0, 3).map(build), ...(u.tune ? [drumGame(u.tune)] : [])],
+  gym: u => { const f = C.FORMS[u.form], six = u.gym.slice(0, 6), more = mix(u.gym.slice(6)), near = x => C.near(x).filter(o => o.en !== x.en);
+    return [...(u.fresh ? [note(`New: ${f[1]} ${f[0]}`, esc(f[2]))] : []), async (stage, off) => {
+      stage.innerHTML = `<div class="kl-panel kl-center"><p class="kl-soft">${f[1]} ${esc(f[0])} · Who is it? Tap each one, listen, and say it.</p><p class="yo"></p><p class="means"></p><div class="who">${six.map((x, i) => `<button type="button" data-i="${i}" aria-label="${esc(C.WHO[x.who].en)}">${C.WHO[x.who].pic}<small>${esc(C.WHO[x.who].en.replace(/ \(.*/, x.who === 4 ? ' all' : ''))}</small></button>`).join('')}</div></div><div class="kl-row kl-mid"><button class="kl-btn" type="button" data-go disabled>I said them all</button></div>`;
+      const seen = new Set(), set = i => { $('.yo', stage).innerHTML = yo(six[i].yo); $('.means', stage).textContent = six[i].en; $$('[data-i]', stage).forEach(b => b.classList.toggle('on', +b.dataset.i === i)); seen.add(i); $('[data-go]', stage).disabled = seen.size < six.length; V.play(six[i].yo); };
+      $$('[data-i]', stage).forEach(b => { b.onclick = () => set(+b.dataset.i); }); wait(300).then(() => { if (!off() && !seen.size) set(0); });
+      await tapped(stage, '[data-go]'); return null; },
+    ...mix(six).slice(0, 2).map(x => means(x, near(x))), ...more.slice(0, 3).map(x => means(x, near(x))),
+    ...[...mix(six).slice(0, 1), ...more.slice(3, 6)].map(x => build({ ...x, extra: mix([...new Set(near(x).flatMap(o => o.yo.replace(/[.?]$/, '').split(' ')))].filter(w => !x.yo.replace(/[.?]$/, '').split(' ').includes(w))).slice(0, 2) })),
+    ...mix(u.gym).slice(0, 4).map(x => recall(x))]; },
+  basket: u => [meet(u.basket), ...(u.basket.length > 2 ? [balloons(u.basket)] : u.basket.map(x => means(x, [...u.basket, ...u.words])))],
   story: u => [async (stage, off) => {
     const s = u.story;
     stage.innerHTML = `<div class="kl-center"><h2>${yo(s.yo)}</h2><p class="kl-soft">${esc(s.en)}</p><div class="kl-row"><button class="kl-btn" type="button" data-all>▶ Tell me the story</button><button class="kl-btn-2" type="button" data-en aria-pressed="false">Show English</button></div></div><ol class="tale">${s.lines.map(l => `<li><button type="button">${yo(l.yo)}<small>${esc(l.en)}</small></button></li>`).join('')}</ol><div class="kl-row kl-mid"><button class="kl-btn" type="button" data-go>Ask me about it</button></div>`;
@@ -329,7 +342,7 @@ function journey() {
   const voiced = V.count() > 0;
   app.innerHTML = `<section class="kl-hero hero"><div class="herotext"><h1><span lang="yo">${started ? 'Ẹ kú àbọ̀!' : 'Káàbọ̀!'}</span></h1><p>${started ? 'Welcome back. Ìjàpá is ready to walk on with you.' : 'Travel across Yorubaland with Ìjàpá the tortoise. Talk with people on the way, and collect a stamp at every culture stop.'}</p>
   ${now ? `<a class="kl-btn" href="#u/${now.id}/${nextStep(now)}">${started ? 'Carry on' : 'Start'}: ${now.pic} ${esc(now.en)}</a>` : '<p><b>You finished the whole journey. O káre!</b></p>'}
-  <div class="kl-stats"><span><b>${P.shells}</b>🐚 shells</span><span><b>${stamps().length}</b>of ${C.units.length} stamps</span>${streak() > 1 ? `<span><b>${streak()}</b>days in a row</span>` : ''}</div></div>${IJAPA}</section>
+  <div class="kl-stats"><span><b>${P.shells}</b>🐚 shells</span><span><b>${stamps().length}</b>of ${stops(C.units).length} stamps</span>${streak() > 1 ? `<span><b>${streak()}</b>days in a row</span>` : ''}</div></div>${IJAPA}</section>
   <div class="kl-page">${voiced ? '' : '<div class="kl-panel tint"><b>For grown-ups:</b> there is no Yoruba voice yet, so children hear a drum that plays the tune of each line. <a href="#voices">Record the lines in your own voice</a>.</div>'}
   <ul class="kl-cards"><li><a class="kl-card" href="#practice"><span class="kl-num">🔁</span><span><strong>Today’s practice</strong><small>${d ? `${d} sentence${d > 1 ? 's' : ''} to say again today` : 'Nothing to repeat today'}</small></span></a></li><li><a class="kl-card" href="#passport"><span class="kl-num">🛂</span><span><strong>My passport</strong><small>${stamps().length} culture stamps</small></span></a></li><li><a class="kl-card" href="#voices"><span class="kl-num">🎙️</span><span><strong>For grown-ups</strong><small>How to help, and record your own voice</small></span></a></li></ul>
   ${C.levels.map(l => { const n = l.units.filter(unitDone).length; return `<section class="city" id="city-${l.n}"><header><span class="citypic" aria-hidden="true">${l.city.pic}</span><div><p class="kl-soft">Level ${l.n} · ${esc(l.age)} · ${n} of ${l.units.length} done</p><h2>${yo(l.city.name)}: ${esc(l.en)}</h2><p>${esc(l.goal)}</p><p class="kl-soft">${esc(l.city.about)}</p></div></header><ol class="road">${l.units.map(u => { const k = stepsOf(u), c = k.filter(s => isDone(u, s)).length; return `<li class="${c === k.length ? 'full' : ''}${u === now ? ' here' : ''}"><a href="#u/${u.id}"><span class="stop">${c === k.length ? '✓' : u.pic}</span><strong>${esc(u.en)}</strong><small lang="yo">${esc(u.yo)}</small><i class="dots" aria-label="${c} of ${k.length} done">${k.map((_, i) => `<b class="${i < c ? 'on' : ''}"></b>`).join('')}</i></a></li>`; }).join('')}</ol></section>`; }).join('')}</div>`;
@@ -349,14 +362,15 @@ async function practice() {
   closeMic(); if (r) finish({ stars: r.stars, earn: list.length });
 }
 function passport() {
-  app.innerHTML = `<div class="kl-page"><div class="kl-crumb"><a href="#">← The journey</a></div><h1>My passport</h1><p class="kl-soft">One stamp for every culture stop. Tap a stamp to visit again.</p>${C.levels.map(l => `<section class="kl-part"><h2>${l.city.pic} ${yo(l.city.name)}</h2><ul class="stamps">${l.units.map(u => `<li><a class="stamp${isDone(u, 'culture') ? '' : ' empty'}" href="#u/${u.id}/culture"><span>${isDone(u, 'culture') ? u.culture.pic : '?'}</span><b>${esc(u.culture.title)}</b></a></li>`).join('')}</ul></section>`).join('')}</div>`;
+  app.innerHTML = `<div class="kl-page"><div class="kl-crumb"><a href="#">← The journey</a></div><h1>My passport</h1><p class="kl-soft">One stamp for every culture stop. Tap a stamp to visit again.</p>${C.levels.map(l => `<section class="kl-part"><h2>${l.city.pic} ${yo(l.city.name)}</h2><ul class="stamps">${stops(l.units).map(u => `<li><a class="stamp${isDone(u, 'culture') ? '' : ' empty'}" href="#u/${u.id}/culture"><span>${isDone(u, 'culture') ? u.culture.pic : '?'}</span><b>${esc(u.culture.title)}</b></a></li>`).join('')}</ul></section>`).join('')}</div>`;
 }
 /* ---------- for grown-ups: how to help, and their own voice ---------- */
 function voices(id) {
   const u = C.byId[id];
   if (!u) {
     app.innerHTML = `<div class="kl-page kl-narrow"><div class="kl-crumb"><a href="#">← The journey</a></div><h1>For grown-ups</h1>
-    <div class="kl-panel"><h2>How to help</h2><ul class="facts"><li>One or two steps a day is enough: about 10 to 15 minutes. A unit takes about a week. With a second week to practise it, the whole journey is about two years.</li><li>Ages are a guide. An older beginner starts at level 1 too, and simply goes faster.</li><li>The course gives a child something to say. Speaking clearly comes from using it with people, so do the mission at home, and answer in Yoruba when your child speaks Yoruba to you.</li><li>When a tone is wrong, don’t stop them. Just say the sentence back correctly.</li><li>The course can’t judge pronunciation. It shows the child’s tune beside the teacher’s, and your ear is the best check.</li></ul></div>
+    <div class="kl-panel"><h2>How to help</h2><ul class="facts"><li>Two steps and today’s practice are enough for a day: about 15 to 20 minutes. A unit takes one to two weeks, so all ${C.units.length} units take about three to five years. A child who starts at five can finish before ten.</li><li>Ages are a guide. An older beginner starts at level 1 too, and simply goes faster.</li><li>The course gives a child something to say. Speaking clearly comes from using it with people, so do the mission at home, and answer in Yoruba when your child speaks Yoruba to you.</li><li>When a tone is wrong, don’t stop them. Just say the sentence back correctly.</li><li>The course can’t judge pronunciation. It shows the child’s tune beside the teacher’s, and your ear is the best check.</li></ul></div>
+    <div class="kl-panel tint"><h2>Yoruba at home, every day</h2><p>This matters as much as the lessons. Choose one time of day, and speak only Yoruba then. Start with the first lines below, and add a time of day when it feels easy.</p><a class="kl-btn" href="#home">Open the home plan</a></div>
     <div class="kl-panel"><h2>Your voice</h2><p>${V.count() ? 'The voice in the course is made by a computer. Yoruba depends on tone, and it can get some tones wrong. Listen to a unit before your child does it, and record any line that sounds wrong. Lines marked “check this one” didn’t match their accents well when the tune was measured.' : 'There is no recorded voice yet. Record a unit, and your child will hear you in every game and conversation.'} Your recordings stay on this device and are part of the backup under “For parents” on the home page.</p><ul class="kl-cards">${C.units.map(x => { const s = lines(x), m = s.filter(l => V.isOwn(l.yo)).length; return `<li><a class="kl-card" href="#voices/${x.id}"><span class="kl-num">${x.pic}</span><span><strong>${esc(x.en)}</strong><small>Level ${x.level} · ${m ? `${m} of ${s.length} in your voice` : `${s.length} lines${s.some(l => V.doubt(l.yo)) ? `, ${s.filter(l => V.doubt(l.yo)).length} to check` : ''}`}</small></span></a></li>`; }).join('')}</ul></div></div>`;
     return;
   }
@@ -366,6 +380,12 @@ function voices(id) {
       const b = $('.rec', li), go = async () => { try { const clip = await record(b); await V.keep(l.yo, clip); draw(); V.play(l.yo); } catch { $('#micnote').hidden = false; draw(); } }; b.onclick = go;
       const x = $('[data-del]', li); if (x) x.onclick = async () => { await V.forget(l.yo); draw(); }; };
     draw(); });
+}
+/* The home plan: what to say at each time of day. home.js has the lines. */
+function home() {
+  app.innerHTML = `<div class="kl-page kl-narrow"><div class="kl-crumb"><a href="#voices">← For grown-ups</a></div><h1>Yoruba at home</h1><ul class="facts"><li>Twenty minutes of Yoruba a day with you does what no app can: real talk.</li><li>Speak Yoruba even when the answer comes in English. Then say the answer in Yoruba, and carry on.</li><li>Praise every try. Never laugh at a mistake, and ask relatives to do the same.</li><li>Call a grandparent, aunt or uncle each week, and let the child start the call.</li></ul>
+  ${C.home.map(t => `<section class="kl-part"><h2>${t.pic} ${esc(t.title)}</h2><p class="kl-soft">${esc(t.when)}</p>${t.lines.map(l => `<div class="saycard">${hear(l.yo)}<p><small>${l.child ? 'Your child' : 'You'}</small><br><b class="yo sm">${yo(l.yo)}</b><br>${esc(l.en)}</p></div>`).join('')}</section>`).join('')}</div>`;
+  document.title = 'Yoruba at home';
 }
 const lines = u => { const seen = new Set(); return C.said(u).filter(x => { const k = V.key(x.yo); return !seen.has(k) && seen.add(k); }); };
 
@@ -378,6 +398,7 @@ function route() {
   if (a === 'practice') return practice();
   if (a === 'passport') return passport();
   if (a === 'voices') return voices(b);
+  if (a === 'home') return home();
   journey();
 }
 V.ready.then(() => { addEventListener('hashchange', route); route(); });
