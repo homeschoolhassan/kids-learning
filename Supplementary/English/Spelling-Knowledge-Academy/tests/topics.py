@@ -55,9 +55,11 @@ with sync_playwright() as pw:
     click("Give me a hint"); assert len(page.inner_text(".kl-say"))>10
     print("A topic, from reading to missed words")
 
-    # The chooser can show one subject.
+    # The reading list is under More, can show one subject, and is still the reading list after a refresh.
     grade(4)
-    tile("library"); assert page.locator(".kl-card").count()<9
+    tile("more"); page.locator(".kl-card",has_text="Choose what to read").click()
+    assert "Choose what to read"==page.inner_text("h1"); assert page.locator(".kl-card").count()<9
+    page.reload(); page.wait_for_selector(".kl-crumb"); assert "Choose what to read"==page.inner_text("h1"),page.inner_text("h1")
     page.locator(".kl-card",has_text="French").click()
     page.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)")
     page.locator(".kl-card",has_text="Ma famille").click()
@@ -71,7 +73,7 @@ with sync_playwright() as pw:
     # The ladder: right answers climb, misses are remembered with their level.
     grade(1); tile("ladder"); page.wait_for_selector("#answer")
     word=lambda who="ladder": state()[who]["entry"][0]
-    assert state()["ladder"]["level"]==1 or state()["ladder"]["level"]==8
+    assert state()["ladder"]["level"]==14,"begun in Grade 4, when More was opened, and kept"
     start=state()["ladder"]["level"]
     for i in range(5):
         assert f" {word()} " not in " "+page.locator("main .kl-say").inner_text().lower().replace("."," ")+" " if page.locator("main .kl-say").count() else True
@@ -88,7 +90,7 @@ with sync_playwright() as pw:
     assert "It is spelled" in text() and state()["bank"][bad]["from"].startswith("level-")
     for _ in range(3): click("Next word"); page.fill("#answer",word()); click("Check")
     assert "That is 10 words today" in text() and 12 in state()["days"][page.evaluate("Object.keys(JSON.parse(localStorage['academy-v1']).profiles[0].days)[0]")]["done"]
-    page.goto(URL); page.wait_for_selector(".kl-hero"); assert "You can spell" in text()
+    tile("more"); assert "You can spell" in text()
     print("Word ladder")
 
     tile("contest"); click("Start the contest"); page.wait_for_selector("#answer")
