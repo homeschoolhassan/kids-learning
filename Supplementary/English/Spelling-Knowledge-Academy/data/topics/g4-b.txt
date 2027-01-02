@@ -1,0 +1,291 @@
+== g4-opinion | 4 | Language | Words and writing | Writing an opinion
+"Our school should have a longer recess." Do you agree? That sentence is an opinion. An opinion is what a person thinks or believes. It is different from a fact, which can be checked and proved. "Our recess is fifteen minutes long" is a fact. You could check it with a clock.
+
+You are free to have your own opinions. But if you want other people to agree with you, it is not enough to say, "Because I think so!" You need to give good reasons and support them.
+
+A strong opinion piece has four parts. The first is an opening that states your opinion clearly. The reader should not have to guess. The second is your reasons. Three is a good number. The third is the support for each reason, such as a fact, an example or something that you have seen. The last is a closing that reminds the reader of your main point.
+
+Look at how Samuel did it. "Our school should have a longer recess. First, exercise helps us to think. After we run around, our class is calmer and works better. Second, fifteen minutes is too short. By the time we have put on our snow pants, half of it is gone. Finally, recess is when we learn to get along and solve problems. For these reasons, I believe that we should have ten more minutes to play."
+
+Notice the linking words. First, second, finally, for example and because act like signposts. They help the reader to follow the argument.
+
+A clever writer also thinks about the other side. Someone might say, "A longer recess means less time for learning." Samuel could answer, "That is true, but we would use the rest of our time better." When you answer the other side politely, people are more likely to trust you.
+
+Watch out for words such as always, never and everyone. "Everyone hates a short recess" is easy to prove wrong. All it takes is one person who does not mind. "Many students wish that recess were longer" is safer and more honest.
+
+Finally, remember your reader. Reasons that would convince your friends may not convince your principal. What does that person care about?
+
+Here is a question to try. Should children have to do chores to get an allowance?
+* opinion = what a person thinks or believes
+* reason = why you think or do something
+* fact = something that can be proved
+* argument = the reasons that support an opinion
+* politely = in a way that shows good manners
+* convince = to make someone believe something
+? How is a fact different from an opinion? | A fact can be checked and proved | A fact is always longer | An opinion is always wrong | You could check the length of recess with a clock.
+? What does the opening of an opinion piece do? | States the opinion clearly | Gives the other side | Tells a joke | The reader should not have to guess.
+? What do words like first and finally do? | Help the reader follow the argument | Make the piece longer | Prove a fact | They act like signposts.
+? Why should you think about the other side? | People are more likely to trust you | It fills the page | You may forget your opinion | Answer it politely.
+? What is wrong with "Everyone hates a short recess"? | It is easy to prove wrong | It is too short | It is a question | One person who does not mind is enough to prove it wrong.
+& Should children have to do chores to get an allowance? Give your opinion and two reasons. | "Yes. First, it teaches that money is earned. Second, a home belongs to the whole family, so everyone should help."
+
+== g4-debate | 4 | Language | Reading and listening | Debate
+Two teams face each other in the classroom. On the board is a sentence. "Zoos should be closed." The team on the left will argue for it. The team on the right will argue against it. Imani loves zoos, but she has been put on the left. "How can I argue for something that I do not believe?" she asks.
+
+"That is what makes a debate so useful," says her teacher. "You have to understand the other side."
+
+A debate is a discussion with rules. Both teams talk about the same statement, called the motion. Each speaker has a set amount of time. Speakers take turns, and nobody interrupts. At the end, judges or listeners decide which team made the better case. They do not vote for the side that they liked before. They vote for the side that argued best.
+
+Imani and her team begin with research. They read that some animals in small cages walk back and forth all day because they are bored. That gives them one strong point. Then they ask what the other team will say. It may say that zoos have saved some animals from dying out. That is true. The black-footed ferret and the California condor are alive today because they were raised in zoos and other centres, and then released. Imani needs an answer. "We could save animals in special centres without putting them on show," she writes.
+
+When you reply to a point that the other side has made, it is called a rebuttal. To give a good one, you have to listen with care. You cannot just wait for your turn to talk. Imani writes down key words while the other team speaks.
+
+How you speak matters, too. Look at your listeners. Speak slowly and clearly. Use notes, but do not read every word. Above all, attack the idea and never the person. "That point leaves something out" is fair. "You are silly" is not.
+
+In the end, Imani's team loses by one vote. She does not mind very much. "Did you change your mind about zoos?" asks her friend. "A little," says Imani. "I still like good zoos. But now I would ask how much space the animals have before I bought a ticket."
+
+What would you like to debate? Which side would be harder for you to argue?
+* debate = a discussion with rules, where two sides argue
+* argue = to give reasons for or against something
+* listeners = people who are hearing something
+* research = careful study to find facts
+* interrupts = breaks in when someone else is talking
+* judges = people who decide who wins
+? What is a debate? | A discussion with rules | A race | A story with a hero | Two teams argue about the same statement.
+? Why was it hard for Imani at first? | She had to argue for something she did not believe | She had lost her notes | She was not on a team | She loves zoos.
+? What is a rebuttal? | A reply to the other side's point | The first speech | A kind of vote | You must listen with care to give a good one.
+? Which is a fair thing to say in a debate? | That point leaves something out | You are silly | Be quiet | Attack the idea and never the person.
+? How had Imani changed by the end? | She would ask how much space the animals have | She hated all zoos | She stopped speaking | Learning about the other side changed her mind a little.
+& Choose a statement, such as "Homework should be optional." Write one point for it and one against it. | For it, children would have more time to rest and play. Against it, practice helps us to remember what we learn.
+
+== g4-area | 4 | Mathematics | Shape, measurement and money | Area of a rectangle
+Mr. Haddad wants to put new carpet in the reading corner. "How much should I buy?" he asks the class. "It depends on how big the corner is," says Luca. But what do we mean by big?
+
+One way to tell the size of a flat space is to find its area. Area is the amount of surface that a shape covers. We measure it in squares. A square that is one metre long and one metre wide is called a square metre. For small things, such as a stamp or a book cover, we use square centimetres.
+
+The class makes some paper squares, each one metre by one metre, and lays them on the floor with no gaps and no overlaps. The reading corner is 4 metres long and 3 metres wide. There are 3 rows, and each row has 4 squares. That is an array! They do not need to count each one. They multiply 4 × 3 and get 12. The area is 12 square metres.
+
+So here is a short cut. For any rectangle, multiply the length by the width. We can write it as area = length × width. It works because the length tells how many squares are in one row, and the width tells how many rows there are.
+
+Now Mr. Haddad has another question. "I want a wooden strip around the edge of the carpet. Do I need 12 metres of that, too?" "No!" says Amal. "That is the perimeter. It goes around the outside." She adds 4 + 3 + 4 + 3 and gets 14 metres. Area tells how much is inside, and perimeter tells how far it is around. They are not the same, and they do not use the same units.
+
+Two shapes can have the same area and look very different. A rug that is 6 metres by 2 metres also covers 12 square metres. But its perimeter is 16 metres, so it needs a longer strip.
+
+What if a room is shaped like the letter L? Cut it into two rectangles. Find the area of each one, and then add them together.
+
+The carpet costs $20 for each square metre. How much will Mr. Haddad pay for 12 square metres?
+* area = the amount of surface that a shape covers
+* length = how long something is
+* width = how wide something is
+* multiply = to find the total of equal groups
+* perimeter = the distance around the outside of a shape
+* carpet = a thick, soft cover for a floor
+? What does area measure? | The surface that a shape covers | The distance around a shape | How heavy a shape is | We measure it in squares.
+? What is the area of the reading corner? | 12 square metres | 14 square metres | 7 square metres | 4 × 3 is 12.
+? Why does length times width work? | It counts the rows of squares | It adds the four sides | It measures the edge | The squares make an array.
+? What is the perimeter of the reading corner? | 14 metres | 12 metres | 16 metres | 4 + 3 + 4 + 3 is 14.
+? How much will the carpet cost? | $240 | $32 | $120 | 12 × 20 is 240.
+& Measure a table or a book in centimetres. Find its area and its perimeter. | A book that is 20 cm by 15 cm has an area of 300 square centimetres and a perimeter of 70 centimetres.
+
+== g4-volcanoes | 4 | Science | Rocks and the Earth | Volcanoes
+On a February day in 1943, a farmer named Dionisio Pulido was working in his cornfield in Mexico. The ground began to rumble. A long crack opened in the earth, and smoke and ash came hissing out. By the next morning, there was a hill as tall as a house. Within a year, it was more than 300 metres high. A volcano had been born in his field! It was named Parícutin, after a village nearby.
+
+A volcano is an opening in the Earth's crust where hot melted rock, gas and ash can escape. The crust is the hard, outer layer that we live on. Deep below it, some of the rock is so hot that it melts. While it is under the ground, melted rock is called magma. When it comes out onto the surface, it is called lava.
+
+Magma is lighter than the solid rock around it, so it slowly rises. It also has gas trapped inside. Think of a bottle of fizzy drink that has been shaken. When you open it, the bubbles rush out and push the drink with them. In the same way, gas in the magma can cause an eruption.
+
+Not all eruptions are the same. In Hawaii, runny lava often flows out like a glowing river, and it builds wide, gentle slopes. Other volcanoes have thick, sticky magma that traps the gas until it explodes. These volcanoes are often tall and steep.
+
+Most volcanoes are found where the giant plates that make up the Earth's crust meet or pull apart. Many of them lie around the edge of the Pacific Ocean, in a belt called the Ring of Fire. Canada has volcanoes as well, in British Columbia and Yukon. None is erupting now. But Nisga'a people tell of an eruption that took place about 250 years ago. It buried villages, and about two thousand people died.
+
+Volcanoes can be terrible, but they also make things. Lava cools to form new rock and even new islands. Over many years, ash breaks down into rich soil. In Iceland, heat from under the ground is used to warm homes.
+
+Scientists watch dangerous volcanoes closely. They measure small earthquakes, changes in the shape of the land, and the gases that escape. These signs can give people time to leave.
+
+Would you live near a volcano? What would you want to know first?
+* volcano = an opening in the Earth where melted rock comes out
+* lava = melted rock on the surface
+* crust = the hard, outer layer of the Earth
+* explodes = bursts with great force
+* islands = pieces of land with water all around them
+* earthquakes = times when the ground shakes
+? What happened in the farmer's field in 1943? | A volcano began to grow | A lake appeared | His corn froze | It was named Parícutin.
+? What is the difference between magma and lava? | Magma is under the ground, and lava is on the surface | Magma is cold | Lava is a gas | They are both melted rock.
+? What can make a volcano erupt? | Gas trapped in the magma | Rain | Wind | It is like a fizzy drink that has been shaken.
+? What is the Ring of Fire? | A belt of volcanoes around the Pacific Ocean | A volcano in Iceland | A river of lava | Plates of the Earth's crust meet there.
+? How can volcanoes be helpful? | Ash breaks down into rich soil | They cool the Earth's core | They stop earthquakes | They also make new rock and islands.
+& How could scientists warn a town near a volcano? What should the people do? | They could watch for small earthquakes, gases and swelling land. People should know a safe route and leave as soon as they are told.
+
+== g4-coral | 4 | Science | Living things | Coral reefs
+Take a deep breath, and imagine that you are diving into a warm, clear sea. Below you is something like a city. There are towers, tunnels and tiny caves in pink, gold and green. Fish of every colour dart in and out. This is a coral reef.
+
+A coral may look like a plant or a rock, but it is made by animals. Each one is called a polyp. Most polyps are very small, and many are no bigger than a pencil eraser. A polyp has a soft body and a ring of tentacles around its mouth. Reef-building corals make a hard cup of limestone under themselves for protection. When a polyp dies, its cup stays behind, and new polyps build on top. Over thousands of years, these cups pile up to make a reef.
+
+Corals have helpers. Tiny living things called algae live inside the polyps. The algae use sunlight to make food, and they share it with the coral. In return, the coral gives them a safe home. The algae also give many corals their colour. Because the algae need light, most reefs grow in clear, shallow water.
+
+Reefs cover less than one percent of the ocean floor, but about a quarter of all kinds of sea life depend on them at some time. Clownfish hide among sea anemones. Parrotfish scrape algae off the coral, and they grind up bits of it as they feed. Much of the white sand on some tropical beaches is ground coral that has passed through a parrotfish!
+
+The largest reef system in the world is the Great Barrier Reef, off the coast of Australia. It is more than 2,000 kilometres long. Reefs also protect people. They slow down big waves before they reach the shore.
+
+But reefs are in trouble. When the sea gets too warm, corals push out their algae and turn white. This is called bleaching. A bleached coral is not dead yet, but it is hungry and weak. If the water cools down soon enough, it may recover. Pollution, careless fishing and boat anchors also cause harm.
+
+People are trying to help. Some countries have made parks in the sea. Scientists grow young corals in nurseries and plant them on damaged reefs. The most important step is to slow down the warming of the Earth, and that is a job for everybody.
+
+What would the sea lose if it lost its reefs?
+* coral = a small sea animal that can build a hard home
+* reef = a ridge in the sea made by corals or rocks
+* ocean = a very large area of salt water
+* shallow = not deep
+* protect = to keep safe
+* damaged = harmed or broken
+? What makes a coral reef? | Tiny animals called polyps | Plants with roots | Fish | They build hard cups of limestone.
+? What do the algae give the coral? | Food | Sand | Salt | They use sunlight to make it.
+? Why do most reefs grow in shallow water? | The algae need light | The fish are lazy | It is cold there | Sunlight does not reach very deep.
+? What is bleaching? | Corals push out their algae and turn white | Someone paints the reef | Sand covers the coral | It happens when the sea gets too warm.
+? How do reefs protect people? | They slow down big waves | They keep sharks away | They clean boats | The waves are weaker when they reach the shore.
+& Explain how the coral and the algae help each other. Can you think of another pair in nature that does this? | The coral gives a home, and the algae give food. Bees and flowers help each other as well, with nectar and pollen.
+
+== g4-timbuktu | 4 | Social Studies | Early societies | Mali and Timbuktu
+In the year 1324, people in Cairo, in Egypt, saw something that they would talk about for years. A king from West Africa was passing through on his way to Mecca. With him came thousands of people and long lines of camels carrying gold. He gave away so much gold, the stories say, that its price in Cairo fell and stayed low for years.
+
+The king was Mansa Musa. The word mansa means ruler. He led the Mali Empire, one of the largest and richest empires in the world at that time. It covered parts of what are now Mali, Senegal, Guinea, Mauritania and other countries.
+
+How did Mali become so rich? The answer is trade. There was gold to the south. To the north, in the Sahara, there was salt. People need salt to stay healthy, and they used it to keep meat from spoiling. In the hot lands to the south, it was hard to find. Traders crossed the desert with camels in groups called caravans. They carried big slabs of salt one way and gold the other. The rulers of Mali kept the routes safe and collected taxes on the goods that passed through.
+
+The empire had begun about a hundred years before, with a leader named Sundiata Keita. For centuries, people called griots have told his story aloud. A griot is a storyteller, a musician and a keeper of history, all in one. Thanks to griots, we know many things that were not written down at the time.
+
+After his journey, Mansa Musa brought back scholars and builders. In the city of Timbuktu, a great mosque named Djinguereber was built from mud brick and wood. It is still standing today, because the people of the city repair it with fresh mud. Timbuktu became a famous place of learning. Students came from far away to study religion, law, mathematics, medicine and the stars. Books were among the most valuable things that a trader could bring to the city.
+
+Families in Timbuktu kept thousands of handwritten books for hundreds of years. In 2012, when fighters took over the city and the books were in danger, people hid them in metal boxes and carried them to safety by car and by boat.
+
+Why do you think they risked so much to save old books?
+* empire = a group of lands ruled by one leader
+* trade = buying, selling and swapping things
+* desert = a very dry place where few plants grow
+* camels = animals that can cross dry lands with heavy loads
+* scholars = people who study and know a great deal
+* medicine = the study of how to make sick people well
+? Who was Mansa Musa? | The ruler of the Mali Empire | A trader from Cairo | A griot | The word mansa means ruler.
+? Which two goods made Mali rich? | Gold and salt | Silk and paper | Fish and ice | Traders carried them across the desert.
+? Why was salt so valuable? | It kept people healthy and stopped meat from spoiling | It was used for money in Canada | It was shiny | It was hard to find in the lands to the south.
+? What does a griot do? | Tells and keeps history aloud | Builds mosques | Drives camels | Griots have told the story of Sundiata for centuries.
+? What happened to the old books in 2012? | People hid them and took them to safety | They were sold to a king | They were lost at sea | They were carried by car and by boat.
+& If you had to save three things that tell the story of your family, what would they be? | You might save photos, a recipe book, or a recording of a grandparent telling a story.
+
+== g4-territories | 4 | Social Studies | Regions of Canada | The three territories
+Look at a map of Canada, and find the 60th line of latitude. It runs along the top of British Columbia, Alberta, Saskatchewan and Manitoba. Most of the land above that line belongs to three territories. They are Yukon, the Northwest Territories and Nunavut. Together, they make up more than one third of Canada. Yet fewer people live in all three than in the city of Markham, Ontario!
+
+Yukon is in the west, beside Alaska. Its capital is Whitehorse. Canada's highest mountain, Mount Logan, is in Yukon. In 1896, gold was found in a creek near the Klondike River. Tens of thousands of people rushed north to get rich. Only a few of them did. The Hän people, who had fished there for many generations, were pushed off their land.
+
+In the middle are the Northwest Territories. The capital, Yellowknife, is on the shore of Great Slave Lake, which is the deepest lake in North America. The territory has eleven official languages, and nine of them are Indigenous languages. In winter, trucks drive across frozen lakes on roads made of ice, and the northern lights often dance in the sky.
+
+Nunavut is in the east, and its name means "our land" in Inuktitut. It is the largest and the newest of the three. It became a territory on April 1, 1999, after Inuit leaders had worked for it for more than twenty years. Most of the people who live there are Inuit. The capital is Iqaluit, on Baffin Island. No road or railway joins Nunavut to the rest of Canada, so people and food arrive by plane or by ship.
+
+What is the difference between a province and a territory? The powers of the provinces are written in Canada's constitution. Territories are given their powers by the government of Canada. Over time, they have taken charge of more and more, including schools, health care and land.
+
+In the far north, the sun does not rise for part of the winter or set for part of the summer. Winters are long and cold. The climate is warming there much faster than in most of the world. Frozen ground is thawing, and that can crack roads and tilt houses.
+
+Which of the three would you like to visit first? What season would you choose?
+* territory = a large area of land with its own government that is not a province
+* capital = the city where the government meets
+* mountain = land that rises very high
+* languages = the words that groups of people use to speak and write
+* climate = the usual weather of a place over many years
+* province = one of the ten large parts of Canada with its own government
+? What are the three territories? | Yukon, the Northwest Territories and Nunavut | Alberta, Yukon and Ontario | Whitehorse, Iqaluit and Yellowknife | They lie in the north of Canada.
+? What does Nunavut mean? | Our land | Cold sea | High mountain | It is a word in Inuktitut.
+? What is special about Great Slave Lake? | It is the deepest lake in North America | It never freezes | It is in Yukon | Yellowknife is on its shore.
+? Why did many people rush to Yukon after 1896? | They were looking for gold | They wanted to fish | A new road was built | It was found near the Klondike River.
+? How do people and food get to Nunavut? | By plane or ship | By train | By road | No road or railway joins it to the rest of Canada.
+& Why do you think it mattered to Inuit to have their own territory? | They could make decisions about their land, schools and language, and choose leaders who know how they live.
+
+== g4-nutrition-label | 4 | Health | Healthy living | Reading a nutrition label
+Omari stands in the cereal aisle. One box has a cartoon tiger and the words "Now with real fruit!" The other box is plain. "Which one is better for us?" asks his grandmother. "Turn them around," says Omari. "The front of the box wants to sell it. The back tells you what is in it."
+
+In Canada, most packaged foods must have a Nutrition Facts table. It is a box with black letters on a white background, so that it is easy to find.
+
+Start at the top with the serving size. All the numbers in the table are for that amount of food. This is where many people get tricked. If the serving size is one cup and you eat two cups, you have to double everything.
+
+Next come the calories, which tell how much energy the food gives you. You need energy to think, grow and play. Below that is a list of nutrients, such as fat, carbohydrate, fibre, sugars, protein and sodium. Sodium is found in salt.
+
+On the right side is a column that says "% Daily Value." It tells whether a serving has a little or a lot of something. Here is a handy rule. Five percent or less is a little. Fifteen percent or more is a lot. For fibre, iron and calcium, you may want a lot. For sugars, sodium and saturated fat, it is better to have a little most of the time.
+
+Omari compares the boxes. The tiger cereal has 30 percent of the daily value for sugars and 4 percent for fibre. The plain one has 5 percent for sugars and 20 percent for fibre. "The plain one will keep us full for longer," he says.
+
+Then he reads the list of ingredients. They are listed by weight, with the most first. In the tiger cereal, sugar is second. The "real fruit" is near the very end!
+
+"So should we never eat the tiger cereal?" asks his grandmother. Omari thinks about it. No food is bad just because it is sweet, and food is for enjoying, too. "Maybe for a treat," he says. They put the plain box in the cart, along with some bananas. Bananas do not have a label at all. Fresh fruit and vegetables usually do not need one.
+
+Find a package in your kitchen. What surprised you?
+* nutrition = the way food helps your body
+* energy = the power to do things
+* serving = an amount of food for one person
+* protein = the part of food that helps to build your body
+* ingredients = the things that a food is made from
+* percent = how many out of each hundred
+? Where should you start on a Nutrition Facts table? | The serving size | The colour of the box | The price | All the numbers are for that amount of food.
+? What must you do if you eat two servings? | Double the numbers | Halve the numbers | Nothing | The table shows the amounts for one serving.
+? What does 20 percent of the daily value mean? | It is a lot | It is a little | It is none | Fifteen percent or more is a lot.
+? In what order are ingredients listed? | By weight, with the most first | From A to Z | By price | That is how Omari knew there was a lot of sugar.
+? Why did Omari choose the plain cereal? | It had more fibre and less sugar | It had a tiger | It was full of fruit | He said that it would keep them full for longer.
+& Compare the labels of two snacks. Which would you choose for every day, and which for a treat? | Look at the same serving size. The one with more fibre and less sugar and sodium is a better choice for every day.
+
+== g4-kindness | 4 | Health | Safety and feelings | Bystanders and upstanders
+Every day at lunch, two boys took Theo's hat and threw it over his head. "It's only a joke," they said. Theo was not laughing. Twenty other children were in the room. Some of them looked away. Some of them giggled. Nobody said anything.
+
+A person who sees something wrong and does nothing is called a bystander. Most bystanders are not mean. They may be afraid that they will be next. They may think that it is not their business, or that somebody else will help. But when everybody waits for somebody else, nobody acts.
+
+An upstander is a person who sees something wrong and does something about it. Being an upstander does not mean fighting. It does not even have to be loud. There are many ways to do it, and you can choose one that is safe for you.
+
+You can speak up. "That's not funny. Give it back." You can take away the audience by not laughing and by walking away with your friends. You can change the subject, or call Theo over. "Come and sit with us!" You can tell an adult who can help. And afterward, you can go to the person who was hurt and say, "I saw what happened. That wasn't fair. Are you okay?" Many people say that this meant more to them than anything else.
+
+Some children worry that telling an adult is tattling. It is not the same. Tattling is trying to get somebody into trouble over a small thing. Reporting is trying to keep somebody safe. If someone could get hurt, or if it keeps on happening, always tell.
+
+On Thursday, Bilal had seen enough. His heart was pounding. He stood up and caught the hat in the air. "Here, Theo," he said. "There's a place at our table." Then two more children stood up beside him. The boys looked around. No one was laughing. They sat down.
+
+Bilal also told a teacher, who spoke with the two boys and their families. It turned out that one of them had been picked on at his old school. That did not make it right, but it helped the adults to help him as well.
+
+It took Bilal about five seconds to stand up. Theo will remember it for years.
+
+What could you do if you saw something unfair tomorrow? Which way feels right for you?
+* bystander = a person who sees something but does nothing
+* unfair = not right or equal
+* afraid = feeling that something bad may happen
+* audience = the people who watch or listen
+* reporting = telling someone in charge about something
+* remember = to keep something in your mind
+? What is a bystander? | Someone who sees a wrong and does nothing | Someone who starts a fight | Someone who tells a joke | Most bystanders are not mean, but may be afraid.
+? Which of these is something that an upstander does? | Invites the hurt person to sit with them | Laughs along | Looks away | There are many quiet ways to help.
+? How is reporting different from tattling? | Reporting is to keep somebody safe | Reporting is to get someone in trouble | They are the same | If someone could get hurt, always tell.
+? What did Bilal do? | Caught the hat and gave Theo a place to sit | Threw the hat | Went home | Two more children stood up beside him.
+? Why does it help if nobody laughs? | It takes away the audience | It makes a loud noise | It is polite to the boys | The joke stops working.
+& Write three things that you could say or do to help someone who is being picked on. | You could say, "Stop, that isn't funny." You could sit with the person, or tell a teacher what you saw.
+
+== g4-perspective | 4 | Arts | The Arts | Perspective
+Stand on a long, straight road and look into the distance. The sides of the road seem to get closer and closer together, until they meet at a point. You know that the road does not really get narrow. It only looks that way. Artists use this trick of the eye to make a flat page look deep.
+
+The way that an artist shows depth is called perspective. Paper has only two dimensions, height and width. Perspective gives us the feeling of a third one, as if we could walk right into the picture.
+
+There are several ways to do it. The first is size. Things that are far away look smaller. If you draw a tree as tall as your hand and another as small as your thumb, the small one will seem to be far away.
+
+The second is overlap. When one thing covers part of another, it seems to be in front. The third is place. On a landscape, things near the bottom of the page seem close, and things nearer to the horizon seem far. The horizon is the line where the land or the sea seems to meet the sky.
+
+The fourth is colour and detail. On a hazy day, hills that are far away look pale and blue, and you cannot see the leaves on their trees. So artists use strong colours and sharp lines for things that are close, and paler colours and soft edges for things in the distance.
+
+About six hundred years ago, in the Italian city of Florence, an architect named Filippo Brunelleschi worked out careful rules for perspective. He showed that straight lines that go away from us seem to meet at one spot on the horizon. This spot is called the vanishing point. Soon, painters were making rooms and streets that looked real enough to step into.
+
+Not all artists wanted that. In ancient Egypt, painters often made the most important person the largest, no matter where he stood. In many paintings from China, you seem to float above the mountains and look at them from many places at once. These artists were not making a mistake. They were showing different ideas.
+
+Try it. Draw a horizon line, and put a dot on it. Draw two lines from the bottom of the page to the dot. You have a road! Now add trees on each side. How will you make them seem to go far away?
+* perspective = a way to show depth in a picture
+* distance = a place that is far away
+* horizon = the line where the land or sea seems to meet the sky
+* artist = a person who makes art
+* narrow = not wide
+* straight = with no bends or curves
+? What does perspective do? | Makes a flat page look deep | Makes a picture bright | Makes paper thick | It gives the feeling of a third dimension.
+? How do things look when they are far away? | Smaller | Bigger | Closer | Artists draw them smaller to show distance.
+? What does overlap show? | Which thing is in front | Which thing is heavy | What time it is | One thing covers part of the other.
+? What is the vanishing point? | The spot where lines seem to meet | The end of the paper | The biggest tree | It is on the horizon.
+? Why did Egyptian painters make some people larger? | They were the most important | They were closer | It was a mistake | The painters were showing a different idea.
+& Look out of a window. Which things look smaller than they really are? How would you draw them? | A car or a house far away looks small. Draw it smaller, higher on the page and paler than the things close to you.

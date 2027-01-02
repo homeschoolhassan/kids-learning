@@ -1,0 +1,165 @@
+the	The cat sat on the mat.
+and	I like apples and pears.
+is	This is my book.
+it	It is raining.
+in	The toy is in the box.
+on	The cup is on the table.
+at	We are at school.
+to	I am going to the park.
+of	A cup of milk.
+he	He is my brother.
+she	She is my sister.
+we	We are a family.
+me	Please help me.
+my	This is my hat.
+you	You are my friend.
+your	Is this your coat?
+his	His shoes are blue.
+her	Her bag is red.
+our	Our house is on this street.
+us	Come with us.
+they	They are playing outside.
+them	I gave them some water.
+their	The children put on their coats.
+there	Put the box over there.
+this	This is my pencil.
+that	That bird is far away.
+these	These grapes are sweet.
+those	Those hills are far away.
+with	I walk with my friend.
+from	This letter is from Gran.
+for	This gift is for you.
+but	I am tired but happy.
+or	Do you want milk or water?
+so	I was cold, so I put on a coat.
+if	We can play if it is dry.
+as	She is as tall as her brother.
+by	The tree is by the gate.
+an	I ate an orange.
+be	I want to be a doctor.
+do	What do you see?
+go	Let us go home.
+no	No, thank you.
+up	We walked up the hill.
+am	I am six years old.
+are	We are ready.
+was	It was dark last night.
+were	We were at the beach.
+has	She has a new bike.
+have	I have two sisters.
+had	We had fun today.
+will	I will help you.
+would	Would you like some soup?
+could	She could hear the rain.
+should	You should wash your hands.
+can	I can swim.
+what	What is your name?
+when	When does the bus come?
+where	Where is my other shoe?
+which	Which colour do you like?
+who	Who is at the door?
+whose	Whose hat is this?
+why	Why is the sky blue?
+how	How old are you?
+not	It is not cold today.
+two	I have two hands.
+too	May I come too?
+four	A car has four wheels.
+one	I have one nose.
+won	Our team won the game.
+eight	A spider has eight legs.
+ate	We ate our lunch.
+here	Come here, please.
+hear	I can hear a bell.
+see	I can see a rainbow.
+sea	The ship is out at sea.
+right	Turn right at the corner.
+write	I write in my notebook.
+know	I know the answer.
+new	I have a new book.
+knew	She knew the way home.
+buy	We buy bread at the shop.
+son	The king had one son.
+sun	The sun is hot.
+been	Have you been to the zoo?
+some	May I have some rice?
+because	I smiled because I was happy.
+into	The frog jumped into the pond.
+than	A horse is bigger than a dog.
+then	We ate, and then we played.
+very	The soup is very hot.
+its	The dog wagged its tail.
+about	This story is about a fox.
+through	We walked through the forest.
+threw	He threw the ball.
+flour	We need flour to make bread.
+flower	The flower is yellow.
+hour	The film lasts one hour.
+week	There are seven days in a week.
+weak	The old bridge is weak.
+piece	May I have a piece of cake?
+peace	We want peace in the world.
+meet	Let us meet at the library.
+meat	Lions eat meat.
+wait	Please wait for me.
+weight	The weight of the bag is two kilograms.
+whole	She ate the whole apple.
+hole	There is a hole in my sock.
+tail	The dog has a long tail.
+tale	Gran told us a tale about a king.
+pair	I need a pair of socks.
+pear	The pear is sweet.
+bear	The bear sleeps all winter.
+bare	The tree is bare in winter.
+road	Look both ways before you cross the road.
+rode	She rode her bike.
+night	The stars come out at night.
+knight	The knight wore armour.
+blue	The sky is blue.
+blew	The wind blew all night.
+red	My coat is red.
+read	I read a story yesterday.
+deer	A deer ran across the field.
+dear	Dear Grandma, thank you for the gift.
+wear	I wear boots in the snow.
+break	Do not break the glass.
+brake	Use the brake to stop the bike.
+steal	It is wrong to steal.
+steel	The bridge is made of steel.
+sail	The boat has a white sail.
+sale	The house is for sale.
+plain	She wore a plain white shirt.
+plane	The plane flew above the clouds.
+stairs	We ran up the stairs.
+stares	The cat stares at the bird.
+wood	The table is made of wood.
+witch	The witch in the story had a tall hat.
+weather	The weather is warm today.
+whether	I do not know whether it will rain.
+heel	There is a hole in the heel of my sock.
+heal	The cut on my knee will heal.
+cent	One cent is a very small amount of money.
+scent	The rose has a sweet scent.
+sent	I sent a letter to my cousin.
+maid	The maid cleaned the palace.
+made	We made a cake.
+nose	My nose is cold.
+knows	He knows the way.
+rain	The rain filled the bucket.
+reign	The queen had a long reign.
+grate	Please grate the cheese.
+great	We had a great day.
+hair	She brushed her hair.
+hare	The hare ran faster than the tortoise.
+mail	The letter came in the mail.
+male	A male lion has a mane.
+main	The main road is busy.
+mane	The horse has a long mane.
+pail	Fill the pail with water.
+pale	She looked pale when she was ill.
+sew	I can sew a button on my shirt.
+sow	Farmers sow seeds in spring.
+stationary	The bus was stationary at the stop.
+stationery	Pens and paper are stationery.
+principal	The principal is the head of the school.
+principle	Honesty is a good principle.

@@ -1,0 +1,571 @@
+== g5-states | 5 | Science | Matter, energy and structures | States of matter
+On the table in front of the class were an ice cube, a glass of water and a balloon. "Which of these," asked Ms. Okonjo, "is the odd one out?"
+
+"The balloon," said everybody. "It is empty."
+
+Ms. Okonjo let go of the balloon. It flew around the room, making a rude noise, and hit the clock. "That is a lot of fuss," she said, "for something with nothing in it."
+
+Everything that has mass and takes up space is matter. It is all made of particles that are far too small to see, and they are always moving. How closely they are packed, and how they move, gives us the three states that we meet each day.
+
+In a solid, the particles are held close together, in fixed places. They can shake, but they can't wander off. That is why a brick stays the shape of a brick. In a liquid, they are still close, but they can slide past each other. So water flows, and it takes the shape of whatever you put it in. But a litre is still a litre, whether it is in a jug or on the floor. In a gas, the particles are far apart, and they rush around in all directions. A gas has no shape of its own, and it has no size of its own, either. It spreads out until it fills whatever it is in.
+
+That is why you can squeeze a balloon, but not a stone. There is a lot of empty space between the bits of a gas, so they can be pushed closer together. In a solid, there is hardly any.
+
+Some things seem to be cheating. Sand can be poured. Is it a liquid? No. Each grain is a small, hard solid, and there are simply a lot of them. If you pour sand onto a table, it makes a heap. Water never does that.
+
+There is a fourth state, too, called plasma. It is a gas that is so hot that its particles have started to come apart. You will not find it in your kitchen, but it is in lightning, and in the sun and the stars. In fact, most of the matter that we can see in space is plasma. It is solids that are odd.
+
+"So the air has mass," said Hyacinth slowly. "Then what does the air in this room weigh?"
+
+They worked it out. It came to about 200 kilos.
+
+Everybody looked up at the ceiling. "Do not worry," said Ms. Okonjo. "Most of it is leaning on somebody else."
+* matter = anything that has mass and takes up space
+* solid = a state of matter that keeps its own shape
+* liquid = a state of matter that flows
+* gas = a state of matter that spreads out to fill its container
+* particles = very tiny bits of matter
+* plasma = a very hot state of matter, found in stars and lightning
+* mass = how much matter there is in something
+? What is matter? | Anything with mass that takes up space | Only things that you can see | Only things that you can pick up | Air is matter, too.
+? How do the particles move in a liquid? | They slide past each other | They stay in fixed places | They rush far apart | They are still close together.
+? Why can you squeeze a gas into a smaller space? | There is a lot of space between its particles | Its particles are softer than those in a solid | It has no mass of its own at all | In a solid, there is hardly any.
+? Is sand a liquid? | No, each grain is a solid | Yes, since you can pour it | Yes, since it has no shape | It makes a heap, and water does not.
+? Where can you find plasma? | In lightning and stars | In ice and snow | In milk and juice | It is a very hot gas.
+& Find a solid, a liquid and a gas in your kitchen. Is there anything that is hard to sort? | Honey is slow, but it is a liquid. I am not sure about Grandpa's gravy.
+
+== g5-changes-state | 5 | Science | Matter, energy and structures | Changes of state
+Somebody had left a chocolate rabbit on the dashboard of the car. By noon, it was not a rabbit. By evening, it was solid again, and it was not a rabbit then, either.
+
+When matter goes from one state to another, it is still the same stuff. What has changed is how its particles are packed and how fast they move. It takes heat to do it, or it gives heat away.
+
+Warm up a solid, and its particles shake harder and harder, until they break out of their places. That is melting. Ice melts at 0 degrees. Chocolate melts at a bit over 30, which is just below the heat of your mouth, and that is why it is so good. Iron needs more than 1,500.
+
+Heat a liquid, and its particles get faster until some of them leap out and become a gas. If that happens only at the surface, it is evaporation. It goes on at any temperature, and it is how a puddle disappears. If it happens all the way through, with bubbles, then it is boiling. At sea level, water boils at 100 degrees.
+
+Going the other way, a gas that cools down turns back into a liquid. That is condensation. It is what you see on a cold glass in summer. The water did not leak out. It came from the air. Cool a liquid far enough, and it freezes.
+
+Some things skip a step. On a cold, dry day, snow can go straight from solid to gas without ever being wet. This is called sublimation. Dry ice, which is frozen carbon dioxide, does it on stage, for the sake of the fog. Going from gas straight to solid is deposition, and that is how frost gets onto your window.
+
+Here is something that surprises people. If you put a pan of ice on the stove and keep a thermometer in it, it will stay at 0 degrees until the very last bit has melted. All of that heat is going into breaking up the ice, and none is left to make it any warmer.
+
+Most things shrink when they freeze. Water is odd. It takes up more room as ice, and that is why ice floats, and why pipes burst in January.
+
+Nothing is lost when a state changes. If you melt 100 grams of ice, you will have 100 grams of water.
+
+"So it is still 100 percent rabbit," said Lazar. He was scraping at the dashboard with a spoon.
+
+"It is," said his mother. "And some of it is 100 percent dashboard."
+* melting = changing from a solid to a liquid
+* evaporation = changing slowly from a liquid to a gas
+* condensation = changing from a gas to a liquid
+* sublimation = changing straight from a solid to a gas
+* boils = gets so hot that it bubbles and turns to gas
+* freezes = changes from a liquid to a solid
+* thermometer = a tool that tells how hot or cold something is
+? What is condensation? | A gas turning into a liquid | A liquid turning into a gas | A solid turning into a liquid | You see it on a cold glass.
+? How is boiling different from evaporation? | It happens all through the liquid | It happens only at the surface | It happens at any temperature | You can see the bubbles.
+? You heat a pan of melting ice. What does the thermometer say? | 0 degrees, until it has all melted | 100 degrees, as soon as it is on the stove | A little more each minute as it melts | The heat goes into breaking up the ice.
+? Why does ice float? | Water takes up more room when it freezes | Ice has a layer of air on top of it | Cold things are pushed up by warm water | It is odd in this way.
+? You melt 100 grams of ice. How much water do you get? | 100 grams | 90 grams | 110 grams | Nothing is lost.
+& Put an ice cube in a dish, and draw it every ten minutes. When was it changing the fastest? | At first, it did nothing at all. Then I went to get a snack, and it did all of it.
+
+== g5-phys-chem | 5 | Science | Matter, energy and structures | Physical and chemical change
+Tear up a piece of paper. Now burn one. (Do not really burn one.) In both cases, the paper is finished, and nobody will be writing on it again. But the two are not at all the same kind of finished.
+
+When you tear it, you have small bits of paper. It is a physical change. The shape or the size or the state is different, but the stuff itself is not. Melting butter, chopping an onion, bending a wire, and dissolving sugar in your tea are all physical. No new substance has been made. Often you can undo it. If you let the tea dry up, there is the sugar at the bottom of the cup.
+
+When you burn it, you get ash, smoke, and gases that float away. There is no paper left at all. New substances have been made. That is a chemical change, and you can't just turn round and go back. Nobody has ever unbaked a cake.
+
+How can you tell? There are some clues to look for. Bubbles may appear, when nothing is boiling. It may give off heat or light, or grow cold. The colour may change, and not only because you mixed in a colour. There may be a new smell. A solid may turn up in a clear liquid. One clue by itself is not proof. Two or three together make a good case.
+
+Try this one, which is safe. Put a spoon of baking soda in a tall glass, and stand it in the sink. Pour in a little vinegar. It fizzes up and over, and the glass turns cold. The bubbles are carbon dioxide, which was not there before. It has been made from the two.
+
+Chemical changes are going on all around you. Iron rusts. Bananas go brown. Milk turns sour. A match flares. The food in your stomach is breaking down at this very minute. A leaf is making sugar out of sunlight, water and air.
+
+And here is a rule that holds for both kinds. The mass at the end is the same as the mass at the start. If the ash weighs less than the paper did, that is because the smoke has gone. If you could catch it all and weigh it, it would match, once you had counted the oxygen from the air as well.
+
+"I have made a chemical change," said Thaddeus, coming out of the kitchen in a cloud.
+
+"What was it before?" asked his father.
+
+"Toast," said Thaddeus.
+* physical = changing the shape or state, but not what something is made of
+* chemical = making a new substance
+* substance = what something is made of
+* dissolving = mixing into a liquid until it can't be seen
+* clues = facts that help you to find an answer
+* fizzes = makes a lot of small bubbles
+* proof = something that shows that a thing is true
+? What happens in a chemical change? | A new substance is made | Only the shape is changed | Nothing is really changed | Such as when paper burns.
+? Which of these is a physical change? | Chopping an onion | Burning a match | A nail rusting | It is still onion.
+? Which is a clue that a change is chemical? | A new smell | A smaller size | A smoother shape | So are bubbles, heat and light.
+? What gas is in the bubbles from baking soda and vinegar? | Carbon dioxide | Oxygen | Steam | It was not there before.
+? Why does ash weigh less than the paper did? | Some of it has gone off as gases | Fire destroys some of the mass | Ash is made only of air | The mass is not lost.
+& Make a list of five changes in your kitchen today. Which were physical, and which were chemical? | Cutting bread, melting butter and spilling milk were physical. Toasting and frying an egg were chemical.
+
+== g5-gases | 5 | Science | Matter, energy and structures | Gases
+You are at the bottom of an ocean. It is about a hundred kilometres deep, though most of it lies in the first ten. You have walked about on the floor of it since you were one. You can't see it, so you do not often give it a thought. It is the air.
+
+Air is not one gas, but a mixture. About 78 percent is nitrogen, which does very little when you breathe it. Oxygen, the part that you need, is only 21 percent. The last 1 percent is mostly argon, with a tiny amount of carbon dioxide and some others. There is also water vapour, and that goes up and down with the weather.
+
+In a gas, the particles are far apart and moving very fast. At room temperature, the ones around your head are going at something like 500 metres each second. They crash into each other, and into the walls, and into you, billions of times over. Each hit is far too small to feel. All of them together make a steady push, and that is air pressure.
+
+If you want more pressure, pump more particles into the same space. That is what you do to a bicycle tire. Or squeeze the same ones into a smaller space. Or warm them up, so that they hit harder. This is why nobody should leave a spray can near a fire.
+
+When a gas is heated and is free to spread, it takes up more room, and it becomes lighter for its size. Hot air rises, and it will take a balloon with it, and a basket, and four people. If you blow up a party balloon and put it in the freezer, it will shrink. Take it out, and it grows again.
+
+Different gases have different uses. Helium is lighter than air, so it lifts balloons, and it does not burn. Carbon dioxide is heavier than air, and it puts out fires. It is also the fizz in your drink. It has been pushed into the liquid under pressure, and when you open the bottle, out it comes. Natural gas has no smell at all. A smelly chemical is added on purpose, so that you will notice a leak. If you ever smell rotten eggs in the house, go out, and tell an adult.
+
+"If the air is pressing on me from every side," said Apollonia, "why am I not flat?"
+
+"Because you are pressing back," said her grandfather. He looked at her. "You always have."
+* gases = states of matter that spread out to fill the space that they are in
+* mixture = two or more things that are mixed together
+* oxygen = the gas in the air that we need to live
+* nitrogen = the gas that makes up most of the air
+* pressure = how hard something pushes
+* helium = a very light gas that is used in balloons
+* vapour = a liquid that has turned into a gas
+? Which gas makes up most of the air? | Nitrogen | Oxygen | Carbon dioxide | It is about 78 percent.
+? What causes air pressure? | Particles hitting things | The weight of the clouds | Wind from the sea | There are billions of tiny hits.
+? What happens to a balloon in the freezer? | It shrinks | It bursts | It grows larger | Cold gas takes up less room.
+? Why is a smell added to natural gas? | So that people will notice a leak | So that it will burn for much longer | So that it will stay inside the pipes | It has no smell of its own.
+? Why is helium used in balloons? | It is lighter than air | It is cheaper than air | It is easier to see | It does not burn, either.
+& Stretch a balloon over the neck of an empty bottle, and stand the bottle in warm water. What happens? Why? | The balloon stood up by itself, as if it had been called on in class. The warm air needed more room.
+
+== g5-mixtures | 5 | Science | Matter, energy and structures | Mixtures
+Somebody had spilled the salt into the sand. It was not a small amount, either. "Never mind," said the captain. "Pick it out again." The youngest sailor looked at him. "How long have I got?" she said.
+
+A mixture is two or more things that have been put together but have not turned into something new. Each keeps its own nature. Trail mix is a mixture, and so are soup, soil, air, brass and the sea. Since nothing new has been made, you can always, in one way or another, get the parts back.
+
+Some mixtures are lumpy. You can see that there are different things in them, as in a salad. We call that a mechanical mixture. Others look the same all the way through, as if there were only one thing there, and those are solutions. When you stir salt into water, it dissolves. The tiny particles of salt spread out among the particles of water until you can't see them. The salt is the solute, and the water is the solvent. It is still there. Taste it.
+
+Water will not take an endless amount. Keep stirring in sugar, and at last some will just sit at the bottom and look at you. The solution is saturated. If you warm it up, it will take a bit more.
+
+To separate things, look for a way in which they are different. Are they different sizes? Use a sieve. Is one of them a solid that has not dissolved? Pour it through a filter, as you do with coffee. Is one of them iron? Use a magnet. Does one float? Skim it off. Has one dissolved? Then let the liquid evaporate, and it will be left behind. That is how people have got salt from the sea for thousands of years.
+
+If you want the water, too, catch the steam and cool it down. That is called distillation. For mixtures of colours, there is a lovely trick. Make a dot of black ink on a coffee filter, and dip the edge in water. As the water creeps up, it carries some of the colours farther than others. You will see that black was never really black.
+
+The sailor looked at the heap for a while. Then she tipped the lot into a bucket of water and stirred. The salt dissolved. The sand did not. She poured it through a cloth, and boiled the water away over the stove.
+
+"There is your salt," she said to the captain.
+
+He tasted it. "It is a bit sandy," he said.
+
+"There is your sand," she said. "It is a bit salty. We are all doing our best."
+* mixture = two or more things put together that can be taken apart
+* solution = a mixture that looks the same all the way through
+* dissolves = mixes into a liquid until it can't be seen
+* saturated = not able to hold any more
+* filter = something that lets liquid through and holds solids back
+* evaporate = to change from a liquid into a gas
+* separate = to take things apart from each other
+? What is a solution? | A mixture that looks the same all through | A mixture in which you can see the parts | A liquid with nothing mixed into it | Such as salt in water.
+? How can you separate iron nails from sawdust? | With a magnet | With a coffee filter | By boiling them | Iron is pulled, and wood is not.
+? What does "saturated" mean? | No more will dissolve | It has all been filtered | It is boiling hot | Some of it sits at the bottom.
+? Why did she stir the heap into water? | Salt dissolves, and sand does not | Sand dissolves, and salt does not | Both dissolve, but at different speeds | It gave her a way to part them.
+? Salt has dissolved in water. How can you get it back? | Let the water evaporate | Pour it through a filter | Pick it out with tweezers | The salt is left behind.
+& Mix rice, salt and paper clips in a bowl. Plan how to get them all apart. In what order would you do it? | A magnet first, for the clips. Then a sieve for the rice, and the salt falls through. I did not even need the stove.
+
+== g5-forces-structures | 5 | Science | Matter, energy and structures | Forces on structures
+In the night, the snow had come down hard. In the morning, the Dubeks' garden shed was a good deal shorter than it had been. "It was fine yesterday," said Mr. Dubek. That is what people always say about sheds.
+
+A structure is anything that is built to hold a load: a bridge, a chair, a nest, a tooth. Forces push and pull on it all the time, and it has to stand there and take it.
+
+They come in two sorts. External forces come from outside. Gravity pulls down on every part of it. The wind pushes from the side. Snow, cars, cats and people press down. The ground may shake. Internal forces are the ones inside the material itself. They push and pull between one part and the next, to hold it together.
+
+The weight of the structure itself is called the dead load. It is always there, and it does not change. The live load is all that comes and goes: the people on the stairs, the trucks on the bridge, the snow on the roof. An engineer has to add them up and plan for the worst day, and then some more. If a bridge has to hold 100 tonnes, it may be built to hold 200 or more. The extra is a safety factor.
+
+It is not only how strong a force is that matters. Ask where it lands. A push at the top of a tall, thin tower will tip it, though the same push at the bottom would do nothing. Ask which way it goes. A sheet of card will hold a lot if you press on its edge, and nothing at all if you press on its flat side. And ask how far it is spread out. A person in snowshoes stays on top. The same person in boots goes in to the knee.
+
+So builders have some tricks. A wide base makes a thing hard to tip. Steep roofs let the snow slide off. Triangles brace the corners. A thick beam bends less than a thin one, and a beam that stands on its narrow edge bends far less than the same one lying flat. That is why the floor under you is held up by boards on their sides.
+
+In Mr. Dubek's shed, the roof had been nearly flat, and the wet snow on it had weighed as much as a small car.
+
+"The next one," he said, "will have a roof like a church."
+
+"The next one," said his wife, "will have your name on it, so that we know where to dig."
+* structure = something that is built to hold a load
+* forces = pushes and pulls
+* external = coming from outside
+* internal = on the inside
+* load = the weight that something has to hold
+* engineer = a person who designs and builds things
+* brace = to make stronger by holding in place
+? Which of these is an external force on a roof? | The weight of snow | The pull between its nails | The glue that holds it together | It comes from outside.
+? What is the dead load of a bridge? | The weight of the bridge itself | The weight of the cars on it | The weight that would break it | It is always there.
+? Why do builders add a safety factor? | To be ready for more than they expect | To make the building look more important | To use up any wood that is left over | They plan for the worst day.
+? Why do snowshoes keep you on top of the snow? | They spread out your weight | They make you weigh less | They melt the snow a little | Boots press on a smaller area.
+? What was wrong with the first shed? | Its roof was too flat for heavy snow | Its walls were too far away from the house | Its base was made too wide for the roof | Steep roofs let the snow slide off.
+& Stand a ruler on its edge between two books, and then lay it flat. Press on the middle. Which way bends less? | On its edge, it would not move. Flat, it bent like a banana.
+
+== g5-tension | 5 | Science | Matter, energy and structures | Tension and compression
+Take a sponge, and bend it. Look at the top edge, and then at the bottom. One side has been stretched, and the other has been squashed. Now you have seen the two forces that hold up the world, or bring it down.
+
+Tension is a pull. It tries to make a thing longer. The rope in a tug-of-war is in tension. So are a clothesline, a guitar string, and the chain of a swing.
+
+Compression is a squeeze. It tries to make a thing shorter. The legs of your chair are in compression as you read this. So are the bricks at the bottom of a wall, and the soles of your shoes.
+
+When something bends, it gets both at once. Lay a plank across a stream and stand in the middle. The top of the plank is being squeezed together, and the underside is being pulled apart. In the very middle of the wood, there is not much going on at all. That is why steel beams are shaped like a capital I. They put the metal at the top and the bottom, where the work is, and save on the part in between.
+
+There are two others to know. Torsion is a twist, as when you wring out a cloth. Shear is when two parts are pushed past each other in opposite directions, as scissors do to paper.
+
+Every material has its own talents. A rope is very good in tension, and hopeless in compression. Have you ever tried to push something with a rope? Stone and concrete are the other way around. You can pile up a mountain of weight on them, but if you pull them, they crack. Wood and steel can do some of each.
+
+So a good designer gives each part a job that it can do. Cables pull. Pillars push. In concrete, they put steel rods along the side that will be stretched. The concrete takes the squeeze, and the steel takes the pull. It is called reinforced concrete, and nearly every tall building has it inside.
+
+If you look at a big crane or a bridge, you can play a game. Point at each piece and ask, "If I cut this one, would the ends spring apart, or crash together?" If they would spring apart, it was in tension.
+
+"I am in tension," said Bettina, who had one little brother on each arm.
+
+Her father had just come home and sat down, and the other two had climbed on top of him.
+
+"Compression," said a voice from underneath.
+* tension = a force that pulls and stretches
+* compression = a force that squeezes and squashes
+* torsion = a force that twists
+* shear = a force that pushes two parts past each other
+* cables = thick, strong ropes made of wire
+* reinforced = made stronger by adding something
+* concrete = a mix of cement, sand and stones that sets hard
+? Which force is in a rope during a tug-of-war? | Tension | Compression | Torsion | It is being pulled.
+? You stand on a plank over a stream. What happens to the underside? | It is pulled apart | It is squeezed together | It is twisted | The top is squeezed.
+? What is concrete good at? | Being squeezed | Being pulled | Being bent | It cracks when it is pulled.
+? Why are steel rods put in concrete? | To take the pull | To make it lighter | To help it to dry | The concrete takes the squeeze.
+? What kind of force do you use to wring out a cloth? | Torsion | Shear | Compression | You twist it.
+& Find two things at home in tension and two in compression. | The clothesline and the lamp cord are in tension. The table legs and the bottom book are in compression, and I should give that one back.
+
+== g5-trusses | 5 | Science | Matter, energy and structures | Triangles and trusses
+The class had a hundred straws, a roll of tape, and one job: build a bridge that could hold a bag of rice. Four of the teams made squares. One made triangles. The rice was brought in.
+
+Tape four straws together in a square and push on a corner. It folds up like a tired deck chair. None of the straws bent, and nothing broke. The joints just turned. Now do it with three. You can push as hard as you like. For a triangle to change shape, one of its sides would have to get longer or shorter, and straws do not care to do that. It is the only shape with straight sides that is stiff all by itself.
+
+So if you have a square, and you want it to behave, add a brace from corner to corner. You have turned it into two triangles. Go and look at a gate, a crane, a bicycle, or the back of a bookcase. There it will be.
+
+A row of triangles joined together is called a truss. When a load presses down on it, the push is handed on from one triangle to the next. At last it gets to the ends, where there is something solid to stand on. Each piece is either pulled or squeezed along its own length. Hardly any of them has to bend, and bending is what breaks things. So a truss can be very strong and yet be made mostly of air.
+
+That matters. A solid beam that was long enough to cross a wide river would be so heavy that it would snap under its own weight. A truss does the same work with a small part of the material.
+
+People have known about it for a long time. The Romans used wooden trusses to hold up roofs. When the railways came, builders put up iron ones all over the world, in patterns that still have their inventors' names: Warren, Pratt, Howe. The Quebec Bridge, over the St. Lawrence, is one of the longest of its kind. It fell twice while it was being built, because people had got their sums wrong about its great weight. Engineers in Canada still remember that. Many wear an iron ring on the little finger to remind them to be careful.
+
+The four squares went down one after another, with a noise like someone sitting on a salad. The triangles creaked, and held.
+
+"What is your secret?" asked the teacher.
+
+"We ran out of tape," said the team. "Triangles only have three corners."
+* triangles = shapes with three straight sides
+* truss = a frame made of triangles
+* brace = a piece that makes something stronger
+* joints = places where two parts meet
+* stiff = hard to bend
+* material = what something is made of
+* solid = hard all the way through, with no spaces inside
+? Why is a triangle stiff? | Its sides would have to change length to bend it | It has fewer joints that need to be taped | Its corners are all sharper than in a square | Nothing can fold.
+? How can you make a square stiff? | Add a brace from corner to corner | Make all four of its sides longer | Put more tape around the middle | It makes two triangles.
+? What is a truss? | A frame made of triangles | A beam that is solid all through | A bridge that is made of rope | It is mostly air.
+? What happens to each piece in a truss? | It is pulled or squeezed along its length | It is bent until it nearly snaps | It is twisted around and around | Bending is what breaks things.
+? Why do many engineers in Canada wear an iron ring? | To remind them to be careful | To show that they are married | To test how strong the iron is | Some remember the Quebec Bridge.
+& Build a square and a triangle from straws or toothpicks. Push on each one. What did you see? | The square lay down. The triangle looked at me as if to say, "Is that all?"
+
+== g5-earthquake-buildings | 5 | Science | Matter, energy and structures | Earthquakes and buildings
+In Tokyo, when the ground begins to shake, the tall buildings sway like trees. People hold on to their desks, and wait, and go back to work. If the buildings did not sway, that would be the time to worry.
+
+The outside of the Earth is cracked into huge plates, and they move, about as fast as your fingernails grow. Where two of them meet, they stick. The strain builds up for years. Then something slips, and all of it lets go at once. Waves run out through the ground, as they do from a stone in a pond. That is an earthquake.
+
+It is not the shaking itself that harms most people. It is what falls on them. So engineers have an old saying: earthquakes do not kill people, but buildings do.
+
+A building is made to hold weight that pushes straight down. In an earthquake, the ground jerks it sideways, and its top does not want to come along. If it is stiff and brittle, such as a house of plain brick, it cracks. If it can bend and spring back, it has a chance. Wood and steel are good at that.
+
+There are other ways to help. Some buildings do not sit on the ground at all, but on thick pads of rubber and lead. When the ground moves, the pads stretch, and the building above hardly notices. That is base isolation. Others have a huge weight hung near the top. As the building sways to the left, the weight swings to the right, and calms it down. In a tower called Taipei 101, it is a golden ball of 660 tonnes, and people pay to go and look at it. There are cross-braces, too, and walls that are made to take a sideways push.
+
+Shape helps. Low, wide and even is best. A building with a wide open ground floor, all glass and thin posts, may fold at the ankles.
+
+In Canada, the greatest danger is on the coast of British Columbia, but there are earthquakes in Quebec and Ontario as well. If you ever feel one, do three things: drop, cover, and hold on. Get under a strong table. Do not run outside, for that is where the bricks land.
+
+To test their ideas, engineers build models on a table that shakes. At the science fair, Octavian had made one out of a tray, some marbles and his brother's drum.
+
+His tower of spaghetti stood for a full minute. Everybody clapped.
+
+Then the bell rang for lunch, and three hundred children came down the stairs.
+* earthquake = a sudden shaking of the ground
+* plates = the huge pieces that make up the outside of the Earth
+* sway = to move slowly from side to side
+* brittle = hard, but easily broken
+* engineers = people who design and build things
+* strain = a force that pulls or stretches
+* sideways = to one side
+? What causes most earthquakes? | Plates that slip after being stuck | Tall buildings that are too heavy | Waves that crash on the shore | The strain is let go all at once.
+? Why is it good for a tall building to sway? | It bends and does not break | It shakes the dust from its windows | It warns people who are outside | Stiff, brittle ones crack.
+? What do rubber pads under a building do? | Stretch while the ground moves | Stop the ground from moving at all | Keep the building warm in winter | It is called base isolation.
+? What should you do in an earthquake? | Drop, cover, and hold on | Run out into the street | Stand next to a window | Things may be falling outside.
+? What does the great ball in Taipei 101 do? | It swings the other way and calms the sway | It rings to warn people that a quake is near | It holds the top floors down by its weight | It weighs 660 tonnes.
+& Build a tower on a tray and shake it gently from side to side. What could you change to make it last longer? | A wider base and some cross pieces. It also helps if my sister is not the earthquake.
+
+== g5-hurricanes | 5 | Science | Matter, energy and structures | Hurricanes
+In a satellite picture, it is beautiful: a great white wheel on a blue sea, with a small dark hole in the middle. The people underneath it are nailing boards over their windows.
+
+A hurricane is a huge storm that spins. It needs warm water to live on, at least 26 degrees or so. Over the tropical sea, in late summer, warm, wet air rises. As it goes up, it cools, and the water in it condenses into clouds. That gives off heat, which makes the air rise even faster. More air rushes in below to take its place. The Earth is turning, and that sets the whole thing spinning. In the northern half of the world, it spins counterclockwise.
+
+To be called a hurricane, its winds must reach 119 kilometres an hour. Then it gets a number, from 1 to 5. At 5, the winds are over 250. In other parts of the world, the same kind of storm is known as a typhoon or a cyclone. It is only the name that changes.
+
+In the middle is the eye, some 30 to 60 kilometres across, where the wind drops and you might even see the sun. People have gone out to look at the damage and been caught, because the eye passes. All around it is the eyewall, the worst part of all. Then the wind comes back, from the other direction.
+
+It is not the wind that does the most harm, though. It is the water. The storm pushes the sea in front of it, up over the shore. That is a storm surge. And it rains for days.
+
+When it comes over land or cold water, it loses its fuel and begins to die. But it can still do great harm on the way out. In 1954, Hurricane Hazel flooded Toronto, and 81 people in Ontario were killed. In 2022, what was left of Hurricane Fiona swept houses into the sea in Newfoundland.
+
+What can be done? Houses can be built on tall posts, with their roofs strapped to the walls. Shutters protect the glass. Best of all is a warning. Satellites watch each storm from birth, and planes fly right through them to measure the wind. Then people can get out in time.
+
+Each storm is given a name from a list, in order of the alphabet, so that nobody mixes them up. If one is very bad, its name is never used again.
+
+"There was a Hurricane Agnes in 1972," said Great-Aunt Agnes. "They have retired the name."
+
+She put down her cup. "They have not," she said, "retired me."
+* hurricane = a huge, spinning storm with very strong winds
+* satellite = a machine that goes around the Earth
+* condenses = changes from a gas to a liquid
+* surge = a sudden, strong rush of water
+* shutters = covers that close over a window
+* tropical = to do with the hottest parts of the world
+* damage = harm that is done to something
+? What does a hurricane need to grow? | Warm sea water | Dry land | Snow and ice | It loses its fuel over land.
+? What is it like in the eye of the storm? | Calm | Wetter than ever | Windier than ever | But it soon passes.
+? What usually does the most harm? | Water | Lightning | Cold | Storm surge and rain cause floods.
+? How are a typhoon and a hurricane different? | Only in name | In the way that they form | In what they do to houses | People in other places use other words.
+? Why are some names never used again? | Those storms were very bad | Those names were too hard to spell | Those storms never came to land | Agnes was one of them.
+& If you lived by a warm sea, how would you get your home ready for a storm? | Shutters, water, a radio, and my cat in her box. She would be the hurricane.
+
+== g5-suspension | 5 | Science | Matter, energy and structures | Suspension bridges
+How do you cross a river that is too wide, too deep and too busy for posts? You hang the road from the sky.
+
+A suspension bridge has four main parts. First, there are two tall towers, one near each shore. Over the tops of the towers go the main cables, thick as a tree trunk, which dip down in the middle in a long, lovely curve. From those hang many thin cables, called suspenders, straight down. They hold up the deck, which is the part that you drive on.
+
+Follow the forces. A truck rolls out onto the deck. Its weight pulls on the suspenders. The suspenders pull on the main cables. The cables pull on the tops of the towers, and the towers push it all down into the rock below. So the cables are in tension, and the towers are in compression.
+
+But the cables would also pull the towers in toward each other. So they do not stop there. They go on, down the far side, and into huge blocks of concrete, called anchorages, that are sunk in the ground at each end. Without those, the whole thing would fold up in the middle.
+
+The main cables are not solid. Each is made of thousands of thin steel wires, squeezed together side by side. If one breaks, there are many left. And weight for weight, thin wire is stronger than a thick bar.
+
+People have made bridges like these for ages. In the Andes, the Inca wove them from grass, and in one village in Peru, they still make a new one every year. Today, the longest is in Türkiye. Its middle span is 2,023 metres. In Vancouver, the Lions Gate Bridge was opened in 1938.
+
+They are light for their length, and that is a danger, as well. In 1940, in the state of Washington, a new bridge had opened over the Tacoma Narrows. It moved so much in the wind that people called it Galloping Gertie. After four months, in a wind that was not even very strong, it began to twist, more and more, and then it tore itself apart. Nobody was killed but a dog named Tubby. Since then, engineers have tested their bridges in wind tunnels, and they give them stiffer decks.
+
+Severin and his mother walked halfway over the Lions Gate and stopped. He could feel it humming under his shoes.
+
+"What is holding us up?" he asked.
+
+"Wire," said his mother. "And sums."
+
+He thought about his own sums. He held on to the rail.
+* suspension = hanging from something
+* cables = thick, strong ropes made of wire
+* towers = tall, narrow structures
+* deck = the flat part of a bridge that you travel on
+* anchorages = heavy blocks that hold the ends of the cables
+* span = the distance between two supports
+* tension = a force that pulls and stretches
+? What are the cables of a suspension bridge in? | Tension | Compression | Torsion | They are being pulled.
+? What do the towers do? | Push the weight down into the ground | Pull the deck up toward the clouds | Keep boats from getting too close | They are in compression.
+? Why are the cables fixed into huge blocks at each end? | To stop the towers from being pulled inward | To stop people from walking on the cables | To make the bridge look more balanced | They are called anchorages.
+? What is a main cable made of? | Thousands of thin wires | One solid bar of steel | Rubber and rope | If one breaks, there are many left.
+? What destroyed the bridge at Tacoma Narrows? | It twisted in the wind | A ship ran into it | It carried too many trucks | It was too light and bendy.
+& Make a small suspension bridge with two chairs, some string and a strip of card. What happens if you do not tie down the ends? | The chairs fell in toward each other. I now know why the blocks are so big.
+
+== g5-arches | 5 | Science | Matter, energy and structures | Arches
+There is no glue in it. There are no nails. It is just a lot of stones, leaning on each other over a river in the south of France, and it has been standing there for about two thousand years.
+
+The secret is the arch. Lay one long stone across two posts, and put a weight on it. The underside is stretched, and stone hates to be stretched, so it cracks. That is why Greek temples are so full of pillars. They had to be close together. But an arch is a curve. When the weight presses down on the top, it is turned, and it runs around the curve, from stone to stone, and out at the feet. No stone is pulled. Every one of them is only squeezed, and stone can be squeezed all day.
+
+The stones are cut like wedges, wider at the top. The one in the very middle is called the keystone. Until it is in, nothing will stay up by itself. So builders make a wooden frame first and lay the stones over it, from both sides. Then in goes the keystone, and out comes the frame. The Romans, it is said, liked the engineer to stand underneath at that moment. It may not be true, but it would explain a lot.
+
+An arch pushes outward at its feet, and something has to push back. It may be a hill, or a thick wall, or another arch leaning the other way. The builders of the great cathedrals wanted high, thin walls full of coloured glass. So they put half-arches on the outside, like arms holding up the walls. Those are flying buttresses.
+
+If you make an arch long, you have a tunnel, or a vault. If you spin it around, you have a dome. The dome of the Pantheon, in Rome, is made of concrete with no steel in it at all, and it is still the largest of its kind in the world.
+
+Nature got there first. An eggshell is all arches. So is your skull. Look down at your feet: there is an arch along each of them, which spreads out your weight and puts a spring in your step.
+
+Isidora's class made an arch out of blocks of cheese. They leaned it over a bowl, put in the keystone, and took the bowl away. It stood.
+
+"That," said the teacher, "will last for two thousand years."
+
+They came back after lunch. The keystone had gone. There was a very small crumb on Isidora's chin.
+* arch = a curved shape that holds up weight
+* keystone = the stone in the middle at the top of an arch
+* wedges = shapes that are thick at one end and thin at the other
+* pillars = tall posts that hold up a building
+* dome = a round roof that is shaped like half a ball
+* buttresses = supports that push against a wall from outside
+* curve = a line that bends smoothly
+? What force are the stones of an arch in? | Compression | Tension | Torsion | They are only squeezed.
+? What is the keystone? | The stone at the top, in the middle | The first stone that is laid down | The stone with a name carved into it | The arch can't stand without it.
+? Why were Greek temples full of pillars? | Long stone beams crack in the middle | People liked to hide behind the pillars | They had too much stone and no wood | The underside of a beam is stretched.
+? What do flying buttresses do? | Push back against the walls | Carry water to the building | Hold up the coloured glass | An arch pushes outward.
+? Where in your body is there an arch? | In your foot | In your elbow | In your ear | It spreads out your weight.
+& Build an arch from blocks, books or cheese. What had to hold the feet in place? | Two heavy dictionaries. It was the most use that they had been all year.
+
+== g5-insulation | 5 | Science | Matter, energy and structures | Insulation
+"Put a coat on the snowman," said Klaudia, "and he will melt sooner." "No, he will not," said her brother. "He will last longer." They bet a week of dishes on it. There were two snowmen, one coat, and a sunny day.
+
+Heat moves from warm things to cold ones, always, and never the other way by itself. It has three ways to travel. In conduction, it is passed on by touch, from one particle to the next, as when the handle of a pan gets hot. In convection, it is carried along by a liquid or a gas that is moving, as when warm air rises to the ceiling. In radiation, it goes in rays, straight across empty space, as from the sun.
+
+An insulator is something that slows it down. Metal is a poor one, since it passes heat along at once. Wood, plastic, wool and cork are good ones. But the best trick of all is air, as long as it can't move. Air that is trapped in tiny pockets hardly conducts at all, and it can't carry the heat away, for it is stuck. That is what is really in a sweater, a feather quilt, or the fluffy stuff in your walls. You are wearing a lot of air with a bit of sheep around it.
+
+So a coat does not make heat. It has no idea whether you are warm or cold. It just slows down the heat that is trying to get through. On you, the heat is on the inside, so the coat keeps it in. On a snowman, the heat is on the outside.
+
+In a cold country, this is worth a great deal of money. Much of the heat in a house slips out through the roof, the walls, the windows and the gaps. Thick insulation, windows with two or three panes with a gas between them, and a strip along the bottom of the door will all help. In summer, the same things keep the heat out. A vacuum flask has two walls with nearly nothing in between, not even air. It keeps soup hot and lemonade cold, and it does not need to be told which.
+
+Snow is a good insulator, too. Under a thick blanket of it, mice and plants stay not much below zero, while the air above is at minus 30.
+
+By four o'clock, one snowman was a hat in a puddle. The one in the coat was thinner, but he was still there.
+
+Klaudia did the dishes. She wore gloves, for the water was very hot.
+* insulation = material that slows down heat
+* conduction = the passing on of heat by touch
+* convection = the carrying of heat by a moving liquid or gas
+* radiation = heat or light that travels in rays
+* trapped = not able to get out
+* pockets = small spaces with something in them
+* snowman = a figure made out of snow
+? Which way does heat move? | From warm to cold | From cold to warm | It does not move by itself | It never goes the other way by itself.
+? What makes wool such a good insulator? | The air that is trapped in it | The heat that it gives off | The weight of the threads | Air that can't move hardly conducts heat.
+? Why did the snowman in the coat last longer? | The coat slowed the heat coming in | The coat made him colder than before | The coat kept the wind from tipping him over | The heat was on the outside.
+? A pan's handle gets hot. How did the heat get there? | By conduction | By convection | By radiation | It was passed along by touch.
+? How does snow help mice in winter? | It keeps the warmth from escaping | It gives them something to eat | It melts, and gives them a bath | Snow holds a lot of trapped air.
+& Wrap one ice cube in a sock, and leave another bare. Which lasts longer? Can you say why? | The one in the sock. My mother would like to know why it was her sock.
+
+== g5-density | 5 | Science | Matter, energy and structures | Density
+Which is heavier, a kilogram of feathers or a kilogram of lead? If you said lead, go and stand in the corner with everyone else who has ever been asked. They are the same. A kilogram is a kilogram.
+
+But we know what you meant. The lead would fit in your hand, and the feathers would fill a large sack. Lead packs a lot of mass into a small space. We say that it is more dense.
+
+Density is how much mass there is in a certain volume. To find it, divide the mass by the volume. A block of wood has a mass of 60 grams, and it takes up 100 cubic centimetres. 60 divided by 100 is 0.6 grams for each cubic centimetre. Water is very handy. One cubic centimetre of it is almost exactly 1 gram, so its density is 1.
+
+That gives you a rule. If something is less dense than the liquid that it is in, it will float. If it is more dense, it will sink. The wood, at 0.6, floats. Ice, at about 0.92, just floats, with most of it under the water. Iron, at nearly 8, goes straight to the bottom.
+
+So how does a ship made of iron float? It is not all iron. It is mostly air, with iron around it. If you take the whole ship, cabins and all, and divide its mass by its volume, you get less than 1. If you cut a hole in it, so that water comes in where the air was, the sum changes.
+
+Density does not depend on how much you have. A crumb of cheese is just as dense as the whole cheese. That makes it useful, since you can use it to find out what a thing is made of. Lead is about 11, and gold is about 19. Many a false coin has been caught like that.
+
+Liquids can sit in layers. Pour some honey into a tall glass, then dish soap, then water, then oil, slowly, down the side. Each one stays on top of the denser one below it. Salt water is denser than fresh. In the Dead Sea, there is so much salt that people lie on the top and read the paper.
+
+"I float in the bath," said Barnaby, "and I am ten times as heavy as my rubber duck."
+
+"So it is not about how heavy you are," said his sister.
+
+"No," said Barnaby. "I am just not very dense."
+
+His sister opened her mouth. Then she decided that it was too easy.
+* density = how much mass there is in a certain space
+* mass = how much matter there is in something
+* volume = the amount of space that something takes up
+* float = to stay on top of a liquid
+* sink = to go down to the bottom of a liquid
+* cubic = measured in cubes
+* layers = flat parts that lie one on top of another
+? How do you find density? | Divide the mass by the volume | Multiply the mass by the volume | Divide the volume by the mass | It tells you the mass in each cube.
+? A block has a mass of 60 g and a volume of 100 cubic cm. What will it do in water? | Float | Sink | Dissolve | 0.6 is less than 1.
+? How can an iron ship float? | It is full of air | It is made very thin | It moves too fast to sink | As a whole, it is less dense than water.
+? You cut a cheese in half. What happens to its density? | It stays the same | It is halved | It is doubled | It does not depend on how much you have.
+? Why is it easy to float in the Dead Sea? | Its salty water is very dense | Its water is not at all deep | Its water is warmer than your skin | You are less dense than it is.
+& Guess whether five things will float or sink, and then test them. Which one surprised you? | A pumpkin floats! A grape does not. I had bet a great deal on that grape.
+
+== g5-rust | 5 | Science | Matter, energy and structures | Rust
+It had been a perfectly good bicycle in September. Now it was April, the snow had gone from behind the garage, and there it was. The chain was orange. The bell would not ring. When Zebulon picked it up, it left a picture of itself on the ground.
+
+Rust is what happens when iron meets oxygen and water. The three of them join together to make something new, called iron oxide. It is a chemical change. You can't turn it back into shiny metal by drying it off, any more than you can turn toast back into bread.
+
+It is not kind, either. Some metals make a thin, tight skin that protects what is under it. Aluminum does that, and so does copper. That is what made the Statue of Liberty go green, and why it is still there. But rust is weak and flaky, and it takes up more room than the iron did. So it cracks and falls off, and that lets in more air and more water, and it goes on eating. If you give it long enough, it will go through a ship.
+
+It needs both air and water. If you put a nail in a jar of dry air, it will stay bright for years. Boil some water to drive out the air, put a nail in it, and pour oil on top to keep the air out. That one will stay bright as well. But put one half in and half out, and in a few days, it will be orange.
+
+Salt makes it much faster. That is why cars rust so badly in places where the roads are salted in winter, and why ships are never done being painted.
+
+Since it needs air and water, the answer is to keep them away. Paint will do it, or oil, or a coat of plastic. You can cover iron with a thin layer of zinc, and that is called galvanizing. Even if it gets a scratch, the zinc will rust away first, and save the iron. Or you can mix in some chromium, and make stainless steel, which grows a clear skin of its own. Your forks are made of it.
+
+Rust costs the world trillions of dollars a year. The people who fight it are never famous. When they do the job well, nothing happens.
+
+Zebulon scrubbed for two days. He used vinegar, a brush and a great deal of oil. The chain turned. He pressed the bell, and it said, "Tock."
+
+"It is a chemical change," he told his mother.
+
+"Yes," she said. "And next winter, the garage will be a physical one."
+* rust = the orange stuff that forms on iron when it gets wet
+* oxygen = the gas in the air that we need to live
+* iron = a strong, heavy metal
+* chemical = making a new substance
+* flaky = coming off in thin, small pieces
+* zinc = a grey metal that is used to protect iron
+* scratch = a thin cut or mark
+? What does iron need in order to rust? | Oxygen and water | Salt and sunlight | Oil and paint | All three join to make iron oxide.
+? Why does rust keep on eating into iron? | It flakes off and lets in more air and water | It forms a tight skin that holds in the damp | It makes the iron much hotter than before | Copper's skin protects it.
+? Why do cars rust quickly where winters are icy? | Salt on the roads speeds it up | Cold air has no oxygen in it | Snow scratches off all the paint | Salt makes rusting faster.
+? What is galvanizing? | Covering iron with zinc | Covering iron with salt | Rubbing rust off with vinegar | The zinc rusts away first.
+? Is rusting a physical or a chemical change? | Chemical, for a new substance is made | Physical, for the iron only changes colour | Neither, for nothing has been changed | You can't undo it by drying.
+& Put three nails in three places: one dry, one in water and one in salty water. Look at them after a few days. | The salty one was the worst. It looked as if it had been to sea for forty years.
+
+== g5-seat-belts | 5 | Science | Matter, energy and structures | Seat belts and airbags
+When a car stops, the car stops. Nobody has told the people inside.
+
+That is a law of nature, and Isaac Newton wrote it down more than three hundred years ago, before there were any cars. A thing that is moving will keep on moving, at the same speed and in the same direction, until some force stops it. It is called inertia. If a car is going at 50 kilometres an hour, then so are you, and so are your lunch, your backpack and the dog. If the car hits a wall, all of you go on at 50. Something is going to stop you. It had better be something kind.
+
+A seat belt is kind. It catches you across the strongest parts of your body, the hips and the chest, and it spreads the force along them. It also gives a little, so that you slow down with the car over a longer time. Time is the whole secret. If you jump off a wall, you bend your knees. If you catch an egg, you let your hands move back with it. The longer the stop takes, the smaller the force.
+
+An airbag does the same for the head. When a sensor feels a crash, it fills the bag with gas in about 30 thousandths of a second. That is faster than a blink. Then it lets the gas out through small holes, so that you sink in. It is made to work with a belt, and not in place of one. It comes out so hard that it can hurt a small person. That is why children should ride in the back until they are about 13.
+
+The front of the car is built to crumple up like a paper cup. It looks terrible, but it is doing its job. Every bit that folds is using up energy that would have gone into you.
+
+The belt that goes over both your shoulder and your lap was designed in 1959 by Nils Bohlin, a Swedish engineer at Volvo. The company let every other car maker use it for free. It is thought to have saved more than a million lives.
+
+A booster seat is there because belts are made for people who are at least 145 centimetres tall. It lifts you up, so that the belt lies across your shoulder and not your neck.
+
+"It is only to the shop," said Ottoline's grandfather, starting the car. "It is two minutes."
+
+Ottoline did not say anything. She held up an egg.
+
+He looked at it. He put on his belt.
+* inertia = when a thing keeps on moving, or keeps still, until a force changes it
+* force = a push or a pull
+* sensor = a part that notices something, such as a crash
+* airbag = a bag that fills with gas to protect people in a crash
+* energy = what makes things move or change
+* direction = the way that something is going
+* designed = planned how something would look and work
+? What is inertia? | A moving thing keeps on moving until it is stopped | A moving thing slows down whenever it gets tired | A heavy thing falls faster than a light thing | You go on when the car stops.
+? How does a seat belt lower the force on you? | It makes your stop take a longer time | It makes the car stop much more quickly | It holds you so that you never slow down | It is like bending your knees.
+? Why does the front of a car crumple? | It uses up energy from the crash | It is made of the cheapest metal | It is there to hide the engine | That energy would have gone into you.
+? Where should young children ride? | In the back seat | In the front seat | It does not matter | An airbag can hurt a small person.
+? What did Volvo do with Nils Bohlin's belt? | They let other car makers use it for free | They kept it for their own cars only | They sold it to people who had crashed | It has saved a great many lives.
+& Drop an egg onto a pillow, held inside a towel, and think about dropping it onto the floor. Why is one of them all right? | The pillow takes longer to stop it. We did only think about the floor, in the end.
+
+== g5-wind-tunnels | 5 | Science | Matter, energy and structures | Wind tunnels
+In a long, cold room, a woman on a bicycle was riding as hard as she could. She was not going anywhere. The wind was coming to her.
+
+It is hard to study something that is flying past you. So turn it around. Keep the thing still, and move the air. It does not matter to the air which of them is moving. That is the idea of a wind tunnel: a big tube with a giant fan at one end and something interesting in the middle.
+
+When a thing pushes through the air, the air pushes back. That is called drag. At a walk, you hardly notice. But if you double your speed, the drag is four times as great. For a racing cyclist, about nine tenths of the work is just getting the air out of the way. So a small change of shape can win a medal. A rounded nose and a long, thin tail will let the air slip by and close up again quietly behind. We call that shape streamlined. Trout had it first.
+
+Air is hard to see, so they put in thin streams of smoke. If the smoke flows smoothly over a car, all is well. If it breaks up into swirls, then that is where the drag is being made. Tiny sensors measure the push on every part.
+
+The Wright brothers built a wind tunnel in 1901, out of a wooden box about 2 metres long. Their first gliders had not flown as well as the books said that they should. They tried out some two hundred small wings in that box, and they found that the books were wrong. Two years later, they flew.
+
+It is not only for things that move. Tall towers and long bridges have to stand in the wind, so models of them are tested, with little models of all the buildings around them. In London, Ontario, there is a famous laboratory that has tested some of the tallest towers in the world. They check that the top will not sway too much. They also check that people on the street will not lose their hats in a gust that comes around the corner.
+
+The woman on the bicycle moved her elbows in by the width of two fingers. Up on the screen, a number went down. "There!" cried the engineer. "That is worth nine seconds!"
+
+She got off, and they gave her a towel. "What else can I do?" she asked.
+
+The engineer looked at his notes. "Your ponytail," he said, "is costing you four."
+* tunnel = a long tube or passage
+* drag = the push of air or water against something that is moving
+* streamlined = shaped so that air or water flows past easily
+* swirls = twisting, turning shapes
+* laboratory = a place where scientists do tests
+* models = small copies of things
+* gust = a sudden, strong rush of wind
+? How does a wind tunnel work? | The thing stays still, and the air moves | The air stays still, and the thing moves | Both of them move at the same speed | The air does not mind which it is.
+? What is drag? | The air pushing back on something that moves | The weight of a thing that is pulled along | The noise that a very large fan makes | It is great at high speed.
+? You double your speed. What happens to the drag? | It is four times as great | It is twice as great | It stays the same | Two times two is four.
+? Why do they use smoke? | To see how the air flows | To warm up the air | To test how well people breathe | Swirls show where drag is made.
+? Why are models of towers tested? | To see how they will stand in the wind | To see how quickly they can be built | To see how they will look at night | People on the street matter, too.
+& Hold your hand flat out of the window of a slow car, or in front of a fan, and then turn it sideways. What do you feel? | Flat on, it was pushed right back. On its edge, it cut through like a fish.

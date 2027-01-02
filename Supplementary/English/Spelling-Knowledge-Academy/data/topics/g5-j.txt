@@ -1,0 +1,435 @@
+== g5-forms-energy | 5 | Science | Energy and resources | Forms of energy
+"I have no energy," said Florian. He was lying on the floor, with one sock on.
+
+"You have plenty," said his grandmother, who had taught science for thirty years. "You just are not doing anything with it."
+
+Energy is the ability to do work, or to make something change. You can't hold it in your hand, but nothing ever happens without it. It comes in many forms, and it is good to know their faces.
+
+Anything that moves has kinetic energy. The faster it goes, and the more mass it has, the more it has got. A rolling ball has some. A rolling truck has a lot. The opposite is potential energy, which is stored up and waiting. A book on a high shelf has gravitational potential energy, because it could fall. A stretched elastic band has elastic potential energy, as you will find out if you let go.
+
+Food, wood, gasoline and batteries hold chemical energy. It is locked up in the way that their particles are joined, and it comes out when they change into something else. Thermal energy is the energy of all the tiny particles that are shaking about in a thing. We feel it as heat. Light is energy, and it can cross empty space. Sound is energy, too, moving through the air as a shiver. Electrical energy is carried by charges that move along a wire. And deep in the middle of every atom is nuclear energy, which is what makes the sun shine.
+
+Nearly everything has more than one kind at a time. A plane in the sky has kinetic energy, for it is moving. It has potential energy, for it is high up. It has chemical energy in its tanks, and it makes rather a lot of sound.
+
+We measure energy in joules. It takes about one joule to lift a small apple one metre. When you eat that apple, you get around 200,000 of them. So one apple could, in theory, lift quite a crowd of apples.
+
+"So let us see," said his grandmother. "You are 40 kilos, and you are warm. That is thermal. You had porridge for breakfast. That is chemical. You are on the second floor, so you have potential energy as well."
+
+"What about kinetic?" said Florian, from the rug.
+
+She picked up the last piece of toast, and she walked out of the room with it.
+
+There it was.
+* energy = the ability to do work or to make things change
+* kinetic = having to do with movement
+* potential = stored up and ready to be used
+* thermal = having to do with heat
+* chemical = having to do with what things are made of
+* gravitational = having to do with the pull of the Earth
+* elastic = able to stretch and spring back
+? What is energy? | The ability to do work or make a change | A thing that you can hold in your hand | A feeling that you have only in the morning | Nothing happens without it.
+? What kind of energy does a rolling ball have? | Kinetic | Nuclear | Elastic | It is moving.
+? What kind of energy is in food? | Chemical | Sound | Light | It is also in wood and batteries.
+? A book sits on a high shelf. What kind of energy does it have? | Gravitational potential energy | Kinetic energy | Electrical energy | It could fall.
+? What unit do we use to measure energy? | Joules | Metres | Litres | It takes about one to lift an apple a metre.
+& Look around the room. How many forms of energy can you find? | The lamp is light and heat, the fan is kinetic, and the radio is sound. The cat is all potential.
+
+== g5-energy-changes | 5 | Science | Energy and resources | Energy changes form
+The marble began at the top. It rolled down a ramp, hit a row of dominoes, knocked over a cup of beads, pulled a string, and rang a small bell. The whole thing had taken Wilhelmina four days to build. It took nine seconds to run. "What is it for?" asked her brother. "It rings a bell," she said.
+
+Energy is never made out of nothing, and it is never used up. It only changes from one form to another, or moves from one thing to the next. This is one of the great laws of science. It is known as the conservation of energy, and no one has ever caught nature breaking it.
+
+So follow the energy through the machine. When Wilhelmina lifted the marble to the top, she gave it potential energy. As it rolled down, that turned into kinetic energy. Some went into the dominoes, and then the beads, and then the string. At the end, it was sound.
+
+You can do this with anything. A flashlight turns chemical energy from its battery into electrical energy, and then into light. A toaster turns electrical energy into heat. A drum turns movement into sound. A plant turns light into chemical energy, and stores it in its leaves. Then you eat the salad, and turn it into a cartwheel. In a way, you are running on sunshine.
+
+But if none of it is lost, why does a swing ever stop? Because some of it leaks away at every step, mostly as heat. The rope rubs. The air is pushed aside. The energy is still there, but it has been spread out so thinly that nobody can use it. Put your hands together and rub them hard, and you will feel where it goes.
+
+A machine that turns most of its energy into what you want is said to be efficient. An old light bulb with a wire inside gives out only about 5 percent of its energy as light, and the rest is heat. An LED gives out far more light for the same amount of power, which is why it is cool to the touch.
+
+Every few years, somebody says that they have built a machine that will run for ever with nothing put in. They have not. It would need to make energy out of nowhere, or lose none at all, and nothing can.
+
+"So," said her brother, "it took you four days of energy to ring a bell."
+
+"It is all still here," said Wilhelmina, "somewhere in the room." She fell asleep in the beads.
+* energy = the ability to do work or to make things change
+* conservation = keeping something so that none of it is lost
+* potential = stored up and ready to be used
+* kinetic = having to do with movement
+* efficient = working well without wasting much
+* battery = a small object that stores power
+* leaks = gets out a little at a time
+? What does the law of conservation of energy say? | Energy is never made or used up, only changed | Energy is used up whenever a machine works | Energy can be made from nothing by a good machine | It only changes form.
+? What does a toaster turn electrical energy into? | Heat | Sound | Food | It gives off a little light, as well.
+? Why does a swing slow down and stop? | Its energy leaks away as heat | Its energy is used up for good | Its rope becomes shorter | The rope rubs, and the air pushes back.
+? What does "efficient" mean? | Wasting little energy | Making a lot of noise | Costing a lot of money | An LED is more efficient than an old bulb.
+? Why can no machine run for ever by itself? | It always loses some energy | It would become much too loud | Its parts would be too heavy | Nothing can make energy out of nowhere.
+& Choose something that you did today, and trace its energy back as far as you can. | I kicked a ball. That was from toast, which was from wheat, which was from the sun. The sun scored.
+
+== g5-renewable | 5 | Science | Energy and resources | Renewable energy
+You have a jar of cookies. If you eat them, they are gone. Next to it is an apple tree. If you pick an apple, there will be more next year, as long as you look after the tree. Which would you rather have, if you had to live on it for the rest of your life?
+
+Our energy comes from both kinds. Coal, oil and gas are the jar. They took millions of years to form, and we are eating them far faster than that. They are non-renewable. The wind, the sun, running water, plants, and the heat of the Earth are renewable. They come back by themselves, or they never went away.
+
+In Canada, more than half of our electricity comes from one of these, moving water, because we have so many large rivers. Wind and sun are smaller, but they are growing quickly. Around the world, new solar farms are now often the cheapest way of all to make electricity.
+
+There is another good thing about most of them. They do not burn anything, so once they are up and running, they give off hardly any carbon dioxide. Carbon dioxide traps heat in the air, and too much of it is warming up the planet.
+
+So why have we not changed over already? Because there are real problems to be solved. The sun sets. The wind drops. People want their supper cooked on a still, dark evening in January. So the energy has to be stored, in big batteries, or in water pumped up a hill. Or it has to be sent from somewhere else where the wind is blowing. New lines must be built. All of this takes money and time.
+
+And nothing is free of harm. A dam floods a valley, where there may be homes and hunting grounds. Wind turbines can kill birds and bats. Solar panels need metals that must be dug up. Burning wood gives off smoke. A good plan asks what each will cost, and who will pay for it, and not only in dollars.
+
+Most experts think that the answer is not one thing, but a mix: a bit of everything, in the right places, and using less to begin with.
+
+"So we should eat the apples," said Ignatia, "and save the cookies."
+
+"That is the idea," said her father.
+
+She looked at the jar. She looked at the tree, which was bare, for it was February.
+
+"This," she said, with her hand in the jar, "is the hard part."
+* renewable = able to be used again and again without running out
+* electricity = energy that runs along wires
+* solar = having to do with the sun
+* dam = a wall that is built across a river
+* turbines = machines with blades that are turned by wind or water
+* planet = a large, round object that goes around a star
+* stored = kept until it is needed
+? Which of these is renewable? | Wind | Coal | Oil | It comes back by itself.
+? What makes more than half of Canada's electricity? | Moving water | The sun | Coal | Canada has many large rivers.
+? What is one problem with sun and wind? | They are not there all of the time | They will soon run out for good | They give off a lot of smoke | So the energy has to be stored.
+? How can a dam do harm? | It can flood homes and land | It can use up all of the wind | It can make the river too hot | No kind of energy is free of harm.
+? What do most experts think is best? | A mix of kinds, and using less | Only solar power, and nothing else | Waiting until all of the oil has gone | Each has its own place.
+& Which kinds of renewable energy would work well where you live? Which would not? | It is windy enough to fly a small dog. But the only running water is in our bathroom.
+
+== g5-fossil-fuels | 5 | Science | Energy and resources | Fossil fuels
+Three hundred million years ago, there was a swamp. It was hot, and it steamed. There were ferns as tall as houses, and dragonflies with wings as wide as a hawk's. A tree fell over with a splash, and nobody heard it. Last Tuesday, it kept somebody's lights on.
+
+When a plant grows, it stores up energy from the sun. Mostly, when it dies, it rots, and the energy goes. But in the swamps, dead plants sank into mud where there was no air, so they could not rot away. More fell on top of them. Then came sand and clay, layer after layer. The weight pressed down, and it was hot down there. Over millions of years, they were squeezed into coal.
+
+Oil and natural gas have a different start. They come mostly from tiny living things that drifted in the sea. They sank to the bottom in their billions, and were buried and cooked. No, it was not dinosaurs. People always hope for that.
+
+Coal, oil and gas are fossil fuels. They are packed with energy, and they are easy to store and to move around. For more than two hundred years, they have run our trains, ships, factories, cars and furnaces. Oil also gives us plastics, tar for roads, and some medicines. It would be silly to say that they have done us no good.
+
+But there are two problems. The first is that there is only so much, and it takes millions of years to make more. The second is worse. All of that carbon had been locked away under the ground since the time of the ferns. When we burn it, it joins with oxygen and goes back into the air as carbon dioxide. That gas works like a blanket, and it holds in heat. The Earth has already warmed by more than 1 degree since the 1800s. Ice is melting, the sea is rising, and there are more heat waves and fires.
+
+Burning coal makes the air dirty, too. In 2014, Ontario shut its last coal power plant. Smog days in Toronto, which used to be common in summer, became rare.
+
+Canada still digs up a great deal of oil, and many families live by that work. That is why changing over needs care as well as speed.
+
+"So the car runs on ferns," said Rosalind.
+
+"More on plankton," said her uncle. "But yes. Very old sunshine."
+
+She looked at the needle. "We are nearly out of sunshine," she said.
+* fossil = made from living things of very long ago
+* fuels = things that are burned to give energy
+* coal = black rock that can be burned
+* swamp = land that is wet and full of plants
+* carbon = something that is found in all living things
+* buried = covered with earth
+* energy = the ability to do work or to make things change
+? What was coal made from? | Plants in ancient swamps | The bones of dinosaurs | Rocks from under the sea | They sank where there was no air.
+? What did oil mostly come from? | Tiny living things in the sea | Trees that had fallen over | Dinosaurs that sank in the mud | They were buried and cooked.
+? What gas is given off when fossil fuels burn? | Carbon dioxide | Oxygen | Helium | It holds heat in the air.
+? Why are fossil fuels not renewable? | They take millions of years to form | They can only be burned at night | They are found in very few countries | We use them far faster than that.
+? What happened after Ontario closed its coal plants? | The air became cleaner | The lights went out | Coal became cheaper | Smog days became rare.
+& List five things that you used today that needed fossil fuels. Which could you do without? | The bus, my plastic comb, the heat, the milk truck and my raincoat. I could do without the comb.
+
+== g5-solar | 5 | Science | Energy and resources | Solar power
+In one hour, more energy from the sun lands on the Earth than all of the people in the world use in a year. Most of it bounces off, or warms up a rock. The trick is to catch some of it.
+
+There are two ways. The simpler is to use the heat. Paint a tank black, stand it on the roof, and you have hot water for a shower. A house with large windows to the south and a thick stone floor will soak up the sun all day in winter, and give it back in the evening. That is passive solar, since nothing moves and nothing hums.
+
+The other is to turn light straight into electricity. A solar panel is made of many small cells, and each has thin layers of silicon, which comes from sand. When light hits it, it knocks tiny charges called electrons loose. The layers are made so that the electrons can go only one way. When they all go the same way, down a wire, you have a current. There are no moving parts, there is no smoke, and there is no noise.
+
+A good panel turns about a fifth of the light into electricity. It works in the cold, too. In fact, it likes the cold better than the heat. What it needs is light. It makes less on a cloudy day, very little under snow, and none at all at night. So the energy has to be stored in a battery, or sent out into the grid, the great web of wires that joins us all. On a sunny day, a house may send out more than it uses, and its meter runs the other way.
+
+The panels work best when they face the sun straight on. In Canada, that means facing south, with a tilt. Some of them turn slowly all day, like sunflowers.
+
+Sixty years ago, they were so expensive that they were only used in space. Since 2010, the price has dropped by about 90 percent. Now they are on roofs, on road signs, on calculators, and in villages that never had any wires at all.
+
+At the sugar bush near Peterborough, there is a small panel nailed to a post. It runs one light and a radio.
+
+"It has not worked for a week," said the old man who owned it. "I have checked the wires, and I have checked the battery."
+
+His granddaughter climbed up. She came down with a robin's nest under one arm, with great care.
+
+"It was not the wires," she said.
+* solar = having to do with the sun
+* panel = a flat sheet that catches sunlight
+* silicon = the stuff in sand that solar cells are made of
+* electrons = tiny charges that move to make electricity
+* current = a flow of electricity
+* passive = working without any moving parts or effort
+* grid = the web of wires that carries electricity
+? What does a solar panel do? | Turns light into electricity | Turns heat into wind | Turns water into light | Light knocks electrons loose.
+? What is passive solar heating? | Letting the building soak up the sun | Using a pump to push hot water around | Burning wood that was dried in the sun | Nothing moves and nothing hums.
+? Which way should panels face in Canada? | South | North | Down | That is where the sun is at noon.
+? What do solar panels need in order to work? | Light | Warm air | Wind | They like the cold better than heat.
+? What had stopped the old man's panel? | A nest was covering it | The battery had run out | The wires had been cut | No light could get to it.
+& Where on your home would a solar panel get the most sun? What might be in the way? | The back roof. There is a maple in the way, but it was here first.
+
+== g5-wind | 5 | Science | Energy and resources | Wind power
+From far away, they look slow. The three white arms go around as if they had all the time in the world. But if you stood on the very tip of one, you would be moving at about 300 kilometres an hour, and you would wish that you had not.
+
+A wind turbine is a fan that works backwards. A fan uses electricity to make wind. A turbine uses wind to make electricity. The blades are not flat. They are shaped like the wings of a plane, so that the wind does not just push them, but lifts them around. They turn a shaft. The shaft turns a generator, in the box at the top, where magnets spin past coils of wire. That makes a current flow. It goes down a cable inside the tower and out to the grid.
+
+The wind itself comes from the sun. The sun warms some parts of the Earth more than others. Warm air rises, cool air moves in below it, and we call that wind.
+
+It is stronger and steadier higher up, where there are no trees or barns to trip over. That is why the towers are so tall, often 100 metres or more. Good places are on open plains, along the shores of the Great Lakes, on hilltops, and out at sea. If the wind is too weak, the blades stand still. If it is far too strong, they turn edge-on and stop, so that they are not torn apart. A computer swings the whole head around to face the wind.
+
+People have been using it for a very long time. Sails moved ships more than five thousand years ago. Windmills in Persia ground corn. In the Netherlands, they pumped out the sea.
+
+One large turbine can make enough electricity for about a thousand homes or more, when it is blowing. When it isn't, something else has to take over. Some people do not like the look of them, or the low swishing that they make. They can also kill birds and bats, so it matters where you put them. On the other hand, a farmer can grow beans right up to the foot of one, and be paid rent for the wind.
+
+Mr. Vandersloot had two of them on his farm. "Do you hear that?" he asked his neighbour.
+
+His neighbour listened. Swish, swish, swish. "Does it not bother you?" she said.
+
+"That," said Mr. Vandersloot, "is the sound of my roof being paid for."
+* turbine = a machine with blades that are turned by wind or water
+* blades = long, flat parts that turn
+* generator = a machine that makes electricity
+* magnets = things that pull iron and steel toward them
+* current = a flow of electricity
+* steadier = changing less
+* backwards = in the opposite way
+? How is a turbine different from a fan? | It uses wind to make electricity | It uses electricity to make wind | It turns much faster than a fan | It is like a fan that works backwards.
+? Where does the wind come from? | The sun warms the Earth unevenly | The waves in the sea push the air | The trees move their branches | Warm air rises, and cool air moves in.
+? Why are the towers so tall? | The wind is stronger higher up | People can see them from far away | They need to be nearer to the sun | There is less in the way.
+? What does a turbine do in a very strong wind? | It stops, to keep itself from breaking | It turns as fast as it possibly can | It folds up and lies down on the ground | The blades turn edge-on.
+? Where is the electricity made? | In the generator at the top | In the ground under the tower | In the tips of the blades | Magnets spin past coils of wire.
+& Make a pinwheel, and hold it at your knees and then high above your head. Where does it turn the best? | High up. Down at my knees, there was only the dog, breathing.
+
+== g5-water-power | 5 | Science | Energy and resources | Water power
+Half of Niagara Falls goes missing every night. Nobody steals it. It is turned down, like a tap, and hardly any of the tourists notice, for they are asleep.
+
+It goes through tunnels under the city. Then it drops down pipes, past huge wheels, and back into the river, and by the time that it gets there, it has made light for millions of people. That is hydroelectric power. "Hydro" comes from the Greek word for water. In Ontario, people even call their electricity bill the "hydro bill", whether it came from water or not.
+
+The idea is simple. Water that is high up has potential energy. When it falls, that turns into the energy of movement. It hits the blades of a turbine and makes it spin. The turbine turns a generator, and the generator makes electricity. The farther the water falls, and the more of it there is, the more power you get.
+
+Most rivers do not have a Niagara, so people make one. They build a dam, a great wall across the river. The water rises up behind it and forms a lake. Open the gates, and down it comes. A dam has one big advantage over the wind and the sun. The lake is a kind of battery. You can hold the water back until six in the evening, when everybody wants to cook. The rain fills it up again for nothing.
+
+The largest in Canada are in northern Quebec, along La Grande River. They make an enormous amount of clean power.
+
+But when a valley is flooded, it is somebody's valley. In the 1970s, the Cree of northern Quebec were not asked before the work began on their hunting lands. They went to court, and in 1975, they and the Inuit signed an agreement that gave them money, land and rights. The flooding had also brought mercury into the fish. People still argue over dams, and they should.
+
+Dams block the way for salmon and eels, too. Some have fish ladders, which are like stairs with a pool on every step. Smaller plants, called run-of-river, make no big lake at all.
+
+You can use the tide, as well. In the Bay of Fundy, it rises higher than anywhere else in the world.
+
+"So they turn off the Falls?" said Casimir. He felt that he had been cheated.
+
+"Only by half," said his mother. "And not until ten."
+
+He leaned on the rail, in the spray, and looked at his watch.
+* hydroelectric = making electricity from moving water
+* dam = a wall that is built across a river
+* turbine = a machine with blades that are turned by wind or water
+* generator = a machine that makes electricity
+* flooded = covered with water
+* agreement = a promise that people make to each other
+* advantage = something that helps you to do better
+? What turns the turbine in a hydroelectric plant? | Falling water | Steam | The wind | The water hits its blades.
+? How is the lake behind a dam like a battery? | It stores energy until it is needed | It gives a shock to anyone who swims in it | It has to be replaced when it runs out | You can hold the water back.
+? What happened to the Cree in the 1970s? | Work began on their lands without asking them | They built the first dam on La Grande River | They were given free electricity for ever | They went to court over it.
+? What is a fish ladder for? | To help fish to get past a dam | To help people to catch more fish | To keep fish out of the turbines at night | It is like stairs with pools.
+? When does more of the Niagara water go to make power? | At night | At noon | In the rain | Fewer people are looking.
+& Hold a pinwheel under a running tap. Move it closer and then farther down. What changes? | It spun faster when the water fell farther. It also got my shirt, my hair and the window.
+
+== g5-geothermal | 5 | Science | Energy and resources | Heat from the Earth
+In Iceland, there are sidewalks that never have any snow on them. Nobody shovels them. In the middle of winter, there may even be a cat lying on one.
+
+It is hot under our feet. At the centre of the Earth, it is over 5,000 degrees, about as hot as the surface of the sun. Some of that is left over from when the planet was made, and the rest comes from atoms that are slowly breaking down in the rock. As you go down from where you are now, it gets about 25 or 30 degrees warmer with each kilometre. Miners know this well.
+
+Heat that we take from the ground is called geothermal energy. "Geo" means earth, and "thermal" means heat. In a few lucky places, such as Iceland, the heat is close to the top, because that is where the Earth's plates are pulling apart. Water sinks down through cracks, meets the hot rock, and comes back up as hot springs, or shoots out as a geyser.
+
+People there drill down and bring up the hot water. They pipe it to houses, and nine out of ten homes in Iceland are heated like that. When it has gone through the radiators, it is sent under the sidewalk on its way out. If it is hot enough, the steam can turn a turbine and make electricity as well. It is there day and night, whether the wind blows or not.
+
+In most of Canada, the really hot rock is too deep to be reached cheaply. But there is another way to use the ground, and it works nearly anywhere. A few metres down, the soil stays at about the same temperature all year, some 8 to 10 degrees in southern Ontario. That is warmer than the air in winter, and cooler than the air in summer. So you can bury a loop of pipe, and run liquid through it. In January, a machine called a heat pump gathers up the warmth and moves it into the house. In July, it does the same in the other direction.
+
+It costs a lot to dig the holes, but it is cheap to run. Groundhogs have been using it for ages, and they have never had a bill.
+
+"It is warm down there," said Leontyne's grandmother, who was from Reykjavík. She had come for the winter. "Why do you not use it?"
+
+"We have to dig, Amma," said Leontyne.
+
+Her grandmother looked out at the snow in the driveway. "You are digging anyway," she said.
+* geothermal = having to do with heat from inside the Earth
+* geyser = a spring that shoots hot water into the air
+* drill = to make a hole with a tool that turns
+* temperature = how hot or cold something is
+* atoms = the tiny bits that everything is made of
+* surface = the outside or top of something
+* radiators = metal parts that give out heat in a room
+? What does "geothermal" mean? | Heat from the Earth | Light from the sun | Power from the sea | "Geo" is earth, and "thermal" is heat.
+? What happens to the temperature as you go down into the Earth? | It gets hotter | It gets colder | It stays the same | About 25 or 30 degrees for each kilometre.
+? Why is the heat so close to the top in Iceland? | The Earth's plates are pulling apart there | The sun shines there all through the summer | The people there have dug very deep holes | Water meets hot rock in the cracks.
+? What is a heat pump for? | Moving heat between the ground and a house | Making the hot rock come up to the surface | Pumping snow off the sidewalk in winter | It works both ways.
+? Why do some sidewalks in Iceland have no snow? | Used hot water runs underneath them | People sweep them every single morning | Cats lie on them and keep them warm | It has been through the radiators first.
+& Why might an animal dig a burrow in both a hot desert and a cold field? | A few metres down, it is never very hot or very cold. Also, nobody can ask you to do anything.
+
+== g5-nuclear | 5 | Science | Energy and resources | Nuclear power
+Inside a small grey pellet, about as large as the end of your finger, there is as much energy as in nearly a tonne of coal. You would not know it to look at it.
+
+Everything is made of atoms. In the middle of each atom is a nucleus, which is held together with tremendous force. In a few kinds of atoms, such as uranium, the nucleus is so large that it can be split. If a tiny particle called a neutron hits it, it breaks in two. That lets out heat. It also lets out two or three more neutrons, which go off and hit other atoms. This is a chain reaction, and the splitting is called fission.
+
+In a power plant, it is all kept under tight control. Rods that soak up neutrons can be dropped in to slow it down or stop it. The heat is used to boil water. From there, it is just like any other power plant: steam, turbine, generator, wires. It is a very clever way to make a kettle boil.
+
+Ontario gets about half of its electricity like this. The reactors were designed in Canada, and they are called CANDU. One of the largest nuclear plants in the world is by Lake Huron.
+
+There is a lot to be said for it. It gives off almost no carbon dioxide. It works day and night, in any weather. It takes up little space, and it needs very little fuel.
+
+There is a lot to be said on the other side, as well. The used fuel is radioactive, which means that it gives off rays that can harm living things, and some of it will do so for many thousands of years. It has to be kept safe for longer than there have been cities. Accidents are very rare, but they can be terrible. In 1986, at Chernobyl, in what is now Ukraine, a reactor exploded, and a whole city had to be left empty. The plants also take a long time to build, and they cost a fortune.
+
+So people who care about the Earth do not all agree. Some say that we can't fight climate change without it, and others say that it is not worth the risk. If you want to have an opinion, it is as well to know both lists.
+
+There is another kind, fusion, where small atoms are pushed together. That is how the sun works. People have been trying to do it on Earth since the 1950s.
+
+"They say that it will be ready in thirty years," said Ludmila's grandfather. "They said that when I was ten."
+* nuclear = having to do with the middle of an atom
+* atom = the tiny bit that everything is made of
+* nucleus = the middle part of an atom
+* fission = the splitting of an atom
+* radioactive = giving off rays that can harm living things
+* reactor = the machine in which atoms are split to give heat
+* risk = the chance that something bad will happen
+? What is fission? | Splitting an atom | Boiling water | Burning a fuel | It lets out heat.
+? What does the heat in a nuclear plant do? | It makes steam that turns a turbine | It goes down a pipe to people's homes | It melts the rods to stop the reaction | It boils water, like a kettle.
+? About how much of Ontario's electricity is nuclear? | Half | None | All | The reactors are called CANDU.
+? What is one good thing about nuclear power? | It gives off almost no carbon dioxide | It leaves nothing at all behind it | It is quick and cheap to build | It works in any weather, too.
+? What is one problem with it? | Used fuel stays dangerous for a very long time | It can be used only when the sun is shining | It needs a great many trucks of fuel each day | It has to be kept safe.
+& What would you ask before a nuclear plant was built near you? | Where will the old fuel go, who is watching it, and will they still be watching when I am ninety?
+
+== g5-conserving | 5 | Science | Energy and resources | Conserving energy
+"Who left the light on in the bathroom?" That question has been asked in every house in the world, in every language, and nobody has ever once said, "I did."
+
+The cleanest energy of all is the energy that you do not use. It needs no dam, no mine and no wires, and it is free. Using less, on purpose, is called conservation.
+
+To do it well, you need to know where it goes. In a Canadian home, more than half of the energy is used to heat the rooms. Next comes hot water. Then there are the big machines, such as the fridge and the dryer, and after that, the lights and the screens. So the bathroom light matters, but the open window matters a great deal more.
+
+So begin with the heat. Turn it down a degree or two, and put on a sweater. Turn it down more at night. Find the drafts: wet your hand, and hold it by the edges of doors and windows, and you will feel where the outside is getting in. Close the curtains after dark, and open them when it is sunny.
+
+With water, a shorter shower helps, because it takes a lot of energy to make water hot. Wash your clothes in cold. Hang them up to dry. Put a lid on the pot, and boil only as much as you need.
+
+Some machines are never really off. If there is a small red light, it is sipping electricity all night long. That is known as phantom power. Pull the plug, or use a power bar with a switch.
+
+Then there is getting about. If you walk, ride or take the bus, you save far more than you ever will with a light switch. And things take energy to make. If you mend a jacket or buy it used, you save what it would have cost to make a new one.
+
+There is a difference between conserving and being efficient. If you change your old bulb for an LED, that is efficient. It does the same job with less. If you turn it off when you leave, that is conserving. It is best to do both.
+
+Aurelia made a chart. For one week, she gave a star to anyone who turned something off. By Friday, her father had eleven. Her mother had nine.
+
+Her little brother had forty-six. They found out why on Saturday, when they opened the freezer.
+* conservation = using less of something, so that it is not wasted
+* drafts = streams of cold air that come in through gaps
+* efficient = doing the same job with less
+* phantom = like a ghost, or not easily seen
+* sipping = drinking a very little at a time
+* degree = a unit for measuring heat
+* switch = something that you press to turn a thing on or off
+? What uses the most energy in a Canadian home? | Heating the rooms | Running the lights | Using a computer | It is more than half.
+? How can you find a draft? | Hold a wet hand near the edges of a window | Turn off every light in the house | Look at the bill at the end of the month | You will feel the cold air.
+? What is phantom power? | Electricity used by things that seem to be off | Electricity that is made only late at night | Electricity that has been stored in a battery | Look for the small red light.
+? Changing an old bulb for an LED is an example of what? | Being efficient | Being wasteful | Phantom power | It does the same job with less.
+? What had Aurelia's brother turned off? | The freezer | The furnace | The radio | They found out when they opened it.
+& Walk through your home and find five places where energy is being wasted. What could you do about each? | The hall light, a dripping hot tap, a charger with no phone, and two windows. The fifth is my sister's hair.
+
+== g5-energy-food | 5 | Science | Energy and resources | Energy in food
+A peanut can burn. If you hold one in a flame with a pair of tongs, it will catch fire and go on burning for a minute or more, with a bright yellow flame. (A teacher should do this, and not you, and not near anyone with an allergy.) It has enough energy in it to warm up a small cup of water. And you eat them by the handful.
+
+Food is fuel. Your body does not burn it with a flame, but it does nearly the same thing, very slowly and gently, in every cell. It joins the food with oxygen that you breathe in, and it lets the energy out a little at a time. You use it to run, to think, to grow, to keep warm, and to beat your heart. Even if you lie in bed all day, you use quite a lot. More than half of all that you eat goes on simply keeping you alive.
+
+We measure it in Calories, or in kilojoules. One Calorie is enough to warm up a litre of water by one degree. On the side of a package, there is a table that tells you how many there are in one serving. Look at how big a serving is, for it is often smaller than yours.
+
+The energy comes from three things. Carbohydrates, such as bread, rice and fruit, are the quickest. Fats, such as oil, nuts and butter, have more than twice as much in each gram, and they last a long time. Protein, such as beans, eggs and fish, can be used as fuel, but it has a better job to do, which is building and mending.
+
+So is a food with a lot of energy bad, and one with a little good? No. That is too simple. Children need plenty, because they are growing. A hiker in the snow wants all that they can carry. What counts is that you get the rest as well: vitamins, minerals, fibre and water. Sugary drinks have energy and nothing else. Your body is good at telling you how much you need, if you listen to it. Eat when you are hungry, and stop when you are full.
+
+Where did the energy come from in the first place? From the sun. A plant caught it, and packed it into a seed.
+
+Dashiell ate a peanut, and then he ran up the stairs. "Was that the peanut?" he called down.
+
+"No," said his aunt. "That was yesterday's beans. You will hear from them again."
+* energy = the ability to do work or to make things change
+* fuel = something that is used up to give energy
+* calories = units that measure the energy in food
+* carbohydrates = parts of food, such as sugar and starch, that give quick energy
+* protein = the part of food that builds and mends your body
+* serving = the amount of food for one person
+* vitamins = things in food that help you to stay healthy
+? What does your body do with food to get its energy? | It joins the food with oxygen in the cells | It burns the food with a very small flame | It stores all of the food until it is needed | It does it slowly and gently.
+? Which gives the most energy for each gram? | Fat | Protein | Bread | It has more than twice as much.
+? What is protein best used for? | Building and mending | Quick energy | Keeping food fresh | It can be fuel, too.
+? What uses more than half of the energy that you eat? | Keeping you alive | Running and playing | Doing your homework | Even if you stay in bed.
+? Where does the energy in food come from at first? | The sun | The soil | The rain | A plant caught it.
+& Read the label on something that you eat often. How big is one serving? Is it more or less than you would eat? | One serving of cereal was three quarters of a cup. That is what I spill.
+
+== g5-batteries | 5 | Science | Energy and resources | Batteries
+The first battery was a stack of coins, more or less. In 1800, an Italian named Alessandro Volta made a pile of small metal discs, first zinc, then copper, then zinc again. Between them, he put bits of cloth that were soaked in salt water. When he touched both ends of it at once, he got a shock. He was thrilled. We still name the volt after him.
+
+A battery stores energy in chemicals, and it lets it out as electricity. It has two ends, made of two different materials, and between them is a paste or a liquid called the electrolyte. One of the ends would like to give away electrons, and the other would like to have them. But they can't get across through the middle. They have to go the long way around, down a wire, and on the way, they go through your flashlight. If there is a gap in the path, nothing moves. That is why you need a complete circuit.
+
+After a while, the chemicals have changed as far as they can, and it is finished. We say that it is dead. In some, the change can be run backwards, by pushing electricity in. Those are rechargeable. You can use them hundreds of times. The one in a phone is made with lithium, which is the lightest of all the metals, so it can hold a lot of energy for its weight.
+
+Look for the plus sign and the minus sign on the ends. If you put one in the wrong way around, the current can't go as it should.
+
+Batteries are getting bigger. There is one in an electric car that weighs as much as a horse or two. There are some as large as a building, which soak up power from the wind at night and let it out at supper time.
+
+They need some care. Never open one, or put it in a fire. If a small child swallows a round, flat button battery, it can burn them inside within two hours, so go straight to a hospital. And do not put old ones in the trash. The metals can be used again, and they do harm if they leak into the soil. Most hardware shops and libraries have a box for them.
+
+You can make one out of a lemon, a coin and a nail. Stick both into the fruit, and join them up with wires.
+
+Four lemons were enough to light up a tiny bulb. Evangeline was very proud.
+
+"Now," she said, "how many for the oven?"
+
+Her brother did the sum. They would need a larger bowl.
+* battery = something that stores energy in chemicals and gives it out as electricity
+* circuit = a path that electricity goes around
+* electrons = tiny charges that move to make electricity
+* rechargeable = able to be filled with energy again
+* current = a flow of electricity
+* lithium = a very light metal that is used in batteries
+* chemicals = things that can change or act on other things
+? What form of energy is stored in a battery? | Chemical energy | Light energy | Sound energy | It is let out as electricity.
+? Who made the first battery, in 1800? | Alessandro Volta | Isaac Newton | Thomas Edison | The volt is named after him.
+? Why do you need a complete circuit? | Electrons must have a path from one end to the other | The battery must be kept away from the air at all times | The wire has to be the same colour all the way around | A gap in it stops the flow.
+? What does "rechargeable" mean? | It can be filled up and used again | It can be used only one time | It can be opened up and washed | The change is run backwards.
+? What should you do with old batteries? | Take them to a recycling box | Put them in the trash | Throw them on a fire | They can leak and do harm.
+& Go on a battery hunt. How many are there in your home? Which could be rechargeable? | Twenty-three, if you count the smoke alarm, the clock, and a singing fish that nobody will admit to.
+
+== g5-carbon-footprint | 5 | Science | Energy and resources | Carbon footprints
+If you walk across a snowy field, you leave a trail behind you. Anybody can see where you went. What if everything that you did left a trail in the air?
+
+In a way, it does. When we burn coal, oil or gas, carbon dioxide goes up into the sky, where it helps to trap heat. Your carbon footprint is the amount that is given off because of the things that you do, use and buy. It is counted in kilograms or in tonnes. Other gases are counted as well, such as methane, which comes from cows, rice fields and dumps.
+
+Some parts are easy to see. If you ride in a car that runs on gas, it comes out of the tailpipe: more than 2 kilograms for each litre. Some are hidden. A pair of jeans has a footprint, from growing the cotton, running the mill, and shipping them over the sea. So does a phone, and most of that is made before you ever turn it on. Food has one, too. A kilogram of beef gives off many times more than a kilogram of beans.
+
+In Canada, if you share out the whole country's greenhouse gases, it comes to about 18 tonnes for each person in a year. It is one of the highest in the world. It is a cold, wide country with a lot of driving, and it digs up a lot of oil. In India, it is about 3.
+
+What makes the biggest difference? Flying less. Driving less, or driving electric. Heating your home in a cleaner way. Eating less beef, and wasting less food. Buying fewer things, and keeping them for longer. The small things help as well, but it is good to know which is which.
+
+It is also good to be fair. You are ten. You did not choose the furnace, or where the bus goes. A great deal depends on governments and big companies, and on what is there to choose from. Some people say that the idea of a footprint makes each of us feel guilty, and lets the big ones off too lightly. Others say that we need both. You can shut a window and also write a letter.
+
+Theodora's class worked out theirs. She came home with a list.
+
+"We have to eat less beef," she told her father, "and drive less, and fly less."
+
+"We have never flown anywhere," said her father. "We have beans every night. We do not have a car."
+
+She looked at the list again. "Then we are winning," she said.
+* carbon = something that is found in coal, oil and all living things
+* footprint = a mark that is left behind by a foot, or the harm that we leave behind
+* methane = a gas that traps heat, given off by cows and dumps
+* tonnes = units of mass, each worth a thousand kilograms
+* hidden = not easy to see
+* guilty = feeling bad about something that you did
+* companies = groups of people who make or sell things
+? What is a carbon footprint? | The greenhouse gases given off by what you do | The mark that is left by a dirty boot in the snow | The amount of coal that is left in the ground | It is counted in kilograms or tonnes.
+? Which food has the largest footprint for each kilogram? | Beef | Beans | Rice | Cows give off methane, as well.
+? Why does a phone have a footprint before you turn it on? | It took energy to make it and ship it | It has been used by somebody else first | It gives off gas while it is in the box | That part is hidden.
+? About how much does Canada give off for each person in a year? | 18 tonnes | 3 tonnes | 180 tonnes | It is one of the highest in the world.
+? What do some people say about the idea of a footprint? | It may let big companies off too lightly | It is far too easy for children to work out | It makes people want to buy more things | You can do both: shut a window and write a letter.
+& Which two changes would make the biggest difference in your home? Which could you really do? | Taking the bus and wasting less food. I could do both by eating my lunch on the bus.

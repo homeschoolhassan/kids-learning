@@ -1,0 +1,287 @@
+== g2-recipe | 2 | Language | Reading and listening | Reading a recipe
+Lucas wants to make a fruit salad for his family. His aunt gives him a card with a recipe on it. A recipe tells you how to make a dish. It is a kind of writing that gives directions.
+
+At the top is the name of the dish. Under that is a list of ingredients. Ingredients are the foods that you need. The card says, "2 bananas, 1 apple, 10 grapes, 1 orange." Lucas reads the whole list first. He looks in the kitchen. There are no grapes! He asks if he can use berries, and his aunt says yes.
+
+Next come the steps. Each step has a number, so you know the order. Most steps start with a verb, such as wash, cut, mix or pour. These verbs tell you what to do.
+
+Step 1. Wash the fruit. Step 2. Peel the bananas and the orange. Step 3. Cut the fruit into small pieces. Step 4. Squeeze some orange juice over the top. Step 5. Mix gently with a big spoon.
+
+"Why must I add the juice?" asks Lucas. "It stops the apple and the bananas from going brown too fast," says his aunt. She helps him with the knife, because it is sharp.
+
+Lucas almost forgets step 1. Then he looks back at the card. It is a good thing that the steps have numbers!
+
+At supper, everyone has a bowl. "This is delicious!" says his father. "May I have the recipe?" Lucas smiles and hands him the card. That is the best thing about a recipe. Anyone who can read it can make the same dish.
+* recipe = directions for making food
+* ingredients = the foods you need to make a dish
+* peel = to take the skin off a fruit
+* squeeze = to press hard
+* knife = a tool for cutting
+* delicious = tasting very good
+? What does a recipe tell you? | How to make a dish | How to get to a place | What the weather will be | It is writing that gives directions.
+? What should you read first? | The whole list of ingredients | The last step | Nothing | Then you know if something is missing.
+? Why do the steps have numbers? | To show the order | To show the price | To look nice | You can see what comes next.
+? Why does Lucas add orange juice? | To stop the fruit from going brown fast | To make it hot | To wash the fruit | Apples and bananas turn brown when they are cut.
+? What kind of word starts most steps? | A verb | A name | A number word | Wash, cut and mix tell you what to do.
+& Write a recipe for your favourite sandwich. What are the ingredients and the steps? | List the bread and fillings first. Then number the steps, and begin each one with a verb, such as spread or cut.
+
+== g2-contractions | 2 | Language | Words and writing | Contractions
+Say these two sentences out loud. "I am not tired. I do not want to go to bed." Now say them the way you might say them to your brother. "I'm not tired. I don't want to go to bed!" The second way is shorter and quicker.
+
+Words like I'm and don't are called contractions. To contract means to get smaller. A contraction is made when we push two words together and leave out one or more letters.
+
+Look at I am. Push the words together and take out the letter a. In its place, put a small mark like this: I'm. That mark is called an apostrophe. It shows where the missing letter used to be.
+
+Do not turns into don't. Which letter is missing? It is the o in not. The apostrophe sits right in that place, between the n and the t. She is turns into she's. We will turns into we'll. That one has lost two letters, the w and the i.
+
+A few contractions are odd. Will not turns into won't. You just have to remember that one.
+
+Be careful with it's and its. It's with an apostrophe always means it is or it has. "It's raining." Its with no apostrophe means that something belongs to it. "The dog wagged its tail." Here is a trick. Try to say it is in the sentence. "The dog wagged it is tail" sounds silly, so you do not need the apostrophe.
+
+We use contractions when we talk, when we write to friends, and when people speak in a story. In a school report, it is often better to write both words in full.
+
+How many contractions can you hear at supper tonight?
+* contraction = a short word made from two words
+* apostrophe = the mark that shows where letters are missing
+* don't = the short way to say do not
+* letter = one of the signs we use to write words
+* missing = not there
+* shorter = not as long
+? What is a contraction? | A short word made from two words | A word with no letters | A long sentence | I'm is made from I am.
+? What does the apostrophe show? | Where letters are missing | Where to stop | That it is a question | In don't, it takes the place of an o.
+? Which two words make we'll? | We will | We are | We have | It has lost the w and the i.
+? Which sentence is right? | The dog wagged its tail. | The dog wagged it's tail. | The dog wagged it is tail. | Its with no apostrophe shows that the tail belongs to the dog.
+? Which contraction is odd? | Won't | Don't | She's | It comes from will not.
+& Write a short talk between two friends. Use three contractions. | "I can't find my hat," said Ben. "It's under the bed," said May. "You're the best!" said Ben.
+
+== g2-round-ten | 2 | Mathematics | Number | Rounding to the nearest ten
+There are 48 children in the gym. A reporter asks the coach, "How many children are here?" The coach looks around and says, "About fifty." Is she wrong? No! She has rounded the number.
+
+When we round a number, we change it to one that is close to it but easier to use. Tens are easy to work with, so we often round to the nearest ten.
+
+Think of a road with a town at every ten. There is a town at 40 and a town at 50. The number 48 is on the road between them. Which town is it closer to? From 48 to 50 is only two steps. From 48 back to 40 is eight steps. So 48 rounds up to 50.
+
+What about 43? It is three steps from 40 and seven steps from 50. It rounds down to 40.
+
+Now think about 45. It is right in the middle, five steps from each town! People have agreed on a rule. When the ones digit is 5, we round up. So 45 rounds to 50.
+
+Here is a quick way to do it. Look at the ones digit. If it is 0, 1, 2, 3 or 4, the tens stay the same. If it is 5, 6, 7, 8 or 9, go up to the next ten.
+
+Rounding is useful in a shop. Priya wants to buy a book for 19 dollars and a game for 32 dollars. She thinks, "That is about 20 and 30, so I need about 50 dollars." The exact total is 51 dollars. Her estimate was very close! An estimate is a careful guess.
+
+But sometimes about is not good enough. If you are setting out chairs for 48 children, or measuring medicine, you need the exact number.
+
+How old is the oldest person you know? What is that age, rounded to the nearest ten?
+* round = to change a number to a close one that is easier to use
+* nearest = the closest
+* number = a word or sign that tells how many
+* exact = just right, with no mistake
+* estimate = a careful guess
+* middle = the same distance from each end
+? What is 48 rounded to the nearest ten? | 50 | 40 | 45 | It is only two steps from 50.
+? What is 43 rounded to the nearest ten? | 40 | 50 | 30 | It is three steps from 40.
+? What do we do when the ones digit is 5? | Round up | Round down | Leave it | People have agreed on this rule.
+? How much did Priya think she needed? | About 50 dollars | About 30 dollars | About 100 dollars | She rounded 19 to 20 and 32 to 30.
+? When do you need an exact number? | When you measure medicine | When you guess the size of a crowd | When you tell a story | Too much or too little could be harmful.
+& Find three numbers in your home and round each to the nearest ten. | A house number of 27 rounds to 30, a page number of 64 rounds to 60, and a price of 15 dollars rounds to 20.
+
+== g2-symmetry | 2 | Mathematics | Shape, measurement and money | Lines of symmetry
+Take a piece of paper and fold it in half. Draw half of a heart along the fold, and cut it out. Now open the paper. You have a whole heart, and both sides match!
+
+The fold down the middle is called a line of symmetry. A shape has symmetry when you can fold it so that one half fits exactly on top of the other half.
+
+A butterfly has a line of symmetry down its middle. The pattern on its left wing matches the pattern on its right wing, like a picture in a mirror. Many leaves have one, too. A person's face is almost the same on both sides, but not quite. Look in the mirror. You may have a dimple or a freckle on only one side.
+
+Some shapes have more than one line of symmetry. Take a square piece of paper. You can fold it from side to side and from top to bottom. You can also fold it from corner to corner in two ways. A square has four lines of symmetry!
+
+What about a long rectangle, like a sheet of paper? You can fold it side to side and top to bottom. But if you fold it from corner to corner, the edges do not match. So a rectangle like that has only two.
+
+A circle is the champion. You can fold it through the middle in any direction, and it always matches. It has more lines of symmetry than you could ever count.
+
+Letters can have symmetry as well. Write a big capital A. You can draw a line down the middle. The letter B has a line that goes across. The letter F has none.
+
+Look for symmetry on your next walk. Check the windows, the flowers and the signs. Which ones match on both sides?
+* symmetry = when two halves match exactly
+* fold = to bend one part over another
+* mirror = glass that shows a picture of you
+* butterfly = an insect with four large wings
+* square = a shape with four equal sides and four square corners
+* pattern = colours or shapes set out in a special way
+? What is a line of symmetry? | A line that makes two matching halves | A line around a shape | A curved line | One half fits on top of the other.
+? How many lines of symmetry does a square have? | Four | Two | One | Side to side, top to bottom, and corner to corner in two ways.
+? Why does a long rectangle not match from corner to corner? | The edges do not line up | It is too small | It is round | It has only two lines of symmetry.
+? Which shape has the most lines of symmetry? | A circle | A square | A heart | It matches in any direction through the middle.
+? Which capital letter has no line of symmetry? | F | A | B | A has a line down the middle, and B has one across.
+& Fold a paper and cut a shape along the fold. What did you make? How many lines of symmetry does it have? | A heart or a leaf has one line. A snowflake that you fold many times may have six.
+
+== g2-bee | 2 | Science | Living things | The life of a bee
+Bzzz! A honey bee lands on a purple flower. She has a big job to do, and her day has only just begun.
+
+This bee is a worker. Thousands of worker bees live together in a hive. They are all female. There is also one queen, and her job is to lay eggs. She can lay more than a thousand eggs in one day! The male bees are called drones.
+
+A bee does not start out with wings. First, the queen lays a tiny white egg in a little wax room called a cell. After about three days, a larva comes out. It looks like a small white worm. Worker bees feed it many times a day, and it grows fast. Next, the workers close the cell with a lid of wax. Inside, the larva turns into a pupa. Its legs, eyes and wings begin to form. About three weeks after the egg was laid, a new worker bee chews her way out.
+
+A young worker does jobs in the hive. She cleans the cells, feeds the babies and makes wax. Later, she guards the door. When she is about three weeks old, she flies out to find food.
+
+She drinks sweet nectar from flowers and carries it home in a special stomach. The bees turn the nectar into honey, which is their food for winter. When a bee finds a good place, she comes home and does a dance. The dance tells the other bees which way to fly and how far to go!
+
+As the bee goes from flower to flower, yellow dust called pollen sticks to her fuzzy body. Some of it rubs off on the next flower. This helps the plants to make seeds and fruit. Without bees and other pollinators, we would have far fewer apples, berries and pumpkins.
+
+If a bee comes near you, stay calm. She is looking for a flower, not for you.
+* hive = a home for bees
+* queen = the bee that lays the eggs
+* flower = the part of a plant that makes seeds
+* honey = sweet food made by bees
+* pollen = yellow dust from flowers
+* wings = the parts that help an animal fly
+? What is the queen bee's job? | To lay eggs | To guard the door | To find flowers | She can lay more than a thousand in one day.
+? What comes out of the egg? | A larva | A bee with wings | A drop of honey | It looks like a small white worm.
+? How does a bee tell others where the flowers are? | She does a dance | She sings a song | She draws a map | It shows which way to fly and how far to go.
+? How do bees help plants? | They carry pollen from flower to flower | They water them | They eat the leaves | This helps plants to make seeds and fruit.
+? What do bees eat in winter? | Honey | Leaves | Snow | They make it from nectar.
+& What could you do in a garden or on a balcony to help bees? | You could plant flowers that bloom at different times, put out a shallow dish of water with stones, and not spray poison.
+
+== g2-tap-water | 2 | Science | Air and water | Water from the tap
+Turn on the tap, and out comes clean water. It seems like magic! But that water has been on a long trip.
+
+It may begin in a lake or a river. In some places, it comes from deep under the ground. A big pipe pulls the water in. A screen stops fish, leaves and sticks from coming too.
+
+The water may look clear, but it can still have dirt and germs in it. It is not safe to drink yet. So the pipe takes it to a water treatment plant. This is not a plant that grows. It is a building where water is cleaned.
+
+First, workers add something that makes the tiny bits of dirt stick together. The clumps get heavy and sink to the bottom. Next, the water goes through filters. A filter is like a very fine strainer. It is made of layers of sand and other materials, and it traps the bits that are left. Last, the water is treated to kill the germs. People test it many times each day to be sure that it is safe.
+
+Then pumps push the clean water into pipes under the streets. Some of it is stored in a tall water tower. Because the tower is so high, the water pushes down hard, and that helps to send it into homes, schools and shops.
+
+After you use the water, it goes down the drain. More pipes take it to another plant, where it is cleaned again before it goes back to a lake or a river.
+
+Not everyone has safe water from a tap. In Canada, some First Nations communities have had to boil their water for years, and people are working to put this right. In some parts of the world, children walk a long way to fetch water.
+
+Clean water takes a lot of work. How can you use less of it? Turn off the tap while you brush your teeth!
+* water = the clear liquid that we drink
+* pipe = a long tube that carries water
+* filter = something that traps dirt and lets water through
+* germs = tiny living things that can make you sick
+* pumps = machines that push water along
+* clean = not dirty
+? Where may tap water begin? | In a lake or a river | In a shop | In the clouds only | Some also comes from under the ground.
+? What does a filter do? | Traps bits of dirt | Makes water hot | Adds colour | It is like a very fine strainer.
+? Why is water treated after the filter? | To kill germs | To make it blue | To freeze it | Germs are too small to see.
+? How does a water tower help? | The high water pushes down hard | It keeps birds away | It makes rain | That push helps to send water into homes.
+? How can you save water? | Turn off the tap while you brush | Leave the tap on | Take longer baths | Clean water takes a lot of work.
+& List all the ways that your family uses water in one day. Which could use less? | Drinking, cooking, washing and flushing all use water. A shorter shower or a full load of laundry can save a lot.
+
+== g2-long-ago-games | 2 | Social Studies | Changing traditions | Games from long ago
+"I'm bored," says Tariq. The power is out, and he cannot play on the tablet. His great-grandmother laughs. "When I was a girl, we had no tablets," she says. "We had no TV, either. But we were never bored!"
+
+She takes five small stones from a flower pot. She throws one into the air, picks up another from the floor, and catches the first one before it lands. Tariq's eyes grow wide. "We played this every day after school," she says. People have played games like this one, often called jacks or five stones, for thousands of years and in many parts of the world.
+
+Next, she draws squares on the path with chalk. "This is hopscotch," she says. Tariq knows this one! He plays it at school. Some games change very little. Children still hop on one foot and try not to touch the lines.
+
+Long ago, most children did not have many toys from a shop. They made their own. They rolled an old hoop with a stick. They made dolls from cloth or from corn husks. They made a ball from rags tied up with string. First Nations and Inuit children played games that helped them to practise skills for hunting, such as throwing a stick at a moving hoop.
+
+Many games were taught by older children to younger ones. They learned the rules by watching and by playing. Nobody had to read a book of directions.
+
+What is the same about games then and now? Children still laugh, take turns, and argue about who won! What is different? Today, some games use screens, and you can play with someone who lives far away.
+
+When the lights come back on, Tariq does not run to his tablet. "One more round of stones," he says. "I almost had it!"
+
+Ask an older person which game they liked best. Can they teach it to you?
+* games = things that people play for fun
+* stones = small pieces of rock
+* catches = takes hold of something that is moving
+* chalk = a soft stick for writing or drawing
+* rules = things we must do or must not do
+* younger = not as old
+? Why can Tariq not play on his tablet? | The power is out | It is lost | He is asleep | So his great-grandmother shows him a game.
+? What do you need to play five stones? | Small stones | A screen | A hoop | You throw one and pick up another.
+? Which game has not changed very much? | Hopscotch | Games on a tablet | None of them | Children still hop on one foot.
+? How did children learn the rules long ago? | By watching and playing | From a website | From a book of directions | Older children taught younger ones.
+? What is one thing that is different today? | Some games use screens | Children laugh | People take turns | You can play with someone who lives far away.
+& Ask an older person about a game they played as a child. How is it like one that you play? | You might find that they played tag, skipping or marbles, with rules that are a little different from yours.
+
+== g2-arctic | 2 | Social Studies | Global communities | Life in the Arctic
+Far to the north, at the top of the world, is the Arctic. In the middle of winter, the sun does not rise for weeks in some places. In the middle of summer, it does not set! You could read a book outside at midnight.
+
+Siku is eight years old. She lives in a town in Nunavut, in the north of Canada. She and her family are Inuit. Inuit have lived in the Arctic for a very long time, and they know the land, the ice and the animals well.
+
+No trees grow near Siku's town. The ground under the top layer stays frozen all year. This frozen ground is called permafrost. In summer, the top part thaws, and small bright flowers bloom.
+
+Siku lives in a warm house and goes to school. She learns in Inuktitut and in English. She plays video games and hockey. People used to build snow houses, called igloos, when they went hunting in winter. Some hunters still know how to make them.
+
+There are no roads from her town to the rest of Canada. Food and mail come by plane, and big things come by ship in summer, when the ice has melted. That makes food in the shop cost a lot. Siku's family also hunts and fishes. They share seal, caribou and a fish called Arctic char with their relatives and elders.
+
+It is very cold, so clothes matter. Siku's grandmother makes parkas and boots from caribou and seal skin. The fur keeps in the heat better than many coats from a shop. Siku's father drives a snowmobile, and her uncle has a team of sled dogs.
+
+The Arctic is getting warmer. The sea ice melts earlier than it used to, and that makes it harder and less safe to travel and hunt. People in the north are telling the rest of the world about it.
+
+How is Siku's day like yours? How is it different?
+* north = the direction to your left when you face the rising sun
+* winter = the coldest season
+* frozen = so cold that it is hard like ice
+* summer = the warmest season
+* share = to give some to other people
+* travel = to go from one place to another
+? What happens in the Arctic in the middle of summer? | The sun does not set | It is dark all day | Tall trees grow | You could read outside at midnight.
+? What is permafrost? | Ground that stays frozen all year | A kind of boot | A snow house | Only the top part thaws in summer.
+? Why does food in the shop cost a lot? | It comes a long way by plane or ship | People eat too much | It is made of snow | There are no roads to the town.
+? What does Siku's grandmother make? | Parkas and boots | Sleds | Igloos | The fur keeps in the heat.
+? Why is less sea ice a problem? | It makes travel and hunting less safe | It makes winter longer | It makes the sun set | The ice melts earlier than it used to.
+& What three things would you pack to visit Siku in winter? Why? | You might bring warm boots, a book from your town to share, and a flashlight for the dark days.
+
+== g2-worry | 2 | Health | Safety and feelings | Feeling worried
+Tomorrow is the school concert, and Ben has to say four lines in front of everyone. What if he forgets them? What if people laugh? His tummy hurts, and he cannot eat his supper.
+
+Ben is worried. Worry is a feeling that comes when we think that something bad might happen. Everybody worries sometimes. Children worry, and so do parents, teachers and even firefighters.
+
+Worry can be useful. It is like an alarm that says, "Get ready!" A little worry can make us practise our lines or look both ways at the road. But sometimes the alarm is too loud, or it rings when there is no danger.
+
+Ben tells his dad. That is a very good first step, because a worry can feel smaller when you share it. "What helps when you are worried?" Ben asks.
+
+"I take slow breaths," says Dad. "Pretend that you are smelling a flower. Now pretend that you are blowing out a candle." Ben does it five times. His shoulders drop, and his tummy feels better.
+
+"Next, I ask myself what I can do about it," says Dad. They make a plan. Ben says his lines three times. They put a small card with the first word in his pocket. "And if you forget, what will happen?" asks Dad. Ben thinks. "Mrs. Lee will whisper it to me," he says. That does not sound so bad.
+
+Some worries are about things that we cannot change, such as the weather. For those, it helps to do something else for a while. You can draw, play outside or listen to music.
+
+If a worry stays for many days, or stops you from sleeping or playing, tell a grown-up you trust. There are people whose job is to help with big worries.
+
+The next night, Ben walks onto the stage. He smells the flower. He blows out the candle. Then he says all four lines, loud and clear.
+* worried = thinking that something bad might happen
+* concert = a show with music
+* practise = to do something again and again to get better
+* breaths = the air you take in and let out
+* whisper = to speak very softly
+* pocket = a small bag sewn into clothes
+? Why is Ben worried? | He has to speak in front of people | He lost his shoes | He has too much supper | He thinks that he might forget his lines.
+? How can a little worry be useful? | It helps us to get ready | It makes us sick | It makes us laugh | It is like an alarm.
+? What is Ben's first good step? | He tells his dad | He hides | He stays home | A worry can feel smaller when you share it.
+? What does Dad say to pretend when you breathe out? | Blowing out a candle | Smelling a flower | Eating soup | You smell a flower as you breathe in.
+? When should you tell a grown-up about a worry? | When it stays for many days | Only on Monday | Never | There are people whose job is to help.
+& What does worry feel like in your body? Make a list of three things that help you. | It might feel like a tight tummy or fast heart. Slow breaths, talking, drawing or a hug may help.
+
+== g2-puppets | 2 | Arts | The Arts | Shadow puppets
+The room is dark. A light shines behind a thin white sheet. Suddenly, a dragon flies across it! The children gasp. Then a tiny mouse walks up and says, "Excuse me, you are standing on my house." Everybody laughs.
+
+It is a shadow puppet show. The puppets are flat shapes cut from card or thin leather. They are held close to the sheet, with a light behind them. The puppet blocks the light and makes a dark shape. People on the other side see only the shadow.
+
+Shadow puppets are very old. In Indonesia, a show called wayang kulit can last all night. One person, called the dalang, moves all of the puppets and does all of the voices, while a group of musicians plays. In China and Turkey, people have made shadow puppets for hundreds of years, and some of them have bright colours that shine through.
+
+You can put on your own show. First, think of a short story with two or three characters. Next, draw each one from the side on stiff card, because a shadow has no eyes or smile to show who it is. The outline must tell us. Give the king a crown. Give the rabbit long ears. Then cut out the shapes with care, and tape each one to a stick or a straw.
+
+Hang a thin white cloth across a doorway, or use a big box with the bottom cut out and paper taped over the hole. Put a lamp or a flashlight behind you. Turn off the other lights.
+
+Now play! Hold the puppet close to the sheet to make it small and sharp. Move it back toward the light to make it grow big and blurry. That is a good trick for a giant. Use a different voice for each character. Move only the puppet that is talking, so that people know who it is.
+
+What story will you tell?
+* shadow = a dark shape made when light is blocked
+* puppet = a toy figure that you move to act out a story
+* voice = the sound you make when you speak
+* giant = a very big person in a story
+* story = something that tells what happened
+* crown = what a king or a queen wears on the head
+? What do people see in a shadow puppet show? | Dark shapes on a sheet | Real animals | A film on TV | The puppet blocks the light.
+? Who is the dalang? | The person who moves the puppets | A dragon | A drum | One person does all of the voices in Indonesia.
+? Why must the outline be clear? | A shadow has no eyes or smile to show | It saves paper | It makes the light brighter | The shape tells us who it is.
+? How can you make a puppet look bigger? | Move it toward the light | Move it close to the sheet | Turn off the lamp | It gets big and blurry.
+? Why should you move only the puppet that is talking? | So people know who is talking | So it does not break | So the light stays on | All the shadows look alike when they move.
+& Plan a story for two shadow puppets. How will we know who each one is from its shape? | A fox could have a bushy tail and pointed ears, and a crow could have a beak and wings.

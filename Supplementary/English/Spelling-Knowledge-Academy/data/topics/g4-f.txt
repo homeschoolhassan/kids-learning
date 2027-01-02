@@ -1,0 +1,849 @@
+== g4-repeat-grow | 4 | Mathematics | Patterns, coding and data | Repeating and growing patterns
+Mrs. Oduya was laying tiles in her hall. Blue, white, white. Blue, white, white. Her grandson Jude sat on the stairs. "I can tell you what tile number 30 will be," he said, "and you have only done seven."
+
+A pattern follows a rule. Once you know the rule, you can see into the future.
+
+In a repeating pattern, there is a part that comes again and again. It is called the core. In the hall, the core is "blue, white, white". It has three tiles in it. So every third tile ends a core. Tiles 3, 6, 9 and 12 are all white, and they are the last of their group. Is 30 a multiple of 3? Yes, so tile 30 is the end of a core, and it is white. What about tile 31? It starts a new one, so it is blue.
+
+A growing pattern does not go around. It gets bigger each time by a rule. Mrs. Oduya put stones along her garden path. By the first step there were 2, by the second there were 5, by the third there were 8. Each time, she added 3. That is the pattern rule. "Start at 2, and add 3 each time." What comes after 8? It is 11, and then 14.
+
+A shrinking pattern does the opposite. A candle is 20 centimetres tall, and it loses 2 centimetres each hour. 20, 18, 16, 14. It can't go on for ever, for sooner or later there is no candle.
+
+A table can help you to see what is going on. Write the step number in one column and the number of stones in the other. Then you can look across as well as down.
+
+Not all rules are about adding. In 1, 2, 4, 8, 16, each number is double the last. And some patterns have two things going on at once, such as size and colour.
+
+To describe a pattern well, always say where it starts and what happens each time. "Add 3" is not enough. 1, 4, 7 and 2, 5, 8 both add 3, but they never meet.
+
+By supper, the hall was done. There were 30 tiles, and the last was white. "You were right," said Mrs. Oduya. "How many blue ones did I use?"
+
+Jude did not get up to count. "Ten," he said.
+* pattern = something that repeats or grows by a rule
+* core = the part of a pattern that repeats
+* rule = something that tells you what to do each time
+* growing = getting bigger
+* shrinking = getting smaller
+* double = two times as much
+* column = a line of things that goes up and down
+? What is the core of the pattern in the hall? | Blue, white, white | Blue, white | White, blue, white | It is the part that repeats.
+? What colour is tile 31? | Blue | White | Grey | Tile 30 ends a core, so 31 starts a new one.
+? What comes next in 2, 5, 8, 11? | 14 | 13 | 15 | Add 3 each time.
+? Why is "add 3" not enough to describe a pattern? | You need to know where it starts | You need to know what colour it is | You need to know who made it | 1, 4, 7 and 2, 5, 8 both add 3.
+? How did Jude know that there were ten blue tiles? | There is one in each group of three | He had counted them on the stairs | Half of the tiles were blue | 30 ÷ 3 is 10.
+& Make up a growing pattern, and tell its rule. What is the tenth number? | Start at 1 and add 4. It goes 1, 5, 9, 13, 17, 21, 25, 29, 33, 37. The tenth number is 37.
+
+== g4-input-output | 4 | Mathematics | Patterns, coding and data | Input and output
+In the attic, there was a machine with a funnel at the top and a drawer at the bottom. Winnie put in 3 marbles. It rattled, and 6 came out. She put in 5, and 10 came out. She put in 8. "Wait," said her friend Otto. "Let me guess. Sixteen!"
+
+The drawer slid open. There were sixteen marbles in it.
+
+In mathematics, a machine like that is called a function machine. What you put in is the input. What comes out is the output. In between, a rule is at work, and it does the same thing every time. You can't see the rule, but you can work it out.
+
+Make a table. Put the inputs in one column and the outputs in the other. Then look across. What could turn 3 into 6? You could add 3, or you could multiply by 2. With just one pair of numbers, you can't be sure. So look at the next pair. 5 becomes 10. If the rule was "add 3", it would be 8. So it must be "multiply by 2". Always test your rule on every pair that you have.
+
+Here is one more. An input of 1 gives 5, 2 gives 10, and 6 gives 30. The rule is "multiply by 5". And here is a harder one, with two steps. 1 gives 3, 2 gives 5, 3 gives 7, and 4 gives 9. Look at the outputs. They go up by 2 each time, so there is a "multiply by 2" in there. But 1 × 2 is 2, and we need 3. So the rule is "multiply by 2, and then add 1".
+
+You can run a machine backwards, too. If the rule is "multiply by 2" and 14 comes out, what went in? Do the opposite. 14 ÷ 2 is 7.
+
+Such machines are all around you. A shop sells pencils at 3 dollars a pack. The input is the number of packs, and the output is the cost. A cook doubles a recipe. A computer takes in what you type, follows its rules, and gives you something back.
+
+Winnie wondered what would happen if she put in something else. She took off her left mitten, and she dropped it in the funnel. It rattled for a long time.
+
+The drawer slid open. There were two of them, and both were for the left hand.
+* input = what you put in
+* output = what comes out
+* machine = something with parts that does a job
+* function = a rule that gives one output for each input
+* rule = something that tells you what to do each time
+* opposite = as different as can be
+* funnel = a tube that is wide at the top
+? What is the input? | What you put in | What comes out | The rule | Winnie put in 3 marbles.
+? Why did they need more than one pair of numbers? | More than one rule could fit the first pair | The machine was broken at first | The marbles were too small | 3 to 6 could be "add 3" or "multiply by 2".
+? 1 gives 5, 2 gives 10, and 6 gives 30. What does 4 give? | 20 | 9 | 24 | Multiply by 5.
+? The rule is "multiply by 2, and then add 1". What does 10 give? | 21 | 20 | 12 | 10 × 2 is 20, and 1 more is 21.
+? The rule is "multiply by 2", and 14 comes out. What went in? | 7 | 28 | 12 | Do the opposite, and divide by 2.
+& Make up a rule, and test someone with three pairs of numbers. Did they guess it? | 2 gives 5, 4 gives 7, and 10 gives 13. My grandma got it in one second. It was "add 3".
+
+== g4-letter | 4 | Mathematics | Patterns, coding and data | Solving for a letter
+Two baskets hung from the ends of a pole, and the pole sat on a rock. In one basket were 12 oranges. In the other were 5 oranges and a covered pot. The pole was perfectly level. "What is in the pot?" asked Leandro. "If you lift the lid," said the fruit seller, "you will have to buy it."
+
+Leandro did not lift the lid. He put his hand in his pocket, and he thought.
+
+When we do not know a number, we can give it a letter. The letter is called a variable. It stands in for the number until we find out what it is. If n is the number of oranges in the pot, we can write n + 5 = 12.
+
+That is an equation. The equals sign does not mean "here comes the answer". It means that both sides are worth the same, like the two baskets. If one side goes down, it is not an equation any more.
+
+To solve it is to find the number that makes it true. You can guess and check. Is it 6? 6 + 5 is 11, so no. Is it 7? 7 + 5 is 12. Yes!
+
+Or you can keep the balance. If you take 5 oranges out of the second basket, you have to take 5 out of the first as well. Then the pot is alone on one side, and 7 oranges are on the other. So n = 7.
+
+You undo what was done. Adding and subtracting undo each other, and so do multiplying and dividing. If y − 8 = 20, add 8 to both sides, and y is 28. If 4 × m = 36, divide both sides by 4, and m is 9.
+
+When a number is written right next to a letter, it means that you multiply. 4m is 4 × m. People leave out the × sign because it looks too much like the letter x.
+
+You can always check your answer. Put the number back where the letter was. Is it true? 4 × 9 is 36. It is.
+
+Any letter will do. It does not have to be the first letter of anything. It is just a box with a name on it.
+
+"Seven oranges," said Leandro, "if the pot itself weighs nothing."
+
+The fruit seller looked at him with new respect. "That," she said, "is the part that everybody forgets."
+* variable = a letter that stands for a number
+* equation = a number sentence with two equal sides
+* solve = to find the answer
+* balance = to be equal on both sides
+* equals = is the same as
+* undo = to turn something back to how it was
+* level = flat and not tipped to one side
+? What is a variable? | A letter that stands for a number | A sign that means equal | A kind of basket | We can use n, y, m or any other letter.
+? What does the equals sign mean? | Both sides are worth the same | Here comes the answer | Start to add | It is like the two baskets.
+? If n + 5 = 12, what is n? | 7 | 17 | 5 | Take 5 from both sides.
+? What does 4m mean? | 4 × m | 4 + m | 44 | A number next to a letter means multiply.
+? If y − 8 = 20, what is y? | 28 | 12 | 20 | Add 8 to both sides.
+& Write an equation with a letter for something in your day. Then solve it. | I had some grapes, I ate 9, and there are 14 left. g − 9 = 14, so g is 23.
+
+== g4-inequalities | 4 | Mathematics | Patterns, coding and data | Inequalities
+The sign at the roller coaster showed a cat with its paw out. "You must be taller than this," it said, "or the ride will eat your hat." The paw was 120 centimetres from the ground. Mattias was 119. His sister Elsa was 131. She patted him on the head.
+
+How tall do you have to be? There is not just one answer. You could be 121 or 135 or 180. If we call your height h, we can write h > 120. That is an inequality.
+
+An equation says that two things are equal. An inequality says that they are not, and it tells you which is larger. The sign > means "is greater than". The sign < means "is less than". The wide side is next to the larger number, and the small point is next to the smaller one. So 9 > 4, and 4 < 9. They say the same thing, from two ends.
+
+When there is a letter in it, you are looking for all of the numbers that make it true. Take n + 3 < 8. Could n be 1? 1 + 3 is 4, and that is less than 8. Yes. Could it be 4? 4 + 3 is 7. Yes. Could it be 5? 5 + 3 is 8, and 8 is not less than 8. So no. If we use just whole numbers, n could be 0, 1, 2, 3 or 4.
+
+To find where the edge is, first solve it as if it were an equation. n + 3 = 8 gives 5. Then you know that n has to be less than 5.
+
+You can show it on a number line. Draw an open circle at 5, to show that 5 itself is not in the group, and draw an arrow to the left.
+
+We use this idea every day, even if we do not write it down. The elevator can hold fewer than 10 people. You need more than 50 dollars for the ticket. The soup has to boil for at least 20 minutes. "At least 20" means 20 or more, and it has a sign of its own, which looks like > with a line under it.
+
+Mattias looked at the paw. He looked at his shoes. He went behind a tree, and he came back with a folded map in each heel.
+
+"What does h equal now?" asked Elsa. "I do not know exactly," said Mattias. "But it is greater."
+
+The cat's sign had some small writing at the bottom. "Shoes off, please," it said.
+* inequality = a number sentence that shows that two sides are not the same
+* greater = more or larger
+* equal = the same in amount
+* height = how tall something is
+* solve = to find the answer
+* least = the smallest amount
+* centimetres = small units for measuring length
+? What does > mean? | Is greater than | Is less than | Is equal to | The wide side is next to the larger number.
+? Which one is true? | 4 < 9 | 4 > 9 | 9 < 4 | 4 is less than 9.
+? If n + 3 < 8, which number could n be? | 4 | 5 | 6 | 4 + 3 is 7, and that is less than 8.
+? What does "at least 20" mean? | 20 or more | Less than 20 | Just 20 | It could be 20, 21, 22 and so on.
+? Why did the maps in his shoes not help Mattias? | He had to take his shoes off | The maps were too thin | The ride was closed | It was in the small writing.
+& Write an inequality about your home or school. What could the number be? | The number of people in our bathroom, p, must be less than 2. So p is 0 or 1. My brother does not know this rule.
+
+== g4-nested-events | 4 | Mathematics | Patterns, coding and data | Nested events in code
+"Clap," said the card. So Dario clapped. "Do this 3 times," said the card around it. So he clapped three times. "Do that 4 times, and stamp your foot after each," said the card around that one. Dario clapped and stamped and clapped and stamped. He was starting to sweat.
+
+"What are you doing?" asked his mother. "I am a computer," said Dario.
+
+Code is a set of instructions for a computer. When you want the same thing to happen again and again, you can put it inside a loop. A loop says, "Repeat this." It saves you from writing the same line over and over.
+
+But a loop can have another loop inside it. That is known as nesting. It is like a set of bowls that fit one inside the other. The inner loop runs all the way through each time that the outer loop goes around once.
+
+Dario's code looked like this.
+
+Repeat 4 times. Inside that, repeat 3 times. Clap. Then, after the inner loop, stamp.
+
+How many claps are there? The inner loop gives 3 claps. The outer loop does that 4 times. So there are 4 × 3, or 12 claps. The stamp is not in the inner loop. It is only in the outer one. So there are just 4 stamps.
+
+If he had put the stamp inside the inner loop by mistake, there would have been 12 stamps, and the people downstairs would have come up. Where you put a line matters. In many kinds of code, a line is moved a bit to the right to show that it is inside a loop. This is called indenting.
+
+Nesting is a very useful trick. To draw one row of stars, you need a loop. To draw ten rows, you put that loop inside another. A clock works that way, too. The minute hand goes around 60 steps for each step that the hour hand takes, and that happens 24 times a day.
+
+To check nested code, pretend to be the machine. Go through it one step at a time, and do just what it says, not what you wish it said. Mark a tally as you go.
+
+"Now I will do it 100 times," said Dario. He began to write a new card to go around all of the others.
+
+His mother took away the pencil. "Stop," she said. That is a very important instruction, too.
+* code = instructions for a computer
+* loop = a set of steps that repeats
+* nested = put one inside the other
+* repeat = to do again
+* instructions = words that tell you how to do something
+* inner = on the inside
+* outer = on the outside
+? What is a loop? | A set of steps that repeats | A mistake in the code | A kind of computer | It saves you from writing the same line again and again.
+? What is a nested loop? | A loop inside another loop | A loop that never starts | Two loops that are side by side | It is like bowls that fit one inside the other.
+? How many claps were there? | 12 | 7 | 4 | 4 × 3 is 12.
+? Why were there only 4 stamps? | The stamp was only in the outer loop | Dario got too tired to go on | The stamp was in the inner loop | It happens once each time that the outer loop goes around.
+? How can you check nested code? | Do each step just as it says | Do what you wish that it said | Read the last line only | Pretend to be the machine.
+& Write a nested dance. How many of each step are there? | Repeat 2 times. Inside, hop 5 times. Then spin. That is 10 hops and 2 spins, and one dizzy person.
+
+== g4-loops | 4 | Mathematics | Patterns, coding and data | Loops that repeat
+The punishment was to write "I will not put the frog in the piano" one hundred times. By the sixth line, Marguerite's hand hurt. She looked at the computer in the corner.
+
+She typed two lines. "Repeat 100 times. Print 'I will not put the frog in the piano'." She pressed a key. In less than a second, there were a hundred lines on the screen.
+
+A computer never gets bored. It will do the same thing ten times or ten million times, and the last time will be just as neat as the first. A programmer uses a loop to tell it to do so.
+
+There are three kinds that you will meet the most. The first is a counted loop. You know from the start how many times you need. "Repeat 6 times. Move forward 10 steps. Turn 60 degrees." That will draw a hexagon, which is a shape with six sides.
+
+The second goes on until something happens. "Repeat until you touch the wall. Take one step." You do not know how many steps it will take, and you do not need to. The computer checks each time. In real life, you stir until the lumps are gone.
+
+The third is a loop that never stops. It is called a forever loop, or an infinite loop. It can be useful. A traffic light goes on changing, all day and all night. A game keeps checking if you have pressed a key. But if you did not mean to make one, your program will be stuck, going around and around like a dog that is after its own tail.
+
+Before you write a loop, look for the part that repeats. Say that you want a bracelet with red, blue, blue, red, blue, blue, red, blue, blue. The part that repeats is "red, blue, blue". So you write that once, and you repeat it 3 times. It is shorter, it is easier to read, and if you want to change blue to green, you have to change it in only one spot.
+
+Marguerite printed the pages. She put them on Mr. Finch's desk. He read the first line, and he read the last. He looked at her clean hands.
+
+"This is very clever," he said. "Now write me the code that you used. By hand."
+
+He waited. "One hundred times," he said.
+* loop = a set of steps that repeats
+* program = a set of instructions for a computer
+* repeat = to do again
+* infinite = going on for ever
+* hexagon = a shape with six sides
+* degrees = units for measuring a turn or an angle
+* programmer = a person who writes code
+? What is a loop good for? | Doing the same thing many times | Fixing a broken screen | Making a computer smaller | A computer never gets bored.
+? Which loop would you use if you know how many times you need? | A counted loop | A forever loop | No loop at all | "Repeat 6 times."
+? Which is an example of "repeat until"? | Stir until the lumps are gone | Clap five times | Turn off the light | You do not know how many times it will take.
+? What is an infinite loop? | One that never stops | One that runs once | One with a hundred lines | A traffic light goes on and on.
+? What repeats in red, blue, blue, red, blue, blue? | Red, blue, blue | Red, blue | Blue, blue | Write it once, and then repeat it.
+& What do you do each day that is like a loop? When does it stop? | Repeat until the snooze button breaks. Hit it. Shut my eyes.
+
+== g4-stem-leaf | 4 | Mathematics | Patterns, coding and data | Stem-and-leaf plots
+The bowling team had written its scores on the back of a pizza box. 72, 85, 91, 78, 85, 63, 79, 94, 88, 70. There was some cheese on the 63. "How did we do?" asked the coach. Nobody could tell. It was just a heap of numbers.
+
+Yasmin turned the box over. "Let me grow you a plant," she said.
+
+A stem-and-leaf plot is a way to put numbers in order so that you can see their shape. You split each number in two. The tens digit is the stem, and the ones digit is the leaf. So 72 has a stem of 7 and a leaf of 2.
+
+First, write the stems in a column, from the smallest to the largest. For these scores, you need 6, 7, 8 and 9. Draw a line down the right side of them. Then hang the leaves on, in order. The stem 7 has the leaves 0, 2, 8 and 9. They stand for 70, 72, 78 and 79. The stem 6 has just a 3. The stem 8 has the leaves 5, 5 and 8, since there were two scores of 85. You have to write a leaf each time, even if it is a repeat. The stem 9 has the leaves 1 and 4.
+
+You also need a key, so that people know how to read it. It might say that a stem of 7 with a leaf of 2 means 72.
+
+What can you see now? The longest row is the 7s, so most scores were in the seventies. The lowest was 63, and the highest was 94. The difference between those two is called the range. 94 − 63 is 31. The score that came up most often is called the mode. Here, it is 85.
+
+A bar graph could show you how many scores were in the seventies. But it would not tell you what they were. A stem-and-leaf plot is clever, because it has the shape of a graph, and it keeps every single number as well.
+
+If the scores have three digits, the stem can be the first two. 104 has a stem of 10 and a leaf of 4. If there is a stem with no leaves, keep it there with nothing next to it, so that people can see the gap.
+
+The coach looked at the plant. "So we are not bad," he said. "And who got the 63?"
+
+Yasmin picked some cheese off the box. "Just think of that," she said, "as the root."
+* stem = the main part of a plant, or the tens in this kind of plot
+* leaf = a flat part that grows on a plant, or the ones in this kind of plot
+* plot = a kind of graph
+* range = the difference between the highest and lowest numbers
+* mode = the number that comes up most often
+* key = a part of a graph or map that explains the signs
+* column = a line of things that goes up and down
+? In the number 78, what is the leaf? | 8 | 7 | 78 | The ones digit is the leaf.
+? What does a stem of 9 with the leaves 1 and 4 stand for? | 91 and 94 | 914 | 9, 1 and 4 | Put the stem with each leaf.
+? What was the range of the scores? | 31 | 94 | 85 | 94 − 63 is 31.
+? What is the mode? | The number that comes up most often | The highest number on the list | The number in the middle | It was 85.
+? What does this plot keep that a bar graph does not? | Every single number | The colours of the bars | The names of the team | You can read each score.
+& Make a stem-and-leaf plot of the ages of people in your family. What do you see? | We are 4, 9, 13, 38, 41, 70 and 75. The stem for the twenties has no leaves at all, so there is a big gap in the middle of us.
+
+== g4-median | 4 | Mathematics | Patterns, coding and data | The median
+Five friends counted the coins in their pockets. Lin had 3. Oskar had 4. Pia had 5. Quinn had 7. And Rashad, who had just sold his bicycle, had 181.
+
+"On average," said Oskar, "we have 40 coins each." They looked at each other. It was true, and it was no help at all.
+
+There is more than one way to describe a set of numbers with just one. The mean, which many people call the average, is what you get if you share everything out equally. 3 + 4 + 5 + 7 + 181 is 200, and 200 ÷ 5 is 40. But no one in the group has anything like 40 coins. Rashad has pulled the mean way up.
+
+The median is another way. It is the number in the middle when they are all in order. Think of friends in a line, from the shortest to the tallest. The median is the one in the centre. Here, the middle number is 5. Two people have less than that, and two people have more. That tells you much more about a normal pocket.
+
+To find it, always put the numbers in order first! If you just take the middle of 9, 2, 6, 1, 8, you will say 6. This time, you would be lucky, since the order is 1, 2, 6, 8, 9. But try it with 9, 2, 1, 6, 8. The one in the middle is 1, and that is the smallest of all.
+
+What if there is an even number of numbers? Then there are two in the middle. The median is halfway between them. For 4, 6, 10, 13, the middle two are 6 and 10. Halfway is 8.
+
+A number that is very far from the rest, such as 181, is called an outlier. It can drag the mean a long way, but it hardly moves the median. That is why news stories often use the median when they talk about the price of houses. One palace should not make a whole street look rich.
+
+"The median is 5," said Pia, "and that is me. I am exactly in the middle." She seemed quite proud of it.
+
+"And what are you going to buy with that?" asked Quinn. Pia looked down at the five coins in her hand. Then she looked at Rashad.
+
+"I thought," said Pia, "that we might go for the mean."
+* median = the middle number when a set is in order
+* mean = the total shared out equally
+* average = another word that is often used for the mean
+* order = the way that things are placed, one after another
+* outlier = a number that is very far from the rest
+* middle = the point halfway between the ends
+* equally = in the same amounts
+? What is the median? | The middle number when they are in order | The number that comes up most often | The largest number in the set | Two are less, and two are more.
+? What should you do first to find it? | Put the numbers in order | Add them all up | Find the largest one | If you do not, you may pick the wrong one.
+? What is the median of 4, 6, 10, 13? | 8 | 6 | 10 | It is halfway between 6 and 10.
+? What is an outlier? | A number far from the rest | A number in the middle | A person who sells bicycles | It was 181.
+? What did Pia mean by "go for the mean"? | Share the coins equally | Be unkind to Rashad | Buy a new bicycle | Then they would each have 40.
+& Ask five people how many minutes it takes them to get ready. What is the median? | 10, 15, 20, 25 and 90. The median is 20. The outlier is my sister.
+
+== g4-infographics | 4 | Mathematics | Patterns, coding and data | Infographics
+Nobody read the notice. It said, "Students are reminded that a significant quantity of food is discarded each day." It had been on the wall by the lunch room since September. Someone had drawn a moustache on it.
+
+Then Callum and Thandi put up a poster. There was a huge drawing of an elephant, made out of apple cores and bread crusts. Under it was one line. "Each year, our school throws away this much lunch." Everyone stopped.
+
+What they had made was an infographic. The word is a mix of "information" and "graphic", which means a picture. It uses pictures, numbers and just a few words to make facts easy to see and hard to forget.
+
+First, they had to have data. For one week, they weighed the bins after lunch. It came to 100 kilograms. There are about 38 weeks in the school year, so that makes 3,800 kilograms. They looked up the weight of an elephant. A small one weighs about that much!
+
+Then they chose what to show. A page with twenty facts on it is just a crowded page. They picked three. How much is thrown out? What is it? What can we do? For the second, they drew a circle graph that looked like a pizza. The slices showed that fruit made up the most.
+
+They thought about the design as well. The biggest idea got the biggest picture. They used just three colours, and they left some empty space so that your eyes could rest. They put a small icon beside each fact. At the bottom, they wrote where the numbers had come from.
+
+An infographic can fool you, too. If one bag is drawn twice as tall as another, it is also twice as wide, so it looks four times as big. A picture can make a small change look huge. So when you read one, check the numbers, and not just the drawings. Ask who made it, and why.
+
+The next week, Callum and Thandi weighed the bins again. 72 kilograms. The week after that, it was 61.
+
+They made a new poster. It had the same elephant on it, but she was a good deal thinner. She was holding a sign in her trunk.
+
+"Keep going," it said. "I would like to be a mouse."
+* infographic = a picture that shows facts and numbers
+* data = facts or numbers that you collect
+* design = the way that something is planned and drawn
+* icon = a small picture that stands for something
+* kilograms = units for measuring how heavy something is
+* poster = a big sign on a wall
+* graphic = having to do with pictures
+? What is an infographic? | Facts shown with pictures and a few words | A long notice with hard words | A very large elephant | It is "information" and "graphic" put together.
+? Why did nobody read the first notice? | It was dull and hard to read | It was in the wrong language | It was hidden behind a door | Someone had drawn a moustache on it.
+? How did they get 3,800 kilograms? | 100 × 38 | 100 + 38 | 38 ÷ 100 | It is 100 kilograms a week for 38 weeks.
+? How can a picture of two bags fool you? | Twice as tall can look four times as big | The bags may be the same colour | One of the bags may have a hole | It is twice as wide, too.
+? Why was the elephant thinner on the new poster? | Less food was being thrown away | They had run out of paint | She had been ill | It went from 100 to 61.
+& What fact about your school or home would make a good infographic? What would you draw? | We lose about 30 pencils a week. I would draw a forest with a sign that says, "Look under the radiator."
+
+== g4-prediction | 4 | Mathematics | Patterns, coding and data | Making a prediction
+"It will be 4 o'clock when the first person buys lemonade," said Tamsin, "and we will sell 30 cups, and most of them will be pink." Her brother Rory looked at the empty street. "How can you know that?" he asked. "I do not know it," she said. "I predict it."
+
+To predict is to say what you think will happen, based on what has happened before. It is not the same as a guess. A guess can come out of thin air. A prediction stands on data.
+
+Tamsin had a notebook. For five Saturdays, she had written down how many cups they had sold. 12, 16, 21, 24, 28. She had put them on a line graph, and the line went up each week by about 4. If it went on like that, the next would be about 32. She said 30, to be careful.
+
+She had also asked a sample of people. A sample is a small part of a group that stands for the whole. Of the 20 people whom she had asked, 14 liked pink best and 6 liked yellow. So if 100 people came, she could expect about 70 to choose pink.
+
+But a sample has to be fair. If you ask just your own friends, or just people in pink hats, your answer will lean to one side. Ask all sorts of people, and ask as many as you can.
+
+Then think about what could change. The data had come from sunny days. If it rained, all bets were off. A pattern does not go on for ever, either. If sales went up by 4 cups each week, in ten years they would be selling more than 2,000 cups a day. There are only 60 houses on the street.
+
+A good prediction tells you how sure it is. "It is likely that we will sell between 28 and 34 cups." Afterwards, check what really happened. If you were wrong, that is useful. Ask why.
+
+At two minutes to four, a man in a tie came around the corner. "One pink, please," he said. Rory stared at Tamsin.
+
+By five o'clock, they had sold 31. Rory was counting the money when he felt a drop on his neck.
+
+"Did you predict that?" he asked. Tamsin reached under the table, and she put up an umbrella.
+* predict = to say what you think will happen
+* data = facts or numbers that you collect
+* sample = a small part that stands for the whole
+* likely = with a good chance of happening
+* expect = to think that something will happen
+* notebook = a book with empty pages to write in
+* pattern = something that repeats or grows by a rule
+? How is a prediction different from a guess? | It is based on data | It is always right | It is much shorter | Tamsin had a notebook.
+? What is a sample? | A small part that stands for the whole group | A free cup of pink lemonade | The largest number in the list | She asked 20 people.
+? 14 of 20 people liked pink. About how many of 100 would? | 70 | 14 | 50 | 100 is five times as many as 20.
+? What makes a sample unfair? | You ask only people who are alike | You ask a lot of people | You write down the answers | Your answer will lean to one side.
+? How close was her prediction of 30 cups? | One cup away | Ten cups away | It was exact | They sold 31.
+& Predict something about tomorrow. What are you basing it on? | I predict that my bus will be late, since it was late on 4 of the last 5 days, and it is meant to snow.
+
+== g4-probability-words | 4 | Mathematics | Patterns, coding and data | Probability in words
+"It is certain that I will win," said Bogdan. There were ten names in the hat, and one of them was his. "It is impossible," said his sister Iva, whose name was in there as well. They were both wrong.
+
+Probability is how likely it is that something will happen. We have a whole line of words for it. At one end is "impossible", which means that it can't happen at all. At the other is "certain", which means that it has to. In the middle is "an even chance". That means that it is just as likely to happen as not, like heads when you flip a coin. Between the middle and the ends are "unlikely" and "likely".
+
+Where does Bogdan's win go? There are ten names, and only one is his. So it could happen, but it probably will not. It is unlikely.
+
+You can use a bag of marbles to try it out. Put in 8 red ones and 2 blue ones, and shut your eyes. Taking out a red one is likely. Taking out a blue one is unlikely. Taking out a red or a blue one is certain. Taking out a green one is impossible, unless someone is playing tricks on you.
+
+You can say it with fractions, too. There are 10 marbles, and 8 are red, so the chance of red is 8 out of 10, or 8/10. The chance of blue is 2/10. Impossible is 0, and certain is 1.
+
+Likely does not mean that it will happen, and unlikely does not mean that it will not. People win raffles every day. If the forecast says that there is a 90 percent chance of sun, you may still get wet one time in ten, and you will remember that one.
+
+And a coin has no memory. If you flip five heads in a row, is the next one more likely to be tails? No. It is still an even chance. The coin does not know what it did before.
+
+The principal put her hand in the hat. "The winner is," she said, and she unfolded the paper. She read it, and she smiled.
+
+"The winner is the principal." She had put her name in, too.
+
+"That," said Bogdan, "was unlikely." "One in ten," said Iva. "The same as you."
+* probability = how likely it is that something will happen
+* certain = sure to happen
+* impossible = not able to happen
+* likely = with a good chance of happening
+* unlikely = with a small chance of happening
+* chance = how possible it is that something will happen
+* forecast = what experts think that the weather will be
+? What does "impossible" mean? | It can't happen | It might happen | It has to happen | It is at one end of the line.
+? There are ten names in a hat, and one is yours. What is your chance of winning? | Unlikely | Certain | Impossible | It is 1 out of 10.
+? A bag has 8 red and 2 blue marbles. What is the chance of blue? | 2/10 | 8/10 | 2/8 | Two of the ten are blue.
+? You flip five heads in a row. What is the chance of tails on the next flip? | An even chance | It is certain | It is impossible | A coin has no memory.
+? What was the principal's chance of winning? | The same as Bogdan's | Higher than Bogdan's | Lower than Bogdan's | One in ten.
+& Name something that is certain, something that is likely, and something that is impossible today. | It is certain that the sun will set. It is likely that we will have rice. It is impossible that my dog will do the dishes, although he does lick them.
+
+== g4-rectangles | 4 | Mathematics | Shape, measurement and money | Rectangles
+"A square is a rectangle," said Nour. "It is not," said Felix. "A square is a square." They had been arguing since the bus stop. "Ask it," said Nour.
+
+What does a shape have to have to be let into the rectangle club? There are just a few rules. It must have four straight sides. It must have four right angles, which are square corners like the corner of a book. That is all. Its opposite sides will be equal and parallel. Parallel lines stay the same distance apart, like the rails of a train track, and they will never meet, no matter how far they go.
+
+Now let us check the square. Does it have four straight sides? Yes. Four right angles? Yes. It is in! It also has something extra. All four of its sides are the same length. So a square is a special kind of rectangle. But not every rectangle is a square, just as every poodle is a dog, but not every dog is a poodle.
+
+You can test a rectangle in other ways. Draw a line from each corner to the opposite one. Those lines are called diagonals. In a rectangle, they are exactly the same length, and they cut each other in half. Carpenters use this. When they build a door frame, they measure from corner to corner, both ways. If the two numbers do not match, the frame is leaning.
+
+If you fold a rectangle down the middle, one half lands on top of the other. It has two lines of symmetry like that, one each way. A square has four, since you can fold it from corner to corner as well. Try that with a sheet of paper. A long rectangle will not match!
+
+Push a rectangle sideways, so that it leans, and the right angles are gone. It is now a parallelogram. The opposite sides are still equal and parallel, but it has lost its square corners. A rectangle is a parallelogram that is standing up straight.
+
+Look around you. Doors, books, bricks, screens and fields are nearly all rectangles. They stack well, and they fit side by side with no gaps.
+
+Felix drew a square. He checked its corners with the corner of his ticket. He checked its sides. He was quiet for two whole stops.
+
+"Fine," he said. "But is it a happy rectangle?"
+* rectangle = a shape with four sides and four right angles
+* parallel = always the same distance apart
+* opposite = across from
+* diagonals = lines that go from one corner to the one across from it
+* angles = the shapes that are made where two lines meet
+* symmetry = when both halves match
+* parallelogram = a shape with two pairs of parallel sides
+? What does every rectangle have? | Four right angles | Four equal sides | Three corners | They are square corners.
+? Is a square a rectangle? | Yes | No | Only if it is large | It has four right angles.
+? What are parallel lines? | Lines that never meet | Lines that cross in the middle | Lines that are curved | They are like train tracks.
+? How do carpenters check a door frame? | They measure both diagonals | They weigh it on a scale | They fold it in half | They should be the same length.
+? How many lines of symmetry does a square have? | Four | Two | One | You can fold it from corner to corner as well.
+& Find a rectangle that is not quite right. How do you know? | The picture frame in the hall. One diagonal is a bit longer. It has been leaning since the day that we played indoor soccer.
+
+== g4-kinds-angles | 4 | Mathematics | Shape, measurement and money | Kinds of angles
+The crocodile in the puppet show had a very good mouth. When it was fast asleep, it was shut. When it yawned, it opened a crack. When it saw the king, it opened wide. When it saw the king's lunch, it opened so far that its top jaw lay flat on its back.
+
+If you watched its mouth, you saw all of the angles that there are.
+
+An angle is made when two lines meet at a point. The point is called the vertex, and the lines are the arms. The size of the angle is how far you have to turn to get from one arm to the other. It has nothing to do with how long the arms are. A tiny crocodile and a huge one can have their mouths open by the same amount.
+
+The one to know first is the right angle. It is a square corner, like the corner of a page or the place where a wall meets the floor. We draw a small square in it. You can use the corner of a piece of paper to test for one.
+
+An acute angle is smaller than a right angle. It is sharp, like a slice of pizza. You could call it "a cute little angle". An obtuse angle is larger than a right angle, but not yet flat. Think of a deck chair that has been pushed back. A straight angle is flat. The two arms make one straight line.
+
+We measure angles in degrees, and we use a tool called a protractor. A right angle is 90 degrees, and a straight one is 180, which is the same as two right angles. If you turn all the way around until you are back where you started, you have gone 360 degrees. That is why people say that a skater "did a 360".
+
+You can see them on a clock. At three o'clock, the hands make a right angle. At one o'clock, they make an acute one. At four o'clock, it is obtuse. At six o'clock, it is straight.
+
+In the last act, the crocodile fell in love, and it did not eat anyone. It rested its chin on the edge of the stage. Its mouth was open by about ten degrees.
+
+"Acute," whispered Leila to her father. "Yes," he said. "He is, rather."
+* angle = the shape that is made where two lines meet
+* vertex = the point where two lines meet
+* acute = smaller than a right angle
+* obtuse = larger than a right angle but not flat
+* degrees = units for measuring a turn or an angle
+* protractor = a tool for measuring angles
+* straight = with no bends
+? What is a right angle? | A square corner | A flat line | A very sharp point | It is 90 degrees.
+? Which angle is smaller than a right angle? | Acute | Obtuse | Straight | Think of a slice of pizza.
+? What makes an angle bigger? | Turning one arm farther | Making the arms longer | Drawing it in ink | The length of the arms does not matter.
+? What angle do the hands of a clock make at four o'clock? | Obtuse | Acute | Right | It is wider than at three o'clock.
+? How many degrees are in a full turn? | 360 | 90 | 180 | It is four right angles.
+& Find one acute, one right and one obtuse angle near you. | My scissors are acute, my window is right, and my lazy brother on the couch is obtuse.
+
+== g4-coordinates | 4 | Mathematics | Shape, measurement and money | Coordinates
+"The treasure is by a rock," said the first map. There were a great many rocks on the island. The pirates dug forty-one holes, and all that they found was a boot. The second map was much better. It had lines on it, and it just said "(4, 3)".
+
+Coordinates are a pair of numbers that tell you exactly where something is. To use them, you need a grid. Draw a line across the bottom, and number it from 0. This is the x-axis. Draw another line up the left side, and number that as well. It is the y-axis. The corner where they meet is called the origin. It is (0, 0).
+
+The two numbers are called an ordered pair, because the order matters. The first tells you how far to go across. The second tells you how far to go up. For (4, 3), start at the origin, go 4 to the right, and then go up 3. Many people remember it like this. You have to walk along the hall before you can climb the stairs.
+
+If you mix them up, you will end up at (3, 4). It is not the same place at all. That would be hole number forty-two.
+
+You can use coordinates to draw. Mark (1, 1), (1, 4), (5, 4) and (5, 1), and join the points in order. You get a rectangle that is 4 across and 3 up. You can work that out without a drawing, too. From 1 to 5 is 4, and from 1 to 4 is 3.
+
+They can help you to describe a move as well. If a point goes from (2, 2) to (5, 6), it has moved 3 to the right and 4 up.
+
+People say that a French thinker named René Descartes got the idea while he was lying in bed and watching a fly on the ceiling. He saw that he could say where it was with just two numbers. No one is sure if it is true, but it is a good reason to stay in bed.
+
+Today, maps on your phone work in a similar way. They use latitude and longitude to put a dot on the whole Earth.
+
+The captain walked four steps along the beach, and three steps up from the sea. She dug. There was a thud. Everyone leaned in.
+
+It was the other boot. But it was full of gold.
+* coordinates = numbers that tell exactly where a point is
+* grid = lines that cross to make squares
+* corner = the place where two lines or sides meet
+* origin = the point where the two number lines meet
+* ordered = set out in a certain way
+* across = from one side to the other
+* treasure = gold, jewels or other valuable things
+? What does the first number in (4, 3) tell you? | How far to go across | How far to go up | How deep to dig | Walk along the hall before you climb the stairs.
+? What is the origin? | (0, 0) | (4, 3) | (1, 1) | It is the corner where the axes meet.
+? Are (4, 3) and (3, 4) the same place? | No | Yes | Only on a small map | The order matters.
+? A point goes from (2, 2) to (5, 6). How did it move? | 3 right and 4 up | 4 right and 3 up | 5 right and 6 up | From 2 to 5 is 3, and from 2 to 6 is 4.
+? What was in the second boot? | Gold | A foot | Sand | They had found the empty one already.
+& Draw a grid of your room. What are the coordinates of your bed, your door and the floor's worst mess? | My bed is at (1, 4), the door is at (5, 0), and the mess goes from (2, 1) to (4, 3). It may be moving.
+
+== g4-slides-flips | 4 | Mathematics | Shape, measurement and money | Slides and flips
+The letter F lived on a page of squared paper. One day, it slid six squares to the right. It was still an F. The next day, it looked in a mirror. It was still an F, but it was backwards. "I feel a bit odd," said the F.
+
+When you move a shape without changing its size or its form, it is called a transformation. Here are two kinds.
+
+A slide is also known as a translation. The shape moves along a straight path, and every point goes the same distance in the same direction. It does not turn, and it does not flip. If you push a book across a table, that is a translation. To describe one, say how far and which way. "It moved 6 squares right and 2 squares up."
+
+To draw it, you do not need to move the whole shape at once. Take one corner at a time. Move each corner 6 right and 2 up, mark it, and then join up the marks.
+
+A flip is also called a reflection. The shape flips over a line, as if the line were a mirror. Each point ends up on the other side, at just the same distance from it. If the nose of a horse is 3 squares from the line, the nose of its reflection will be 3 squares from it on the far side. That is how you draw one. Count the squares from each corner to the line, and then count the same number on the other side.
+
+After a slide or a flip, the new shape is congruent to the old one. That means that it is the same size and the same shape. You could cut out one and lay it on top of the other, although after a flip you would have to turn it over.
+
+A word such as "MOM" looks the same after it is flipped in a mirror that stands beside it. "DAD" does not. Look at the front of an ambulance some time. The word may be printed backwards, so that a driver can read it in the rear-view mirror.
+
+You will find slides and flips in quilts, floor tiles, beadwork and wallpaper.
+
+The F flipped again, over a new line. Now it faced the right way. It slid six squares to the left, and it was home.
+
+"Nothing happened today," wrote the F in its diary.
+* slide = to move along without turning
+* flip = to turn over
+* translation = moving a shape along a straight path
+* reflection = the image of a shape in a mirror line
+* congruent = the same size and shape
+* distance = how far it is from one place to another
+* direction = the way that something goes or faces
+? What is another word for a slide? | Translation | Reflection | Congruent | Every point goes the same distance.
+? What happens to a shape when you reflect it? | It flips over a line | It gets larger | It moves along a path | The line is like a mirror.
+? A corner is 3 squares from the mirror line. Where is its reflection? | 3 squares away on the other side | 6 squares away on the same side | Right on top of the line | Count the same number on the far side.
+? What does congruent mean? | The same size and shape | Facing the same way | Drawn on squared paper | You could lay one on top of the other.
+? Why are the words on some ambulances printed backwards? | Drivers can read them in a mirror | The painter made a mistake | They are in a secret language | A mirror flips them back.
+& Which capital letters look the same in a mirror that stands beside them? Find a word made of them. | A, H, I, M, O, T, U, V, W, X and Y. I found "TOMATO", but it does not work, because the letters are in a different order. "TOT" does!
+
+== g4-perimeter-area | 4 | Mathematics | Shape, measurement and money | Perimeter and area
+Farmer Bose had 24 metres of fence and a goat called Duchess. He made a pen that was 11 metres long and 1 metre wide. It used up all of the fence. Duchess could walk up and down, but she could not turn around. She gave him a look.
+
+"What did I do wrong?" asked Farmer Bose. "It is the same fence."
+
+He had mixed up two different things. Perimeter is the distance all the way around the outside of a shape. Area is how much flat space there is inside it. The fence is the perimeter. The grass is the area.
+
+To find the perimeter, add up the lengths of all of the sides. For his pen, it is 11 + 1 + 11 + 1, which is 24 metres. To find the area of a rectangle, multiply the length by the width. 11 × 1 is 11. We measure area in square units, so that is 11 square metres.
+
+Now watch what happens when he moves the posts. With the same 24 metres, he could make a pen that is 10 by 2. The area is 20 square metres. If it is 8 by 4, the area is 32. If it is 7 by 5, it is 35. And if it is 6 by 6, it is 36. The perimeter has not changed at all, but the goat has more than three times as much grass!
+
+For a rectangle, the closer it is to a square, the more space you will get inside for the same amount of fence. A long, thin shape is nearly all edge.
+
+It works the other way around as well. Three rectangles can all have an area of 12, and yet be 1 by 12, 2 by 6 and 3 by 4. Their perimeters are 26, 16 and 14.
+
+So before you begin, ask what you need. If you want to put a ribbon around a card, you need the perimeter. If you want to paint a wall, it is the area. Remember the word "rim". It is inside the word "perimeter", and it is the edge of a cup.
+
+Farmer Bose pulled up his posts. He built a pen that was 6 by 6. Duchess turned around in it twice. She ate for a bit. She looked at the fence, which had been moved so often that one post was loose.
+
+Then she went to find out about the area of the whole county.
+* perimeter = the distance around the outside of a shape
+* area = the amount of flat space inside a shape
+* length = how long something is
+* width = how wide something is
+* fence = a wall made of wood or wire around a piece of land
+* rectangle = a shape with four sides and four right angles
+* loose = not tight
+? What is perimeter? | The distance around a shape | The space inside a shape | The number of corners | It is the fence, and not the grass.
+? What is the area of a pen that is 8 by 4 metres? | 32 square metres | 24 square metres | 12 square metres | Multiply 8 × 4.
+? Which pen has the most grass for 24 metres of fence? | 6 by 6 | 11 by 1 | 10 by 2 | The closest to a square has the most space.
+? You want to put a ribbon around a card. What do you need to know? | The perimeter | The area | The weight | The ribbon goes around the edge.
+? How did the goat get out? | One post was loose | She jumped over | Someone left the gate open | It had been moved so often.
+& Draw two rectangles that both have a perimeter of 20. Which has more area? | A 9 by 1 has an area of 9. A 5 by 5 has an area of 25. I know where I would keep my goat.
+
+== g4-mass-units | 4 | Mathematics | Shape, measurement and money | Units of mass
+"How heavy is your suitcase?" asked the woman at the airport. "Twenty-three thousand," said Mr. Popov. She stared at him. "Grams," he said. She put it on the scale. It showed 23 kilograms. "You are right," she said. "Please never do that again."
+
+Mass is how much matter there is in something. In everyday talk, we call it weight, although scientists use the two words in different ways. To measure it, we use grams and kilograms.
+
+A gram is very light. A paper clip or a raisin has a mass of about one gram. A kilogram is a thousand grams. "Kilo" means thousand. A litre of water has a mass of one kilogram, and so does a small pineapple.
+
+For things that are smaller than a gram, there is the milligram. There are 1,000 of those in a gram. A grain of sand may be about one milligram, or even less. Medicine is often measured in them, and that is one reason to read a label with care. For very heavy things, we use the tonne, which is 1,000 kilograms. A small car is about one tonne. A big elephant may be five or six.
+
+To change kilograms to grams, multiply by 1,000. 3 kilograms is 3,000 grams. 2 and a half kilograms is 2,500 grams. To go the other way, divide by 1,000. 7,000 grams is 7 kilograms.
+
+Choose the unit that makes sense. You could give the mass of a whale in grams, but you would need a very wide page. You could give the mass of a grape in tonnes, but no one would thank you.
+
+Size can fool you. A beach ball is much bigger than a baseball, but it is lighter. A kilogram of feathers has just the same mass as a kilogram of rocks. It simply takes up a lot more room.
+
+It helps to have a few landmarks in your head. A slice of bread is about 30 grams. An apple is about 150. A basketball is about 600. With those, you can make a good estimate of almost anything in your kitchen.
+
+"The limit is 23," said the woman, "so you are fine." Mr. Popov beamed. He leaned over to shake her hand, and something fell out of his pocket and onto the suitcase. It was a raisin.
+
+They both looked at the scale. It said 23.001.
+* mass = how much matter is in something
+* grams = small units for measuring mass
+* kilogram = one thousand grams
+* tonne = one thousand kilograms
+* scale = a tool that shows how heavy something is
+* matter = what all things are made of
+* landmarks = well-known things that help you to compare
+? How many grams are in a kilogram? | 1,000 | 100 | 10 | "Kilo" means thousand.
+? Which has a mass of about one gram? | A raisin | An apple | A brick | A paper clip does, too.
+? What is 2 and a half kilograms in grams? | 2,500 | 250 | 25,000 | Multiply by 1,000.
+? Which unit would you use for an elephant? | Tonnes | Grams | Milligrams | A big one may be five or six tonnes.
+? Which has more mass, a kilogram of feathers or a kilogram of rocks? | They are the same | The rocks | The feathers | They are both one kilogram.
+& Find three things in your kitchen, and estimate their mass. How could you check? | A can of beans is about 400 grams, an egg is about 50, and the cat is about 4,000. The can has a label. The cat does not.
+
+== g4-capacity | 4 | Mathematics | Shape, measurement and money | Capacity
+The recipe for the punch was easy. "2 litres of apple juice, 750 millilitres of ginger ale, and 250 millilitres of cranberry juice." Ondine had a jug. It said "2 L" on the side. She had a feeling about it, and it was not a good one.
+
+Capacity is how much a container can hold. For liquids, we measure it in litres and millilitres. A litre is about as much as a tall carton of milk. A millilitre is tiny. It is about twenty drops of water. There are 1,000 millilitres in a litre, for "milli" means one thousandth.
+
+A teaspoon holds 5 millilitres. A cup that you use in cooking holds 250, so four cups make a litre. A bathtub holds about 150 litres or more, and a swimming pool for races can hold two and a half million!
+
+To change litres to millilitres, multiply by 1,000. 3 litres is 3,000 millilitres, and half a litre is 500. To go back, divide by 1,000.
+
+Capacity and volume are close cousins. Capacity is how much a thing could hold. Volume is how much space something takes up. A one-litre bottle with a little juice at the bottom still has a capacity of one litre, but the volume of the juice may be just 100 millilitres.
+
+Do not trust your eyes. Pour the same water into a tall, thin glass and into a short, wide one. The tall one looks as if it has more, but it has not. Shops know this, and so do little brothers. To be sure, use a measuring jug. Put it on a flat table, bend down until your eye is level with the line, and then read it.
+
+To add amounts, use the same unit. Ondine wrote it down. 2 litres is 2,000 millilitres. 2,000 + 750 + 250 is 3,000. That is 3 litres.
+
+"It will not fit," she said. "Your jug holds two." "It is a big jug," said her uncle, and he had already begun to pour. In went the apple juice, right up to the 2 L line. There was a small space left at the top. Then he picked up the ginger ale.
+
+Ondine got the mop. She also got a very large straw.
+
+"Capacity," she said, "is not the same as hope."
+* capacity = how much a container can hold
+* litres = units for measuring liquids
+* millilitres = very small units for liquids, a thousand to a litre
+* container = something that holds other things
+* volume = how much space something takes up
+* liquids = things that you can pour
+* level = at the same height
+? How many millilitres are in a litre? | 1,000 | 100 | 250 | "Milli" means one thousandth.
+? How many litres of punch did the recipe make? | 3 | 2 | 2 and a half | 2,000 + 750 + 250 is 3,000 millilitres.
+? What is capacity? | How much a container can hold | How much it costs | How tall it is | The jug's was about 2 litres.
+? Why can a tall glass fool you? | It looks as if it holds more | It is hard to wash | It is always empty | Use a measuring jug to be sure.
+? How many cooking cups make a litre? | Four | Two | Ten | Each cup is 250 millilitres.
+& Find three containers at home. Put them in order from the least capacity to the most. Then check the labels. | A yogurt cup is 175 millilitres, a pop can is 355, and a milk carton is 1 litre. I had the order right.
+
+== g4-24-hour | 4 | Mathematics | Shape, measurement and money | The twenty-four-hour clock
+The ticket said that the train to Montreal left at 7:15. Aunt Philippa was there at 7:05, with her bags and a sandwich. The station was dark. There was one pigeon. "You are twelve hours early," said the man with the broom.
+
+It was a quarter past seven in the evening that she wanted. The ticket did say so, in very small letters.
+
+Each day has 24 hours, but the numbers on most clocks go up to just 12. So we go around twice. We use a.m. for the time from midnight to noon, and p.m. for the time from noon to midnight. It works well, until somebody forgets to look.
+
+The twenty-four-hour clock does not have that problem. It counts all the way from 0 to 23. Midnight is 00:00. One in the morning is 01:00. Noon is 12:00. But then, instead of starting again, it keeps on going. One in the afternoon is 13:00, two is 14:00, and so on. The last minute of the day is 23:59.
+
+Airports, trains, hospitals and armies all use it, for a mistake there could be serious. In much of the world, and in French-speaking parts of Canada, it is the usual way to write the time. In French, 7 p.m. is written as "19 h".
+
+To change an afternoon or evening time, add 12 to the hour. 7:15 p.m. is 19:15. To go back, take away 12. 21:30 is 9:30 p.m. The morning hours stay the same, except that you put a zero in front. 6:40 a.m. is 06:40. The minutes never change.
+
+The strange one is the hour after midnight. 12:20 a.m. is 00:20, and 12:20 p.m. is just 12:20.
+
+It makes it easier to work out how long something takes. If a film starts at 11:30 and ends at 13:45, you can count up from one to the other. It is two hours and fifteen minutes.
+
+Aunt Philippa sat down on her suitcase. She did not want to go all the way home. She gave a bit of sandwich to the pigeon, and she opened a book.
+
+At 19:10, the man with the broom came back. He was with a crowd of people, and the lights were on. She was still there. She had finished the book, and there were now thirty-one pigeons.
+
+"You are five minutes early," he said.
+* midnight = twelve o'clock at night
+* noon = twelve o'clock in the middle of the day
+* evening = the end of the day, before night
+* usual = done or used most of the time
+* minutes = units of time, sixty to an hour
+* serious = very bad or important
+* station = a place where trains stop
+? What is 7:15 p.m. on the twenty-four-hour clock? | 19:15 | 17:15 | 07:15 | Add 12 to the hour.
+? What is 21:30 in a.m. or p.m. time? | 9:30 p.m. | 9:30 a.m. | 11:30 p.m. | Take away 12 from the hour.
+? What time is 00:00? | Midnight | Noon | One in the morning | It is the start of the day.
+? Why do airports and hospitals use this clock? | It is harder to make a mistake | It has bigger numbers | It is much older | There is just one 7:15 in the morning and one 19:15.
+? A film starts at 11:30 and ends at 13:45. How long is it? | 2 hours 15 minutes | 1 hour 15 minutes | 3 hours | 11:30 to 13:30 is two hours.
+& Write down when you got up, had lunch and went to bed, with the twenty-four-hour clock. | I got up at 07:20, had lunch at 12:05, and went to bed at 20:45. I went to sleep at 21:50, but do not tell my mom.
+
+== g4-budget | 4 | Mathematics | Shape, measurement and money | Making a budget
+On the first of the month, Teo got 40 dollars for looking after the neighbour's rabbits. By the fourth, he had two comic books, a rubber lizard, and 3 dollars. On the ninth, his friend asked him to go to the fair. "How much is it?" asked Teo. "Ten dollars," said his friend.
+
+Teo looked at the lizard. The lizard was no help.
+
+What he needed was a budget. A budget is a plan for your money. It tells you what is coming in, what is going out, and what is left. The idea is to decide where the money will go before it goes, and not to wonder about it afterwards.
+
+There are two sides to it. Income is the money that you get, such as an allowance, a gift, or pay for a job. Expenses are what you spend. If your income is larger than your expenses, you have a surplus, which you can save. If your expenses are larger, you have a deficit. That is not a good place to be.
+
+First, write down your income. Next, list what you need, such as a bus pass or a gift for your cousin's birthday. Then list what you want. Needs come first. Put a number beside each thing, and add them up. If the total is too high, something has to go, or it has to wait.
+
+Many people put some money away right at the start, before they spend any. They call it "paying yourself first". Even 5 dollars a month will be 60 dollars by the end of the year. It is good to keep a bit for surprises as well, since there will be some.
+
+Then keep track. Write down what you really spend, and look at it at the end of the month. If you planned 8 dollars for snacks and it was 15, you have learned something. A budget is not a punishment. You can change it. It is a map, and you are still the driver.
+
+Next month, Teo made a chart. Save, 10. Gift for Nana, 8. The fair, 12. Comics, 6. That came to 36 dollars. There were 4 dollars left. He thought for a while, and then he added one more line.
+
+"Friend for lizard," he wrote. "4."
+* budget = a plan for how to use your money
+* income = the money that you get
+* expenses = the things that you spend money on
+* surplus = the amount left over after you have paid for everything
+* deficit = when you spend more than you have
+* allowance = money that a child gets each week or month
+* total = the whole amount when everything is added
+? What is a budget? | A plan for your money | A kind of bank | A list of toys | It shows what comes in and what goes out.
+? What is income? | Money that you get | Money that you spend | Money that you lost | Teo got 40 dollars for the rabbits.
+? What should come first in a budget? | Needs | Wants | Surprises | A bus pass comes before a comic.
+? If you save 5 dollars a month, how much is it in a year? | 60 dollars | 50 dollars | 17 dollars | 5 × 12 is 60.
+? How much did Teo's four plans add up to before the lizard's friend? | 36 dollars | 40 dollars | 32 dollars | 10 + 8 + 12 + 6 is 36.
+& If you had 30 dollars for a month, how would you plan it? | Save 10, bus 6, a gift 7, treats 5, and 2 for surprises. The surprise is nearly always the treats.
+
+== g4-ways-to-pay | 4 | Mathematics | Shape, measurement and money | Ways to pay
+"How would you like to pay?" asked the woman in the shop. Great-grandpa Aurel put a bag on the counter. It went clunk. It was full of coins. Behind him, a man held up his watch. A girl behind that man held up her phone. "We may be here for some time," said the woman.
+
+There are lots of ways to pay for things, and each has good points and bad points.
+
+Cash is coins and paper bills. In Canada, the bills are really made of a kind of plastic, and they can go through the wash. Cash is simple. You can see it go, and when it is gone, you have to stop. But if you lose it, it is lost, and you can't use it online.
+
+A debit card is linked to your bank account. When you tap it, the money goes out of the account right away. You can spend only what you have, more or less. You need a secret number, called a PIN, and you should never tell it to anyone.
+
+A credit card is not the same, although it looks it. When you use one, the bank is lending you the money. You get a bill at the end of the month. If you pay it all on time, there is no extra cost. If you do not, you have to pay interest, which is a fee for borrowing. It may be about 20 dollars a year for each 100 dollars that you owe, and it can grow fast.
+
+You can also pay with a phone or a watch, which uses a card that is stored in it. You can send money by e-transfer from one bank account to another. A gift card has a set amount on it, and you can use it only in certain shops. Some people still write cheques.
+
+When you pay with a tap, it does not feel like spending. Studies have found that people often spend more with a card than they do with cash. So keep your receipts, and check your account.
+
+Great-grandpa Aurel counted out his coins. "Four dollars, four twenty-five, four fifty." The man with the watch sighed. Then, all at once, the lights went out. The screen went black, and the card machine went dead.
+
+It was very quiet in the shop. "And ten cents," said Great-grandpa. He picked up his bread, and he tipped his hat to the line.
+* cash = coins and paper money
+* debit = having to do with money taken straight from your bank account
+* credit = having to do with money that is lent to you
+* account = a place in a bank where your money is kept
+* interest = extra money that you pay when you borrow
+* receipts = slips that show what you paid
+* borrowing = taking something that you will give back
+? Where does the money come from when you use a debit card? | Your own bank account | A loan from the bank | The shop's till | It goes out right away.
+? What is a credit card really doing? | Lending you money | Giving you free money | Saving your money | You get a bill at the end of the month.
+? What is interest? | A fee for borrowing | A free gift | A secret number | You pay it if you do not pay your bill on time.
+? Why may people spend more with a card? | It does not feel like spending | Cards are heavier than coins | Shops charge more for cash | Keep your receipts, and check your account.
+? Why could only Great-grandpa Aurel pay at the end? | The power was out, and he had cash | He was first in the line that day | His phone still had a full battery | The card machine went dead.
+& Ask a grown-up how they paid for the last three things that they bought. Why did they choose that way? | My mom tapped for gas, used cash at the market, and sent an e-transfer for my swim class. She said that the tomato man does not have a machine.
+
+== g4-earning-spending | 4 | Mathematics | Shape, measurement and money | Earning and spending
+Paloma had a plan. She would walk dogs. "Five dollars a dog," said her sign. By the end of the first week, she had walked 6 dogs and had been pulled into one pond. She had 30 dollars. "I am rich," she said.
+
+"What did it cost you?" asked her aunt. Paloma had not thought about that.
+
+When you do work and get paid for it, you are earning. Some people are paid a wage, which is a set amount for each hour. If you earn 16 dollars an hour and work for 5 hours, you get 80 dollars. Some have a salary, which is a set amount for the year. Others run a business, as Paloma did, and they are paid by the people who buy what they make or do.
+
+But not all of the money that comes in is yours to keep. A business has costs. Paloma had bought dog treats for 7 dollars, bags for 3 dollars, and paint for her sign for 4 dollars. That is 14 dollars. What is left when you take away the costs is called the profit. 30 − 14 is 16 dollars. If the costs had been higher than what she earned, it would have been a loss.
+
+She did not need more paint the next week, so her costs went down, and her profit went up.
+
+Grown-ups who earn enough also pay taxes. It is money that goes to the government, to pay for things that we share, such as roads, schools, hospitals and parks.
+
+Then comes the other half, which is spending. Before you buy, it can help to think of the price in work. A game that costs 48 dollars is three hours of work at 16 dollars an hour. For Paloma, it was a lot of dogs, and maybe another pond. Is it worth that much to you? Sometimes, the answer is yes!
+
+You will always have to choose. If you buy one thing, you can't use the same money for something else. What you give up is known as the opportunity cost.
+
+In the second week, Paloma walked 8 dogs. She spent 10 dollars, and she made 30. She stood at the shop window for a long time, and she looked at the game.
+
+"Forty-eight dollars," said her aunt. "That is ten dogs."
+
+Paloma looked down. A small, wet, brown dog was sitting on her foot. "This one," she said, "I would do for free."
+* earning = getting money for work
+* wage = money that is paid for each hour of work
+* profit = the money left after you take away the costs
+* costs = the money that you have to spend
+* taxes = money that people pay to the government for things that we share
+* business = work that makes or sells things for money
+* salary = a set amount of pay for a year
+? What is profit? | What is left after costs | All of the money that comes in | The price of a dog treat | 30 − 14 was 16 dollars.
+? You earn 16 dollars an hour and work for 5 hours. How much do you get? | 80 dollars | 21 dollars | 65 dollars | 16 × 5 is 80.
+? What do taxes help to pay for? | Roads, schools and hospitals | Dog treats and paint | Games in shop windows | They are things that we share.
+? Why did her profit go up in the second week? | She walked more dogs and spent less | She put up the price for each dog | She stopped buying bags and treats | She did not need more paint.
+? What is opportunity cost? | What you give up when you choose | What you pay to park | The money in your bank | You can't spend the same money twice.
+& Think of a small business that you could run. What would it cost, and what would you charge? | I would clean bikes for 6 dollars each. Soap and rags would cost 5 dollars. If I did 4 bikes, my profit would be 19 dollars, and I would be very wet.
+
+== g4-good-price | 4 | Mathematics | Shape, measurement and money | Is it a good price?
+"HUGE SALE!" said the sign. "Was $80! Now $40!" Hamid had his hand on the headphones. "They are half price," he told his mother. "If I buy them, I save 40 dollars." "If you do not buy them," she said, "you save 80."
+
+A low price and a good price are not the same thing. To find out if it is a good one, you have to do a bit of math and a bit of thinking.
+
+First, compare the same amount. A box of 6 granola bars costs $3. A box of 10 costs $4. The first box is cheaper, but look at the cost of one bar, which is known as the unit price. $3 ÷ 6 is 50 cents. $4 ÷ 10 is 40 cents. So the larger box is the better deal, if you will eat them all. If four of them go stale, it is not.
+
+Big packs are not always cheaper, either. A shop may sell one can for 90 cents, and a pack of 4 cans for $4. Do the sum. Four single cans would be $3.60! Many shops print the unit price in tiny numbers on the shelf. Look for the words "per 100 g".
+
+Watch out for tricks. A price of $19.99 is really 20 dollars, but our eyes stop at the 19. "Buy two, get one free" is no use if you need just one. A "was" price may be one that hardly anyone ever paid.
+
+Think of what it will cost later, too. A cheap printer may need ink that costs more than the printer did. A pair of boots for 30 dollars that lasts for one winter costs 30 dollars a winter. A pair for 90 dollars that lasts for five costs just 18.
+
+Then ask yourself the hard ones. Do I need it? Do I have something like it already? Will I still want it next week? If you are not sure, go home and sleep on it.
+
+In most of Canada, there is tax as well. In Ontario, it adds 13 dollars to each 100 for many things. So $40 on the sign is $45.20 at the till.
+
+Hamid went home. He looked up the headphones. Another shop had sold them all year for 38 dollars. He read what people had said about them. "The left ear stopped on day two."
+
+"How much did I save?" he asked. "I have not worked it out," said his mother, "but I can hear you in both ears."
+* price = how much something costs
+* compare = to look at how things are alike and different
+* unit = one of something
+* deal = something that you buy for a good price
+* cheaper = costing less
+* stale = old and not fresh
+* sale = a time when shops sell things for less
+? What is a unit price? | The cost of one item or amount | The price before the sale | The cost with tax added | 6 bars for $3 is 50 cents each.
+? Which is the better deal, 6 bars for $3 or 10 bars for $4? | 10 bars for $4 | 6 bars for $3 | They are the same | 40 cents each is less than 50 cents each.
+? Why do shops use prices such as $19.99? | They look smaller than they are | They are easier to add up | There is a law about it | Our eyes stop at the 19.
+? Boots for 90 dollars last five winters. What do they cost a winter? | 18 dollars | 30 dollars | 45 dollars | 90 ÷ 5 is 18.
+? Why was it good that Hamid waited? | He found out that they were not a good buy | The price went up in the next shop | He had lost all of his money | The left ear stopped on day two.
+& Compare two sizes of the same food. Which has the better unit price? Would you buy it? | A small yogurt is $1 for 100 g. A tub is $4 for 750 g, which is about 53 cents for 100 g. I would buy the tub, and hide it from my brother.
+
+== g4-donating | 4 | Mathematics | Shape, measurement and money | Donating
+There were 132 cans on the table in the hall, and one jar of olives. "Nobody likes olives," said Pascal. "I do," said a man in a long coat. He was waiting by the door for the food bank to open. Pascal went a bit red.
+
+To donate is to give something to help others, without being paid for it. You can donate money, food, clothes, blood when you are old enough, or your time.
+
+A charity is a group that is set up to help. Some feed people, some look after animals, some find cures for illnesses, and some bring clean water to towns that have none. In Canada, there are tens of thousands of them.
+
+How do you choose one? Start with what matters to you. Then do some homework. Is it a real, registered charity? The government keeps a list that anyone can check. How much of each dollar goes to the work that it does? If someone calls you or stops you on the street, you do not have to decide on the spot. You can say, "Thank you, I will look it up."
+
+Think about what is needed, and not just about what you want to get rid of. A broken toy is not a gift. It is garbage that someone else has to deal with. Food banks can often do more with money than with cans, since they buy large amounts at low prices. They may be able to get two or three dollars' worth of food for each dollar.
+
+Small amounts add up. If each of the 300 children in a school brought in 2 dollars, that would be 600 dollars. If a family put 5 dollars into a jar each week, it would have 260 dollars by the end of the year. Many faiths ask people to give part of what they have. Muslims give zakat, which is a fortieth of their savings. Many Christians and Jews give a tenth of their income.
+
+Do it in a way that leaves people their pride. No one wants to be stared at when they need help. Most of us will need some at one time or another.
+
+When the doors opened, Pascal helped to carry in the boxes. He looked for the jar, and he put it in the pocket of the long coat.
+
+"They are very good on pizza," said the man. "Come by some time, and I will show you."
+* donate = to give something to help others
+* charity = a group that helps people or animals
+* registered = put on an official list
+* amounts = how much there is of things
+* income = the money that you get
+* savings = money that you keep for later
+* pride = the feeling that you are worth something
+? What does it mean to donate? | To give something to help others | To sell something for more than it cost | To lend something for a week | You are not paid for it.
+? What can you do before you give to a charity? | Check that it is registered | Give away your address | Ask for a prize | The government keeps a list.
+? Why can food banks often do more with money? | They can buy a lot of food at low prices | They do not like cans | Money is lighter to carry | One dollar may buy two or three dollars' worth.
+? 300 children each bring 2 dollars. How much is that? | 600 dollars | 302 dollars | 150 dollars | 300 × 2 is 600.
+? What did Pascal learn from the man? | Someone may want what you do not | Olives are bad on pizza | Cans are better than jars | He gave him the olives.
+& What could you give that is not money? Who would it help? | I could read to the little kids at the library on Saturdays, so that their parents could have a quiet coffee.
+
+== g4-metric-prefixes | 4 | Mathematics | Shape, measurement and money | Metric prefixes
+In 1999, a spacecraft that had cost millions of dollars got to Mars, and it was never heard from again. It had gone too close to the planet. Why? One team had sent its numbers in one kind of unit, and the other team had thought that they were in another. No one had checked.
+
+Units matter. That is one reason why most of the world uses the metric system. It began in France more than two hundred years ago. Before that, each town could have its own foot and its own pound!
+
+In the metric system, there is one main unit for each kind of thing. The metre is for length, the gram is for mass, and the litre is for capacity. To make them larger or smaller, you stick a prefix on the front. A prefix is a word part that comes before the main word.
+
+"Kilo" means one thousand. A kilometre is 1,000 metres, and a kilogram is 1,000 grams. "Centi" means one hundredth. There are 100 centimetres in a metre. "Milli" means one thousandth. There are 1,000 millimetres in a metre, and 1,000 millilitres in a litre. "Deci" means one tenth, so there are 10 decimetres in a metre. Some are for huge things. "Mega" is a million, and "giga" is a thousand million. You may have seen those on a computer.
+
+The beauty of it is that everything goes by tens. To change from one unit to another, you just multiply or divide by 10, 100 or 1,000. 4 metres is 400 centimetres. 7,000 metres is 7 kilometres. 35 millimetres is 3.5 centimetres.
+
+Here is a good rule. If you change to a smaller unit, you need more of them, so the number gets bigger. If you change to a larger unit, the number gets smaller.
+
+A few things are worth learning by sight. A millimetre is about as thick as a dime. A centimetre is about as wide as your little finger. A decimetre is about as wide as your hand. A metre is a very big step.
+
+Canada switched to metric in the 1970s. But listen, and you will still hear people say that they are five feet tall, or that a baby weighs eight pounds.
+
+"How long is this fish?" asked Yuki. Her grandfather held his hands apart. "That long," he said. "In what?" asked Yuki.
+
+He thought. "In kilofish," he said, "it is very small."
+* metric = using metres, grams and litres
+* prefix = a word part added to the front of a word
+* centimetre = one hundredth of a metre
+* millimetre = one thousandth of a metre
+* kilometre = a thousand metres
+* spacecraft = a machine that travels in space
+* system = a set of parts or rules that work together
+? What does "kilo" mean? | One thousand | One hundredth | Ten | A kilometre is 1,000 metres.
+? How many centimetres are in 4 metres? | 400 | 40 | 4,000 | There are 100 in each metre.
+? What went wrong with the spacecraft in 1999? | Two teams used different units | It ran out of metres | It was hit by a planet | No one had checked.
+? You change metres to kilometres. What happens to the number? | It gets smaller | It gets bigger | It stays the same | You need fewer of a larger unit.
+? What is 35 millimetres in centimetres? | 3.5 | 350 | 0.35 | There are 10 millimetres in a centimetre.
+& Measure something in two different metric units. Which one makes more sense? | My bed is 1.9 metres long, or 1,900 millimetres. Metres are better, unless I am trying to impress someone.

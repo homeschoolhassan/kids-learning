@@ -1,0 +1,11 @@
+/* Loaded by every page. Keeps room for the shared bar drawn by site/nav.js. */
+@view-transition { navigation: auto; }
+:root { --site-bar: calc(56px + env(safe-area-inset-top, 0px)); }
+html { box-sizing: border-box; padding-top: var(--site-bar) !important; scroll-padding-top: calc(var(--site-bar) + 12px); }
+kl-bar { position: fixed; inset: 0 0 auto; height: var(--site-bar); z-index: 10000; display: block; view-transition-name: kl-bar; }
+kl-next { display: block; }
+#home-btn { display: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+@media print { html { padding-top: 0 !important; } kl-bar, kl-next { display: none; } }

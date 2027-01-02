@@ -2,7 +2,7 @@
 @font-face{font-family:"AmiriQ";src:url(../fonts/AmiriQuran.woff2) format("woff2");font-display:swap}
 :root{
   --cream:#F6EFE2;--cream-2:#EFE5D2;--card:#FFFDF8;--line:#E4D8C2;--line-2:#D6C6A8;
-  --ink:#1E1A14;--ink-2:#5B4A30;--ink-3:#8C7A5B;--ghost:#D9CDB6;
+  --ink:#1E1A14;--ink-2:#5B4A30;--ink-3:#705E3F;--ghost:#D9CDB6;
   --green:#3F7D20;--green-2:#E6F2D8;--green-ink:#2C5A12;
   --blue:#2E6FD0;--blue-2:#E3EEFC;
   --brown:#5B3A1E;--brown-2:#F4E6D4;
@@ -18,7 +18,7 @@ body{background:var(--cream);color:var(--ink);font:17px/1.55 ui-rounded,"SF Pro 
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23E6DAC4' stroke-width='1'%3E%3Cpath d='M40 18l6.4 15.6L62 40l-15.6 6.4L40 62l-6.4-15.6L18 40l15.6-6.4z'/%3E%3Crect x='26' y='26' width='28' height='28' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E")}
 button{font:inherit;color:inherit}
 #app{max-width:760px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
-#top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 6px;padding-top:max(12px,env(safe-area-inset-top))}
+#top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 6px;padding-top:12px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--green);font-size:20px}
 .brand svg{width:30px;height:30px}
 #view{flex:1;padding:6px 16px calc(var(--tab-h) + 24px + env(safe-area-inset-bottom))}
@@ -75,7 +75,7 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .talking .face{animation:bob 1s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-3px)}}
 /* lesson player */
-.player{display:flex;flex-direction:column;gap:10px;height:calc(100dvh - 78px - env(safe-area-inset-top));min-height:420px}
+.player{display:flex;flex-direction:column;gap:10px;height:calc(100dvh - 78px - var(--site-bar));min-height:420px}
 .player .stage{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:12px;padding:4px 2px}
 .progress{display:flex;gap:6px}
 .progress span{flex:1;height:8px;border-radius:4px;background:var(--line)}
@@ -125,7 +125,10 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .pagefoot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:14px;color:var(--ink-3)}
 .t-w,.t-s,.t-l{color:#A59D8F}.t-m2{color:#3D6FE0}.t-mp{color:#2E45D6}.t-mo,.t-mn{color:#0B1C9E}.t-q{color:#C8102E}.t-ik{color:#8E1BA8}.t-iks{color:#C21AA8}.t-ig{color:#14876A}.t-iw{color:#1E8A12}.t-is{color:#4E9E0A}.t-iql{color:#1A9ED6}.t-g{color:#E06A12}.t-ij,.t-iq{color:#8E8E8E}
 .notaj [class^="t-"]{color:inherit}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-radius:22px 22px 0 0;border-top:1px solid var(--line);padding:14px 16px calc(18px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(60,40,10,.12);animation:up .25s ease-out}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--card);border-radius:22px 22px 0 0;border-top:1px solid var(--line);padding:14px 16px calc(18px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto;box-shadow:0 -8px 30px rgba(60,40,10,.12);animation:up .25s ease-out;
+  max-height:calc(100dvh - var(--site-bar) - 12px);overflow-y:auto;overscroll-behavior:contain}
+.slide{margin:0 auto}.slide .wordcard{width:100%}
+.sheet .navrow{position:sticky;top:-14px;margin-top:-14px;padding-top:14px;background:var(--card);z-index:1}
 @keyframes up{from{transform:translateY(40px);opacity:0}}
 .scrim{position:fixed;inset:0;background:rgba(40,30,10,.25);z-index:39}
 /* path cards */
@@ -147,14 +150,12 @@ h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}
 .soon{opacity:.55}
 table.t{width:100%;border-collapse:collapse;font-size:15px}
 table.t td,table.t th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
-.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:60;font-size:15px}
+.toast{position:fixed;left:50%;top:calc(var(--site-bar) + 18px);transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;z-index:60;font-size:15px}
 .confetti{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
 .confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:fall 1.6s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media (min-width:700px){body{font-size:18px}}
-#home-btn{background:#0b3d5e;color:#fff;border-radius:8px;padding:7px 12px;font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;box-shadow:0 2px 8px rgba(0,0,0,.2);white-space:nowrap}
-#home-btn:hover{background:#1d6ef5}
 .pagefoot .pno{white-space:nowrap;font-size:13px}
 /* lessons and quizzes use the whole screen: no tab bar, buttons always visible */
 body.focus #tabs{display:none}
@@ -163,7 +164,4 @@ body.focus #view{padding-bottom:calc(10px + env(safe-area-inset-bottom))}
 @media (max-height:700px){.tutor .face{width:40px;height:40px}.tutor .face svg{width:28px;height:28px}.bubble{font-size:16px;padding:8px 12px}.btn.big{min-height:52px}.dots-sep{display:none}}
 .pagefoot{gap:8px}.pagefoot .btn{min-height:46px;padding:8px 14px;font-size:16px}
 @media (max-height:700px){.slide>.wordcard:first-child{display:none}}
-.surahflow{direction:rtl;text-align:justify;text-align-last:center;font-family:var(--quran);font-size:clamp(28px,4.5vw,40px);line-height:2.25;padding:4px 6px}
-.surahflow .wd{cursor:pointer;border-radius:8px;transition:background .2s}
-.surahflow .wd.play{background:var(--gold-2)}.surahflow .end{color:var(--green);cursor:pointer}
 .qbar button.pill{border:1px solid var(--line);cursor:pointer;font:inherit;font-size:14px;font-weight:600}

@@ -1,0 +1,509 @@
+== g4-light | 4 | Science | Matter, energy and structures | What light is
+Turn off the lamp. Shut the door. Put a towel along the bottom, where it leaks. Now wait. In a room that is truly dark, you will not see your own hand, no matter how long you stare. Eyes do not send out anything. They can only wait for light to come in.
+
+Light is a form of energy that we can see. It travels in straight lines, and nothing in the universe is faster. In one second, it can go about 300,000 kilometres. That is more than seven times around the Earth! Light from the sun takes about eight minutes to reach us. When you look up at a star, you may be seeing light that set out before you were born.
+
+Things that make their own light are called light sources. Some are natural, such as the sun, the stars, lightning, fire, and some living things. A firefly makes a cool, green light in its tail by mixing chemicals. Others are artificial, which means that people made them. Lamps, candles, screens and flashlights are all artificial.
+
+Most things do not make light. We see them because light bounces off them and into our eyes. The moon is one of those. It has no light of its own. It shines because it is lit by the sun, like a ball in a spotlight.
+
+What happens when light hits something? It depends on what the thing is made of. If it is transparent, like clear glass or clean water, nearly all of the light goes through, and you can see what is on the other side. If it is translucent, like wax paper or frosted glass, some gets through, but it is scattered, so you see only a blur. If it is opaque, like wood or a brick or your brother, no light gets through at all.
+
+Light can turn into other forms of energy. It warms the pavement. It makes electricity in a solar panel. Plants use it to make food.
+
+Now open the door just a crack. A thin, bright line falls across the floor and up the wall. Look at it from the side. You can see tiny bits of dust floating in it, each one lit up like a star.
+
+They were there all the time. They were only waiting for the light.
+* light = a form of energy that we can see
+* energy = the power to do work or make things happen
+* transparent = letting light through so that you can see clearly
+* translucent = letting some light through, but not clearly
+* opaque = not letting any light through
+* artificial = made by people
+* sources = the places or things that something comes from
+? How does light travel? | In straight lines | In circles | In zigzags | Nothing is faster.
+? Which of these is a natural light source? | A firefly | A flashlight | A candle | It makes its own light.
+? Why can we see the moon? | It is lit by the sun | It is on fire | It makes its own light | Light bounces off it to our eyes.
+? What do we call wax paper, which lets some light through? | Translucent | Opaque | Transparent | You see only a blur.
+? Why can you not see in a room with no light at all? | No light can get to your eyes | Your eyes are shut | The dark covers up the room | Eyes do not send out anything.
+& Find something transparent, something translucent and something opaque near you. | The window, the shower curtain, and the cat, who sits in front of both.
+
+== g4-reflection | 4 | Science | Matter, energy and structures | Reflection
+On a still morning, there are two mountains at the lake. One of them is the right way up. If you throw in a small stone, the other one falls to pieces, and a minute later it is back.
+
+When light hits something and bounces off, it is called reflection. Every object that you can see is reflecting light to you, unless it makes its own. But most of the time, you do not see a picture in it. You do not see your face in a brick.
+
+It has to do with how smooth the surface is. Think of a ball. If you roll it at a flat wall, it bounces off neatly. If the wall is made of rocks, it could go anywhere. Light acts in the same way. On a smooth surface, such as a mirror, still water or a polished spoon, all of the light bounces off in an orderly way, and you see a clear image. On a rough one, such as paper or cloth, it scatters in all directions. Paper may feel smooth to you, but under a microscope, it looks like a pile of straw.
+
+There is a rule that light always obeys. It bounces off at the same angle at which it came in. If it hits straight on, it comes straight back. If it comes in from the left at a slant, it goes off to the right at the same slant. That is why you can see your friend in a mirror when she is off to one side, and if you can see her, she can see you.
+
+A mirror is a sheet of glass with a thin layer of shiny metal on the back. It seems to swap left and right. Hold up your right hand, and the person in the mirror lifts the hand on that same side.
+
+We put reflection to work. Dentists use small mirrors to look behind your teeth. Drivers use them to see what is coming up behind. A periscope has two mirrors in a tube, and it lets you see over a wall. The strips on a safety vest have tiny beads that send a car's light right back to the driver. Huge mirrors in telescopes gather the light of far-off stars.
+
+A loon came down on the lake with a long splash. Both of the mountains shook.
+
+When it was still again, there were two loons. They looked each other over, and one of them dived to say hello.
+* reflection = light bouncing off a surface
+* surface = the outside or top of something
+* image = a picture of something
+* microscope = a tool that makes tiny things look big
+* scatters = goes off in many directions
+* periscope = a tube with mirrors for looking over things
+* orderly = neat and following a pattern
+? What is reflection? | Light bouncing off something | Light going through glass | Light being made by a fire | It is how we see most things.
+? Why can you not see your face in a brick? | Its surface is too rough | It is too small | It makes its own light | The light scatters in all directions.
+? Light hits a mirror at a slant from the left. Where does it go? | Off to the right at the same slant | Straight back to the left | Through the mirror | It bounces off at the same angle.
+? What does a periscope let you do? | See over a wall | Hear under water | Look at tiny things | It has two mirrors in a tube.
+? Why did the mountain in the lake fall to pieces? | The stone made the water rough | The stone hit the mountain | The sun went behind a cloud | A minute later, it was still again.
+& Look at both sides of a shiny spoon. What do you see in each? | In the back, I have a huge nose. In the bowl, I am upside down, and I look surprised about it.
+
+== g4-refraction | 4 | Science | Matter, energy and structures | Refraction
+Put a straw in a glass of water, and look at it from the side. It is broken! Take it out, and it is fine. Put it back, and it is broken again.
+
+The straw is innocent. It is the light that has been bent.
+
+Light travels at different speeds through different things. It is fastest in empty space, and nearly as fast in air. In water, it slows down by about a quarter. In glass, it is slower still. When it goes from one to another at a slant, the change in speed makes it change direction. That bending is called refraction.
+
+Imagine that you are pushing a shopping cart along a smooth path, and it goes onto the grass at an angle. One front wheel hits the grass first and slows down, while the other is still going fast. So the cart turns. Light does much the same.
+
+Because of this, things in water are not quite where they seem to be. A fish looks closer to the surface than it is. A heron has learned to aim below what it sees. A pool looks shallower than it is, too, and that can be a nasty surprise if you jump in.
+
+Refraction is behind some of the best tricks in nature. A diamond sparkles since it bends light so much that it bounces around inside before it gets out. On a hot day, you may see what looks like a puddle on the road ahead. When you get there, it is gone. That is a mirage. Light from the sky has been bent by the hot air just over the road, and your brain says, "Water!"
+
+It also splits white light into colours. Each colour bends by a slightly different amount. Violet bends the most, and red bends the least. When sunlight goes into raindrops, bends, bounces off the back and comes out again, it spreads into a rainbow.
+
+People have learned to use it as well. Lenses in glasses, cameras and microscopes are all shaped to bend light to the right place.
+
+Ezekiel dropped a coin into a bowl, and he moved back until the edge just hid it. "Watch," he said to his sister. "I will not touch it." He poured in some water, very slowly.
+
+The coin rose into view, like a tiny moon. His sister leaned over and took it.
+
+"Now," she said, "watch it disappear."
+* refraction = the bending of light when it passes from one thing to another
+* direction = the way that something goes or faces
+* mirage = something that looks real but is a trick of the light
+* violet = a purple colour
+* speeds = how fast things go
+* shallower = less deep
+* angle = a slant, or the shape made where two lines meet
+? What is refraction? | The bending of light | The bouncing of light | The breaking of a straw | It happens when light changes speed.
+? Why does light bend when it goes from air into water? | It slows down | It gets heavier | It turns into ice | It is like a cart that rolls onto grass.
+? Where is a fish in the water, compared to where it seems to be? | Deeper | Closer to the top | In the same spot | A heron aims below what it sees.
+? What causes a mirage on a hot road? | Light bent by hot air | A puddle of rain | Smoke from cars | Your brain says, "Water!"
+? Which colour bends the least? | Red | Violet | Green | Violet bends the most.
+& Try the coin trick with a bowl. Why does the coin come into view? | The water bends the light from the coin over the edge of the bowl and down to my eye.
+
+== g4-shadows | 4 | Science | Matter, energy and structures | Shadows
+A very small mouse was walking home one evening when he saw a monster on the wall. It was as tall as a house, with ears like sails. The mouse froze. So did the monster. He lifted one paw. It lifted one paw.
+
+"I see," said the mouse. He turned around, bowed to the candle on the floor behind him, and went on his way.
+
+A shadow is a dark area that is made when something blocks light. Light travels in straight lines, and it can't bend around you. So if you stand in its way, there will be a patch behind you, in your shape, where it does not reach. Opaque things make dark shadows. Translucent ones, such as a leaf or a thin curtain, make pale ones. Clear glass hardly makes any.
+
+You can change the size of a shadow. The closer you are to the light, the more of it you block, and the bigger your shadow is. That was the mouse's trick. If he had walked toward the wall and away from the candle, the monster would have shrunk to the size of a mouse.
+
+Outside, the sun does it for you. In the morning and evening, it is low in the sky, and shadows are long. At noon, it is at its highest, and they are short. They move, too, because the Earth is turning. In the morning, your shadow points west, and in the evening, it points east. People used this to tell time long before there were clocks. A stick in the ground is enough to make a sundial.
+
+The biggest shadows of all are in space. Night is just the shadow of the Earth, and you are in it. When the moon passes right between the sun and the Earth, its shadow falls on us, and it goes dark in the middle of the day. That is a solar eclipse. When the Earth's shadow falls on the full moon, it is a lunar eclipse, and the moon may turn red. You must never look straight at the sun, not even in an eclipse, unless you have special glasses.
+
+In Indonesia, China and Turkey, people have told stories with shadow puppets for hundreds of years.
+
+Later that night, a cat came down the same hall. She saw a monster on the wall with enormous ears, and she ran.
+
+On the floor, by the candle, the mouse was waving.
+* shadow = a dark area made when something blocks light
+* blocks = stops something from getting through
+* eclipse = when the sun or moon is hidden by a shadow
+* solar = having to do with the sun
+* lunar = having to do with the moon
+* sundial = a clock that uses a shadow
+* opaque = not letting any light through
+? What makes a shadow? | Something that blocks light | Something that makes light | A dark kind of paint | Light can't bend around you.
+? How could the mouse make his shadow smaller? | Move away from the candle and toward the wall | Move closer to the candle | Shut his eyes | Close to the light, you block more of it.
+? When are shadows outside the shortest? | At noon | At sunrise | In the evening | The sun is at its highest.
+? What is night? | The shadow of the Earth | The shadow of the moon | A very thick cloud | We are in it when our side turns away from the sun.
+? How did the mouse scare the cat? | He used his shadow | He had grown very large | He blew out the candle | He was waving by the light.
+& Make a shadow animal with your hands. What happens if you move closer to the lamp? | My dog turns into a much bigger dog, and he takes up the whole ceiling.
+
+== g4-colour | 4 | Science | Matter, energy and structures | How we see colour
+In 1666, Isaac Newton was a young man with nothing much to do. His university had shut because of the plague, so he was at home. He made a small hole in his shutter, let in one thin beam of sunlight, and put a glass prism in its path. On the far wall, a rainbow appeared.
+
+People had seen that before. They thought that the glass had coloured the light. Newton did not agree. He caught the colours with another prism, and they joined up into white again. The colours had been in the sunlight all along!
+
+White light is a mix of all of the colours that we can see. We often list seven. Red, orange, yellow, green, blue, indigo and violet. Some people remember them with the name Roy G. Biv.
+
+So why is a lemon yellow? When white light hits it, its skin soaks up some of the colours. We say that it absorbs them. The rest bounce off and come to your eye, and your brain calls the mix "yellow". A red shirt bounces back red and absorbs most of the others. A white sheet reflects nearly all of them. Something black absorbs nearly all of them, and light turns into heat. That is why a black car seat is so hot in July.
+
+At the back of your eye, there is a layer that is full of tiny cells. The ones that see colour are called cones. Most people have three kinds, and each is best at catching red, green or blue light. Your brain mixes the signals, and you can see about a million shades. Other cells, which are called rods, work in dim light, but they can't tell colours apart. That is why everything looks grey by moonlight.
+
+Not all eyes are the same. Some people are colour-blind, and most often they find it hard to tell red from green. It is more common in boys. Dogs see mostly blues and yellows. Bees can see ultraviolet, a colour that is invisible to us, and many flowers have patterns in it that point the way to the nectar.
+
+Newton's cat, it is said, was always pushing open the door and spoiling his experiments with light. He is supposed to have cut a hole in the bottom of the door.
+
+No one knows if that is true. But she would not have cared about the red.
+* prism = a clear block that splits light into colours
+* absorbs = soaks up
+* reflects = bounces back
+* cones = cells in the eye that see colour
+* ultraviolet = a kind of light that people can't see
+* beam = a line of light
+* invisible = not able to be seen
+? What is white light made of? | All of the colours mixed together | No colours at all | Only blue and yellow | Newton showed it with two prisms.
+? Why does a lemon look yellow? | It bounces yellow light to our eyes | It soaks up all of the yellow light | It makes its own yellow light | Its skin absorbs some of the other colours.
+? Why does a black car seat get so hot? | It absorbs nearly all of the light | It reflects nearly all of the light | It has cones inside it | The light turns into heat.
+? Why do things look grey by moonlight? | Rods can't tell colours apart | The moon is grey | Cones work best in the dark | They work in dim light.
+? What can bees see that we can't? | Ultraviolet | Green | White | Many flowers have patterns in it.
+& Which colour would you miss the most, and what would be hard to do without it? | Red. I would not know when strawberries were ready, or when my sister was about to shout.
+
+== g4-lenses | 4 | Science | Matter, energy and structures | Lenses
+Old Mr. Achterberg's glasses were sitting on the newspaper, and they had caught one word. It was "HELP". It was huge. The rest of the page was as small as before. Suki, who was eight, looked at it for some time. Then she moved the glasses along to "wanted", and she felt better.
+
+A lens is a piece of clear glass or plastic with a curved surface. When light goes through it, the curve makes the light bend. There are two main kinds.
+
+A convex lens is thicker in the middle than at the edges, like a lentil. In fact, the word "lens" comes from the Latin for lentil! It bends light rays in, so that they meet at a point. That point is called the focus. When you hold a convex lens close to something, it makes it look larger. A magnifying glass is one of these. A drop of water is, too.
+
+A concave lens is the other way around. It is thinner in the middle, as if it were caved in. That is a good way to remember it. It spreads light out, and it makes things look smaller.
+
+You have a lens in each eye. It is convex, and it can change its shape. Tiny muscles make it fatter for things that are close, and flatter for things that are far away. The light is brought to a focus on the back of the eye. If the focus lands in front of it or behind it, the picture is blurry, and glasses can put that right. A concave lens helps someone who can't see far, and a convex one helps someone who can't see close. As people get older, the lens grows stiff, and that is why grandparents hold menus at arm's length.
+
+Put lenses together, and you can do wonders. About four hundred years ago, people in the Netherlands put two in a tube and made the first telescopes. Galileo built his own, and he saw mountains on the moon. Soon after that, a cloth seller named Antonie van Leeuwenhoek made tiny lenses so good that he could see living things swimming in a drop of pond water. No one had ever known that they were there.
+
+Mr. Achterberg came back into the room and patted the table. "Have you seen my glasses?" he asked.
+
+"No," said Suki, who had them on. She looked at him. He was all soft at the edges, like a cloud with a tie. "Have you?"
+* lens = a curved piece of clear glass or plastic that bends light
+* convex = thicker in the middle
+* concave = thinner in the middle
+* focus = the point where light rays meet
+* magnifying = making things look larger
+* telescopes = tools for looking at things that are far away
+* blurry = not clear to see
+? What does a convex lens look like? | Thicker in the middle | Thinner in the middle | Flat on both sides | It is like a lentil.
+? How can you remember what "concave" means? | It is caved in | It is full of caves | It covers things up | It is thinner in the middle.
+? What does the lens in your eye do to see close things? | It gets fatter | It gets flatter | It turns around | Tiny muscles change its shape.
+? What did van Leeuwenhoek see with his lenses? | Tiny living things in water | Mountains on the moon | A new planet | No one had known that they were there.
+? Why did Mr. Achterberg look like a cloud to Suki? | She was wearing his glasses | She was half asleep | He was a long way off | His glasses were made for his eyes, not hers.
+& Put a drop of water on a clear plastic bag, on top of some print. What does it do? | The letters under it swell up. The drop is thicker in the middle, so it is a convex lens.
+
+== g4-sound | 4 | Science | Matter, energy and structures | What sound is
+Put your fingers on your throat, and hum. Do you feel that? Something in there is shaking. Now stop humming. It is still.
+
+All sound begins like that. Something moves back and forth very fast, and we call that a vibration. A guitar string, a drum skin, a bee's wings and the cords in your throat all vibrate. When they do, they push the air next to them, which pushes the air next to that, and so on, all the way to your ear. The push travels as a sound wave.
+
+The air itself does not fly across the room. It is more like a line of people who are standing close together. If the one at the back gets a shove, it passes from person to person to the front, but no one has gone anywhere.
+
+Sound has to have something to travel through. It can go through a gas, such as air, or a liquid, such as water, or a solid, such as a wall. In fact, it goes faster and better through water and solids, since their tiny bits are packed closer together. In air, it goes about 340 metres in a second. In water, it is more than four times as fast. In steel, it is about fifteen times as fast. Put your ear on a long fence, and get a friend to tap the far end.
+
+In space, there is no air, so there is no sound. All of those loud explosions in space films are wrong. The sun is a giant ball of churning, burning-hot gas, and we do not hear a thing.
+
+Light is much faster than sound. That is why you see lightning first and hear thunder later. Count the seconds in between. Every three seconds is about one kilometre. If you count to nine, the storm is three kilometres away.
+
+Animals use sound in ways that we can only envy. A blue whale's call can be heard by other whales hundreds of kilometres away. Elephants make rumbles that are too low for us to hear, and other elephants may feel them in their feet.
+
+Yusra and her cousin each had a tin can, with a string pulled tight between them. It went out of one window, across the yard, and in at the other.
+
+"Can you hear me?" whispered Yusra into hers. There was a pause.
+
+"I could hear you before," said her cousin, "but this is much better."
+* vibration = a very fast movement back and forth
+* sound = something that you hear
+* wave = a movement that carries energy from place to place
+* liquid = something that you can pour
+* solid = something that keeps its shape
+* throat = the inside of your neck
+* thunder = the loud sound that comes with lightning
+? What makes every sound? | Something that vibrates | Something that is hot | Something that is made of metal | It moves back and forth very fast.
+? Through which does sound travel the fastest? | Steel | Air | Water | The tiny bits are packed close together.
+? Why is there no sound in space? | There is no air | It is too cold | The stars are asleep | Sound needs something to travel through.
+? You see lightning and count nine seconds until the thunder. How far away is it? | About 3 kilometres | About 9 kilometres | About 1 kilometre | Every three seconds is about one kilometre.
+? Why does the string have to be tight between two cans? | So that it can carry the vibration | So that no one will trip on it | So that the cans will not rust | The push travels along it.
+& Put your ear on a table, and tap the other end. What do you notice? | The tap is much louder than it is through the air. It sounds as if the table is talking to me.
+
+== g4-pitch-volume | 4 | Science | Matter, energy and structures | Pitch and volume
+The smoke alarm went off, and the dog went under the bed. "It is so loud!" shouted Marek, with his hands on his ears. "It is so high!" shouted his sister. They were both right, and they were talking about two different things.
+
+Volume is how loud or quiet a sound is. It depends on how big the vibrations are. If you pluck a rubber band gently, it moves a little, and the sound is soft. If you pull it back a long way, it swings wide, and the sound is louder. Big vibrations carry more energy. Volume also fades as you move away, since the sound spreads out.
+
+We measure it in decibels. A whisper is about 30. People talking are about 60. A lawn mower is about 90. A jet that is taking off can be more than 120, and that hurts.
+
+Pitch is how high or low a sound is. It depends on how fast the vibrations are. The number of them in one second is called the frequency, and it is measured in hertz. A big drum may shake 60 times a second, and we hear a low boom. A whistle may shake 3,000 times a second or more, and we hear a high squeal.
+
+So here is the way to keep them apart. Wide or narrow? That is volume. Fast or slow? That is pitch. You can have a loud, low sound, like thunder. You can have a soft, high one, like a mosquito. You can have a loud, high one, like the alarm.
+
+You can change the pitch of a string in three ways. If you make it shorter, tighter or thinner, it will shake faster, and the note will go up. That is what a guitar player is doing with those fingers and pegs.
+
+Human ears can hear from about 20 hertz up to about 20,000. Anything higher than that is called ultrasound. Dogs can hear up to about 45,000 hertz or more, and bats can go beyond 100,000. As we get older, we lose the top notes first. Some shops once used a high buzz that bothered teenagers, but that their grandparents could not hear at all.
+
+Their father climbed on a chair, waved a tea towel, and pressed a button. It was quiet. There was some black toast in the sink.
+
+Then they heard something else. It was very low and very soft, and it was coming from under the bed.
+* volume = how loud or quiet a sound is
+* pitch = how high or low a sound is
+* decibels = units for measuring how loud a sound is
+* frequency = how many times something happens in one second
+* vibrations = very fast movements back and forth
+* ultrasound = sound that is too high for people to hear
+* narrow = not wide
+? What does volume tell you? | How loud a sound is | How high a sound is | How long a sound lasts | It depends on how big the vibrations are.
+? What makes a sound have a high pitch? | Fast vibrations | Wide vibrations | Slow vibrations | They are measured in hertz.
+? Which sound is soft and high? | A mosquito | Thunder | A smoke alarm | Its vibrations are small but fast.
+? How can you make a guitar string give a higher note? | Make it shorter or tighter | Make it longer | Make it thicker | It will shake faster.
+? What was the sound from under the bed? | The dog was growling | The alarm was starting again | The toast was burning | It was very low and very soft.
+& Make four sounds with one ruler or rubber band. Which were loud, which were soft, which were high and which were low? | A short bit of band was high, and a long bit was low. When I pulled it far, it was loud, and then it hit me on the nose, and I was loud.
+
+== g4-ear | 4 | Science | Matter, energy and structures | How the ear works
+Your ears never close. You can shut your eyes and your mouth, but your ears have been open for business since before you were born. They are listening now, and they will listen while you sleep. That is why you may wake up when somebody says your name.
+
+What you call your ear is just the front porch. The rest of it is inside your head.
+
+The outer ear is the part that you can see. Its folds catch sound waves, as a hand catches a ball, and send them down a short tunnel called the ear canal. The wax in there is not dirt. It traps dust and keeps the skin healthy. At the end of the tunnel is the eardrum, which is a thin sheet of skin that is stretched tight. When sound waves hit it, it shakes.
+
+On the other side is the middle ear. Here are the three smallest bones in your body. They are named for their shapes, which are the hammer, the anvil and the stirrup. All three would fit on your thumbnail. The eardrum shakes the hammer, the hammer shakes the anvil, and the anvil shakes the stirrup. Together, they make the vibration stronger.
+
+The stirrup taps on the inner ear. There, you will find a tube that is curled up like a snail. It is called the cochlea. It is filled with fluid, and it is lined with thousands of tiny hairs. The tapping makes waves in the fluid, and the hairs bend like seaweed. Each time they bend, they send a message along a nerve to your brain. Your brain says, "That is a bus," or, "That is my aunt."
+
+Next to the cochlea are three loops of tube that have nothing to do with hearing. They tell you if you are tipping, turning or upside down. When you spin around and stop, the fluid inside goes on moving for a bit. That is why you fall over.
+
+Those tiny hairs do not grow back. If a very loud noise flattens them, they are gone for good. So turn it down, wear ear protection, and never put anything in your ear, not even a cotton swab.
+
+It was the middle of the night. The furnace hummed. A branch scratched the window. Outside, a train went by, far off. Lian slept through all of it.
+
+Then, three rooms away, somebody very quietly opened a bag of chips.
+* eardrum = a thin sheet of skin inside the ear that shakes when sound hits it
+* cochlea = a curled tube in the ear that is shaped like a snail
+* nerve = a thread that carries messages to the brain
+* canal = a tube or tunnel
+* anvil = a metal block that things are hammered on, or a tiny bone in the ear
+* fluid = something that flows, such as water
+* stirrup = a ring for a rider's foot, or a tiny bone in the ear
+? What does the outer ear do? | Catches sound waves | Sends messages to the brain | Keeps you from falling over | It sends them down the ear canal.
+? Where are the three smallest bones in your body? | In the middle ear | In the nose | In the little toe | They are the hammer, the anvil and the stirrup.
+? What does the cochlea look like? | A snail | A drum | A hammer | It is a curled tube.
+? Why do you fall over after you spin? | Fluid in your ear is still moving | Your eardrum has stopped shaking | Your ears have closed | Three loops tell you which way you are tipping.
+? Why should you protect the tiny hairs in your ear? | They do not grow back | They keep your ears warm | They stop water from getting in | A loud noise can flatten them for good.
+& Which sound always wakes you up? Which one do you sleep through? | I sleep through thunder, trucks and my alarm. I wake up if the cat jumps on the piano.
+
+== g4-instruments | 4 | Science | Matter, energy and structures | Musical instruments
+"I have made a flute," said Wilfred. He held up a carrot. It had holes in it. His family looked at it, and then at each other. He lifted it to his lips, and he played the first line of "O Canada". Then he took a bite, and it was a bit higher.
+
+There is an orchestra in Vienna that really does play on vegetables. Any object that can be made to vibrate can make music. The rest is a matter of controlling it.
+
+In a string instrument, such as a violin, a guitar, a sitar or a kora, a string is plucked, struck or rubbed with a bow. But a string alone is very quiet. The hollow wooden body picks up its shaking, and the air inside shakes as well, so the sound is much louder. We say that it resonates.
+
+In a wind instrument, it is the air itself that vibrates. In a flute, you blow across a hole. In a clarinet, a thin strip called a reed buzzes. In a trumpet, it is your own lips that buzz! The longer the tube, the lower the note. When you cover the holes on a flute, you make the tube longer, and the pitch goes down. That is why Wilfred's note went up when he ate some of his.
+
+In a percussion instrument, you hit, shake or scrape something. Drums have a skin that is stretched tight. The tighter and smaller it is, the higher it sounds. The bars on a xylophone get shorter as the notes go up. A piano is a bit of a puzzle. It has more than two hundred strings, but they are hit by small hammers.
+
+Why does a violin not sound like a trumpet when they play the same note? Each instrument makes the main note, with a lot of quieter, higher ones mixed in. The mix is different for each. That is known as its timbre, or tone colour.
+
+The oldest instruments that have been found are flutes made of bird bones and mammoth ivory. They are about forty thousand years old. Somebody sat in a cold cave, by a fire, and worked out where to put the holes.
+
+"What else can you play?" asked his grandmother. Wilfred went to the kitchen. There was some drilling. He came back with a pumpkin under one arm and a leek over his shoulder.
+
+"Dinner," said his grandmother to the rest of them, "may be a little late, and it may be in tune."
+* instrument = something that you play to make music
+* percussion = instruments that you hit, shake or scrape
+* resonates = shakes and makes a sound louder
+* orchestra = a large group of people who play music together
+* hollow = with an empty space inside
+* reed = a thin strip that buzzes in some instruments
+* timbre = the special sound that each instrument has
+? Why does a guitar have a hollow body? | It makes the sound louder | It is easier to carry | It keeps the strings dry | The wood and air inside shake, too.
+? What vibrates in a trumpet to start the sound? | The player's lips | A string | A reed | They buzz.
+? What happens when you cover the holes on a flute? | The note gets lower | The note gets higher | The sound stops | It makes the tube longer.
+? Why did Wilfred's note go up after he took a bite? | The carrot was shorter | He was no longer hungry | The holes had closed | A shorter tube gives a higher note.
+? What were some of the oldest flutes made of? | Bone and ivory | Carrots and leeks | Brass and steel | They are about forty thousand years old.
+& Make an instrument from something in your home. Is it string, wind or percussion? | I stretched rubber bands over a tissue box. It is a string instrument, and if you pull too hard, it is a weapon.
+
+== g4-noise-health | 4 | Science | Matter, energy and structures | Noise and health
+The builders came at seven. They had a drill, a saw and a radio. By nine, the baby next door had given up on her nap. By noon, Mr. Haile had read the same line of his book eleven times. By four, everyone on the street was cross, and nobody could quite say why.
+
+Noise is sound that we do not want. What is music to you may be noise to the person downstairs. But when it is loud enough, it does not matter if you like it or not. It can harm you.
+
+Sound is measured in decibels, and the scale is a strange one. Going up by 10 decibels does not mean a little more. It means ten times as much energy. So 80 decibels has a hundred times the energy of 60.
+
+Up to about 70 is safe for as long as you like. At 85, which is about as loud as heavy traffic, your ears can be harmed if you listen for eight hours. At 100, which is as loud as some headphones at the top of their volume, it may take just fifteen minutes. A bang of 120 or more, such as a firework close to your ear, can do it at once.
+
+The damage happens in the inner ear. Tiny hair cells that pick up sound are bent flat, and they do not grow back. It does not hurt, and so people do not notice. One sign is a ringing in the ears, which is called tinnitus.
+
+Even noise that is not loud enough to harm your ears can harm the rest of you. It can keep you awake, raise your blood pressure and make it hard to learn. In one study, children whose classroom was beside a noisy train track fell behind in reading. When the school was made quieter, they caught up.
+
+Here is what you can do. Turn it down. If the person next to you can hear your headphones, they are too loud. Follow the rule of 60 and 60, which is no more than 60 percent of the volume for no more than 60 minutes. Wear ear defenders at concerts and near machines. Soft things, such as rugs, curtains and trees, soak up sound.
+
+At five, the builders turned off the saw, the drill and the radio. The street stood still. Somewhere, a sparrow was singing. It seemed to have been at it all day.
+
+Mr. Haile turned the page.
+* noise = sound that is not wanted
+* decibels = units for measuring how loud a sound is
+* damage = harm that is done to something
+* pressure = a steady push
+* headphones = things that you wear on your ears to listen
+* ringing = a high sound that goes on in the ear
+* harmed = hurt
+? What is noise? | Sound that we do not want | Sound that is very high | Sound with no pitch | Music to you may be noise downstairs.
+? How much more energy does 80 decibels have than 60? | A hundred times | Twenty times | Twice | Each 10 decibels is ten times more.
+? Why do people not notice that loud sound is hurting their ears? | It does not hurt | It is too quiet | It happens only at night | One sign is a ringing in the ears.
+? What is the rule of 60 and 60? | 60 percent volume for 60 minutes | 60 people in 60 seats | 60 songs in 60 days | It is for headphones.
+? What had the sparrow been doing all day? | Singing where no one could hear it | Sleeping under the roof | Fighting with the builders | The noise had covered it up.
+& Sit somewhere for one minute, and list each sound. Which ones are noise to you? | A fan, a truck, my cousin's game, and rain. Only the game is noise. The rain can stay.
+
+== g4-pulleys-gears | 4 | Science | Matter, energy and structures | Pulleys and gears
+"It will never go up the stairs," said the movers. They looked at the piano, and they looked at the fourth-floor window. An old woman across the street came out with a rope over her shoulder and four wheels in a bag. "I used to work on ships," she said. "Stand back."
+
+A pulley is a wheel with a groove around the edge, and a rope runs in the groove. When you pull down on one side, the load on the other side goes up. That is a help all by itself, since it is easier to pull down with your own weight than to lift up. This is called a fixed pulley, because it stays in one place. You see one at the top of a flagpole.
+
+If you fasten the wheel to the load instead, so that it moves up with it, you have a movable pulley. Now the load hangs from two parts of the rope. Each part holds just half of it, so you need only half the force. But there is no free lunch. To lift the load by one metre, you have to pull two metres of rope.
+
+Put several wheels together, and you have a block and tackle. With four parts of the rope holding the load, you need about a quarter of the force, and four times the rope. That was what the old woman had in her bag.
+
+A gear is a wheel with teeth. The teeth of one fit in between the teeth of the next, so when one turns, the other has to turn as well. They spin in opposite directions. If the first goes the way that a clock does, the next one goes the other way.
+
+The sizes matter. Suppose that a big gear with 40 teeth drives a small one with 10. Each time that the big one goes around once, the small one goes around four times. You have gained speed, but it has less turning force. If the small one drives the big one, it is slow, but strong.
+
+You will find gears in clocks, drills, salad spinners, cars and egg beaters. In all of these, we trade. We give up distance to gain force, or we give up force to gain speed.
+
+The rope creaked. The piano rose past the first floor, the second, the third. The old woman pulled with one hand. In the other, she had a cup of tea.
+
+As it went by, somebody at the third-floor window leaned out and played one note.
+* pulley = a wheel with a rope that helps to lift things
+* gear = a wheel with teeth that turns another wheel
+* force = a push or a pull
+* load = something heavy that is moved or lifted
+* groove = a long, thin cut in a surface
+* movable = able to be moved
+* opposite = as different as can be
+? Why does a fixed pulley help you? | You can pull down instead of lifting up | It makes the load weigh half as much | It does all of the work for you | You see one on a flagpole.
+? What do you have to give up when you use a movable pulley? | You have to pull more rope | You have to push much harder | You have to lift the wheel | Two metres of rope for each metre of lift.
+? A gear with 40 teeth drives one with 10. How many turns does the small one make for each turn of the big one? | Four | Ten | One | 40 ÷ 10 is 4.
+? Which way do two joined gears turn? | In opposite directions | In the same direction | They do not turn | Their teeth fit in between each other.
+? How could an old woman lift a piano with one hand? | A block and tackle spread the load over many parts of rope | The piano was empty and made of very thin wood | The movers were hidden behind the window with a second rope | She needed only about a quarter of the force.
+& Find something with gears or a pulley at home. What does it trade? | The can opener has gears. I turn it a long way, and it cuts a little way, but with a lot of force.
+
+== g4-bike-gears | 4 | Science | Matter, energy and structures | Gears on a bicycle
+There are two ways up Garrison Hill. You can stand on the pedals, turn purple, and stop halfway. Or you can do what Nasrin did, which was to click something by her thumb and ride past the first person while saying good morning.
+
+A bicycle is one of the most efficient machines ever made. For the same amount of energy, a person on a bike can go about four or five times as far as a person on foot.
+
+When you push the pedals, you turn a toothed wheel at the front, called a chainring. A chain runs from it to a smaller toothed wheel, called a cog, on the back wheel. They do not touch each other as normal gears do. The chain joins them, so they both turn in the same direction.
+
+Many bikes have a stack of cogs in different sizes. When you change gear, you move the chain from one to another.
+
+Say that the front ring has 40 teeth. If the chain is on a small back cog with 10 teeth, one turn of the pedals makes the back wheel go around four times. That is a high gear. You go a long way with each push, but it is hard to push. It is good for flat roads and for going downhill.
+
+If the chain is on a big back cog with 40 teeth, one turn of the pedals makes the wheel go around just once. That is a low gear. Your legs spin quickly, and you do not go far, but each push is easy. That was how Nasrin got up the hill.
+
+Did the low gear make the hill smaller? No. She did about the same amount of work as the purple person. She just did it in many small pushes, instead of a few huge ones. It is like carrying books up the stairs a few at a time.
+
+It is best to change down before the hill, and not when you are stuck in the middle of it. Keep pedalling as you do it, but gently, so that the chain can move over. Keep the chain clean and oiled, for grit wears it out.
+
+At the top, Nasrin clicked back up through the gears, one, two, three, and let the road take her. The wind roared in her ears.
+
+Behind her, very faintly, someone was still saying a word that they ought not to have said.
+* gears = wheels with teeth that turn each other
+* pedals = the parts of a bike that you push with your feet
+* chain = a line of metal links joined together
+* efficient = working well without wasting energy
+* energy = the power to do work or make things happen
+* machines = things with parts that do a job
+* direction = the way that something goes or faces
+? What joins the front and back gears on a bike? | A chain | A rope | A spring | They both turn in the same direction.
+? Which gear is best for going up a hill? | A low gear | A high gear | No gear at all | Each push is easy.
+? The front ring has 40 teeth, and the back cog has 10. How many times does the wheel turn for one turn of the pedals? | Four | One | Ten | 40 ÷ 10 is 4.
+? Did the low gear make the hill smaller? | No, it split the work into small pushes | Yes, it took away half of the hill | Yes, it made Nasrin much lighter | It is like carrying a few books at a time.
+? When should you change down? | Before the hill | In the middle of the hill | At the very top | Keep pedalling gently.
+& Think of a hard job that you could do in many small pushes. | Cleaning my room. If I pick up five things every time I go in, I will be done by spring.
+
+== g4-machines-time | 4 | Science | Matter, energy and structures | Machines through time
+A person who lived five hundred years ago and woke up in your kitchen would scream at the toaster. But show them a door handle, a ramp or a pair of scissors, and they would nod. They would know just what to do.
+
+People have used simple machines for a very long time. There are six that are often listed, which are the lever, the wheel and axle, the pulley, the inclined plane, the wedge and the screw. A hand axe made of stone is a wedge, and some of those are more than a million years old. The wheel is much younger. It was first used around 5,500 years ago, perhaps for making pots, before anyone thought to put it on a cart.
+
+For thousands of years, machines had to be moved by muscles. People, oxen and horses did the pushing. Then people learned to borrow power from nature. Water wheels and windmills ground the grain into flour. In Persia, windmills were turning more than a thousand years ago.
+
+About three hundred years ago came the steam engine. When water boils, it turns into steam, which takes up far more space, and it can push very hard. James Watt found a way to make the engine waste less, and soon steam was running mines, mills, ships and trains. In England, whole towns moved from farm work to factory work within one lifetime. We call this the Industrial Revolution. It brought cheap cloth and fast travel. It also brought smoke, long hours and children working at dangerous machines.
+
+Next came electricity, and then the gasoline engine. In 1900, most people had never seen a car. By 1969, there were people on the moon.
+
+Now we have machines that can follow a set of instructions, and some of them can learn from what they are shown. Yet if you take the back off a robot, you will find the same old friends inside. There are levers, wheels, gears and screws.
+
+Each machine solves one problem, and it often makes a new one. So it is worth asking, "What will this do for us?" and then, "What will it do to us?"
+
+Great-aunt Hepzibah got a new electric can opener for her birthday. It had four buttons and a light. She thanked everyone.
+
+After they had gone, she opened the drawer, and she took out the old one. "I was not going to say anything," she told it, "in front of the guest."
+* machine = something with parts that does a job
+* lever = a bar that helps you to lift things
+* wedge = a thing that is thick at one end and thin at the other
+* steam = the gas that water turns into when it boils
+* electricity = a kind of power that flows through wires
+* factory = a building where things are made
+* industrial = having to do with making things in factories
+? Which is one of the six simple machines? | The screw | The toaster | The robot | The lever, wheel, pulley, ramp and wedge are the others.
+? What may the wheel have been used for first? | Making pots | Racing carts | Grinding grain | It was around 5,500 years ago.
+? What gave the first machines their power? | Muscles | Steam | Electricity | People, oxen and horses did the pushing.
+? Why can steam push so hard? | It takes up far more space than water | It is much heavier than water | It is colder than ice | Water boils and turns into steam.
+? What was one bad effect of the Industrial Revolution? | Children worked at dangerous machines | People forgot how to use a wedge | Trains were too slow | It brought smoke and long hours, too.
+& Pick a machine in your home. What problem did it solve, and what new one did it make? | The phone. Now we can always find my dad, and now my dad can always be found.
+
+== g4-light-pollution | 4 | Science | Matter, energy and structures | Light pollution
+In 1994, an earthquake knocked out the power in Los Angeles in the middle of the night. It is said that some people who ran outside phoned to report a strange, giant, silvery cloud in the sky. It was the Milky Way. They had lived under it all of their lives, and they had never seen it.
+
+Light pollution is light from lamps and signs that goes where it is not needed. It shines up into the sky, bounces off dust and drops of water, and makes an orange or white glow over a city. The glow hides the stars. On a clear night in a dark place, you can see a few thousand of them. From the middle of a big city, you may count a dozen.
+
+You might say, "So what?" But for billions of years, living things have had light by day and dark by night, and their bodies are set to it.
+
+When baby sea turtles hatch on a beach, they crawl to the brightest thing that they can see. That used to be the moon and stars over the sea. Now it may be a hotel. Birds that fly at night are drawn to lit-up towers, and they crash or circle until they are worn out. Moths go around a lamp when they should be feeding, and so they do not pollinate flowers. Fireflies can't find a mate if their tiny lights are drowned out.
+
+It affects us, too. In the dark, your body makes a hormone called melatonin, which helps you to sleep. Bright light at night, above all blue light, slows that down.
+
+It is also a waste. Light that goes up into the sky does nobody any good, and someone is paying for it.
+
+This kind of pollution is one of the easiest to fix. You just have to turn it off! We can put covers on street lights so that they shine down. We can use warmer colours, and timers, and sensors that turn on a lamp only when somebody is there. Canada has a number of dark-sky preserves, where the night is protected as if it were a lake.
+
+One night in August, the town of Fennick turned off its lights for an hour. People stood in the main street in their slippers. No one spoke.
+
+"Who put those there?" asked a small boy, at last.
+* pollution = harmful things in the air, water or soil
+* glow = a soft, steady light
+* preserves = places where nature is kept safe
+* hatch = to come out of an egg
+* sensors = tools that notice light, heat or movement
+* waste = a bad use of something
+* earthquake = a shaking of the ground
+? What was the "giant, silvery cloud"? | The Milky Way | Smoke from a fire | A storm | They had never seen it before.
+? What is light pollution? | Light that goes where it is not needed | Light from the stars | Smoke that hides the sun | It makes a glow over a city.
+? Why do baby turtles go the wrong way? | They crawl to the brightest thing | They can't see at all | They are afraid of the sea | It may be a hotel.
+? What does melatonin do? | Helps you to sleep | Helps you to see | Makes you hungry | Bright light at night slows it down.
+? What is an easy way to cut light pollution? | Put covers on lamps so that they shine down | Paint all of the street lights bright blue | Put more lamps on each street | Or turn them off!
+& Go outside with a grown-up on a clear night. How many stars can you count? What lights could be turned off? | I counted nineteen, and one of them was a plane. The gas station sign could go to bed when the gas station does.
+
+== g4-lasers | 4 | Science | Matter, energy and structures | Lasers
+In the summer of 1969, astronauts left a tray of special mirrors on the moon. It is still there. If a scientist on Earth points a laser at it, the light goes all the way there, hits the tray, and comes back about two and a half seconds later. That is how we know that the moon is moving away from us by nearly four centimetres a year.
+
+You could not do that with a flashlight.
+
+Light from a lamp is a mixture. It has many colours, and it spreads out in all directions, like children who have just been let out of school. A laser is a marching band. All of its light is one pure colour. All of its waves are in step. And they all go the same way, in a thin, straight beam that hardly spreads at all.
+
+The word is made of the first letters of a long name. Light Amplification by Stimulated Emission of Radiation. No wonder that they shortened it! The first one was built in 1960 by Theodore Maiman, with a rod of pink ruby. At the time, people called it "a solution looking for a problem". No one was quite sure what it was good for.
+
+They soon found out. A laser reads the bar code on your cereal. It can carry millions of phone calls down a glass thread that is as thin as a hair. It can cut steel, print a page, and measure a room. In a hospital, a doctor can use one to fix the back of an eye, and she does not need a knife. It can even clean an old statue, by burning off the black dirt and leaving the stone. Donna Strickland, a scientist from Guelph, Ontario, found a way to make very short, very strong pulses of laser light. She won the Nobel Prize for it in 2018.
+
+Because the light is packed into so small a spot, it can be dangerous. Never look into a laser, and never point one at a person, an animal or a mirror. In Canada, it is against the law to shine one at a plane, for it can blind the pilot.
+
+Biscuit the cat did not know any of that. She knew only that there was a red dot on the rug, and that she had it under her paw.
+
+She lifted the paw to look. It was on the wall.
+* laser = a tool that makes a thin, strong beam of light
+* beam = a line of light
+* pulses = short bursts of something
+* solution = the answer to a problem
+* astronauts = people who travel in space
+* pure = not mixed with anything else
+* blind = to make someone not able to see
+? How is laser light different from light from a lamp? | It is one colour and goes one way | It is much softer and warmer | It has all of the colours in it | It is like a marching band.
+? What did astronauts leave on the moon? | Special mirrors | A flashlight | A telescope | Laser light bounces off them.
+? What did people first say about the laser? | It was a solution looking for a problem | It was the best thing ever made | It was too small to see | No one was sure what it was good for.
+? What did Donna Strickland win for her work? | A Nobel Prize | A trip to the moon | A gold statue | She is from Guelph, Ontario.
+? Why should you never point a laser at a plane? | It can blind the pilot | It can stop the engine | It can cut off a wing | It is against the law.
+& If you had a beam of light that could do one job, what would it be? | It would find lost things. It would point at my other glove, and it would wait there until I came.

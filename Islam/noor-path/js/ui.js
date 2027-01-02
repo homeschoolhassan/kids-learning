@@ -1,4 +1,3 @@
-import { analyse } from './arabic.js';
 import { speak, text, stopVoice, hasVoice } from './voice.js';
 import * as audio from './audio.js';
 
@@ -25,12 +24,6 @@ export const ICON = {
 
 // Hilal: a friendly crescent moon guide (no face).
 export const HILAL = '<svg viewBox="0 0 40 40"><path d="M25 5a15 15 0 1 0 10 25A12 12 0 1 1 25 5z" fill="#E2B33C"/><path d="M31 9l1.2 2.6 2.8.3-2.1 1.9.6 2.8-2.5-1.4-2.5 1.4.6-2.8-2.1-1.9 2.8-.3z" fill="#3F7D20"/></svg>';
-
-// Render a Quran word as letter units so letters can be lit one by one while
-// the whole word stays correctly joined.
-export function wordSpans(word, cls = '') {
-  return analyse(word).map(u => `<span class="u ${cls}" data-i="${u.i}">${u.s}</span>`).join('');
-}
 
 // Tutor bubble. Lines are ids from lines.js (shown on screen, voiced when a recording exists).
 export function tutor(id, extra = '') {
@@ -73,82 +66,6 @@ export function starsHTML(n) {
   return `<span class="stars">${[0, 1, 2].map(i => i < n ? '★' : '<span class="off">★</span>').join('')}</span>`;
 }
 
-// The letter-by-letter slide (Sedra style): full word on top, the same word below
-// lighting up right to left, pausing on letters that need care.
-export function slideCard(word, ref, opts = {}) {
-  const us = analyse(word);
-  const el = h(`<div class="slide" style="width:100%;max-width:560px">
-    <div class="wordcard"><div class="ar ar-l">${word}</div></div>
-    <div class="dots-sep">⋮</div>
-    <div class="wordcard"><div class="ar ar-xl rev">${wordSpans(word, 'wait')}</div>
-      <div class="note" style="min-height:34px"></div>
-      ${ref ? `<div class="ref">${refLabel(ref)}</div>` : ''}</div>
-    <div class="row c" style="margin-top:10px">
-      <button class="btn play">${ICON.play} Play</button>
-      <button class="btn step">Next letter ${ICON.next}</button>
-      ${ref ? `<button class="btn hus">${ICON.spk} Husary</button>` : ''}
-    </div></div>`);
-  let pos = -1, timer = null;
-  const spans = [...el.querySelectorAll('.rev .u')];
-  const note = el.querySelector('.note');
-  function draw() {
-    spans.forEach((s, k) => s.className = 'u ' + (pos >= us.length ? 'now' : k < pos ? 'done' : k === pos ? 'now' : 'wait'));
-    note.innerHTML = pos >= 0 && pos < us.length ? unitPills(us[pos]) : '';
-  }
-  let run = 0;
-  async function step() {
-    if (pos >= us.length) return false;
-    pos++; draw();
-    if (pos >= us.length) { if (ref) await audio.playWord(ref); opts.onDone && opts.onDone(); return false; }
-    return true;
-  }
-  // Next letter: move one letter and play just that letter's sound from Husary (slowed).
-  async function manualStep() {
-    const my = ++run;
-    clearTimeout(timer); audio.stop();
-    if (pos >= us.length) pos = -1;          // start again from the first letter
-    pos++; draw();
-    if (pos >= us.length) { if (ref) await audio.playWord(ref); opts.onDone && opts.onDone(); return; }
-    if (ref && W[pos] > 0 && my === run) await audio.playWord(ref, { rate: 0.6, part: [pos ? ends[pos - 1] : 0, ends[pos]] });
-  }
-  // How long each letter sounds, relative to a plain letter with a short vowel.
-  // Quiet letters take no time; stretched and held letters take longer.
-  const weight = u => u.quiet || u.silentMark || (u.wasl && u.i === 0 && ref) ? 0
-    : u.madd || u.dagger || u.smallWawYa ? 1.7 : u.shadda ? 1.6 : u.tanween ? 1.3 : u.sukun ? 0.8 : 1;
-  const W = us.map(weight), total = W.reduce((a, b) => a + b, 0) || 1;
-  const ends = []; W.reduce((a, w, k) => (ends[k] = (a + w) / total, a + w), 0);
-  async function play() {
-    const my = ++run;
-    clearTimeout(timer); audio.stop(); pos = -1; draw();
-    if (ref) {
-      // Slow Husary: each letter lights up while he is saying it.
-      await audio.playWord(ref, { rate: 0.6, onProgress: f => {
-        const k = ends.findIndex(e => f < e - 0.0001);
-        const np = k < 0 ? us.length - 1 : k;
-        if (my === run && np !== pos) { pos = np; draw(); }
-      } });
-      if (my !== run) return;
-      pos = us.length; draw();
-      await wait(500);
-      if (my !== run) return;
-      await audio.playWord(ref);           // then once more at normal speed
-      opts.onDone && opts.onDone();
-      return;
-    }
-    const go = async () => {
-      const more = await step();
-      if (more) timer = setTimeout(go, us[pos] && unitPills(us[pos]) ? 1700 : 1000);
-    };
-    timer = setTimeout(go, 300);
-  }
-  el.querySelector('.play').onclick = play;
-  el.querySelector('.step').onclick = manualStep;
-  const hb = el.querySelector('.hus'); if (hb) hb.onclick = () => { run++; clearTimeout(timer); pos = us.length; draw(); audio.playWord(ref); };
-  el.play = play;
-  draw();
-  if (opts.auto) setTimeout(play, 500);
-  return el;
-}
 export function unitPills(u) {
   const p = [];
   if (u.quiet || (u.silentMark)) p.push('<span class="pill pill-soft">Quiet: not read</span>');

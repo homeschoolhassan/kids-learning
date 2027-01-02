@@ -1,14 +1,7 @@
-<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style id="home-btn-style">
-#home-btn{position:fixed;top:12px;left:12px;z-index:99999;
-  background:#0b3d5e;color:#fff;border:none;border-radius:8px;
-  padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer;
-  text-decoration:none;display:flex;align-items:center;gap:6px;
-  box-shadow:0 2px 8px rgba(0,0,0,.35);font-family:'Fredoka One',sans-serif;
-  transition:background .2s;}
-#home-btn:hover{background:#1d6ef5;}
-</style>
+<!doctype html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="../../../site/nav.css">
 </head><body style="margin:0">
-<a id="home-btn" href="../../../index.html">🏠 Home</a>
+<script src="../../../site/nav.js"></script>
+<script src="../../../site/back.js"></script>
 <title>Iqra Path</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -145,7 +138,10 @@ nav.tabs button[aria-current="page"] { color: var(--accent); background: var(--a
 .node.open .disc { border-color: var(--accent); box-shadow: 0 5px 0 var(--accent-2); background: var(--accent-soft); animation: pulse 2s ease-in-out infinite; }
 .node.done .disc { border-color: var(--gold); box-shadow: 0 5px 0 #9A680A; background: var(--gold-soft); }
 .node.locked .disc { opacity: .5; }
-.node .lbl { font-size: 13px; font-weight: 600; max-width: 150px; text-align: center; line-height: 1.25; }
+.node { position: relative; }
+.node .here { position: absolute; top: 10px; left: calc(50% + 56px); pointer-events: none; }
+.node .here.left { left: auto; right: calc(50% + 56px); }
+.node .lbl { font-size: 14px; font-weight: 600; max-width: 150px; text-align: center; line-height: 1.25; }
 .node .stars { display: flex; gap: 1px; height: 16px; }
 .node .stars svg { width: 16px; height: 16px; }
 @keyframes pulse { 50% { transform: scale(1.06); } }
@@ -268,7 +264,7 @@ nav.tabs button[aria-current="page"] { color: var(--accent); background: var(--a
 .pager input { width: 84px; text-align: center; font: inherit; font-weight: 700; padding: 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
 select, .field { font: inherit; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); max-width: 100%; }
 textarea.field { width: 100%; min-height: 90px; font-family: ui-monospace, monospace; font-size: 12px; }
-.readmeter { display: flex; gap: 10px; align-items: center; }
+.readmeter { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 
 /* Letters chart */
 .lgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; direction: rtl; }
@@ -298,6 +294,8 @@ table.prog td, table.prog th { padding: 8px 6px; border-bottom: 1px solid var(--
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="kids.css">
 <div id="app">
   <header class="topbar">
     <button class="kidchip" id="kidchip" type="button"><span class="av" id="kidav">?</span><span id="kidname">Choose a reader</span></button>
@@ -1642,7 +1640,15 @@ function updateTop() {
   $('#streak').textContent = streakOf(k);
   $$('#tabs button').forEach(b => b.setAttribute('aria-current', b.dataset.tab === tab ? 'page' : 'false'));
 }
-function go(t) { tab = t; activeRun = null; render(); view().scrollTop = 0; }
+/* Back returns from a lesson to where it was opened, then to the tab before */
+let lastRun = null; // the lesson that Forward can return to
+const screens = Steps(s => {
+  $$('.sheet-back').forEach(x => x.remove());
+  if (s.run && lastRun) activeRun = lastRun; else { activeRun = null; tab = s.tab; }
+  render(); view().scrollTop = 0;
+});
+function go(t) { screens.to({ tab: t }, !!activeRun); }
+function startRun(run) { lastRun = run; run.draw = () => drawRun(run); screens.to({ run: true, tab }); }
 /* The Quran text is a large file, so it loads after the app opens instead of before */
 let quranPromise = null;
 function ensureQuran() {
@@ -1703,7 +1709,7 @@ function screenHome() {
     nl ? task(IC.learn, false, nl.title, `Lesson ${CURR.label(nl)} · ${CURR.UNITS.find(u => u.id === nl.unit).title}`, 'Start', () => startLesson(nl)) : null,
     task(IC.review, true, due.length ? `Quick review: ${Math.min(due.length, 12)} cards` : 'Review', due.length ? 'Keep what you learned strong' : 'Nothing due yet. Great memory!', due.length ? 'Go' : 'Done', () => due.length ? startReview() : toast('Nothing to review right now'), !due.length),
     task(IC.learn, true, 'Word Challenge', 'New random words from the Quran every time', 'Play', () => startChallenge()),
-    task(IC.read, false, 'Read a Quran page', passedN >= 13 ? 'Find the words you can already read' : 'Tap any word to see its letters', 'Open', () => { tab = 'quran'; QuranState.page = QuranState.page || 582; render(); }),
+    task(IC.read, false, 'Read a Quran page', passedN >= 13 ? 'Find the words you can already read' : 'Tap any word to see its letters', 'Open', () => { QuranState.page = QuranState.page || 582; go('quran'); }),
     h('div', { class: 'grid2' },
       h('div', { class: 'card stack' }, h('div', { class: 'eyebrow', text: 'This week' }), h('div', { class: 'weekdots' }, ...days), h('div', { class: 'small muted', text: `${streakOf(k)} day streak · ${today} answers today` })),
       h('div', { class: 'card stack' }, h('div', { class: 'eyebrow', text: `Week ${wk} of 26` }), tl,
@@ -1731,7 +1737,7 @@ function screenPath() {
         h('div', { class: 'disc' }, h('span', { lang: 'ar', text: glyph })),
         h('div', { class: 'stars', html: done ? STAR(stars >= 1) + STAR(stars >= 2) + STAR(stars >= 3) : '' }),
         h('div', { class: 'lbl', text: l.title }));
-      if (open && !done && !S().unlockAll || (S().unlockAll && l === nextLesson(k))) { const here = h('div', { style: { alignSelf: 'center', transform: `translateX(${offsets[(i + ui * 3) % offsets.length] + 95}px)`, marginTop: '-118px', marginBottom: '30px', pointerEvents: 'none' } }, nuri('sm', 'cheer')); trail.append(node, here); }
+      if (open && !done && !S().unlockAll || (S().unlockAll && l === nextLesson(k))) { node.append(h('span', { class: 'here' + (offsets[(i + ui * 3) % offsets.length] > 0 ? ' left' : '') }, nuri('sm', 'cheer'))); trail.append(node); }
       else trail.append(node);
     });
     unit.append(trail); wrap.append(unit);
@@ -1775,7 +1781,7 @@ function teachCards(l) {
 function startLesson(l) {
   if ((l.kind === 'al' || l.kind === 'surah' || X_KINDS.has(l.kind)) && !window.QDATA) return needsQuran(() => startLesson(l));
   const run = { kind: 'lesson', lesson: l, phase: 'teach', ti: 0, cards: teachCards(l), qs: buildQuestions(l), qi: 0, right: 0, total: 0, combo: 0, missed: [] };
-  run.draw = () => drawRun(run); activeRun = run; render();
+  startRun(run);
   preloadWords(run.qs.map(q => q.word).filter(Boolean));
 }
 function startReview() {
@@ -1783,9 +1789,9 @@ function startReview() {
   const k = kid(); const keys = dueItems(k, 12); const qs = keys.map(reviewQuestion).filter(Boolean);
   if (!qs.length) return toast('Nothing to review right now');
   const run = { kind: 'review', lesson: { id: 'review', title: 'Quick review', pass: 0 }, phase: 'quiz', cards: [], qs, qi: 0, right: 0, total: 0, combo: 0, missed: [] };
-  run.draw = () => drawRun(run); activeRun = run; render();
+  startRun(run);
 }
-function exitRun() { activeRun = null; render(); }
+function exitRun() { lastRun = null; go(tab); }
 
 function drawRun(run) {
   const v = view(); v.innerHTML = '';
@@ -2072,7 +2078,7 @@ function screenQuran() {
   wrap.append(
     h('div', { class: 'row', style: { justifyContent: 'space-between' } }, h('h1', { style: { fontSize: '24px', fontWeight: 800 }, text: 'Read the Quran' }), segMode),
     nav,
-    h('div', { class: 'card readmeter' }, nuri('sm', pct > 50 ? 'cheer' : 'happy'), h('div', { style: { flex: 1, minWidth: 0 } }, h('div', { class: 'small', html: `<b>${k.name} can already read ${pct}% of these words.</b>` }), h('div', { class: 'bar', style: { marginTop: '6px' } }, h('i', { style: { width: pct + '%', background: 'var(--good)' } }))), h('label', { class: 'row small', style: { gap: '8px' } }, readBtn, 'Highlight them')),
+    h('div', { class: 'card readmeter' }, nuri('sm', pct > 50 ? 'cheer' : 'happy'), h('div', { style: { flex: '1 1 190px', minWidth: 0 } }, h('div', { class: 'small', html: `<b>${k.name} can already read ${pct}% of these words.</b>` }), h('div', { class: 'bar', style: { marginTop: '6px' } }, h('i', { style: { width: pct + '%', background: 'var(--good)' } }))), h('label', { class: 'row small', style: { gap: '8px' } }, readBtn, 'Highlight them')),
     h('div', { class: 'row' }, followBtn, h('button', { class: 'btn', type: 'button', onclick: () => startChallenge() }, 'Word Challenge'), h('span', { class: 'small muted', style: { flex: '1 1 220px' }, text: audioNote })),
     followStatus,
     h('details', { class: 'card stack', style: { padding: '10px 14px', gap: '8px' }, open: S().optsOpen ? true : null, ontoggle: e => { S().optsOpen = e.currentTarget.open; Store.save(); } }, h('summary', { style: { fontWeight: 700, cursor: 'pointer' }, text: 'Repeat and tajwid colours' }),
@@ -2189,7 +2195,7 @@ function buildChallenge() {
   return qs;
 }
 function startChallenge() {
-  activeRun = null; tab = 'challenge'; render(); view().scrollTop = 0;
+  go('challenge');
 }
 function screenChallenge() {
   const k = kid(); const best = (k.challenge || {});
@@ -2210,7 +2216,7 @@ function screenChallenge() {
     h('button', { class: 'btn big wide', type: 'button', onclick: () => {
       const qs = buildChallenge(); if (!qs.length) return toast('No words matched. Try another choice.');
       const run = { kind: 'challenge', lesson: { id: 'challenge', title: 'Word Challenge' }, phase: 'quiz', cards: [], qs, qi: 0, right: 0, total: 0, combo: 0, missed: [], bestKey };
-      run.draw = () => drawRun(run); activeRun = run; render(); if (Challenge.note) toast(Challenge.note);
+      startRun(run); if (Challenge.note) toast(Challenge.note);
       preloadWords(qs.map(q => q.word).filter(Boolean));
     } }, 'Start challenge'));
 }
@@ -2319,7 +2325,7 @@ function screenParents() {
 $('#tabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (!b) return; Sfx.play('tap'); if (b.dataset.tab !== 'parents') parentOpen = false; go(b.dataset.tab); });
 $('#kidchip').addEventListener('click', () => { if (Store.data.kids.length > 1) { const i = Store.data.kids.findIndex(k => k.id === Store.data.active); Store.data.active = Store.data.kids[(i + 1) % Store.data.kids.length].id; Store.save(); toast(`Hello, ${kid().name}!`); render(); } else go(kid() ? 'home' : 'home'); });
 Store.init();
-render();
+go('home');
 Store.connect();
 setTimeout(() => ensureQuran().catch(() => {}), 1500);
 
@@ -2530,7 +2536,7 @@ function startPlacement() {
   if (!window.QDATA) return needsQuran(startPlacement);
   const units = CURR.UNITS.filter(u => !u.stage);
   const run = { kind: 'placement', lesson: { id: 'placement', title: 'Quick check' }, phase: 'quiz', cards: [], qi: 0, right: 0, total: 0, combo: 0, missed: [], units, ui: 0, placed: 0 };
-  run.qs = placementQs(units[0]); run.draw = () => drawRun(run); activeRun = run; render();
+  run.qs = placementQs(units[0]); startRun(run);
 }
 function placementQs(u) {
   const ls = CURR.LESSONS.filter(l => l.unit === u.id && l.kind !== 'surah');
@@ -2550,4 +2556,5 @@ function placementStep(run) {
   setTimeout(() => { confetti(); Sfx.play('win'); }, 200);
 }
 </script>
+<script src="kids.js"></script>
 </body></html>

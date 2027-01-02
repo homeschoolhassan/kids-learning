@@ -1,0 +1,449 @@
+== g4-habitats | 4 | Science | Living things | Habitats
+Under one rotten log at the back of the schoolyard, Mirela counted eleven kinds of living things. There were beetles, a spider with an egg sac, a salamander, something with a great many legs, and a mushroom shaped like an ear. She lowered the log as gently as if she were shutting a door.
+
+A habitat is the place where a plant or an animal lives. It can be as large as an ocean or as small as a log. To be a good home, it must give a living thing four things, which are food, water, shelter and space. If one of them is missing, the creature has to move, or it will die.
+
+Different creatures need different habitats. A cactus would rot in a swamp. A frog would dry up in a desert. A mountain goat can stand on a ledge no wider than your hand, but it would be a poor swimmer in a lake.
+
+Everything that lives in a habitat, together with the things that are not alive, makes up an ecosystem. The living parts are called biotic. They include plants, animals, mushrooms and tiny bacteria. The parts that are not alive are called abiotic. They include sunlight, water, soil, air and temperature. They all affect one another. If a tree falls, more light gets in, and new plants spring up. Then the animals that eat those plants arrive.
+
+A group of the same kind of creature in one place is a population. All of the populations that share a habitat make a community, just as the families on your street do.
+
+No habitat stays the same for ever. Ponds fill with mud and turn into meadows. Fires clear old forests and let in new seedlings. People change habitats as well, and often faster than living things can keep up. When we drain a marsh or cut a forest, we take away somebody's food, water, shelter and space all at once.
+
+The next week, a crew came to tidy the schoolyard. They had a truck for the dead wood. Mirela stood in front of the log with her arms out.
+
+"It is only a rotten log," said the driver. "It is an apartment building," said Mirela. "Do you want to meet the people on the ground floor?"
+* habitat = the place where a plant or animal lives
+* shelter = a place that keeps you safe from weather and danger
+* ecosystem = all of the living and non-living things in a place
+* population = all of the same kind of creature in one place
+* community = all of the living things that share a place
+* temperature = how hot or cold something is
+* creature = a living thing
+? What four things must a habitat give? | Food, water, shelter and space | Sun, sand, salt and shade | Air, trees, rocks and snow | If one is missing, a creature has to move or die.
+? Which of these is an abiotic part of an ecosystem? | Sunlight | A mushroom | A beetle | It is not alive.
+? What is a population? | One kind of creature in one place | Every creature in a forest | A place with no animals | All of the salamanders in a wood are one.
+? What may happen when a tree falls in a forest? | More light gets in, and new plants grow | The forest stops being a habitat at all | All of the animals leave for good | Then animals that eat those plants arrive.
+? Why did Mirela call the log an apartment building? | Many creatures lived in it | It was very tall | People had built it | She had counted eleven kinds.
+& Find a tiny habitat near your home. What lives there, and what does it need? | A crack in the sidewalk. There are ants and a dandelion. They need rain, crumbs, and people who watch where they step.
+
+== g4-food-chains | 4 | Science | Living things | Food chains
+A grasshopper ate some grass. A frog ate the grasshopper. A snake ate the frog. A hawk ate the snake. It was an ordinary Tuesday, and nobody in the meadow was surprised, except for the frog.
+
+A food chain shows how energy passes from one living thing to the next. It nearly always starts with the sun. Plants use sunlight to make their own food. When an animal eats the plant, some of that energy moves into the animal. When another animal eats that one, the energy moves again.
+
+We draw it with arrows. Grass, grasshopper, frog, snake, hawk. An arrow means "gives energy to", so it points from the food to the eater. Many people draw it backwards. Remember that the arrow goes into the mouth!
+
+Each animal has a job. A herbivore eats only plants, and a carnivore eats other animals. An omnivore, such as a bear, a raccoon or a person who likes both salad and fish, eats both. An animal that hunts is called a predator, and the one that it hunts is its prey. The hawk, which nothing else in the meadow hunts, is the top predator.
+
+At each step, a lot of energy is lost. The grasshopper uses most of what it gets just to jump, chew and stay alive. Only about a tenth is passed on. That is why there are thousands of grasshoppers in a meadow, but only one or two hawks. If you drew it as a shape, it would be a pyramid, with the plants at the wide bottom.
+
+In real life, few animals eat just one thing. The frog also eats flies. The hawk also eats mice. When you join all of the chains in a place, you get a food web, and it looks like a tangle of string.
+
+If you pull one string, the rest of them shake. Suppose that a disease killed most of the frogs. The grasshoppers would multiply and strip the grass. The snakes would go hungry. In time, the hawk would feel it, although it had never eaten a frog in its life.
+
+High over the meadow, the hawk turned in a slow circle. Far below, something small and green was eating a leaf in the sun.
+
+"Lunch," thought the frog's cousin. "Lunch," thought the snake. "Lunch," thought the hawk.
+* energy = the power to live, move and grow
+* herbivore = an animal that eats only plants
+* carnivore = an animal that eats other animals
+* omnivore = an animal that eats both plants and animals
+* predator = an animal that hunts other animals
+* prey = an animal that is hunted for food
+* pyramid = a shape with a wide bottom and a point on top
+? Where does the energy in most food chains begin? | The sun | The soil | The hawk | Plants use sunlight to make food.
+? What does an arrow in a food chain mean? | Gives energy to | Runs away from | Is bigger than | It points from the food to the eater.
+? What is a bear that eats berries and fish? | An omnivore | A herbivore | A producer | It eats both plants and animals.
+? Why are there fewer hawks than grasshoppers? | Little energy is passed on at each step | Hawks do not like to live in meadows | Grasshoppers hide from the hawks | Only about a tenth is passed on.
+? What might happen first if most of the frogs died? | There would be more grasshoppers | There would be more snakes | The sun would be weaker | Nothing much would be left to eat them.
+& Draw a food chain that ends with you. How many steps does it have? | Sun, grass, cow, cheese, me. The cow does most of the work.
+
+== g4-producers | 4 | Science | Living things | Producers, consumers and decomposers
+Imagine a play in which some of the actors make all of the food, and some do nothing but eat it. The last ones clean up everything at the end, including the actors. That play has been running in every forest on Earth for hundreds of millions of years.
+
+The first group is the producers. These are green plants and algae. They make their own food by a process called photosynthesis. They take in sunlight, water, and a gas called carbon dioxide, and they turn them into sugar. As they do so, they give off oxygen. Everything else depends on them. Without producers, the play would close on the first night.
+
+The second group is the consumers. "To consume" means to eat or use up. Every animal is one, from an ant to a whale, and so are you. A primary consumer eats plants. A rabbit is one. A secondary consumer eats the primary ones. A fox that eats a rabbit is one of those. A tertiary consumer is a step above that.
+
+Some consumers are scavengers. They eat animals that are already dead. Vultures, crows and some beetles do this job, and they stop diseases from spreading.
+
+The last group is the easiest to miss. They are the decomposers. Mushrooms, mould and bacteria break down dead plants, dead animals and droppings into tiny bits. Those bits go back into the soil as nutrients. New plants take them up by their roots, and it all begins again. Earthworms help by chewing dead leaves into small pieces.
+
+If there were no decomposers, the forest floor would be piled high with every leaf that had ever fallen. The soil would run out of goodness, and nothing new could grow.
+
+You can watch them at work. Leave a slice of bread in a sealed bag for a week or two. Do not open it! The furry green patches are mould, and it is having its dinner.
+
+In the woods behind his house, Samuel found a maple that had come down in a storm three years before. It had shelves of orange mushrooms all along its side. When he pushed his thumb into the wood, it was as soft as cake.
+
+In the middle of it, with its roots in the crumbs, stood a new maple. It was as tall as a pencil, and it had two leaves.
+* producers = living things that make their own food
+* consumers = living things that eat other living things
+* decomposers = living things that break down dead things
+* photosynthesis = how plants make food from sunlight
+* nutrients = things in food or soil that help living things to grow
+* scavengers = animals that eat dead animals
+* mould = a soft, furry growth on old food or damp things
+? What do producers do? | Make their own food | Eat other animals | Break down dead leaves | They are green plants and algae.
+? What do plants give off when they make food? | Oxygen | Sugar water | Soil | They take in carbon dioxide.
+? What is a fox that eats a rabbit? | A secondary consumer | A producer | A decomposer | The rabbit is the primary consumer.
+? Which of these is a decomposer? | A mushroom | A crow | A maple | Mould and bacteria are, too.
+? How did the fallen maple help the new one? | It turned into rich soil for its roots | It kept the snow and rain off it | It gave it seeds every spring | Decomposers had broken it down.
+& What have you thrown away today that could go in a compost bin? What would happen to it there? | An apple core and an egg box. In a few months, they would be soil, and I could grow a bean in them.
+
+== g4-forest-habitats | 4 | Science | Living things | Forest habitats
+From the air, the forest looked like a green rug. From the ground, Akua could see that it was a tower with four floors, and that there were different tenants on each of them.
+
+More than a third of Canada is covered with forest. There are several kinds. In the north lies the boreal forest, a huge band of spruce, fir and pine that goes from Yukon to Newfoundland. On the west coast is the temperate rain forest, where giant cedars drip all year. Around the Great Lakes, there are forests of maple, beech and oak that turn red and gold in the fall.
+
+The top floor is called the canopy. It is made of the crowns of the tallest trees, and it catches most of the sunlight. Hawks, squirrels and many insects live there. Under it is the understory, with younger, smaller trees that are waiting for their chance. Next is the shrub layer, with its berries and its nesting birds. At the bottom is the forest floor. It is dim and damp, and it is covered with ferns, moss, fallen leaves and logs. Bears, salamanders, beetles and mushrooms are at home there.
+
+Trees do more than stand about. Their roots hold the soil in place, so that it does not wash into the rivers. Their leaves clean the air and store carbon. They give shade, and they slow down the rain. Under the soil, thin threads of fungus link their roots together, and food and water can pass along them.
+
+Animals help the forest in return. A squirrel buries nuts and forgets where some of them are, and those may grow into oaks. Birds drop seeds. A woodpecker drills a hole to nest in, and when it moves out, an owl or a flying squirrel moves in.
+
+Fire is not always an enemy. The cones of the jack pine are sealed shut with resin, and it takes great heat to open them. After a fire, the seeds fall onto clear, sunny ground.
+
+Akua sat down on the ground floor. It smelled like tea. Something tapped, high above her. A flake of bark came down, turning over and over, past the understory and past the shrubs.
+
+It landed on her knee. "Sorry!" she imagined someone shouting from the top.
+* canopy = the top layer of a forest
+* boreal = having to do with northern forests
+* understory = the layer of smaller trees under the tall ones
+* fungus = a living thing such as a mushroom or mould
+* resin = a sticky liquid from some trees
+* shrub = a low bush
+* cedars = tall trees with wood that smells sweet
+? What is the top layer of a forest called? | The canopy | The understory | The shrub layer | It catches most of the sunlight.
+? Which forest covers a huge band of northern Canada? | The boreal forest | The rain forest | The maple forest | It has spruce, fir and pine.
+? How do roots help the soil? | They hold it in place | They make it warmer | They eat the stones | It does not wash into the rivers.
+? How can a squirrel plant a tree? | It forgets where it buried a nut | It waters the seeds | It digs up small trees | Those nuts may grow into oaks.
+? Why does the jack pine need fire? | Heat opens its cones | Fire keeps it warm | It likes the smoke | Then the seeds fall onto sunny ground.
+& If you lived in a forest, which floor would you choose? Who would your neighbours be? | I would choose the canopy. I would have a hawk on one side and a squirrel on the other, and I would try not to take sides.
+
+== g4-wetlands | 4 | Science | Living things | Wetlands
+The man from the building company looked at the marsh through his car window. "It is just a wet field," he said. "We could drain it by Friday." Dr. Okafor, who was wearing rubber boots up to her hips, held out a jar of brown water to him. It was moving.
+
+A wetland is land that is covered or soaked with water for all or part of the year. Canada has about a quarter of all of the wetlands in the world.
+
+There are different kinds. A marsh has shallow water, with cattails and reeds. A swamp has trees or shrubs standing in the water. A bog is fed mostly by rain, and it is full of spongy moss. It is so sour that few plants can grow there, and some of those that do, such as the pitcher plant, trap insects for extra food! A fen is a bit like a bog, but water flows in from the ground.
+
+A wetland is one of the busiest habitats on Earth. Frogs and salamanders lay their eggs in it. Ducks, herons and turtles feed and nest there. Muskrats build houses out of cattails. Millions of birds stop to rest in wetlands when they fly north or south.
+
+It works hard for people, too. It acts as a sponge. When there is heavy rain, it soaks up the water and lets it out slowly, so that towns downstream do not flood. It is also a filter. Mud and plants catch dirt and harmful chemicals before they can get to a lake. Deep down, bogs store a great deal of carbon, which helps to slow climate change.
+
+Even so, many people have thought of wetlands as useless. In southern Ontario, about seven tenths of them have been drained or filled in since settlers came. Farms, roads and houses stand there now.
+
+People are trying to bring some of them back. They plug old drains, let the water in, and plant reeds. It is surprising how fast the frogs find out.
+
+Dr. Okafor unscrewed the lid, and she poured the jar back into the marsh. "Last spring, when the river rose," she said, "how deep was the water in your office?"
+
+The man thought about it. "There was not any," he said.
+
+"No," said Dr. Okafor. She patted a cattail. "You are welcome."
+* wetland = land that is covered or soaked with water
+* marsh = a wetland with reeds and shallow water
+* swamp = a wetland with trees or shrubs
+* bog = a wetland full of spongy moss
+* filter = something that catches dirt as water passes through
+* shallow = not deep
+* settlers = people who come to live in a new land
+? What is a wetland? | Land that is soaked with water | A very deep lake | A field that has just been cut | Marshes, swamps, bogs and fens are all wetlands.
+? What grows in a swamp but not in most marshes? | Trees | Reeds | Frogs | It has trees or shrubs in the water.
+? How does a wetland prevent floods? | It soaks up water and lets it out slowly | It sends the water back up to the sky | It turns all of the water into ice | It acts as a sponge.
+? Why do some bog plants trap insects? | For extra food | For company | To keep warm | A bog is a hard place to grow.
+? Why did Dr. Okafor say, "You are welcome"? | The marsh had kept his office dry | She had cleaned his office | He had thanked her for the jar | It soaked up the water when the river rose.
+& What would you say to someone who wanted to fill in a wetland? | I would say, "Before you do, please tell the frogs where to go, and please tell the river, too."
+
+== g4-tundra | 4 | Science | Living things | The tundra
+Late in July, the sun still does not set in the north of Baffin Island. At eleven at night, Joanasie was picking berries with his grandmother in bright yellow light. The whole land was the colour of a carpet, and it was humming. That was the mosquitoes.
+
+The tundra is the cold, treeless land of the far north. The word comes from a Sami or Finnish word for a treeless hill. For most of the year, it is frozen, dark and windy, and it can drop to 40 below zero or colder. It gets so little rain and snow that it is almost a desert.
+
+Why are there no trees? A little way down, the ground is always frozen. This layer is called permafrost, and in some places it is hundreds of metres thick. In summer, just the top thaws. Tree roots can't go down through ice. The water from the thaw can't drain away, either, so it lies in thousands of ponds, and the mosquitoes are delighted.
+
+The plants stay low to keep out of the wind. There are mosses, lichens, tiny willows that creep along the ground, and bright flowers. Some have fuzzy stems, like a sweater. The growing season may be only six to ten weeks long, so they have to hurry.
+
+Animals have their own ways to cope. The arctic fox has fur on the bottoms of its feet, and its coat turns white in winter. The musk ox has long, shaggy hair over thick, soft wool. When wolves come, the herd stands in a circle with the calves in the middle. Caribou walk hundreds of kilometres to find lichen, which they dig out from under the snow. The ptarmigan, a small bird, grows feathers on its toes like snowshoes.
+
+Many birds come only for the summer. The arctic tern flies all the way from the bottom of the Earth to nest there, and then it flies back.
+
+Inuit have lived on this land for thousands of years, and they know it better than anyone. They are among the first to see that it is changing. The permafrost is thawing, and the seasons do not come when they should.
+
+Joanasie's pail was full. So was his mouth. "When should we go to bed?" he asked.
+
+His grandmother looked at the sun. It was sitting on the edge of the hill, with no plans to go anywhere. "October," she said.
+* tundra = cold, flat land in the far north with no trees
+* permafrost = ground that stays frozen all year
+* lichens = flat, slow-growing living things found on rocks and trees
+* caribou = large deer that live in the north
+* mosquitoes = small flying insects that bite
+* treeless = with no trees
+* season = a part of the year
+? Why do trees not grow on the tundra? | Their roots can't go down through frozen ground | Caribou eat all of the young trees | There is no sun there in the summer | The frozen layer is called permafrost.
+? Why are there so many ponds in the summer? | The melted water can't drain away | It rains every day in July | People dig them for the birds | There is ice under the soil.
+? How does a ptarmigan walk on snow? | It has feathers on its toes | It has very long legs | It hops on one foot | They work like snowshoes.
+? What do musk oxen do when wolves come? | Stand in a circle around the calves | Run off in every direction | Dig a hole in the snow | The calves are in the middle.
+? What did Joanasie's grandmother mean by "October"? | The sun would not set for a long time | They would pick berries until the fall | She had forgotten what day it was | It was a joke about the bright nights.
+& Which animal's way of living in the cold would you like to borrow? | I would like the fox's furry feet, so that I could go out for the mail with no boots on.
+
+== g4-desert-night | 4 | Science | Living things | The desert at night
+All day, nothing moved. The sand was so hot that it could burn a bare foot. A traveller looking over the Sonoran Desert would have said that nobody lived there. Then the sun went down behind the cactuses, and somebody turned over in bed.
+
+Many desert animals are nocturnal. That means that they sleep through the day and come out at night. It is a smart way to deal with heat. A burrow that is only half a metre down can be thirty degrees cooler than the sand on top of it. In there, the air is a little damp as well, so the animals lose less water.
+
+When it gets dark, the desert cools quickly. There are few clouds to hold in the heat, and dry air can't keep it. A day of 40 degrees may be followed by a night that is close to freezing.
+
+Then the night shift begins. The kangaroo rat hops out to look for seeds. It may never take a drink in its whole life, since it gets water from its food. The kit fox follows it with ears that are nearly as long as its face. The ears help it to hear a beetle walking on sand, and in the day they help it to lose heat. An elf owl, which is no bigger than a sparrow, looks out of a hole in a cactus. Scorpions hunt by feeling tiny shakes in the ground. Under purple light, they glow blue-green, and no one is quite sure why.
+
+There are flowers that wake up, too. The saguaro cactus opens its big white blooms after sunset. Bats come to drink the nectar, and they carry pollen on their furry faces from one plant to the next.
+
+What about the ones that hunt in the dark without good eyes? A rattlesnake has small pits near its nose that can sense the warmth of a mouse. To the snake, the mouse shines like a lamp.
+
+Not everyone works at night. Lizards like the sun, but even they hide at noon.
+
+Just before dawn, the last bat went home. The fox yawned and backed into its hole. A line of tiny footprints ran across the sand, and then it stopped, where something with wings had come down.
+
+The sun rose. A traveller stopped and looked around. "Nobody lives here," he said.
+* desert = a very dry place
+* nocturnal = active at night
+* burrow = a hole that an animal digs to live in
+* nectar = the sweet liquid in flowers
+* pollen = yellow dust made by plants
+* scorpions = small animals with claws and a sting in the tail
+* freezing = cold enough for water to turn into ice
+? What does nocturnal mean? | Active at night | Living in sand | Able to fly | Many desert animals sleep all day.
+? Why does the desert cool so quickly at night? | There are few clouds to hold in the heat | The cactuses soak up all of the heat | It nearly always rains there after dark | Dry air can't keep it.
+? How does a kangaroo rat get water? | From its food | From a river | From the rain | It may never take a drink.
+? What do bats do for the saguaro cactus? | Carry its pollen | Eat its roots | Dig holes in it | They come to drink the nectar.
+? How can a rattlesnake find a mouse in the dark? | It senses its warmth | It has very long ears | It glows blue-green | There are small pits near its nose.
+& What happened to the animal that made the last footprints? How do you know? | An owl got it. The prints stop, and there are no others, so something came from above.
+
+== g4-adaptations | 4 | Science | Living things | Adaptations
+If you were asked to invent an animal, you might not dare to suggest the star-nosed mole. It has twenty-two pink feelers around its nose, like a flower made of fingers. It can touch, test and eat a worm in less than a quarter of a second. It lives in wet soil in eastern Canada, and it has never cared what it looks like.
+
+An adaptation is something about a living thing that helps it to survive where it lives. There are two main kinds.
+
+A structural adaptation is a part of the body. The mole's nose is one. A duck has webbed feet for paddling. A heron has long legs for wading. A cactus has thin spines instead of wide leaves, so it loses less water. A polar bear has black skin under its pale fur, and a thick layer of fat to keep it warm. Teeth are a good clue as well. Sharp ones are for tearing meat, and flat ones are for grinding plants.
+
+A behavioural adaptation is something that a creature does. Geese fly south. Bears sleep through the winter. Penguins huddle, and they take turns to stand on the outside. A killdeer, which is a bird that nests on the ground, will pretend to have a broken wing to lead a fox away from its eggs.
+
+Hiding is a popular trick. Camouflage helps an animal to match its background. A moth can look like bark, and a snowshoe hare turns white in winter. Others do just the opposite. Bright colours can say, "Do not eat me, for I am poisonous." A few harmless animals cheat by copying those colours. That is known as mimicry.
+
+An animal does not choose its adaptations, and it can't grow them because it wants to. They build up over a very long time. In each family, no two are quite alike. The ones whose small differences help them are more likely to live and have young, and they pass those differences on. After thousands of generations, the whole kind may have changed.
+
+That is why quick changes are so dangerous. A hare that turns white in November is hard to see, unless the snow is late.
+
+At the edge of a bare brown field sat something small and bright. It was perfectly still. It believed that no one could see it at all.
+
+Above it, very slowly, a hawk began to turn.
+* adaptation = something that helps a living thing to survive where it lives
+* survive = to stay alive
+* camouflage = colours or shapes that help an animal to hide
+* behavioural = having to do with what a creature does
+* structural = having to do with the parts of a body
+* mimicry = copying the look of another creature
+* generations = steps in a family from parents to children
+? What is an adaptation? | Something that helps a creature to survive | A place where an animal sleeps | A kind of food that moles like | A mole's nose is a good one.
+? Which is a behavioural adaptation? | Flying south | Webbed feet | Sharp teeth | It is something that a creature does.
+? Why does a killdeer pretend to have a broken wing? | To lead a fox away from its eggs | To get food from its mother | To rest on the ground | It nests on the ground.
+? Can an animal grow an adaptation because it wants to? | No | Yes | Only if it is young | They build up over many generations.
+? What was the hare's problem? | It was white, and there was no snow | It was brown, and there was a lot of snow | It had forgotten where it lived | It was easy for the hawk to see.
+& Invent an animal for life in your school. What adaptations would it have? | It would have ears that shut for the bell, a tail to hold its lunch, and feet that find lost mitts.
+
+== g4-species-risk | 4 | Science | Living things | Species at risk
+In 1941, there were only about twenty whooping cranes left in the whole world. You could have put them all on one tennis court. They are the tallest birds in North America, they mate for life, and they dance.
+
+A species is one kind of living thing, whose members can have young together. When there are so few that it might die out, we call it a species at risk. In Canada, a group of scientists and Indigenous knowledge holders meets to decide how much danger each one is in. "Special concern" is a warning. "Threatened" is worse. "Endangered" means that it could soon be gone. When a species is no longer found in Canada, but still lives somewhere else, it is "extirpated". When there are none left on Earth, it is extinct, and that is for ever.
+
+What puts them at risk? The largest cause is loss of habitat. When we drain, cut, plough or build, animals lose their homes. Others are hunted or fished too much. Pollution harms many more. Some are pushed out by invasive species, which are brought in from other places and have no natural enemies here. And the climate is changing faster than some can bear.
+
+In Canada, more than eight hundred species are on the list. They include the burrowing owl, the spotted turtle, the southern resident orca and the American ginseng plant. There are small, plain butterflies, too, that hardly anyone would miss, except for the flowers.
+
+Does it matter? Each species is a thread in the web. If you take out one, others may fall. Many of our medicines first came from wild plants as well. And some people would say that a crane does not have to be useful. It is enough that it is a crane.
+
+The good news is that we can help. People protected the cranes' nesting grounds in Wood Buffalo National Park. They stopped the hunting. They raised chicks by hand, wearing crane costumes, so that the chicks would not get too fond of humans. Some birds were even taught to follow a tiny plane, to learn the way south.
+
+There are now more than eight hundred whooping cranes.
+
+One spring evening, in a marsh where there had been none for a hundred years, two of them landed. They looked at each other. They bowed.
+* species = one kind of living thing
+* endangered = in danger of dying out
+* extinct = gone from the Earth for ever
+* invasive = coming from another place and doing harm
+* pollution = harmful things in the air, water or soil
+* protected = kept safe
+* climate = the weather that a place has over many years
+? What does extinct mean? | There are none left on Earth | There are only a few left | It lives in just one park | It is for ever.
+? What is the largest cause of species being at risk? | Loss of habitat | Cold winters | Too many birds | Animals lose their homes.
+? What is an invasive species? | One that comes from somewhere else and does harm | One that is very small and hard to find | One that sleeps through the winter | It has no natural enemies here.
+? Why did people wear crane costumes? | So that chicks would not get used to humans | So that they would be warm in the marsh | So that they could learn to dance | They raised the chicks by hand.
+? About how many whooping cranes were left in 1941? | Twenty | Eight hundred | Two | There are more than eight hundred now.
+& Find out about a species at risk near you. What does it need? | The monarch butterfly needs milkweed for its eggs. We could let some grow by the fence, even though my uncle calls it a weed.
+
+== g4-city-life | 4 | Science | Living things | Life in a city
+At two in the morning, there was a crash behind the bakery. The baker looked out. The lid of the green bin was on the ground, and a raccoon was sitting on the edge with a croissant in its hand. The raccoon looked at the baker. The baker, for some reason, said, "Good morning."
+
+We may think of a city as a place that is just for people. But it is a habitat, too. It has food, water, shelter and space, and plenty of creatures have moved in.
+
+Raccoons do very well. They have clever front paws that can open doors, jars and nearly any bin. Toronto once spent millions of dollars on new ones with special locks, and people have sent in videos of raccoons that worked them out. Squirrels, skunks, rats and coyotes live among us as well.
+
+Pigeons once nested on sea cliffs. To a pigeon, a tall building with a ledge is a cliff with better food. The peregrine falcon thinks so, too. It nests on skyscrapers, and it hunts the pigeons. It is the fastest animal on Earth, and it can dive at more than 300 kilometres an hour.
+
+Plants find a way in. Dandelions push up through the sidewalk. Trees of heaven grow in alleys. Moss likes the north side of an old wall. A single street tree can hold dozens of kinds of insects.
+
+City life has its dangers. There are cars, of course. Bright lights confuse birds that travel at night, and glass windows look like sky to them. In Canada, windows may kill 25 million birds or more each year. Dots or lines on the glass can help. Salt from the roads hurts plants and streams.
+
+The city changes the animals, as well as the other way around. City birds often sing at a higher pitch, so that they can be heard over the traffic. City raccoons may be better at puzzles than their cousins in the country.
+
+We can make room for them. Green roofs, pollinator gardens, ponds and strips of trees that link one park to the next all help. So does keeping the lid on the garbage, for animals that depend on us for food may get sick or bold.
+
+The next night, the baker put a brick on top of the bin. At two in the morning, there was a crash.
+
+The croissants were gone. The brick had been put neatly to one side.
+* habitat = the place where a plant or animal lives
+* pigeons = grey birds that often live in cities
+* skyscrapers = very tall buildings
+* confuse = to make it hard for someone to understand
+* traffic = the cars and trucks moving on a road
+* raccoons = grey animals with a black mask and ringed tail
+* pollinator = an animal that carries pollen from flower to flower
+? Why is a tall building a good home for a pigeon? | It is like a sea cliff | It is very quiet | It has warm beds | Pigeons once nested on cliffs.
+? What is the fastest animal on Earth when it dives? | The peregrine falcon | The raccoon | The coyote | It can go more than 300 kilometres an hour.
+? Why do birds fly into windows? | The glass looks like sky | They want to come in | They are too tired | Dots on the glass can help.
+? How have some city birds changed? | They sing at a higher pitch | They have stopped flying | They have turned grey | They need to be heard over the traffic.
+? What does the brick at the end tell us about raccoons? | They are clever with their paws | They are afraid of bricks | They like to eat bricks | It had been put neatly to one side.
+& What wild creature lives closest to you? How does it use the city? | A spider lives in our mailbox. She gets the flies, and we get the letters.
+
+== g4-habitat-change | 4 | Science | Living things | When a habitat changes
+In May of 1980, Mount St. Helens blew up. The side of the mountain fell away, and hot ash covered everything. Trees that were taller than ten-storey buildings lay flat, like combed hair. Scientists who flew over it said that it looked like the moon. They thought that it might be dead for a very long time.
+
+Then one of them landed, and saw a flower.
+
+Habitats are always changing. Some changes are sudden, such as a flood, a fire or a volcano. Others are so slow that you could miss them, such as a pond that fills up with mud. When a place changes, each living thing has three choices. It can move. It can adapt, which means that it finds a way to live with the change. Or it can die.
+
+Nature is good at starting again. The purple lupine was one of the first plants to grow on the ash. It can make its own fertilizer, with the help of tiny bacteria in its roots. When it died, it left a bit of soil behind. Other seeds blew in and took hold. Gophers, which had been safe in their tunnels, dug up good earth from below. Insects came for the plants, birds for the insects, and elk for the grass. When one set of living things makes the way ready for the next, it is called succession.
+
+People cause changes, too. We build a dam, and a valley becomes a lake. That is good for some ducks and fish, but bad for the moose who lived there. We cut a road through a forest, and a turtle can no longer get to the place where she lays her eggs.
+
+The trouble with many human changes is that they are fast, and they do not stop. A forest can grow back after a fire, but not under a parking lot.
+
+We can plan with care. In Banff, there are bridges over the highway that are covered with grass and trees. They are not for people. Bears, elk and wolves use them, and there are far fewer crashes now. Some mothers have been seen teaching their cubs the way.
+
+On the grey slopes of Mount St. Helens, there are now forests of young alder. A stream runs through one of them. If you put your hand in the ground there, you will find soil on top, and under it, the ash.
+
+"I was here," says the ash. "So was I," says the flower.
+* sudden = happening quickly, with no warning
+* succession = the way one set of living things makes way for the next
+* fertilizer = something that helps plants to grow
+* adapt = to change so that you can live in a new way
+* highway = a wide, fast road
+* valley = low land between hills
+* volcano = a mountain that can throw out hot rock and ash
+? What was one of the first plants to grow back? | The purple lupine | The spruce tree | The cactus | It can make its own fertilizer.
+? What three things can a creature do when its habitat changes? | Move, adapt or die | Sleep, eat or hide | Build, dig or fly | To adapt is to find a way to live with it.
+? What is succession? | One set of living things makes the way for the next | One animal wins a fight with another | A sudden change that destroys a forest | The lupine left soil for other seeds.
+? How did the gophers survive? | They were in their tunnels | They ran down the hill | They climbed the trees | Then they dug up good earth.
+? What are the grassy bridges in Banff for? | Animals | Trains | Skiers | Bears, elk and wolves use them to cross.
+& How has a place that you know changed? Who was that good for, and who was it bad for? | They put up a new shop on the empty lot. It is good for people who need milk, and bad for the crickets and for us, since we had a fort there.
+
+== g4-beavers | 4 | Science | Living things | Beavers build a habitat
+Something was wrong with the stream. For years, it had run quickly under the road and off through the field. Now it was as wide as a skating rink, and there was a heron standing in it. "Who gave them permission?" asked the farmer. Nobody had. It was beavers.
+
+Few animals change the land as much as the beaver does. It is the largest rodent in North America, and it can weigh as much as an eight-year-old child, or more. It has orange front teeth that never stop growing. The orange comes from iron, and it makes them very hard. A beaver can cut down a small tree in a few minutes.
+
+Why does it build? A beaver is slow and clumsy on land, and wolves know it. In the water, it is quick and safe. So it makes a pond. It lays branches and logs across a stream, and it packs them with mud and stones. The water backs up behind the dam. The longest dam that anyone knows of is in northern Alberta. It is about 850 metres long, and it was found by a man looking at pictures from space.
+
+In the pond, it builds a lodge, which is a big heap of sticks with a dry room inside. The doors are under the water. In the fall, the family sticks fresh branches in the mud at the bottom. In winter, when the pond has a lid of ice, they can swim out to their underwater fridge.
+
+The beaver builds for itself, but others move in. Frogs, fish, ducks, dragonflies, moose and otters all use the pond. Scientists call the beaver a keystone species. A keystone is the stone at the top of an arch, and if you take it out, the arch falls down.
+
+Beaver ponds hold back floods, and they store water for dry years. They can even stop a forest fire. When the beavers leave, the dam breaks, the pond drains, and a rich green meadow grows.
+
+They were once hunted for their fur until they were nearly gone. Now there are millions of them. That is not always easy for people with basements.
+
+The farmer put a pipe through the dam to keep the water off the road. In the morning, the pipe was stuffed with mud. He tried again with a cage around the end, and it worked.
+
+He stood and looked at the pond. The heron had brought a friend.
+* beaver = a large, furry animal that cuts down trees and builds dams
+* dam = a wall that holds back water
+* lodge = the home of a beaver
+* rodent = an animal with front teeth that keep growing
+* keystone = the most important stone in an arch
+* permission = when someone says that you may do something
+* clumsy = moving in an awkward way
+? Why does a beaver build a dam? | To make a pond where it is safe | To catch fish for its family | To keep other animals out | It is slow on land but quick in the water.
+? Why are a beaver's teeth orange? | There is iron in them | It eats carrots | They are dirty | It makes them very hard.
+? Where are the doors of a lodge? | Under the water | On the roof | In a tree | It helps to keep the family safe.
+? What is a keystone species? | One that many others depend on | One that lives under a bridge | One that eats only stones | If you take it out, the arch falls down.
+? How did the farmer solve his problem? | With a pipe that had a cage on it | By hunting all of the beavers | By moving the road | They had stuffed the first one with mud.
+& If you could change your yard or street to suit yourself, as a beaver does, what would you build? | I would flood the road with a bit of water each January, so that we could all skate to school.
+
+== g4-owls | 4 | Science | Living things | Owls hunt at night
+The vole did not hear a thing. That is really the whole story, from the vole's side.
+
+From the owl's side, there is a good deal more to tell. It had been sitting on a branch, forty metres away, in the dark, and it was listening. Under the snow, something had taken three steps.
+
+Most owls hunt at night, and nearly every part of an owl is built for it. Start with the ears. They are holes at the sides of its head, hidden under the feathers. In many owls, one is higher than the other. A sound gets to one ear a tiny bit before the other, and it is a little louder in one. From that, the owl can tell not just whether the mouse is to the left or the right, but how far down it is. The flat, round face is like a dish that catches sound.
+
+The eyes are huge. If yours were as big for your size, they would be like oranges! They let in a lot of light. But they are fixed, and they can't roll as yours can. So the owl has to turn its whole head. It can go about three quarters of the way around, since it has twice as many bones in its neck as you have.
+
+Then there are the wings. When most birds fly, you can hear the air rush over their feathers. An owl's feathers have a soft fringe at the edge that breaks up the air, and the top is like velvet. A great horned owl can pass right over your head without a sound.
+
+It takes its prey with its feet, which have four sharp talons. It often swallows a mouse whole. Later, it coughs up a neat, dry pellet of fur and bones. Scientists pull pellets apart to find out what the owl has been eating. You can do it, too, in some science classes, and it is far more fun than it sounds.
+
+There are sixteen or so kinds of owls that live in Canada. The snowy owl often hunts by day, since in the Arctic summer there is no night. The tiny saw-whet owl could sit in a coffee cup.
+
+Farmers like owls. One family of barn owls may eat a thousand mice in a season or more.
+
+The next night, a different vole was crossing under the snow. It took three steps. It stopped, with one foot in the air.
+
+It did not hear a thing. It decided to stay in.
+* prey = an animal that is hunted for food
+* talons = the sharp claws of a bird that hunts
+* pellet = a small, hard ball of something
+* feathers = the soft, light things that cover a bird
+* fringe = a soft or loose edge
+* listening = paying attention to sounds
+* velvet = a soft, thick cloth
+? Why does it help an owl to have one ear higher than the other? | It can tell just where a sound comes from | It can keep one ear warm in the snow | It can sleep and listen at once | It can even tell how far down the mouse is.
+? Why does an owl turn its whole head? | Its eyes can't move | Its neck is too stiff | It is dizzy | They are fixed in place.
+? What makes an owl's flight so quiet? | Soft edges on its feathers | Very small wings | It flies only in the snow | The fringe breaks up the air.
+? What is in an owl pellet? | Fur and bones | Seeds and nuts | Mud and feathers | It coughs up what it can't use.
+? Why does the snowy owl often hunt by day? | There is no night in the Arctic summer | It can't see at all in the dark | Mice are not awake at night | The sun does not set there.
+& Sit still for two minutes with your eyes shut. What can you hear, and where is it? | A fridge, behind me and to the left. A car, going away. My own stomach, very close.
+
+== g4-bison | 4 | Science | Living things | The return of the bison
+For more than a hundred years, there were no wild bison in Banff. Then, one winter's day in 2017, sixteen of them arrived by truck and helicopter, in shipping boxes with their names on the list. A gate was opened. A cow put out her nose, and she smelled the snow.
+
+She had never been there, but her people had.
+
+Once, there may have been thirty million or more plains bison on the grasslands of North America. A herd could take days to go by. The sound was like thunder. For First Nations such as the Blackfoot, the Cree and the Lakota, and for the Métis, the bison was food, clothing, tools, tents and stories. Hunters used every part, and they gave thanks.
+
+In the 1800s, newcomers came with guns and railways. They killed bison for their hides, for sport, and at times to starve the people who depended on them. By about 1890, there were only about a thousand left. It was one of the greatest losses of wildlife that the world has ever seen, and it left whole nations hungry.
+
+A few people saved some. In the early 1900s, Canada bought a herd from a rancher in Montana named Michel Pablo. His animals had come from a few calves that had been brought in by people of the Salish nation. Many of the bison that are alive today come from that herd.
+
+The bison is the largest land animal in North America. A bull can weigh as much as a small car, and yet it can run at more than 50 kilometres an hour. Its hump is pure muscle. In winter, it swings its huge head from side to side to plough away the snow.
+
+It looks after the land as well. It eats grass and leaves the flowers, so more kinds of plants can grow. It rolls in the dust and makes a shallow bowl, which fills with rain. Frogs lay their eggs there. Birds line their nests with its wool.
+
+Bison now live in several parks and on the lands of many First Nations. In 2014, nations on both sides of the border signed a treaty to help to bring them back.
+
+That first spring in Banff, the cows had ten calves. They were bright orange, like foxes.
+
+On a hill above the valley, an Elder sang to them. The herd lifted their heads, all at the same time.
+* bison = a very large, shaggy animal of the plains
+* grasslands = wide, open lands covered with grass
+* herd = a large group of animals
+* newcomers = people who have just come to a place
+* treaty = a promise between nations
+* hides = the skins of large animals
+* starve = to become very ill or die from hunger
+? Why did the bison nearly disappear? | People killed huge numbers of them | The grasslands were too cold for them | They moved to the mountains | It happened in the 1800s.
+? What did the bison give to First Nations of the plains? | Food, clothing, tools and tents | Only wool for their blankets | Rides across the rivers | They used every part.
+? What is in a bison's hump? | Muscle | Water | Fat and bone marrow | It helps it to swing its huge head.
+? How does a bison help frogs? | It makes bowls in the ground that fill with rain | It eats the insects that hurt them | It keeps them warm in the winter | It rolls in the dust.
+? How many calves were born that first spring in Banff? | Ten | Sixteen | One thousand | They were bright orange.
+& What do you think the bison thought when the gate was opened? | "It smells right. I do not know this hill, but I think that it knows me."

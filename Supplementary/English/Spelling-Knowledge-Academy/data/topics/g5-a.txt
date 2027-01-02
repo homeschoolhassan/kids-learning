@@ -1,0 +1,591 @@
+== g5-conflict | 5 | Language | Reading and listening | Conflict in stories
+Once upon a time, a girl wanted a sandwich. She made one, and she ate it. The end.
+
+It is a perfectly happy story, and nobody would ever ask to hear it twice. Now suppose that there is only one slice of bread left. Suppose that her brother wants it, too. Suppose that he has already licked it. At last we have something to read.
+
+What the second story has is conflict. In everyday life, the word means a fight or an argument. In a story, it means any struggle between what a character wants and what stands in the way. Without it, nothing has to change, and so nothing does.
+
+Writers often sort conflict into kinds. In a struggle of character against character, two people want different things. Think of a hero and a villain, or of two sisters and one bicycle. In character against nature, the trouble is a storm, a shark, a mountain or the cold. In character against society, somebody stands up to a rule, or to a whole town that thinks one thing while they think another. In character against self, the battle goes on inside. A boy finds a wallet. He needs the money, and he knows whose wallet it is. Nobody is chasing him, and yet he can't sleep.
+
+The first three are known as external conflicts, because they come from outside. The last is internal. The best stories tend to have both at once. A climber who is trapped by an avalanche is exciting. A climber who is trapped by an avalanche with the friend whom he has just betrayed is a book that you will finish under the covers.
+
+To find the conflict in what you are reading, ask two questions. What does this person want more than anything? What is stopping them? Then keep watching. A conflict usually grows before it is settled, and the way that a character deals with it shows you who they are. Anyone can be kind when there is plenty of bread.
+
+It does not always end with a winner. Some conflicts are solved, some are lost, and some are simply put down, like a heavy bag.
+
+In the kitchen, the girl looked at the licked slice, and then at her brother. She was hungry. She was also furious, and he was only four.
+
+She got out a knife. There was a terrible silence. Then she cut it in two, and gave him the licked half.
+* conflict = a struggle between what someone wants and what stands in the way
+* character = a person or creature in a story
+* external = coming from the outside
+* internal = happening on the inside
+* struggle = a hard fight or effort
+* villain = the bad person in a story
+* betrayed = was not loyal to someone who trusted you
+? What does conflict mean in a story? | A struggle between a want and an obstacle | A battle that is fought with swords | An ending in which someone wins | Something stands in the way.
+? A girl must cross a frozen lake in a blizzard. What kind of conflict is it? | Character against nature | Character against society | Character against self | The trouble is the weather.
+? Why is the boy with the wallet an example of internal conflict? | The battle is inside his own mind | He is being chased by its owner | He has hidden it inside his house | He needs the money, but he knows whose it is.
+? What can the way that a character handles conflict show? | What kind of person they are | How long the book will be | Who wrote the story | Anyone can be kind when it is easy.
+? How did the girl settle the conflict? | She shared, but she kept the clean half | She ate the whole slice before he woke | She gave up and let him have all of it | She gave him the licked half.
+& Take a story in which nothing goes wrong. Add one conflict. What is it? | A boy walks to school. A goose has decided that the path belongs to the goose.
+
+== g5-plot | 5 | Language | Reading and listening | Plot and rising action
+A roller coaster has a shape, and the people who build it have thought about that shape with great care. First you roll gently out of the station. Then comes the climb, click, click, click, and it goes on for longer than you would like. There is a moment at the top when you can see the whole park, and your own house, and regret everything. Then you drop.
+
+Stories are built in much the same way. The plot is the chain of events in a story, and the important word is chain. "The king died, and then the queen died" is only a list. "The king died, and then the queen died of grief" is a plot, because one thing causes the next. A novelist named E. M. Forster said that, more or less, about a hundred years ago.
+
+The beginning, when we meet the people and the place, is called the exposition. It should not take too long. Nobody buys a ticket for the station. Soon there comes an event that starts the trouble. A letter arrives. A dog goes missing. From then on, things can't go back to how they were.
+
+Now we climb. This is the rising action, and it is usually the longest part. Each problem is a little worse than the one before. The hero tries something, and it fails, or it works but causes something else. The writer keeps turning the screw. If you ever find yourself saying, "Just one more chapter," you are on the climb, and somebody is doing it to you on purpose.
+
+At the top is the climax, the moment when the main question must be answered. Will she tell the truth? Will the bridge hold? After that comes the falling action, when we see what the climax has done, and then the resolution, when the loose ends are tied up, or most of them are.
+
+You can draw it as a mountain with one steep, long side and one short one. Not all stories fit. Some start at the top and go back. Some, especially in other traditions, go around in circles, or end with a question.
+
+When you plan a story of your own, try joining the events with "so" and "but" and not with "and then". "She found a map, but it was torn, so she went to see her uncle, but he had sold the other half."
+
+Do you want to know what the uncle said? That is the climb. Click, click, click.
+* plot = the chain of events in a story
+* exposition = the beginning of a story, where we meet the people and place
+* climax = the most exciting point, when the main question is answered
+* resolution = the end of a story, when problems are settled
+* grief = great sadness, often after a death
+* events = things that happen
+* regret = to feel sorry about something that you did
+? What makes a plot different from a list of events? | One event causes the next | It has a king and queen in it | It is written in chapters | It is like a chain.
+? What happens in the rising action? | Problems grow and tension builds | We meet the people and the place | The loose ends are all tied up | It is the climb.
+? What is the climax? | The point where the main question is answered | The first page, where the trouble starts | The part where everyone goes home | It is at the top of the mountain.
+? Why are "so" and "but" better than "and then" when you plan? | They show how events are linked | They are shorter and easier to spell | They make a story sound older | One thing leads to another.
+? What was the writer doing with the uncle at the end? | Making you want to know more | Showing you a real person | Ending the story of the map | It was a bit of rising action.
+& Plan a story in five sentences, one for each part of the mountain. | Lou has a kite. The string snaps. Lou climbs a tree, then a roof, then a crane. At the top, the kite is there, and so is the owner of the crane. They fly it together, and then Lou is grounded.
+
+== g5-narrators | 5 | Language | Reading and listening | Narrators
+I will tell you exactly what happened, and you may trust every word. The vase was already broken when I got there. I was nowhere near it. Besides, it was an ugly vase, and I had only thrown the ball once.
+
+How much of that do you believe?
+
+The person who tells a story is called the narrator. It is not the same as the author. The author is a real person with a kitchen and a dentist. The narrator is a voice that the author has invented, just like the other characters. When a murderer tells a tale, we do not call the police about the writer.
+
+In first person, the narrator is someone in the story and says "I". You are inside one head, and it feels close, like a friend whispering to you. But you can see only what that person sees. If they are out of the room, so are you.
+
+In third person, the narrator stands outside and says "he", "she" or "they". There are two main sorts. In third person limited, we follow one character and know only what that one thinks. In third person omniscient, the narrator knows everything about everybody. It can tell you what the queen dreamed, what the cat wants, and what will happen on page 300. Omniscient means "all-knowing".
+
+Second person is rare. "You open the door. You should not have done that." It works well in games.
+
+Then there is the narrator whom you should not believe. This is an unreliable narrator. Perhaps they are lying, or are very young, or are fooling themselves. The fun is in noticing. Watch for someone who keeps telling you how honest they are, or whose story does not match what other people do.
+
+The choice changes everything. Tell "The Three Little Pigs" in the voice of the wolf, and he may have had a bad cold, and only have wanted to borrow some sugar. Somebody has written that book, and it is very funny.
+
+So when you begin a story, ask who is talking. What do they know? What do they not know? What might they want me to think? Those are good questions for the news as well, and for brothers.
+
+I should add that the ball was not mine. It had my name on it, but a lot of people have that name. My mother says that it is quite a rare one.
+
+I do not wish to answer any more questions about the vase.
+* narrator = the voice that tells a story
+* author = the person who wrote a book
+* omniscient = knowing everything
+* limited = kept to only a part
+* unreliable = not able to be trusted
+* invented = made up
+* rare = not often seen
+? What is the difference between an author and a narrator? | The author is real, and the narrator is invented | The author is in the story, and the narrator is not | The author tells lies, and the narrator does not | The narrator is a voice.
+? Which word is a sign of first person? | I | She | They | The narrator is in the story.
+? What does an omniscient narrator know? | Everything about everybody | Only what one character thinks | Only what is said aloud | It means "all-knowing".
+? Which of these is a sign of an unreliable narrator? | Their story does not match what others do | Their story is told with "he" and "she" | Their story has a lot of short chapters | They may insist on how honest they are.
+? What really happened to the vase? | The narrator broke it with a ball | The mother dropped it by mistake | It was broken before anyone got there | The ball had the narrator's name on it.
+& Tell a well-known tale from the side of its villain, in four sentences. | "I had one apple tree. One. I offered the girl an apple to be polite. Nobody ever asks who had to sweep up after the dwarfs."
+
+== g5-foreshadowing | 5 | Language | Reading and listening | Foreshadowing
+On page nine, the old man locks the shed, as he does each night, and he tries the handle twice. "Never leave it open," he tells the boy, "not even for a minute." The boy nods. Then they go in to supper, and there are three more pages about soup.
+
+You know, don't you? You have not been told a thing, but you know that before this book is over, somebody is going to leave that shed open.
+
+Foreshadowing is when a writer gives a hint of what is to come. It is like the smell of rain before the first drop. It may be a warning, a dream, a crack in a bridge, or a line that seems to be about nothing at all. Later, when the thing happens, you feel surprised, and also that you ought to have seen it. That double feeling is one of the great pleasures of reading.
+
+A Russian writer of plays, Anton Chekhov, had a rule about it. If you hang a gun on the wall in the first act, he said, it has to go off by the end. If it is not going to, do not put it there. It works the other way around as well. If a gun goes off at the end, we should have seen it on the wall. Otherwise, it feels like cheating.
+
+How do writers do it? They may use the weather, for dark clouds rarely mean a picnic. They may let a character say something that turns out to be truer than they knew. "I would forget my head if it were not screwed on," laughs a woman who will soon forget something that matters a great deal. They may let you see a small object for one second too long, or they may tell you straight out. "It was the last time that he would ever see the house."
+
+A clever writer also plants false hints, to send you the wrong way. In a mystery, these are known as red herrings.
+
+When you read a good book for the second time, look for the hints that you missed. They are lying about in plain sight, on page nine, beside the soup. If you are writing one, finish the story first. Then go back and hide the clues, for now you know where you are going.
+
+As for the boy, he was careful for eleven chapters. He tried the handle twice every night.
+
+It was the old man who forgot.
+* foreshadowing = a hint of what will happen later in a story
+* hint = a small clue
+* warning = something that tells you of danger
+* mystery = a story about something that is not known or explained
+* pleasures = things that you enjoy
+* object = a thing that you can see and touch
+* careful = taking care to avoid mistakes
+? What is foreshadowing? | A hint of what is to come | A summary of the last chapter | A drawing that is on the cover | It is like the smell of rain.
+? What did Chekhov mean by his rule about the gun? | Do not show something important unless you use it | Do not write any plays that have weapons in them | Do not tell the audience how the play will end | It should go off by the end.
+? What is a red herring? | A false hint | A true hint | A kind of ending | It sends you the wrong way.
+? When should a writer hide the clues? | After finishing the story | Before having any ideas | While reading someone else's book | By then you know where you are going.
+? What was the surprise at the end? | The old man left the shed open | The boy had lost the key to the shed | There was nothing in the shed at all | We expected it to be the boy.
+& Write one sentence that would make a reader nervous without saying why. | "The ice was perfectly safe, said Uncle Roy, who had been saying so for forty years."
+
+== g5-comparing-characters | 5 | Language | Reading and listening | Comparing characters
+In the first book, a girl is lost in the woods. She sits down on a log, makes a list of what is in her pockets, and builds a shelter. In the second book, a boy is lost in the woods. He shouts for an hour, runs in a circle, falls in a stream, and makes friends with a dog.
+
+Both of them get home. Which one would you rather be lost with? You can't answer without comparing them.
+
+To compare characters is to look at how they are alike, and how they differ. It is one of the best ways to understand either one. You may not notice how calm the girl is until you have met the boy. White looks whitest next to black.
+
+Begin with facts, but do not stay there. "She has brown hair, and he has red hair" is true, and it is no use to anybody. Go for what lies underneath. What does each of them want? What are they afraid of? How do they act when things go wrong? What do other people say about them? How have they changed by the end?
+
+Then find your proof. If you say that the boy is brave, point to the page where he goes back for the dog. A claim with no evidence is only an opinion in a nice coat.
+
+A Venn diagram can help you to sort it out. Draw two circles that overlap. What belongs only to the girl goes on one side, what belongs only to the boy goes on the other, and what they share goes in the middle. You may be surprised by how much ends up there.
+
+When you write about it, you can take one character first and then the other. Or you can go point by point: how each deals with fear, and then how each deals with other people. The second way is harder, but it is usually better, because the two are always side by side. Words such as "both", "similarly", "however", "while" and "on the other hand" will hold it together.
+
+Writers often put two opposite characters next to each other on purpose. One is called a foil for the other. Sherlock Holmes seems so clever partly because Dr. Watson is standing there, looking puzzled on our behalf.
+
+Teo wrote that he would choose the girl, as she had a plan. His partner, Wynn, chose the boy.
+
+"But he fell in a stream!" said Teo. "Yes," said Wynn. "But at the end, he has a dog."
+* compare = to look at how things are alike and different
+* evidence = facts that show that something is true
+* claim = something that a person says is true
+* overlap = to cover part of the same space
+* similarly = in much the same way
+* opposite = completely different
+* diagram = a drawing that explains something
+? What is the best thing to compare about two characters? | How they act when things go wrong | What colour of hair they each have | How many pages they each appear on | Go for what lies underneath.
+? What goes in the middle of a Venn diagram? | What both characters share | What only the first one has | What neither of them has | The circles overlap there.
+? Why should you point to a page in the book? | It gives proof for what you say | It makes your work look longer | It shows that you own the book | A claim needs evidence.
+? What is a foil? | A character who makes another stand out | A character who is always the villain | A character who tells the story | Dr. Watson is one for Sherlock Holmes.
+? Why did Wynn choose the boy? | Wynn cares about friendship more than plans | Wynn did not read to the end of the book | Wynn thought that the girl had no plan | At the end, he has a dog.
+& Compare yourself with someone in your family. Give one likeness that nobody would expect. | My grandfather and I both talk to the television. He tells it that it is wrong, and I tell it to hurry.
+
+== g5-persuasive | 5 | Language | Reading and listening | Persuasive texts
+"Dear Mum and Dad," it began. "I am writing to you about a matter of great importance. It has four legs."
+
+Ottoline had been working on the letter for a week. She had tried asking, and she had tried crying. Now she was going to try something new, which was thinking.
+
+A persuasive text is one that is meant to change what you believe or what you do. Ads are persuasive, and so are speeches, posters, reviews, and notes about hamsters. When you read one, the writer is not simply telling you something. The writer wants something.
+
+More than two thousand years ago, a Greek named Aristotle worked out that there are three ways to win people over. One is logic. You give reasons, facts and numbers. One is feeling. You make people laugh, or feel sorry, or feel afraid. The third is trust. You show that you are honest and that you know what you are talking about. A good argument uses all three, like the legs of a stool.
+
+The shape matters, too. Say clearly what you want. Give your reasons, with the strongest one last, where it will be remembered. Back each up with an example. Then do the brave thing and mention what the other side will say, before they can say it. "You may be worried about the smell." That is called a counter-argument, and if you can answer it, you are more than halfway there. At the end, ask for something definite.
+
+As a reader, keep your eyes open. Is that a fact, or does it only sound like one? "Everyone knows" is not a source. "Experts agree" should make you ask which experts. Is something being left out? Are they frightening you so that you will not stop to think? You can be moved by a piece of writing and still check it.
+
+Ottoline's letter had three reasons. It had a chart of who would clean the cage and when. It had a quotation from a vet. Under the heading "What You Are Thinking", it said, "You think that I will get bored. I have looked after a plant for two years. His name is Kevin. Please go and see him."
+
+Her parents went and looked at Kevin. He was in excellent health.
+
+"This is very well argued," said her father. "It is," said her mother. They looked at each other. "I think," she said, "that we have made a terrible mistake in teaching her to write."
+* persuasive = meant to change what someone thinks or does
+* logic = clear and sensible thinking
+* argument = reasons given for or against something
+* trust = the belief that someone is honest
+* definite = clear and certain
+* example = something that shows what you mean
+* importance = how much something matters
+? What is a persuasive text meant to do? | Change what you think or do | Tell you the news of the day | Help you to go to sleep | The writer wants something.
+? What are Aristotle's three ways to persuade? | Logic, feeling and trust | Crying, asking and waiting | Speeches, posters and ads | They are like the legs of a stool.
+? What is a counter-argument? | What the other side might say | The last line of a letter | A list of all the prices in a shop | Mention it before they can.
+? Why should "Experts agree" make you careful? | It does not say which experts | It is always a lie | Experts never agree | You should ask who they are.
+? What was the plant called Kevin for? | To prove that Ottoline can look after things | To give the hamster something to eat later | To make her parents feel sorry for the plant | He was in excellent health.
+& Write a short letter to persuade someone. Use one reason, one feeling and one bit of proof. | "Dear Coach, please start at nine. We play better awake: we won all three of our late games. Also, my mother cries when the alarm goes off."
+
+== g5-fact-checking | 5 | Language | Reading and listening | Fact-checking
+A goldfish has a memory of three seconds. We use only ten percent of our brains. You can see the Great Wall of China from the Moon. If you swallow a piece of gum, it stays inside you for seven years.
+
+Millions of people know these things. There is only one problem with them, which is that not one of them is true.
+
+Goldfish can be trained to press a lever, and they will remember it for months. Brain scans show that you use all of your brain, even while you are asleep. An astronaut on the Moon can hardly make out the continents. And the gum goes the way of everything else.
+
+So how do wrong ideas get about? They are short, they are surprising, and they are fun to repeat. A study in 2018 looked at more than a hundred thousand stories on a social network, and it found that false ones spread farther and faster than true ones. The truth is often a bit dull and has the word "partly" in it.
+
+Fact-checkers are people whose job it is to find out what is so. You can do much of what they do. First, stop. If something makes you gasp, or makes you furious, that is the moment to put your thumb down. Strong feelings are what false stories run on.
+
+Next, look at who is behind it. Do not just read the page about itself, for anyone can write "Trusted News" at the top. Open another tab, and see what other people say about them. Then see whether anybody else is reporting it. If a whale has really been elected mayor, there will be more than one story. Trace it back. Who said it first, and how did they know? Does the photo belong to this story, or was it taken ten years ago in another country? You can search with an image as well as with words. And check the date.
+
+Good checkers also check the things that they want to be true. That is much the hardest part.
+
+Sometimes the honest answer is "We do not know yet." That is not a failure. It is a place to stand while you wait.
+
+Osei told his class about the goldfish. Everyone groaned, because they had all believed it. "How do you know that you are right?" asked a girl at the back.
+
+Osei opened his mouth, and shut it again. "That," said his teacher happily, "is the best question that anyone has asked all year."
+* memory = the power to remember
+* mayor = the leader of a town or city
+* false = not true
+* trace = to follow something back to where it began
+* elected = chosen by voting
+* furious = very angry
+* partly = to some extent, but not completely
+? Which of these is true? | A goldfish can remember things for months | We use only ten percent of our brains | Gum stays in your belly for seven years | They can be trained to press a lever.
+? What did the 2018 study find? | False stories spread faster than true ones | True stories are always more surprising | People do not read stories on their phones | They are fun to repeat.
+? What should you do when a story makes you furious? | Stop before you share it | Share it with everyone at once | Believe it, as feelings are never wrong | False stories run on strong feelings.
+? Why look at what others say about a website? | Anyone can call themselves "Trusted News" | It is much quicker than reading the page | Every website has a list of its own mistakes | Open another tab.
+? Why did the teacher like the girl's question? | It asked for evidence | It was funny | It was about goldfish | How do you know that you are right?
+& Find a "fact" that everybody in your family believes. Check it in two places. What did you find? | Carrots do help your eyes, but only if you were short of vitamin A. My uncle has eaten a lot of carrots for nothing.
+
+== g5-primary-sources | 5 | Language | Reading and listening | Primary sources
+The book said, "In 1885, many workers on the railway faced difficult conditions." The letter said, "My feet are frozen black. Lee died on Tuesday. The foreman says that we will be paid at the end of the month, but he said so last month."
+
+Both of them are about the same thing. Only one was there.
+
+A primary source is something that was made at the time by somebody who saw it or took part in it. It might be a letter, a diary, a photograph, a map, a speech, a song, a shopping list, or a shoe. A story that has been handed down by elders, carefully and for hundreds of years, is one, too. In 1997, the Supreme Court of Canada said that such oral histories must be taken seriously as evidence.
+
+A secondary source is made later by someone who has studied the primary ones. A textbook is secondary, and so are most documentaries. They are useful because they put the pieces together, and they can tell you what the letter writer could not know, such as how it all ended.
+
+Primary sources feel alive. But being there does not make a person right. People forget, they boast, and they leave out the part in which they ran away. They see one corner of the battle. A photograph can be posed. In the 1800s, a camera needed such a long time to take a picture that hardly anyone smiled, and so we suppose that they were all miserable.
+
+So historians put a source in the witness box. Who made this? When was it made, and why? Who was meant to see it? What does the person want me to believe? What did they not say? Then they look for a second source, and a third, from other sides of the story. If three people who did not like each other all say that it rained, it probably rained.
+
+Think, too, about whose words were not kept. Kings had clerks. Servants, children, and people who were not allowed to learn to write left far less behind, and we have to look harder for them.
+
+At a museum in Kamloops, Mei was allowed to hold a rice bowl, with gloves on. It had been dug up beside the railway line. There was no name on it, and it had one small chip on the rim.
+
+She turned it around until the chip was away from her. Then she saw that the glaze was worn, just there, on the other side. Somebody else had done that, too, every day.
+* primary = first, or from the time itself
+* secondary = made later, from other sources
+* oral = spoken and not written
+* documentaries = films about real things
+* historians = people who study the past
+* witness = a person who saw something happen
+* elders = older people who are respected for what they know
+? What is a primary source? | Something from the time, by someone who was there | A book that is written by a famous historian | The first page of any textbook | A letter or a diary is one.
+? Which of these is a secondary source? | A textbook about the railway | A letter from a railway worker | A photograph of the workers | It is made later.
+? Why should you question a primary source? | People can forget, boast or leave things out | It is always written in another language | It was made much too long ago to be of any use | Being there does not make a person right.
+? Why are there fewer records about servants and children? | Their words were often not kept | Nothing ever happened to them | They did not want to be remembered | We have to look harder for them.
+? What did the worn glaze tell Mei? | How a real person had once held the bowl | How much money the bowl had been sold for | How the bowl had come to be broken | Somebody had turned the chip away each day.
+& Pick one object from your room. What would it tell a historian in 200 years? What would it not tell? | My shoes would tell them that I drag my left foot. They would not know that I was dancing.
+
+== g5-timelines | 5 | Language | Reading and listening | Reading a timeline
+Woolly mammoths were still alive when the Great Pyramid was being built. Oxford University is older than the Aztec Empire. The last queen of Egypt lived closer to the first Moon landing than to the building of that pyramid.
+
+If any of that made you say "What?", it is because we keep the past in separate drawers. There is a drawer for Egypt, a drawer for ice-age animals, and a drawer for people in tights. A timeline tips out all of the drawers onto the same line.
+
+A timeline shows events in the order in which they happened, with the spaces between them drawn to scale. If one centimetre stands for ten years, then a hundred years takes ten centimetres. So look at the scale first. Two marks that are close together may be a week apart, or a million years.
+
+You will see some letters, too. CE stands for Common Era, and it counts forward from the year 1. BCE means Before the Common Era, and it counts down toward it. So 500 BCE came before 200 BCE, just as minus 5 is colder than minus 2. Some books write AD and BC, and they mean the same years. There was no year zero. To find how long it is from 50 BCE to 50 CE, add them and take away one, which gives 99 years.
+
+Centuries are tricky as well. The 1800s are the nineteenth century. That is because the first hundred years were the first century, and there was nothing before that to call the "zeroth".
+
+A long bar shows something that lasted, such as a war or a person's life. If two bars overlap, those things were going on at once. That is where a timeline earns its keep. You can see who might have met. Did the invention come before the war, or because of it? But take care. That one thing came after another does not prove that it was caused by it.
+
+Notice what has been left off. Somebody chose those events. A timeline of kings, a timeline of inventions, and a timeline drawn by the Haudenosaunee would hardly have a single point in common, and all three might be true.
+
+Priyanka made one of her own life on a roll of paper towel. She gave each year thirty centimetres. She put in being born, walking, her sister, the broken arm, and Grade 5.
+
+It came to just over three metres. Then she asked her great-grandmother for some dates. They had to open the front door.
+* timeline = a line that shows events in the order in which they happened
+* century = one hundred years
+* era = a long period of time in history
+* scale = what a distance on a map or drawing stands for
+* separate = apart from each other
+* caused = made something happen
+* invention = something new that a person has made
+? What should you look at first on a timeline? | The scale | The last event | The title of the book | Two close marks may be a million years apart.
+? Which date came first? | 500 BCE | 200 BCE | 100 CE | BCE counts down toward the year 1.
+? Which century was the year 1850 in? | The nineteenth | The eighteenth | The twentieth | The 1800s are the nineteenth century.
+? What does it mean if two bars overlap? | Those things were going on at the same time | One of those things caused the other | One of the dates must be a mistake | You can see who might have met.
+? Why did they have to open the front door? | The great-grandmother's timeline was so long | The great-grandmother had come to visit | The paper towel had rolled into the street | At 30 cm a year, 90 years is 27 metres.
+& Make a timeline of one day, with a scale. Which part of the day looks different from how it felt? | Math was only four centimetres! It felt like the whole roll.
+
+== g5-folklore | 5 | Language | Reading and listening | Folklore
+Never whistle at night. If you spill salt, throw some over your shoulder. A boy at my cousin's school knew a girl whose uncle picked up a hitchhiker, and when he turned around, there was nobody there, only a wet coat.
+
+Who told you that? They heard it from someone, who heard it from someone else. Nobody wrote it first. That is how you know that it is folklore.
+
+Folklore is all the stories, songs, sayings, jokes, games, cures and beliefs that a group of people pass on to one another, mostly by word of mouth. "Folk" means people, and "lore" is an old word for knowledge. It belongs to everyone, and that is why it keeps changing. Each teller drops a bit and adds a bit, and a story that nobody enjoys is simply not told again. What we have now has been tested on a thousand years' worth of bored children.
+
+It comes in many kinds. Myths tell how the world began, and they are often sacred. Legends are set in the real world and may have a grain of truth in them. Folk tales are for fun and for teaching. Tricksters turn up everywhere, such as Anansi the spider in West Africa and the Caribbean, Nanabush among the Anishinaabe, and Raven on the Pacific coast. They are greedy, clever and foolish, and they often make the world better by accident.
+
+The same story can be found in very distant places. There are hundreds of versions of Cinderella. In a Chinese one, more than a thousand years old, a girl named Ye Xian is helped by a fish. In an Algonquin one, a scarred girl is the only one who can see the Invisible One. Did the story travel, or did people everywhere have the same dream? Scholars are still arguing.
+
+Folklore is a kind of map of what people have worried about. "Do not go to the river alone, or the monster will get you" is a better safety poster than most safety posters.
+
+Some stories have owners. Among many Indigenous nations, certain ones may be told only by certain people, or only when there is snow on the ground. You must ask first.
+
+It is not over, either. The wet coat, the alligators in the sewers, and the chain message that will bring you bad luck are all folklore. You are adding to it.
+
+"Is it true, about the coat?" asked Dev. His cousin shrugged. "That is what I heard," he said, and that is what everybody has always said.
+* folklore = stories, sayings and beliefs that are passed on by a group of people
+* legends = old stories that may be partly true
+* myths = very old stories about how the world began
+* sacred = holy and treated with great respect
+* versions = different forms of the same thing
+* scholars = people who study a subject deeply
+* tricksters = clever characters who fool others
+? What is folklore? | Stories and beliefs that people pass on | Books that are written by one author | News that is printed in the paper | It is mostly by word of mouth.
+? Why does folklore keep changing? | Each teller drops a bit and adds a bit | The first copy has always been lost | People are not allowed to repeat it | It belongs to everyone.
+? Which of these is a trickster? | Anansi | Cinderella | Ye Xian | He is a spider from West African tales.
+? What is the river monster story really for? | Keeping children away from danger | Making children learn how to swim | Selling posters to parents | It is better than most safety posters.
+? Why must you ask before telling some Indigenous stories? | They belong to certain people or seasons | They are too long to be told in one day | They have never been told to anyone | Some stories have owners.
+& Ask an older person for a saying or a story that was never written down. Write it as they told it. | "If your ear itches, someone is talking about you. If both itch, wash them."
+
+== g5-fables-retold | 5 | Language | Reading and listening | Fables retold
+You know how it goes. The hare laughs at the tortoise, the tortoise says, "Let us race," the hare takes a nap, and the tortoise wins. Slow and steady wins the race.
+
+"I have some questions," said the hare.
+
+A fable is a short tale, often about animals who talk, that ends with a lesson, or moral. Many of the ones that we know are said to be by Aesop, who may have been an enslaved man in Greece about 2,600 years ago. India has its own great collection, the Panchatantra, which was made to teach three lazy princes how to rule. The French poet La Fontaine put hundreds of them into verse. People have been retelling fables ever since there were fables.
+
+Why would you do that, if everyone knows the ending? Because everyone knows the ending. You can play with it. The reader has the old story in one ear and the new one in the other, and the fun is in the gap.
+
+There are several ways to do it. You can change who tells it. You can change the place, so that the hare and the tortoise are two delivery drivers in Mumbai. You can keep going after the end. What did the tortoise do with the prize? Was there a second race, and did the hare set an alarm? Or you can change the moral. That is the most daring, for you have to ask whether the old one was right.
+
+Take the ant and the grasshopper. The ant works all summer, and the grasshopper sings. In winter, the grasshopper is starving, and the ant says, "Then dance!" and shuts the door. For centuries, we have been told to be like the ant. But some writers have asked, was the music worth nothing? In Leo Lionni's book "Frederick", a mouse does not gather any corn. He gathers colours and words. In the dark of winter, when the food has run out, those are what the others need.
+
+A retelling should do more than put a hat on the old one. It should make us see something that was there all the time.
+
+"My first question," said the hare, "is who arranged the race. My second is why nobody woke me. There were owls, foxes and a good many mice, and they all walked past. They were whispering."
+
+The hare folded his ears. "Slow and steady had nothing to do with it," he said. "The moral of that story is that I had been rude to everybody for years."
+* fable = a short story that teaches a lesson
+* moral = the lesson of a story
+* steady = not changing or stopping
+* verse = writing that is in the form of a poem
+* centuries = hundreds of years
+* starving = very ill from a lack of food
+* daring = brave and ready to take risks
+? What is a fable? | A short tale that ends with a lesson | A long poem about a real battle | A true story about wild animals | The lesson is called a moral.
+? What was the Panchatantra made for? | To teach three lazy princes | To help hares to win races | To sell corn in the winter | It is from India.
+? Why is it fun to retell a story that everyone knows? | Readers can compare it with the old one | Readers will not know how it ends | Readers will think that you made it up | The fun is in the gap.
+? What does the mouse Frederick gather? | Colours and words | Corn and nuts | Straw and wool | In the dark of winter, the others need them.
+? What new moral did the hare give? | Treat others well, or they may not help you | Always set an alarm before you run a race | Never agree to race against a slow animal | Nobody woke him up.
+& Retell a fable with a new moral in five sentences. | The fox could not reach the grapes. "They are sour," he said. A crow dropped him one. It was sour. The moral is that sometimes the fox is right, and nobody likes it.
+
+== g5-lyrics | 5 | Language | Reading and listening | Song lyrics as poems
+Marguerite had sung it about four hundred times. She had sung it in the shower, in the car, and once, by mistake, in the library. She had never read it. Her teacher had printed out the words with no title, on plain paper, and it took her almost a minute to see what it was.
+
+"Oh," she said. "It is sad."
+
+Lyrics are the words of a song. The name comes from the lyre, a small harp. In ancient Greece, a lyric poem was one that you sang while you played it. So songs and poems are not cousins. They began as the same thing.
+
+You can read lyrics with all of the tools that you use for a poem. Look for rhyme, and for lines that nearly rhyme. Look for images. Joni Mitchell, who grew up in Saskatchewan, has a song in which she wishes for a river that she could skate away on. She is not really talking about skating. Look for repetition. The chorus comes back with the same words, but they may mean something new, because of what has happened in the verses in between.
+
+Ask who is speaking, and to whom. As in a story, the "I" in a song need not be the singer. Notice what has been left out, too. A song has about three minutes, so it can't explain. It gives you a porch light, a suitcase and a dog, and it lets you work out who has gone.
+
+In 2016, the Nobel Prize in Literature went to Bob Dylan, a songwriter. Some people were delighted, and others were cross. Is it still a poem if it needs a tune? Try speaking a favourite song aloud, slowly, with no music at all. Some fall flat on the floor. The beat was doing all the work. Others stand up and walk about by themselves.
+
+In rap, the words are the music. A good rapper may fit four or five rhymes into one line, and put them in the middle and not only at the end. In 2018, Kendrick Lamar became the first rapper to win a Pulitzer Prize.
+
+Songs have carried news, prayers and warnings to people who could not read. They stick. You may forget your own phone number at ninety and still know all the verses of a lullaby.
+
+Marguerite read it through again. Then she sang it, very quietly, at her desk. It was not the same song that she had been singing in the shower.
+* lyrics = the words of a song
+* chorus = the part of a song that is repeated
+* verses = the parts of a song or poem that change
+* repetition = saying or doing something again
+* images = pictures that words make in your mind
+* literature = writing that is valued as art
+* rhyme = when words end with the same sound
+? Where does the word "lyrics" come from? | A small harp called a lyre | A Greek word for sadness | A town in Saskatchewan | A lyric poem was sung.
+? Why might a chorus mean something new each time? | The verses in between have changed things | The words of it are always different | The singer forgets how it is meant to go | It comes back with the same words.
+? What can you learn by speaking a song with no music? | Whether the words can stand by themselves | Whether the singer has a good voice | Whether the song was once a poem in Greek | Some fall flat, and others walk.
+? Why do songs so often leave things out? | They are short, so listeners fill in the gaps | The writers do not know what has happened | The words would be much too hard to sing | A song has about three minutes.
+? What had changed for Marguerite? | She understood what the song was about | She had learned to sing it more loudly | She did not like the song any more | She had never read it before.
+& Write out the words of a song that you love. Underline the best line. Why is it the best? | "The kettle still sings your side of the tune." It does not say that anyone has died, but someone has.
+
+== g5-inference | 5 | Language | Reading and listening | Making an inference
+There was one plate in the sink. The clock on the stove was blinking 12:00. On the back step stood a pair of very small boots, full of rain. Somebody had tied a balloon to the gate, but that had been some time ago, for it hung down like a wet sock.
+
+Nobody has told you anything about who lives there. But you have already begun to guess, and you are probably not far wrong.
+
+An inference is something that you work out from clues. The writer does not say it. You put together what is on the page with what you already know, and you reach something that is on neither. If a woman comes in shaking an umbrella, you do not need to be told about the weather.
+
+There is a kind of sum for it: what the text says, plus what I know, equals what I can infer. The text says that the clock is blinking. I know that clocks do that after the power has been off. So there was a power cut, and nobody has set it since. Perhaps nobody has been home. Perhaps nobody cares what time it is.
+
+You can test an inference. Is there evidence for it? Could the clues mean something else? The best readers hold their guesses loosely, and they swap them for better ones as more clues turn up. A wild guess has nothing under it. "The boots belong to a spy" is a guess. "A child used to be here" is an inference.
+
+Why do writers make you do all this work? Because it is more fun to find something than to be handed it. "Tom was poor" slides right past you. "Tom put the cardboard back in his shoe" stays with you all day. A joke works in the same way. If you have to explain it, it dies.
+
+You do it off the page as well. You infer from the smell on the stairs that there is curry for supper. You infer from the way that your mother puts down the keys that this is not the moment to mention the window. Doctors infer. Detectives infer. So do dogs.
+
+Go back to the first paragraph, and see what you can find. How long is it since the party? Who has gone? Who used the plate?
+
+I will add just one thing. In the front window, there was a lamp, and it was lit, though it was the middle of the day. It looked as though it had been on for weeks.
+* inference = something that you work out from clues
+* infer = to work something out from clues
+* evidence = facts that show that something is true
+* clues = things that help you to find an answer
+* detectives = people who solve crimes
+* paragraph = a group of sentences about one idea
+* loosely = not tightly
+? What two things do you put together to make an inference? | What the text says and what you know | The first page of a book and the last | A wild guess and a lucky number | It is a kind of sum.
+? What does the blinking clock suggest? | The power went off, and nobody set the clock | The clock has always been broken | It is exactly twelve o'clock at noon | Clocks blink after a power cut.
+? How is an inference different from a wild guess? | It has evidence under it | It is always right | It is much quicker | Could the clues mean something else?
+? Why do writers leave things for you to infer? | Working it out is more satisfying | They have not decided what happened | They want to use fewer pages | It is more fun to find something.
+? What might the lamp in the window mean? | Someone is hoping that a person will come home | Someone is very afraid of the dark in the day | Someone wants to use up a lot of power | It looked as if it had been on for weeks.
+& Describe a room so that a reader can infer who lives there. Do not name the person. | Six pairs of glasses, and all of them lost. A chess board, in the middle of a game. Two cups.
+
+== g5-main-idea | 5 | Language | Reading and listening | Main idea and details
+Barnaby had to tell his class what the article was about. He had read it twice, and he had used up a whole yellow marker. Every single line was yellow. It looked like a field of canola.
+
+"What is the main thing that it says?" asked his teacher. Barnaby looked down at the page. "All of it," he said.
+
+The main idea is the most important point that a writer wants to make. The details are what hold it up: facts, examples, reasons, numbers and little stories. Think of a tent. The main idea is the pole in the middle, and the details are the pegs and ropes. If you take away one peg, the tent will still stand. If you take away the pole, you are lying in the grass under a sheet.
+
+A topic is not a main idea. "Bats" is a topic. You could say it in one word, and it does not tell you anything about them. "Bats are far more useful than people think" is a main idea. It is a whole sentence, and somebody could argue with it.
+
+How do you find it? Look at the title, the headings and the first and last paragraphs, since writers often put it there. Look for a word or an idea that keeps coming back. Then try this test. Say to yourself, "This is mostly about," and finish the sentence. Hold each detail up to it. A little brown bat can eat hundreds of insects in an hour. Does that support your sentence? It does. Bats pollinate mangoes and bananas. Yes. Farmers in North America save billions of dollars because of them. Yes. The writer once had a bat in her hair. That is funny, but it is not holding anything up.
+
+If the details do not fit, change your sentence and not the details.
+
+Sometimes the main idea is never stated at all. Then you have to add up the details and work it out for yourself. In a story, it goes a little deeper, and we call it the theme.
+
+It is worth learning, because there is too much to read in the world, and nobody can remember all of it. If you can find the pole, you can put up the tent again whenever you need it.
+
+Barnaby got a clean copy. This time, he was given a marker with hardly any ink in it. He read the whole page before he took off the lid.
+
+Then he made one yellow line, a short one, and he sat back like a man who has caught a fish.
+* detail = a small fact that supports an idea
+* topic = what something is about
+* support = to hold something up, or help to show that it is true
+* theme = the deeper message of a story
+* article = a piece of writing in a newspaper or magazine
+* pollinate = to carry pollen from flower to flower
+* examples = things that show what you mean
+? What is the main idea of a text? | The most important point | The first word of the title | The funniest detail | It is like the pole of a tent.
+? Which one is a topic and not a main idea? | Bats | Bats are more useful than people think | Bats save farmers a lot of money | You can say it in one word.
+? Which detail did not support the main idea? | A bat was once in the writer's hair | Bats pollinate bananas and mangoes | Bats eat hundreds of insects in an hour | It is funny, but it holds nothing up.
+? What should you do if the details do not fit your sentence? | Change your sentence | Change the details | Stop reading | Hold each detail up to it.
+? Why did the teacher give Barnaby a nearly dry marker? | To make him choose what mattered most | To punish him for wasting the first one | Because it was the only one left | Then he made one yellow line.
+& Read a short article. Write its main idea in one sentence of fewer than fifteen words. | "Sharks should be more afraid of us than we are of them."
+
+== g5-media-messages | 5 | Language | Reading and listening | Media messages
+On the cover of the magazine was a boy on a mountain bike. He was in the air. Behind him were peaks and a golden sky. There was not a drop of sweat on him, and his shoes were spotless.
+
+"Where is the mud?" asked Tamsin, who rode a bike a good deal and had never once come home without some.
+
+Media are all the ways of reaching a lot of people at once, such as television, films, posters, games, songs, news sites, T-shirts and cereal boxes. Each carries a message. Some of it is said out loud. The rest is packed in quietly, like the picture on the lid.
+
+Every media message has been made by somebody. That sounds obvious, but it is easy to forget. A photo looks like a window. In fact, someone chose the boy, the bike, the hour, the angle and the lens, took nine hundred pictures, threw away 899, and rubbed out a hotel.
+
+So there are five questions that you can ask. Who made this, and why? What have they done to catch my eye? Might other people understand it in another way? What ideas and ways of living does it show, and what does it leave out? Who gains if I believe it?
+
+Try them on a toy ad. In the one with trucks, there are boys, loud music and explosions. In the one with dolls, there are girls, soft music and pink. Nobody says, "Trucks are not for girls." Nobody has to. If you see it a thousand times, it begins to feel like something that you worked out for yourself.
+
+Look at who is there and who is not. For a long time, if there was a person in a wheelchair in a film, they were either very sad or very wicked. People from many groups grew up without ever seeing anyone like themselves who got to be the hero, or even just to be the one who buys the milk. It is getting better, partly because viewers wrote in and complained.
+
+None of this means that you should not enjoy things. You can love a film and still see how it works, just as you can love a magic trick and still wonder what is up the sleeve.
+
+Tamsin took her own photo the next Saturday. It showed one wheel, a great deal of brown, and an elbow.
+
+She put it up on the wall of the bike shop. Underneath, somebody wrote, "Finally."
+* media = the ways of reaching many people, such as television and news
+* message = an idea that is being passed on
+* obvious = easy to see or understand
+* viewers = people who watch something
+* wicked = evil
+* complained = said that they were not happy about something
+* angle = the direction from which you look at something
+? What are media? | Ways of reaching many people at once | People who only write for newspapers | Pictures that have never been changed | Posters and games are media, too.
+? Why is a photo not quite like a window? | Someone has chosen what you see | It is always smaller than a window | You can't see through the back of it | They rubbed out a hotel.
+? How do toy ads teach ideas without saying them? | They show the same pattern again and again | They print the rules on the back of the box | They ask children to write in and complain | It begins to feel like your own idea.
+? Which is a good question to ask about a media message? | Who gains if I believe it? | How much did the paper cost? | What time is it now? | It is one of the five questions.
+? What did "Finally" mean? | At last, a picture showed what riding is really like | At last, the wall of the shop had been painted brown | At last, Tamsin had learned how to use a camera | It had mud and an elbow in it.
+& Choose one ad or cover. What is missing from it that would be there in real life? | The family in the kitchen ad has no fridge magnets, no bills, and nobody shouting about a charger.
+
+== g5-podcasts | 5 | Language | Reading and listening | Podcasts
+Footsteps. A door creaks. There is a long, slow drip, and then a voice comes in, very close, as if somebody were sitting on the end of your bed. "This," it says, "is where they found the shoe."
+
+You can't see a thing. There is nothing to see. But if I asked you what colour the door was, you could tell me.
+
+A podcast is a show that you listen to, whenever you like, on a phone or a computer. The word was made up in 2004 by a journalist who joined "iPod" to "broadcast". There are millions of them now. There are podcasts about volcanoes, chess, ghosts, soccer, and the history of the fork. Anybody can make one, and that is both the best thing about them and the worst.
+
+Listening is not the same as reading. When you read, you can look back. When you listen, the words go past like a train. So good podcasters help you. They use short sentences, and they say names more than once. They tell you where you are going, and they remind you where you have been.
+
+Sound does a lot of the work. Music tells you how to feel, or shows that one part is over. Background noise puts you in a place. And there is the human voice, which can say one word in a dozen ways. "Fine" can mean yes, or no, or war.
+
+As a listener, you can do more than let it wash over you. Before you begin, ask what you already know. As you go, make a picture in your mind. Pause it, and tell yourself what you have just heard. Afterwards, ask which parts were facts, and how the host knew. Being friendly is not the same as being right, and a voice that you hear each week can start to feel like a friend.
+
+If you want to make your own, start small. Choose something that you could talk about for hours, and then talk for five minutes. Write notes and not a script, or you will sound as though you are reading. Find a room with a carpet and curtains, or get into a closet, where the coats will soak up the echo. Listen to what you have recorded. Everyone hates the sound of their own voice at first. It gets better.
+
+Nour and Elio made one in a closet, and they called it "Two Minutes About Moss". It had eleven listeners. One was in Finland.
+
+"Why Finland?" said Elio. Nour thought it over. "I think," she said, "that they must have a lot of moss."
+* podcast = a show that you can listen to at any time
+* broadcast = to send out by radio or television
+* journalist = a person who reports the news
+* host = the person who leads a show
+* background = what is behind the main thing
+* echo = a sound that bounces back to you
+* script = the written words of a show
+? Where did the word "podcast" come from? | "iPod" and "broadcast" | "Pod" and "castle" | "Podium" and "cast" | A journalist made it up in 2004.
+? Why do podcasters say names more than once? | Listeners can't look back as readers can | Listeners like to learn how to spell them | Listeners are often not paying for the show | The words go past like a train.
+? What can background noise do? | Put you in a place | Tell you who is right | Make the show shorter | It helps you to picture it.
+? Why record in a closet? | Coats soak up the echo | It is good for telling ghost stories | You can hide from your listeners | A room with a carpet is good, too.
+? Why should you be careful about a host whom you like? | Being friendly is not the same as being right | Friendly people always tell more lies than others | The host may be somebody whom you know | Ask how the host knew.
+& Plan a two-minute show. What is it called? What is the first sound that we hear? | "Doors of My Street." The first sound is number 14, which screams.
+
+== g5-presenting-research | 5 | Language | Reading and listening | Presenting research
+Cosmo knew more about eels than anybody in the school, and perhaps more than anybody in the province. He had read six books. He had forty-one slides. On the day, he stood up, turned his back on the class, and began to read the slides aloud to the wall.
+
+By slide nine, a boy in the third row had made a small hat.
+
+It is one thing to find something out, and it is quite another to give it to other people. Research is for you. A presentation is for them. So the first question is not "What do I know?" It is "What do they need?" If you have five minutes, you can make about three points. You will have to leave out a great deal that you love. It hurts. Do it anyway.
+
+Give it a shape. Start with a hook, which is something that makes people sit up. It might be a question, an odd fact, or an object in a bag. Then say what you are going to tell them. Tell them. At the end, say it once more in a single sentence that they could take home in a pocket.
+
+Slides are for showing. If there are whole paragraphs on them, people will read and not listen, because nobody can do both. Use one picture, or a few large words. If you must show a graph, explain it.
+
+Now for you. Stand on both feet. Look at people, a different one for each thought. Speak more slowly than feels natural, and stop for a breath after something important. Use cards with a few words on them, not a script. Practise it aloud, at least three times, and time yourself. Practising in your head does not count, for in your head you never trip over "elasmobranch".
+
+You will be nervous. That is your body getting ready to do something hard. Breathe out slowly before you begin. The people who are watching want you to do well.
+
+Say where your facts came from. If somebody asks you something and you do not know, say, "I do not know, but I would like to find out." It is one of the most respectable sentences in the language.
+
+Cosmo was given a second try. He came in with no slides, and with a long, wet box.
+
+"Nobody," he said, looking straight at the boy in the third row, "has ever seen an eel being born. Nobody. Not once. We do not know how it is done." He put his hand on the lid.
+
+The boy took off his hat.
+* research = careful study to find things out
+* presentation = a talk that you give to a group
+* hook = something that catches people's interest
+* graph = a drawing that shows numbers or amounts
+* natural = normal, or made by nature
+* respectable = good and proper
+* nervous = a little afraid
+? What is the first question to ask when you plan a talk? | What do they need? | How many slides can I make? | What do I know the most about? | A presentation is for them.
+? What was wrong with Cosmo's first talk? | He read a lot of slides to the wall | He knew far too little about his topic | He had made a hat out of his notes | There were forty-one of them.
+? Why should slides not have paragraphs on them? | People can't read and listen at once | People can't see letters from far away | People will want to copy them down | Slides are for showing.
+? What should you say if you do not know the answer? | "I do not know, but I would like to find out" | "That is not a very good question" | "The answer is on slide forty-one" | It is a respectable sentence.
+? What made the second talk better from the start? | It began with a hook | It had more facts | It was louder | Nobody has ever seen an eel being born.
+& What do you know a lot about? Write only the first two sentences of your talk. | "This is a tooth. It is mine, and in the next four minutes, I will tell you how it saved my sister's life."
+
+== g5-active-listening | 5 | Language | Reading and listening | Active listening
+"And then the whole thing fell in the lake," said Bronwyn. "Mm," said her brother. "And the bear drove off in the truck." "Mm," said her brother. "Nice."
+
+Hearing is something that your ears do. You can't turn it off, even in your sleep. Listening is something that you do, and most people are not nearly as good at it as they believe. In one well-known set of studies, people were tested right after a ten-minute talk. They had kept only about half of it. Two months later, it was down to a quarter.
+
+One reason is that we think faster than we talk. A person speaks about 150 words in a minute, and your brain could handle several times as many. So there is room left over, and into that room come lunch, your shoelace, and what you are going to say next. That last one is the worst. When two people are both waiting for their turn, it is not a conversation. It is two speeches in the same place.
+
+Active listening means putting all of your attention on the speaker. You can do it with your body. Turn toward them, put down the phone, and nod now and then. Eye contact is a sign of listening in some cultures and is rude in others, and some people listen better when they look at the floor. So do not judge too quickly.
+
+Do it with your mind as well. Pick out the main point. Notice the feeling, for "I am not upset" can be said in a way that means the opposite. Let them finish. A short silence will often bring out the most important part, because people save it until last.
+
+Then show that you have understood. You can say it back in your own words. "So you felt left out, because they had all gone without you?" If you have it wrong, they will put you right. Ask an open question, one that can't be answered with yes or no. "What happened then?" is hard to beat.
+
+You do not have to fix everything. When a friend is sad, they may not want advice. If you are not sure, you can ask, "Do you want help, or do you just want me to listen?"
+
+It is one of the cheapest presents in the world, and people remember it for years.
+
+"And that," said Bronwyn, "is how I came to own a truck." There was a pause. Her brother slowly put down his phone. A tiny frown had come onto his face.
+
+"Go back," he said, "to the bear."
+* active = doing something and not just letting it happen
+* attention = careful watching, listening or thinking
+* conversation = a talk between people
+* opposite = completely different
+* advice = what someone thinks you should do
+* cultures = the ways of life of different groups of people
+* judge = to decide what you think of someone or something
+? How is listening different from hearing? | Listening takes effort and attention | Listening is done only with your ears | Listening goes on while you sleep | Hearing is something that your ears do.
+? Why does your mind wander when people talk? | You can think faster than they can speak | You have usually heard it all before | You are not able to hear all of the words | There is room left over.
+? What is an open question? | One that can't be answered with yes or no | One that nobody knows the answer to | One that you ask before you go into a room | "What happened then?" is one.
+? Why might you ask, "Do you want help, or do you just want me to listen?" | A sad friend may not want advice | A sad friend can't hear very well | A sad friend will always want to be left alone | You do not have to fix everything.
+? What showed that the brother had started to listen? | He put down his phone and asked about the bear | He said "Mm" and told her that it was nice | He told her a story about a truck of his own | "Go back to the bear."
+& Listen to someone for two minutes without saying a word. Then tell them what you heard. Did you get it right? | Mostly. I said that she was angry about the bus. She said that she was angry about who was on it.

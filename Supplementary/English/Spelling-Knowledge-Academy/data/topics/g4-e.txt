@@ -1,0 +1,593 @@
+== g4-ten-thousand | 4 | Mathematics | Number | Numbers to ten thousand
+The jar on the shelf of the corner shop had a sign on it. "Guess how many jelly beans, and win them all!" Most people wrote down 500 or 1,000. Imran looked at the jar for a long time. Then he wrote 8,250.
+
+"That is a silly number," said his sister. "Is it?" said Imran.
+
+What does a number like that look like? Ten ones make a ten. Ten tens make a hundred. Ten hundreds make a thousand. And ten thousands make ten thousand. Each time, you get ten times as many. It is like a set of boxes that fit inside one another.
+
+If you took ten thousand steps, you would walk about seven kilometres. Ten thousand seconds is not quite three hours. If you put ten thousand sheets of paper in a pile, it would be about a metre high. A small town may have about ten thousand people in it.
+
+To read a number with four digits, say the thousands first, and then the rest. 8,250 is "eight thousand two hundred fifty". Some people put a comma after the thousands, and others leave a small space. Both help your eye.
+
+Be careful with zeros. In 6,040, there are no hundreds and no ones, but you can't leave the zeros out. They hold the places open, like coats on empty chairs. If you wrote 64, you would have lost almost six thousand!
+
+Which is bigger, 7,985 or 8,012? Look at the thousands first. Eight thousands beat seven, no matter how large the other digits are. If the thousands are the same, go to the hundreds, then the tens, and then the ones.
+
+Imran had not made a wild guess. He had counted the beans that he could see in one small square on the side of the jar. Then he had worked out how many squares would fit around it, and how deep it was. That is called estimating.
+
+On Saturday, the shopkeeper read out the answer. "Eight thousand, one hundred and ninety-six." The nearest guess was just fifty-four away.
+
+His sister carried the jar home. "It was not a silly number," she said, with her mouth full.
+* thousand = ten hundreds
+* digits = the symbols from 0 to 9 that make up numbers
+* zeros = digits that show that there is nothing in a place
+* estimating = making a careful guess about an amount
+* kilometres = units for long distances, each one a thousand metres
+* number = something that tells how many
+* square = a shape with four equal sides
+? How many hundreds make a thousand? | Ten | One hundred | Five | Ten hundreds make a thousand.
+? How do you read 6,040? | Six thousand forty | Six hundred forty | Sixty-four | There are no hundreds and no ones.
+? Which number is the largest? | 8,012 | 7,985 | 7,999 | Eight thousands beat seven.
+? Why can't you leave out the zeros in 6,040? | They hold the places open | They look nice | They make it an even number | Without them, you would have 64.
+? How far was Imran's guess from the answer? | 54 | 196 | 250 | 8,250 take away 8,196 is 54.
+& Find something near you that you think there are about 1,000 of. How could you check? | The bricks in the wall of our school. I would count one row and then count the rows.
+
+== g4-place-thousands | 4 | Mathematics | Number | Place value to the thousands
+Four friends stood in a row at the front of the class. Each of them held a card. Ana held 3, Ben held 7, Cleo held 0, and Dev held 5. "Together," said the teacher, "you are three thousand seven hundred five."
+
+"I am worth the most," said Dev. "Five is more than three!" said Ben, who was worth seven hundred, and he smiled.
+
+Dev was wrong, though it is easy to see why. In our number system, a digit's value depends on where it stands. This is known as place value. Ana held only a 3, but she stood in the thousands place, so she was worth 3,000. Dev stood in the ones place. His 5 was worth just five.
+
+Starting from the right, the places are ones, tens, hundreds and thousands. Each place is worth ten times as much as the one to its right. So if a 4 moves from the tens place to the hundreds place, it goes from 40 to 400.
+
+We can stretch a number out to see what is inside it. This is called expanded form. 3,705 is 3,000 + 700 + 5. The 0 tells us that there are no tens. You can write a number in words, or build it with blocks, too. A small cube is one, a rod is ten, a flat square is a hundred, and a big cube is a thousand.
+
+You can also break up a number in other ways. 3,705 is the same as 37 hundreds and 5 ones. It is the same as 370 tens and 5 ones. That can be a big help when you subtract.
+
+This way of writing numbers, with just ten symbols, came from India about fifteen hundred years ago. Scholars from Persia and the Arab world used it and spread it, and at last it got to Europe. Before that, people there used Roman numerals. In those, 3,705 is MMMDCCV. Imagine doing long multiplication with that!
+
+"May I change places?" asked Dev. The teacher said yes. He walked to the other end of the row and stood next to Ana, on her left.
+
+"Now we are 5,370," said Dev, "and I am worth five thousand!" Ana was down to three hundred, and she did not look pleased. "At least you are worth something," said Cleo, who had a 0. "But without me," she added, "you would all be 537."
+* value = how much something is worth
+* cube = a solid shape with six square sides
+* expanded = stretched out to show each part
+* hundreds = groups of one hundred
+* symbols = marks that stand for something
+* numerals = marks that stand for numbers
+* subtract = to take one number away from another
+? What is the 7 worth in 3,705? | 700 | 7 | 70 | It is in the hundreds place.
+? What is 3,705 in expanded form? | 3,000 + 700 + 5 | 3 + 7 + 0 + 5 | 3,000 + 70 + 5 | The 0 means that there are no tens.
+? What happens to a 4 when it moves from the tens to the hundreds place? | It is worth ten times as much | It is worth half as much as before | It stays the same | It goes from 40 to 400.
+? How many hundreds are in 3,700? | 37 | 7 | 370 | 37 hundreds is 3,700.
+? Where did our way of writing numbers first come from? | India | Rome | Canada | It came about fifteen hundred years ago.
+& Make the largest number that you can with the digits 2, 9, 0 and 6. Then make the smallest four-digit number. | The largest is 9,620, and the smallest is 2,069. You can't start with the 0, or it has just three digits.
+
+== g4-round-thousand | 4 | Mathematics | Number | Rounding to the nearest thousand
+"How far is it to Vancouver?" asked Lucie. They had just left Toronto. "About four thousand kilometres," said her father. The screen in the car said 4,383. "That is not true," said Lucie. "It is near enough," he said, "for somebody with this many snacks."
+
+When we do not need an exact number, we can round it. To round is to change a number to one that is close by and easier to use. Newspapers do it all the time. If 9,874 people came to a concert, the headline may say 10,000.
+
+How do you round to the nearest thousand? First, find the two thousands that your number is between. 4,383 is between 4,000 and 5,000. Now, which is it closer to? Halfway is 4,500. Since 4,383 is less than that, it rounds down to 4,000.
+
+There is a quick way to see it. Look at the digit in the hundreds place. If it is 0, 1, 2, 3 or 4, round down. If it is 5, 6, 7, 8 or 9, round up. So 6,712 becomes 7,000, because of the 7. And 2,099 becomes 2,000, because of the 0. You do not need to look at the 99 at all.
+
+What about 3,500? It is right in the middle. People have agreed that a number that is exactly halfway goes up. So it becomes 4,000.
+
+Do not round in steps. If you round 3,449 to the nearest hundred, you get 3,400. But someone may round it to 3,450 first, then to 3,500, and then to 4,000. That is wrong. The number is less than halfway, so it should be 3,000. Go straight to the place that you want.
+
+Rounding helps you to check your work as well. If you add 2,985 and 4,120, you can think of 3,000 and 4,000. The answer should be close to 7,000. If you got 70,105, something has gone wrong.
+
+When should you not round? When it matters. Do not round your phone number, your medicine, or the time that the train leaves.
+
+Four days later, Lucie saw the sea. The screen said 4,391, because of a wrong turn at Moose Jaw.
+
+"About four thousand," she told her cousins, and she fell out of the car on top of the wrappers.
+* round = to change a number to an easier one that is close
+* nearest = the closest
+* halfway = in the middle between two points
+* exact = correct in every detail
+* between = in the space that separates two things
+* agreed = decided the same thing together
+* closer = more near
+? What is 4,383 to the nearest thousand? | 4,000 | 5,000 | 4,400 | It is less than 4,500.
+? Which digit do you look at to round to the nearest thousand? | Hundreds | Ones | Tens | In 6,712, it is the 7.
+? What is 3,500 rounded to the nearest thousand? | 4,000 | 3,000 | 3,600 | Halfway goes up.
+? What is 3,449 to the nearest thousand? | 3,000 | 4,000 | 3,500 | Go straight there, and do not round in steps.
+? When should you not round? | When you take medicine | When you tell a story | When you check your adding | It has to be exact.
+& Find a number in the news. Do you think that it was rounded? How can you tell? | "Eight thousand people lost power." I think that it was rounded, because it ends in three zeros, and no one counts that neatly.
+
+== g4-multiplication-facts | 4 | Mathematics | Number | Multiplication facts
+Gran Odile sold eggs by the box, and each box held twelve. She never wrote anything down. "Seven boxes," a man would say. "Eighty-four eggs," she would answer, before he had shut his mouth.
+
+"How do you do it?" asked Remy. "I did not learn all of them," said Gran. "I learned a few, and the few had children."
+
+Multiplication is a quick way to add equal groups. 4 × 6 means four groups of six, which is 24. The numbers that you multiply are called factors, and the answer is called the product.
+
+There are a lot of facts from 1 × 1 up to 10 × 10. There are one hundred, in fact. But you do not need to be scared. For one thing, 3 × 8 is the same as 8 × 3. If you turn an array on its side, the number of dots does not change. That cuts the work almost in half.
+
+Next, use the easy ones to find the hard ones. The twos are doubles. The fours are double the twos. 2 × 7 is 14, so 4 × 7 is 28. The eights are double the fours, so 8 × 7 is 56. The fives end in 5 or 0, and they are half of the tens. The tens are the easiest of all.
+
+For the sixes, start at the fives and add one more group. 5 × 8 is 40, and 8 more is 48, so 6 × 8 is 48. For the sevens, you can split the seven into five and two. 7 × 6 is 30 + 12, which is 42.
+
+This splitting is a big idea. It works for larger numbers as well. That was how Gran did her eggs. Twelve is ten and two. Seven tens are seventy, and seven twos are fourteen. Seventy and fourteen are eighty-four.
+
+Is it worth learning them by heart? Yes, because then your mind is free to think about the rest of the problem. Practise a few at a time, a little each day. Say them, write them, and play them as a game with cards.
+
+"Nine boxes," said the next man. Gran opened her mouth. "One hundred and eight," said Remy.
+
+The man looked at Gran. Gran looked at Remy. "He is right," she said. "The few have had another one."
+* multiplication = a quick way to add equal groups
+* factors = the numbers that you multiply
+* product = the answer when you multiply
+* array = things set out in rows and columns
+* double = two times as much
+* equal = the same in amount
+* practise = to do something again and again to get better
+? What do you call the answer when you multiply? | The product | The factor | The array | The numbers that you multiply are the factors.
+? If 2 × 7 is 14, what is 4 × 7? | 28 | 16 | 21 | The fours are double the twos.
+? Which is the same as 3 × 8? | 8 × 3 | 3 + 8 | 8 × 8 | Turn the array on its side.
+? How can you use 5 × 8 to find 6 × 8? | Add one more 8 | Add 6 | Double it | 40 and 8 is 48.
+? How did Remy get 9 × 12? | Ninety and eighteen | Ninety and nine | Eighty and twelve | Nine tens and nine twos make 108.
+& Which fact do you always forget? Find an easier one that can help you with it. | I forget 7 × 8. But 5, 6, 7, 8 goes in order, and 56 is 7 × 8!
+
+== g4-nines | 4 | Mathematics | Number | The nines trick
+"Pick a number from one to ten," said Zara. "Do not tell me what it is. Multiply it by nine. Now add up the digits in your answer." Her uncle frowned at his fingers. "All right," he said. "You got nine," said Zara.
+
+He nearly dropped his tea. "How did you know?"
+
+The nines have a secret. Look at them in a row. 9, 18, 27, 36, 45, 54, 63, 72, 81, 90. Add the digits of any one of them. 1 and 8 make 9. 2 and 7 make 9. 6 and 3 make 9. It works for every one!
+
+There is more. Read down the list. The tens digit goes up by one each time, and the ones digit goes down by one. That makes sense, since adding nine is the same as adding ten and taking away one. Now read it from both ends. 18 and 81, 27 and 72, 36 and 63. They are mirrors of each other.
+
+You can even do the nines on your hands. Hold up all ten fingers. To find 9 × 4, fold down the fourth finger from the left. How many are standing to the left of it? Three. How many to the right? Six. The answer is 36!
+
+If you forget the finger trick, use the tens. To find 9 × 7, start with 10 × 7, which is 70. That is one 7 too many, so take it away. 70 − 7 is 63. This works for any number. 9 × 23 is 230 − 23, which is 207.
+
+You can check if a large number can be shared equally among nine people, too. Add its digits. If the sum is 9, or can be divided by 9, then so can the number. Try 4,653. 4 + 6 + 5 + 3 is 18, and 1 + 8 is 9. Yes, it can! It is 517 groups of nine.
+
+Why does it work? It is because our number system is built on tens, and nine is the last number before ten. If we had eight fingers, the magic number would be seven.
+
+"Do it again," said her uncle. "But this time, I will use a hundred and eleven." He wrote it on the back of an envelope. 111 × 9 was 999. He added up the digits. 9 and 9 and 9 made 27.
+
+"Ha!" he said. "It is not nine!"
+
+"Keep going," said Zara.
+* multiply = to find how many are in equal groups
+* digits = the symbols from 0 to 9 that make up numbers
+* sum = the answer when you add
+* equally = in the same amounts
+* divided = split into equal groups
+* secret = something that is hidden
+* system = a set of parts or rules that work together
+? What do the digits in 9 × 6 add up to? | 9 | 15 | 54 | 5 and 4 make 9.
+? How can you use tens to find 9 × 7? | 70 take away 7 | 70 and 7 more | 7 take away 1 | It is 63.
+? In the finger trick for 9 × 4, which finger do you fold down? | The fourth from the left | The ninth from the left | The thumb on each hand | Three on one side and six on the other makes 36.
+? Can 4,653 be shared equally among nine people? | Yes | No | Only if you round it | The digits add up to 18, and 1 and 8 make 9.
+? Why did Zara say "Keep going"? | 2 and 7 make 9 | He had multiplied wrong | She wanted more tea | 27 has digits, too.
+& Try the trick on someone at home. What did they say? | My dad said that it was luck. He tried it six more times, and then he went to find a calculator.
+
+== g4-by-ten-hundred | 4 | Mathematics | Number | Multiplying by ten and one hundred
+In the old story, a clever man did a favour for a king. "What would you like as a reward?" asked the king. "Just one coin," said the man. "But I would like you to move it one place to the left on your counting board each day." On the first day, he had one coin's worth. On the second, he had ten. On the third, he had a hundred. By the end of the week, the king had stopped smiling.
+
+Our numbers work like that board. Each place is worth ten times as much as the place to its right. So when you multiply by ten, every digit moves one place to the left. The 3 in 36 was worth 30. In 360, it is worth 300. The 6 was worth 6, and now it is worth 60. The empty ones place is filled by a zero.
+
+To multiply by one hundred, the digits move two places. 36 × 100 is 3,600. You can think of it as multiplying by ten, and then by ten again.
+
+People often say, "Just add a zero." It is quick, but the words are not quite right. If you add zero to 36, you still have 36! And it will let you down when you get to decimals. 2.5 × 10 is not 2.50. It is 25. It is better to say that the digits move.
+
+You can use it to do harder sums in your head. What is 6 × 40? Well, 40 is 4 tens. 6 × 4 is 24, so 6 × 40 is 24 tens, which is 240. What is 7 × 300? 7 × 3 is 21, so it is 21 hundreds, or 2,100. What is 5 × 60? 5 × 6 is 30, and so it is 30 tens, or 300. Watch out for that one, for there is a zero in the 30 already!
+
+It works backwards, too. To divide by ten, the digits move one place to the right. 4,800 ÷ 10 is 480, and 4,800 ÷ 100 is 48.
+
+This is why metres and money are so easy to use. There are 100 centimetres in a metre, so 8 metres is 800 centimetres. There are 100 cents in a dollar, so 12 dollars is 1,200 cents.
+
+On the seventh day, the king looked at the board. It said one million. He called for the clever man.
+
+"There must be something else that you want," said the king. "Well," said the man, "I could do with a holiday."
+* multiply = to find how many are in equal groups
+* reward = something that you get for doing well
+* million = a thousand thousands
+* decimals = numbers with a dot that shows parts of a whole
+* centimetres = small units for measuring length
+* divide = to split into equal groups
+* favour = something kind that you do for someone
+? What happens to the digits when you multiply by ten? | They move one place to the left | They move one place to the right | They are doubled | The 3 in 36 goes from 30 to 300.
+? What is 36 × 100? | 3,600 | 360 | 36,000 | The digits move two places.
+? What is 7 × 300? | 2,100 | 210 | 21,000 | It is 21 hundreds.
+? What is wrong with saying "Just add a zero"? | It does not work for decimals | It is much too slow | It makes the number smaller | 2.5 × 10 is 25, and not 2.50.
+? What is 4,800 ÷ 100? | 48 | 480 | 4 | The digits move two places to the right.
+& How many cents is 25 dollars? Explain how you know. | It is 2,500 cents, because there are 100 cents in each dollar, and 25 × 100 moves the digits two places.
+
+== g4-two-by-one | 4 | Mathematics | Number | Two digits times one digit
+There were 6 buses in the car park, and each bus had 34 seats. "Will we all fit?" asked the principal. There were 198 students, and a tuba. Everyone looked at Femi, who was good at that sort of thing. He sat down on the curb with a stick.
+
+"I do not know 6 times 34," he said, "but I know its parts."
+
+He drew a long rectangle in the dirt. He split it in two, and he wrote 30 on top of one part and 4 on top of the other. Along the side, he wrote 6. "Six thirties are 180," he said. "Six fours are 24. Put them together, and it is 204."
+
+This is called the area model. You break the larger number into tens and ones, multiply each part, and add. It works because six groups of 34 are the same as six groups of 30 and six groups of 4. That is a rule with a long name. It is the distributive property.
+
+There is a shorter way to write it, which is known as the standard algorithm. An algorithm is a set of steps. Write 34, and put the 6 under the 4. Start with the ones. 6 times 4 is 24. Write down the 4, and carry the 2, which stands for two tens. Now do the tens. 6 times 3 is 18, and the 2 that you carried makes 20. Write it down. The answer is 204.
+
+People often forget the number that they carried, or they add it too soon. Multiply first, and then add.
+
+Before you start, make an estimate. 34 is close to 30, and 6 × 30 is 180. So an answer near 200 makes sense. If you get 1,824, you have written down the whole 24 and forgotten to carry.
+
+You can use a friendly number as well. To find 4 × 29, think of 4 × 30. That is 120. You have four too many, so it is 116.
+
+Which way is best? It is the one that you understand and that suits the numbers. It is good to know more than one, for then you can use one to check the other.
+
+"Two hundred and four seats," said Femi, "for 198 students. That leaves six."
+
+"One for the driver?" asked the principal. "The drivers have their own," said Femi. "One for you, three for the helpers, and two for the tuba."
+* rectangle = a shape with four square corners
+* algorithm = a set of steps for solving a problem
+* estimate = a careful guess about an amount
+* standard = the usual kind
+* multiply = to find how many are in equal groups
+* carry = to move extra tens to the next place
+* principal = the head of a school
+? What is 6 × 34? | 204 | 184 | 1,824 | Six thirties are 180, and six fours are 24.
+? What two parts did Femi break 34 into? | 30 and 4 | 3 and 4 | 17 and 17 | Tens and ones.
+? Why is an estimate useful? | It tells you if your answer makes sense | It is always the exact answer | It means that you do not have to multiply | An answer near 200 made sense.
+? How can you find 4 × 29 the easy way? | 120 take away 4 | 120 and 4 more | 80 take away 9 | Use the friendly number 30.
+? How many seats were left after the students sat down? | 6 | 4 | 10 | 204 take away 198 is 6.
+& Solve 7 × 23 in two ways. Did you get the same answer? | 7 × 20 is 140, and 7 × 3 is 21, so it is 161. I also did 7 × 25, which is 175, and took away 14. It is 161 again!
+
+== g4-remainders | 4 | Mathematics | Number | Dividing with remainders
+Nana had made 50 samosas. There were 8 people at the table. "Everyone gets the same," she said, "or there will be a war."
+
+Tariq put them out, one at a time, around the table. Each person got 6. There were 2 left on the tray, and eight pairs of eyes were looking at them.
+
+When you divide, you share something into equal groups. 48 ÷ 8 is 6, with nothing left over. But 50 does not split evenly into 8 groups. What is left is called the remainder. We write it like this. 50 ÷ 8 = 6 R2.
+
+To find it, use your multiplication facts. What is the biggest number of eights that will fit into 50? 8 × 6 is 48, and 8 × 7 is 56, which is too many. So the answer is 6, and 50 − 48 leaves 2.
+
+The remainder always has to be smaller than the number that you divide by. If you had 9 left over, you could give everyone one more!
+
+What you do with the remainder depends on the story. Look at these three problems. They all use the same sum, 26 ÷ 4 = 6 R2.
+
+One. 26 children are going by car, and 4 can fit in each car. How many cars do they need? Six cars are not enough. You can't leave two children on the sidewalk! You need 7. So you round up.
+
+Two. You have 26 dollars, and each ticket costs 4 dollars. How many can you buy? You can buy 6, and you will have 2 dollars left. No one will sell you half a ticket. So you drop the remainder.
+
+Three. Four friends share 26 dollars. How much does each one get? This time, you can split what is left. Each gets 6 dollars and 50 cents.
+
+To check your answer, go backwards. Multiply, and then add the remainder. 6 × 4 is 24, and 2 more is 26. It works.
+
+"Two left," said Tariq. "We could cut them each into four. That is eight quarters." They all thought about it. It was fair. It was also a very small bit of samosa.
+
+Nana picked up the tray. "In mathematics," she said, "the remainder goes to the cook." And she ate them both.
+* divide = to split into equal groups
+* remainder = the amount left over when you divide
+* evenly = in equal amounts, with none left over
+* equal = the same in amount
+* quarters = four equal parts of something
+* sidewalk = a path beside a road for walking
+* depends = is changed by something else
+? What is a remainder? | What is left over when you divide | The first number in a sum | The answer when you multiply | Two samosas were left.
+? What is 50 ÷ 8? | 6 R2 | 7 R2 | 6 R8 | 8 × 6 is 48, and 2 are left.
+? Can the remainder be 9 when you divide by 8? | No | Yes | Only on Sundays | You could give everyone one more.
+? 26 children need cars that hold 4. How many cars? | 7 | 6 | 8 | Six cars would leave two children behind.
+? How do you check that 26 ÷ 4 is 6 R2? | 6 × 4, and add 2 | 26 × 4, and add 6 | 6 + 4 + 2 | 24 and 2 is 26.
+& Make up a story problem for 17 ÷ 5. What happens to the remainder? | Seventeen eggs, and it takes five to make a cake. I can make three cakes, and the two eggs that are left are for breakfast.
+
+== g4-factors | 4 | Mathematics | Number | Factors
+Mr. Duval had 24 chairs and a problem. The choir would sit in rows, and each row had to be the same length. "How many ways can I do it?" he asked. The caretaker sighed, for he was the one who would be moving the chairs.
+
+One row of 24 was too long for the hall. Two rows of 12 fit, but only just. Three rows of 8 looked good. So did four rows of 6. "Five rows?" said Mr. Duval. The caretaker shook his head. "There would be four chairs left over."
+
+The numbers 1, 2, 3, 4, 6, 8, 12 and 24 are the factors of 24. A factor is a whole number that divides into another number evenly, with no remainder. Five is not a factor of 24.
+
+Factors come in pairs, since it takes two numbers to make a product. 1 × 24, 2 × 12, 3 × 8, 4 × 6. That gives you a way to find them all. Start at 1, and work up. Does 1 go into it? What is its partner? Does 2? Does 3? When you meet a partner that you already have, you can stop. After 4 × 6 comes 5, which does not work, and then 6 × 4, which you have seen.
+
+Some clues can save you time. If a number is even, 2 is a factor. If it ends in 0 or 5, 5 is a factor. If the digits add up to a number that 3 divides into, then 3 is a factor. For 24, 2 + 4 is 6, so 3 works.
+
+A few numbers have just two factors, which are 1 and themselves. They are called prime numbers. 2, 3, 5, 7, 11 and 13 are the first six. You can set out 13 chairs in one long line, and that is all. A number with more than two factors is called composite. The number 1 is not prime or composite. It has only one factor, so it is in a club of its own.
+
+Square numbers are odd ones out, too. 16 has the factors 1, 2, 4, 8 and 16. The 4 is its own partner!
+
+"Four rows of six," said Mr. Duval. The caretaker set them out. Then the door opened, and one more singer walked in.
+
+"Twenty-five," said Mr. Duval. The caretaker sat down on the nearest chair. "Five rows of five," he said, with his eyes shut.
+* factor = a number that divides evenly into another number
+* prime = having just two factors, 1 and itself
+* composite = having more than two factors
+* evenly = in equal amounts, with none left over
+* pairs = sets of two
+* product = the answer when you multiply
+* choir = a group of people who sing together
+? What is a factor? | A number that divides evenly into another | The amount left over when you divide | The answer when you add | 6 is a factor of 24.
+? Which of these is not a factor of 24? | 5 | 8 | 3 | There would be four left over.
+? Which is a prime number? | 13 | 16 | 24 | It has just two factors.
+? How many factors does 16 have? | 5 | 4 | 8 | 1, 2, 4, 8 and 16.
+? Why did the caretaker have to move the chairs again? | 25 can't be set out in four equal rows | The choir did not like the hall | Mr. Duval wanted one long row | Five rows of five works.
+& Find all of the factors of 36. How do you know that you have them all? | 1, 2, 3, 4, 6, 9, 12, 18 and 36. I went up from 1 until I got to 6, and 6 is its own partner, so I could stop.
+
+== g4-multiples | 4 | Mathematics | Number | Multiples
+Every 4 minutes, the green bus stops at the corner. Every 6 minutes, the red bus does. At noon, they both came at once. "When will that happen again?" asked Bao. His grandmother was counting her stitches. "You tell me," she said.
+
+Bao wrote down the times. The green bus would come at 4, 8, 12, 16, 20 and 24 minutes past. The red one would come at 6, 12, 18 and 24. He looked for the numbers that were in both lists. The first was 12.
+
+The numbers in his lists are multiples. A multiple is what you get when you multiply a number by 1, 2, 3 and so on. The multiples of 4 are 4, 8, 12, 16 and on for ever. You say them when you skip count.
+
+It is easy to mix up factors and multiples. Here is a way to keep them apart. Factors are few, and they fit inside. Multiples are many, and they march off into the distance. 3 is a factor of 12. 12 is a multiple of 3. It is the same fact, seen from two ends.
+
+Multiples make patterns. Multiples of 2 are all even. Multiples of 5 end in 5 or 0. Multiples of 10 end in 0. If you colour the multiples of 9 on a hundred chart, you get a neat slanting line.
+
+A number that is in two lists is called a common multiple. 12 and 24 are both common multiples of 4 and 6. The smallest is called the least common multiple. That is 12.
+
+This is more useful than you may think. Suppose that hot dogs come in packs of 6, and buns come in packs of 8. How many should you buy so that nothing is left over? List the sixes, which are 6, 12, 18 and 24. List the eights, which are 8, 16 and 24. You need 24 of each. That is four packs of hot dogs and three packs of buns. You will also need some more friends.
+
+Musicians use it for rhythms, and astronomers use it to work out when planets will line up.
+
+At twelve minutes past twelve, Bao stood at the corner. The green bus came around the bend, and the red bus came down the hill. They stopped nose to tail.
+
+"I knew it," said Bao. The two drivers waved to each other, as they had done every twelve minutes for eleven years.
+* multiple = what you get when you multiply a number by 1, 2, 3 and so on
+* factor = a number that divides evenly into another number
+* common = shared by two or more
+* least = the smallest
+* patterns = things that repeat in the same way
+* distance = how far it is from one place to another
+* astronomers = scientists who study the stars and planets
+? Which of these is a multiple of 4? | 20 | 18 | 22 | 4 × 5 is 20.
+? What is the least common multiple of 4 and 6? | 12 | 24 | 10 | It is the first number in both lists.
+? Which one is true? | 3 is a factor of 12 | 3 is a multiple of 12 | 12 is a factor of 3 | 12 is a multiple of 3.
+? How do multiples of 5 end? | In 5 or 0 | In 2 or 4 | In 9 | They are easy to spot.
+? How many packs of 8 buns make 24? | 3 | 4 | 6 | 3 × 8 is 24.
+& One light flashes every 3 seconds, and another every 5 seconds. They flash together now. When will they do it next? | After 15 seconds. That is the first number that is in both the threes and the fives.
+
+== g4-fraction-line | 4 | Mathematics | Number | Fractions on a number line
+The path from the gate to the lake was exactly one kilometre long. Someone had put up posts to mark it. The gate said 0, and the lake said 1. "We are halfway," said Suri at the middle post. "Then where is one quarter?" asked her brother. "We passed it," said Suri. "It was by the goose."
+
+You may think of a fraction as a slice of pizza. But a fraction is a number, too, and like any other number, it has its own place on a number line.
+
+Draw a line, and put 0 at one end and 1 at the other. That distance is one whole. To show fourths, split it into four equal parts. The parts have to be the same size! The first mark is one fourth, the next is two fourths, then three fourths, and the last is four fourths, which is the same as 1.
+
+The bottom number of a fraction is the denominator. It tells you how many equal parts the whole has been split into. The top number is the numerator. It tells you how many of those parts you have gone past. So for 3/4, cut the line into four, and take three jumps from 0.
+
+People often count the marks instead of the spaces. If you want four parts, you need just three marks in between 0 and 1. Count the jumps, not the posts.
+
+A line helps you to see which fraction is larger. The one that is farther to the right is the bigger number. Put 1/3 and 1/4 on the same line, and you will see that 1/3 is farther along. It also shows that 2/4 and 1/2 land on the very same spot. They are two names for one place.
+
+And there is no need to stop at 1. Keep going. After four fourths come five fourths, six fourths and more. 5/4 is one whole and one more fourth, so you can write it as 1 1/4. A number like that, with a whole part and a fraction, is called a mixed number.
+
+They got to the lake. Suri put her hand on the last post. "One," she said.
+
+But the path did not end there. It went around the water and into the trees. Her brother was looking at it. "What comes after one?" he asked.
+
+"One and a quarter," said Suri. "I think that there is another goose."
+* fraction = a number that shows part of a whole
+* denominator = the bottom number of a fraction
+* numerator = the top number of a fraction
+* equal = the same in amount
+* fourths = four equal parts of something
+* kilometre = a thousand metres
+* mixed = made of more than one kind
+? What does the denominator tell you? | How many equal parts the whole is split into | How many parts you have used | How long the line is | It is the bottom number.
+? How do you show 3/4 on a number line from 0 to 1? | Split it into four parts and take three jumps | Split it into three parts and take four jumps | Put a mark in the middle | Count the jumps, not the posts.
+? Which is larger, 1/3 or 1/4? | 1/3 | 1/4 | They are the same | It is farther to the right.
+? What is another name for 2/4? | 1/2 | 1/4 | 2 | They land on the same spot.
+? What is 5/4 as a mixed number? | 1 1/4 | 5 1/4 | 4 1/5 | It is one whole and one more fourth.
+& Draw a line from 0 to 1. Mark the place that shows how much of today is over. | It is six in the evening, so 18 of the 24 hours are gone. That is 3/4 of the way along.
+
+== g4-equivalent | 4 | Mathematics | Number | Equivalent fractions
+Two sisters had two pies of exactly the same size. Carmen cut hers into 2 pieces and ate one of them. Lola cut hers into 8 pieces and ate four. "I had more," said Lola. "I had four pieces, and you only had one!"
+
+Carmen looked at the pies. "Look at what is left," she said.
+
+There was half a pie in each dish. 1/2 and 4/8 are the same amount. Fractions like that, which look different but are equal in size, are called equivalent fractions. The word has "equi" in it, just like "equal".
+
+How can you find one? Take a strip of paper, and fold it in half. Colour one half. Now fold it in half again, and open it up. There are 4 parts, and 2 of them are coloured. 2/4! Fold it once more, and you will see 4/8. You have not added any colour. You have just made more, smaller pieces.
+
+There is a way to do it with numbers, too. Multiply the top and the bottom by the same number. For 2/3, multiply both by 2, and you get 4/6. Multiply both by 5, and you get 10/15. They are all the same size. It works because you are cutting each piece into the same number of bits.
+
+You can go the other way as well. If you can divide the top and the bottom by the same number, you can make the fraction simpler. For 6/8, both can be divided by 2, so it is 3/4. When there is nothing left to divide by except 1, the fraction is in its simplest form.
+
+Be careful! You can't add the same number to the top and the bottom. If you add 1 to both parts of 1/2, you get 2/3, and that is bigger than a half.
+
+Is it useful? Think of a ruler, where 5 tenths of a centimetre is half of one. Think of money, where 25/100 of a dollar is a quarter. You will need it, too, when you want to compare or add fractions that have different bottoms.
+
+"So we had the same," said Lola. She did not sound pleased. She looked at her four pieces. They were neat and small. Then she looked at Carmen's single, enormous, dripping half.
+
+"Next time," said Lola, "I am going to cut mine into sixteen."
+* equivalent = equal in size or value
+* fractions = numbers that show parts of a whole
+* simplest = the most easy or plain
+* multiply = to find how many are in equal groups
+* divide = to split into equal groups
+* amount = how much there is of something
+* strip = a long, thin piece
+? What are equivalent fractions? | Fractions that are the same size | Fractions with the same bottom number | Fractions that add up to 1 | 1/2 and 4/8 are equivalent.
+? Which fraction is equal to 2/3? | 4/6 | 3/4 | 2/6 | Multiply the top and bottom by 2.
+? What is 6/8 in its simplest form? | 3/4 | 2/4 | 6/4 | Divide the top and bottom by 2.
+? Why can't you add 1 to the top and bottom of 1/2? | It changes the size of the fraction | It is too much work | It makes the numbers odd | 2/3 is bigger than a half.
+? What was wrong with Lola's plan? | More pieces would not mean more pie | Sixteen is an odd number | Carmen would eat it first | The pieces would just be smaller.
+& Find three fractions that are equal to 1/3. Draw one of them. | 2/6, 3/9 and 4/12. I drew a chocolate bar with twelve squares and coloured in four. Then I got hungry.
+
+== g4-compare-fractions | 4 | Mathematics | Number | Comparing fractions
+"Would you like one third of the cake, or one fifth?" asked Uncle Moe. "One fifth!" said Ravi. "Five is bigger than three." His cousin Tia looked at the ceiling. She said nothing. She had seen this trick before, and she liked cake.
+
+It is easy to be fooled. With whole numbers, 5 beats 3. But in a fraction, the bottom number tells you how many pieces the whole has been cut into. The more pieces there are, the smaller each one is. If you have to share with five people instead of three, you get less.
+
+So when the top numbers are the same, the fraction with the smaller bottom is larger. 1/3 is more than 1/5. 3/4 is more than 3/8.
+
+When the bottom numbers are the same, it is simple. The pieces are all one size, so just count them. 5/8 is more than 3/8.
+
+What if both are different? Then you can use a landmark, such as one half. Is 3/8 more or less than 5/9? Half of 8 is 4, so 3/8 is a bit less than a half. Half of 9 is 4 and a half, so 5/9 is a bit more. That settles it. 5/9 is larger.
+
+You can also ask how much is missing. Compare 7/8 and 5/6. The first is missing 1/8, and the second is missing 1/6. Since 1/8 is a smaller gap, 7/8 is closer to the whole. It wins.
+
+If none of that helps, change one or both so that the bottoms match. To compare 2/3 and 3/4, use twelfths. 2/3 is 8/12, and 3/4 is 9/12. So 3/4 is larger, by just one tiny twelfth.
+
+We use the signs < and > to show it. The wide, open side faces the larger number, like a hungry mouth. 1/3 > 1/5.
+
+There is one more thing to check. The wholes have to be the same size. Half of a grape is not as much as a tenth of a watermelon!
+
+Uncle Moe cut the cake. Ravi got his fifth. Tia got her third. Ravi looked from one plate to the other.
+
+"Would you like to trade?" asked Uncle Moe. "I will give you one tenth instead." Ravi opened his mouth.
+
+Then he shut it. "No," he said slowly. "I do not think that I would."
+* compare = to look at how things are alike and different
+* fraction = a number that shows part of a whole
+* landmark = something well known that helps you to find your place
+* larger = more big
+* pieces = parts of something
+* whole = all of something
+* missing = not there
+? Which is larger, 1/3 or 1/5? | 1/3 | 1/5 | They are equal | Fewer pieces means bigger pieces.
+? Which is larger, 5/8 or 3/8? | 5/8 | 3/8 | They are equal | The pieces are the same size, so count them.
+? How can one half help you to compare 3/8 and 5/9? | One is less than half, and the other is more | They are both exactly one half | You can add one half to each of them | 5/9 is a bit more than half.
+? Why is 7/8 larger than 5/6? | It has a smaller gap to one whole | It has bigger pieces | 8 and 6 are both even | 1/8 is less than 1/6.
+? What must be the same before you compare two fractions? | The size of the wholes | The colour of the cake | The top numbers | Half a grape is less than a tenth of a watermelon.
+& Which would you choose, 3/5 or 5/8 of a pizza? How did you work it out? | In fortieths, 3/5 is 24/40 and 5/8 is 25/40. So I would take 5/8, and I would get one more crumb.
+
+== g4-adding-fractions | 4 | Mathematics | Number | Adding fractions
+The recipe was for soup. "Add three eighths of the sack of rice," read Kojo, "and then add two eighths more." The sack had lines on the side that split it into eight equal parts. Kojo poured. "How much is that in all?" asked his father.
+
+"Five sixteenths," said Kojo. His father pointed at the sack. "Look again," he said.
+
+What did Kojo do? He added the tops, and then he added the bottoms. 3 + 2 is 5, and 8 + 8 is 16. It looks sensible, but it can't be right. 5/16 is less than 3/8, which he had already poured in. You can't add rice and end up with less!
+
+The bottom number, or denominator, is like a name. It tells you what kind of piece you have. If you have 3 apples and get 2 more apples, you have 5 apples. The apples do not turn into something else. In the same way, 3 eighths and 2 eighths make 5 eighths.
+
+So when the denominators are the same, add the numerators, which are the top numbers, and keep the bottom as it is. 3/8 + 2/8 = 5/8.
+
+It is the same for taking away. 7/10 − 4/10 = 3/10.
+
+What if you get more than a whole? 5/6 + 3/6 = 8/6. Six sixths make one whole, so 8/6 is one whole and two sixths, or 1 2/6. You can make that simpler, since 2/6 is the same as 1/3. So the answer is 1 1/3.
+
+What if the bottoms do not match? You can't add 1/2 and 1/4 just as they are. It is like adding a cat and a chair. What do you have two of? But if you know that 1/2 is the same as 2/4, then you can do it. 2/4 + 1/4 = 3/4.
+
+A number line will show you the same thing. Start at 3/8, take two more jumps of one eighth, and see where you land.
+
+Before you write your answer, stop and ask if it makes sense. Is it more than you started with? Is it more or less than a half? More or less than one?
+
+Kojo looked at the sack. The rice was down to the third line from the bottom. "Five eighths are in the pot," he said, "so three eighths are left."
+
+"Good," said his father. "And how many people is this soup for?" Kojo looked at the recipe, and then at the pot. The rice had begun to rise.
+
+"Two hundred," he said.
+* denominator = the bottom number of a fraction
+* numerators = the top numbers of fractions
+* eighths = eight equal parts of something
+* sensible = showing good judgment
+* recipe = a list of steps for making food
+* equal = the same in amount
+* simpler = more easy or plain
+? What is 3/8 + 2/8? | 5/8 | 5/16 | 6/8 | Add the tops, and keep the bottom.
+? Why can't 5/16 be right? | It is less than what he started with | It has two digits on the bottom | It is an odd number | You can't add rice and end up with less.
+? What is 7/10 − 4/10? | 3/10 | 3/0 | 11/10 | The pieces are all tenths.
+? What is 1/2 + 1/4? | 3/4 | 2/6 | 1/8 | One half is the same as two fourths.
+? What was wrong at the end? | The recipe was for far too many people | The sack of rice was empty | Kojo had added wrong again | It was soup for two hundred!
+& Make up a problem in which the answer is 4/5. | I walked 1/5 of the way to school, and then I ran 3/5 of the way, because I saw the clock. How far have I come?
+
+== g4-decimals-money | 4 | Mathematics | Number | Decimals and money
+"That will be four seventy-five," said the man at the stall. Anouk had a five-dollar bill. She gave it to him, and he gave her a quarter. She looked at the price tag. It said $4.75.
+
+"What is the dot for?" asked her little brother. "It is a wall," said Anouk. "Whole dollars live on one side, and bits of dollars live on the other."
+
+The dot is called a decimal point. It keeps the whole numbers on the left apart from the parts on the right. A dollar can be split into 100 cents, so a cent is one hundredth of a dollar. In $4.75, there are 4 whole dollars and 75 hundredths of a dollar.
+
+The first place after the point is tenths. A dime is one tenth of a dollar, since ten dimes make one dollar. The second place is hundredths, and that is for cents. So 0.75 is 7 dimes and 5 cents.
+
+Zeros matter here. $3.05 and $3.50 use the same digits, but one is three dollars and five cents, and the other is three dollars and fifty cents. If you forget the zero, you have lost 45 cents! For money, we always write two places after the point, so we write $3.50, and not $3.5.
+
+To add amounts, line up the points. Then the dollars are under the dollars, the dimes are under the dimes, and the cents are under the cents. $2.35 + $1.40 = $3.75. If the hundredths add up to ten or more, you trade them for a tenth, just as you do with ones and tens.
+
+To make change, you can count up. If something costs $4.75 and you pay with $5, go from 4.75 up to 5. That is 25 cents. If you pay $10 for something that costs $6.40, 60 cents takes you to $7, and 3 dollars more takes you to $10. The change is $3.60.
+
+Canada stopped making the penny in 2012. When you pay with cash, the total is rounded to the nearest 5 cents. If you pay with a card, you pay the exact amount.
+
+Anouk's brother was still looking at the tag. "So if the wall falls down," he said, "it is 475 dollars?"
+
+The man at the stall leaned over. "I will take that," he said.
+* decimal = having a dot that keeps wholes apart from parts
+* point = a small dot
+* hundredths = a hundred equal parts of something
+* tenths = ten equal parts of something
+* amount = how much there is of something
+* exact = correct in every detail
+* total = the whole amount when everything is added
+? What does the decimal point do? | Keeps wholes apart from parts | Shows where to stop reading | Makes a number bigger | Dollars on one side, and parts of dollars on the other.
+? How much is $3.05? | Three dollars and five cents | Three dollars and fifty cents | Thirty-five cents | The zero shows that there are no dimes.
+? What is $2.35 + $1.40? | $3.75 | $3.39 | $16.35 | Line up the points.
+? You pay $10 for something that costs $6.40. What is your change? | $3.60 | $4.60 | $3.40 | 60 cents to $7, and then 3 dollars to $10.
+? What part of a dollar is a dime? | One tenth | One hundredth | One fifth | Ten dimes make a dollar.
+& You have $20. Pick two things from a flyer or a menu. How much change will you get? | Soup is $6.50, and a bun is $2.25. That is $8.75, so I would get $11.25 back, or perhaps another bun.
+
+== g4-round-decimals | 4 | Mathematics | Number | Rounding decimals
+"I am 1.4 metres tall," said Freya. "I am 1.6," said her cousin Anders. "So I am about two metres, and you are about one." He stood up very straight. Freya looked at him. They were nearly nose to nose.
+
+Rounding is useful, but it can be a bit of a bully. Let us see how it works with decimals.
+
+To round a decimal to the nearest whole number, find the two whole numbers that it is between. 1.4 is between 1 and 2. Halfway is 1.5. Since 1.4 is less than that, it rounds down to 1. 1.6 is more, so it rounds up to 2.
+
+The short way is to look at the digit in the tenths place. If it is 4 or less, the whole number stays as it is. If it is 5 or more, it goes up by one. So 7.3 rounds to 7, 12.8 rounds to 13, and 9.5 rounds to 10.
+
+People sometimes think that rounding down means taking one away. It does not. 7.3 goes down to 7, and not to 6. You are just going to the whole number that is closest.
+
+A number line can help. Draw a line from 7 to 8, and mark the tenths. Put your finger on 7.3. Which end would it be quicker to walk to?
+
+When would you do this? If a bag of apples costs $3.90, a drink costs $2.10, and a loaf costs $4.75, you can add 4 and 2 and 5 in your head. It is about 11 dollars. So you know that a ten-dollar bill will not be enough. The real total is $10.75.
+
+It is good for checking a sum, too. If you add 4.8 and 3.1 on a calculator and it says 79, you will know that you missed a point. The answer should be close to 5 + 3, which is 8.
+
+But think about what you need it for. If a shelf is 1.4 metres long, do not buy a board that is 1 metre. If the limit for a ride is 1.2 metres, no one will let you round. A builder, a nurse and a runner all need the tenths.
+
+Freya got the measuring tape. "The difference between us," she said, "is 0.2 of a metre. That is twenty centimetres."
+
+"What is that to the nearest metre?" asked Anders. Freya did not have to think for long.
+
+"Nothing at all," she said.
+* decimals = numbers with a dot that shows parts of a whole
+* tenths = ten equal parts of something
+* nearest = the closest
+* halfway = in the middle between two points
+* total = the whole amount when everything is added
+* difference = how much one number is more than another
+* calculator = a small machine that does math
+? What is 1.6 to the nearest whole number? | 2 | 1 | 1.5 | It is more than halfway.
+? What is 7.3 to the nearest whole number? | 7 | 6 | 8 | Rounding down does not mean taking one away.
+? Which digit do you look at? | The tenths | The ones | The tens | If it is 5 or more, go up.
+? About how much are $3.90, $2.10 and $4.75 in all? | About $11 | About $9 | About $15 | 4 and 2 and 5.
+? What is 0.2 of a metre to the nearest metre? | 0 | 1 | 2 | It is much closer to nothing.
+& Measure something in metres, to the nearest tenth. What would it be if you rounded it? Does it matter? | Our couch is 1.9 metres, so that is 2. It does not matter to me, but it matters to my uncle, whose feet hang off the end.
+
+== g4-estimate-product | 4 | Mathematics | Number | Estimating a product
+The tour guide was very proud of her castle. "There are 38 rooms," she said, "and each one has 9 windows. The boy who cleaned them did every one, every week." "How many windows is that?" asked a lady with a camera. The guide opened her mouth, and then she shut it.
+
+"A bit less than 400," said Wen, from the back.
+
+Wen had not worked out 38 × 9. She had estimated. An estimate is a sensible guess that you make with numbers that are easy to use. 38 is close to 40, and 9 is close to 10. 40 × 10 is 400. She had made both numbers a little bigger, so she knew that the real answer would be a little less. It is 342.
+
+To estimate a product, which is the answer to a multiplication, change the factors to friendly numbers. For 6 × 47, think of 6 × 50, which is 300. For 4 × 212, think of 4 × 200, which is 800. Round just enough to make it easy, and no more.
+
+Think about which way you have gone. If you round up, your estimate will be too high. If you round down, it will be too low. If you round one up and one down, they may balance each other. For 32 × 18, you could use 30 × 20, which is 600. The exact answer is 576. That is not bad for three seconds of work.
+
+You can put a fence around the answer, too. For 7 × 63, it must be more than 7 × 60, which is 420, and less than 7 × 70, which is 490. So it is somewhere in the 400s. In fact, it is 441.
+
+Why bother, if you can just use a calculator? Because fingers slip. If you meant to type 38 × 9, and you typed 38 × 99, the machine will not blush. It will tell you 3,762 with a perfectly straight face. Only you can say, "That can't be right."
+
+An estimate is often all that you need. Are there enough chairs? Will the paint last? Can we afford it?
+
+After the tour, the lady with the camera went around and counted every window. It took her an hour and a half. She came back, out of breath.
+
+"Three hundred and forty-one," she said. Wen thought about it. "I think that you missed one," she said.
+* estimate = a careful guess about an amount
+* product = the answer when you multiply
+* factors = the numbers that you multiply
+* sensible = showing good judgment
+* balance = to be equal on both sides
+* afford = to have enough money for something
+* castle = a big, strong building from long ago
+? What did Wen use to estimate 38 × 9? | 40 × 10 | 30 × 9 | 38 × 99 | Both numbers were made a little bigger.
+? If you round both numbers up, what will your estimate be? | Too high | Too low | Exact | The real answer will be a bit less.
+? What is a good estimate for 6 × 47? | 300 | 30 | 3,000 | Think of 6 × 50.
+? Which two numbers is 7 × 63 between? | 420 and 490 | 42 and 49 | 630 and 700 | 7 × 60 and 7 × 70.
+? Why should you estimate, even if you have a calculator? | You may have pressed the wrong key | Calculators are often broken | It is more exact than a calculator | Only you can say, "That can't be right."
+& About how many hours do you sleep in a year? Show how you estimated. | I sleep about 10 hours a night, and there are about 400 nights if I round up. So it is a bit less than 4,000 hours.
