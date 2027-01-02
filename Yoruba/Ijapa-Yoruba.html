@@ -3,6 +3,7 @@
 </head><body>
 <script src="../site/nav.js"></script>
 <script src="../site/back.js"></script>
+<script src="speak/voice.js"></script>
 <title>Ìjàpá's Yoruba</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Baloo+2:wght@500;700;800&display=swap">
 <style>
@@ -754,8 +755,9 @@ const Store = {
 const Voice = {
   packs: {}, urls: {}, loading: {}, local: {},
   ref(k) { return (Store.settings.voice.map || {})[k]; },
-  has(k) { return !!(this.local[k] || this.ref(k)); },
-  count(keys) { return keys.filter(k => this.has(k)).length; },
+  has(k) { return !!(this.local[k] || this.ref(k) || window.YoVoice?.has(k)); },
+  mine(k) { return !!(this.local[k] || this.ref(k)); },
+  count(keys) { return keys.filter(k => this.mine(k)).length; },
   async pack(id) {
     if (this.packs[id]) return this.packs[id];
     if (!this.loading[id]) this.loading[id] = fetch('/_blob/' + id).then(r => { if (!r.ok) throw new Error('missing'); return r.json(); }).then(j => (this.packs[id] = j.clips || {})).catch(() => (this.packs[id] = {}));
@@ -775,7 +777,7 @@ const Voice = {
   prefetch() { Object.values(Store.settings.voice.map || {}).forEach(r => { if (r && r.startsWith('a:')) this.pack(r.slice(2)); }); },
   cur: null,
   async play(k) {
-    const url = await this.url(k); if (!url) return false;
+    const url = await this.url(k); if (!url) { if (this.cur) this.cur.pause(); return !!window.YoVoice?.has(k) && YoVoice.play(k); }
     try { if (this.cur) this.cur.pause(); const a = new Audio(url); this.cur = a; await a.play(); await new Promise(r => { a.onended = r; a.onerror = r; setTimeout(r, 12000); }); return true; } catch (e) { return false; }
   }
 };
@@ -853,6 +855,7 @@ let view = 'start', viewArgs = [], inGame = false;
 /* Back returns from a game to its week, then to the child's home. It never skips the grown-ups question. */
 const screens = Steps(([v, ...args], back) => {
   if (Voice.cur) Voice.cur.pause();
+  window.YoVoice?.stop();
   if (v === 'game') return back ? (args[0] === null ? go('home') : go('unit', args[0])) : playGame(...args);
   if (v === 'parent' && back) { v = 'gate'; args = ['guide']; }
   view = v; viewArgs = args; inGame = false; window.scrollTo(0, 0); render();
@@ -879,7 +882,7 @@ const STUDIO = 'Ijapa-Recording-Studio_1.html';
 /* Shown until every word of the week has a voice, because the drum gives only the tune of a word */
 function voiceNote(u) {
   const keys = YK.allItems(YO).find(g => g.id === u.id).items.map(i => i.key);
-  const n = Voice.count(keys);
+  const n = keys.filter(k => Voice.has(k)).length;
   if (n === keys.length) return '';
   const text = n ? n + ' of ' + keys.length + ' Week ' + u.wk + ' recordings are done. Children hear only a drum for the rest.'
     : 'the Week ' + u.wk + ' words have no voice yet, so children hear only a drum playing the tune. Record them in your own voice and they will play here.';
@@ -943,7 +946,7 @@ function vUnit(i) {
 function gameShell(title, total) {
   inGame = true;
   app.innerHTML = '<div class="gamebar"><button class="iconbtn" data-quit aria-label="Stop"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="prog"><i style="width:0%"></i></div><span class="chip">' + esc(title) + '</span></div><div class="stage" id="stage"></div>';
-  $('[data-quit]').onclick = () => { if (Voice.cur) Voice.cur.pause(); quitTo(); };
+  $('[data-quit]').onclick = () => { if (Voice.cur) Voice.cur.pause(); window.YoVoice?.stop(); quitTo(); };
   return { stage: $('#stage'), prog: n => { const i = $('.prog i'); if (i) i.style.width = Math.round(n / total * 100) + '%'; } };
 }
 let quitTo = () => go('home');
@@ -1327,7 +1330,7 @@ function pVoices(el) {
     '<p class="small">You can also upload a single recording for any line below (a voice memo from your phone works).</p></div>' +
     '<div class="list" style="margin-top:14px">' + groups.map((g, n) => '<details class="unitv"' + (n ? '' : ' open') + '><summary>' + esc(g.title) + ' · ' + Voice.count(g.items.map(i => i.key)) + '/' + g.items.length + '</summary><div class="list" style="margin-top:10px">' +
       g.items.map(it => { const f = fx[it.key]; return '<div class="vrow" data-k="' + esc(it.key) + '"><div><span class="yo">' + esc(f && f.yo ? f.yo : it.yo) + '</span><span class="small">' + esc(f && f.en ? f.en : it.en) + ' · ' + esc(it.kind) + '</span>' +
-        (Voice.has(it.key) ? '<span class="pill ok">your voice</span>' : '<span class="pill no">no voice yet</span>') + (f ? ' <span class="pill fix">edited</span>' : '') + '</div><div class="acts2">' +
+        (Voice.mine(it.key) ? '<span class="pill ok">your voice</span>' : Voice.has(it.key) ? '<span class="pill no">computer voice</span>' : '<span class="pill no">no voice yet</span>') + (f ? ' <span class="pill fix">edited</span>' : '') + '</div><div class="acts2">' +
         '<button class="btn-s" data-say="' + esc(it.yo) + '">▶</button><label class="btn-s" style="cursor:pointer">⬆ Upload<input type="file" accept="audio/*,video/mp4,video/webm" data-up hidden></label><button class="btn-s" data-edit>Edit</button></div></div>'; }).join('') + '</div></details>').join('') + '</div>';
   $('#pack').onchange = async e => {
     const f = e.target.files[0]; if (!f) return; toast('Adding voices…');
@@ -1368,7 +1371,7 @@ const LocalVoices = {
 
 /* ---------------- Boot ---------------- */
 vStart();
-Store.init().then(async () => {
+Promise.all([Store.init(), window.YoVoice?.ready]).then(async () => {
   if (!Store.db) await LocalVoices.load();
   Voice.prefetch();
   go('pick');

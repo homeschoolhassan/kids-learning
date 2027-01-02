@@ -23,7 +23,8 @@ Lessons and games for home learning. It is a set of plain web pages with no buil
 | `Supplementary/` | Math games and English |
 | `Islam/` | Islamic Studies (`studies/`), Iqra Path and Noor Path |
 | `Islam/Arabic/Quran Reader/kids.js`, `kids.css` | Iqra Path's simple version for a child who can't read yet. A parent can switch to the full course |
-| `Yoruba/`, `AI/`, `Library/` | Yoruba, computers and stories |
+| `Yoruba/speak/` | The Yoruba speaking course: six levels, 48 units, with a culture stop in each |
+| `Yoruba/`, `AI/`, `Library/` | Ìjàpá's Yoruba word games and the Recording Studio, computers and stories |
 
 ## Add a course
 
@@ -46,6 +47,14 @@ Every page can call `Voice.say('…')`. A line with a recording in `site/voice/`
 ## Islamic Studies
 
 The lessons are plain lines in `Islam/studies/lessons.js`, explained at its top. Verses, hadith and duas are never typed by hand: add them to `Islam/studies/sources.py`, which copies them from their sources into `sources.js` and stops if a text doesn't match. Below a lesson's `+` are the cards and questions only older children get; each child's choice of level is saved with their progress. After adding a lesson, change the total in `site/family.js`. Check everything with `node site/tests/studies.cjs`.
+
+## Speak Yoruba
+
+The lessons are plain lines in `Yoruba/speak/levels-*.js`, `more-*.js` (units added between the others) and `culture.js`, explained at the top of `lines.js`. `words.js` has more words for each unit, `gym.js` makes the sentence drills from the actions in the lessons, and `home.js` is the home plan for parents. Never change a unit's id: progress is saved under it. When the number of steps changes, change it in `site/family.js` too.
+
+Every Yoruba line has a recording in `Yoruba/speak/voice/`, made by a computer with Meta's `mms-tts-yor` model. Its licence (CC BY-NC 4.0) doesn't allow commercial use. After changing a line, follow the notes at the top of `voice/record.py`. It measures the pitch of every syllable and keeps the try that fits the accents best, but it can't replace a Yoruba speaker's ear: `voice/check.txt` lists the lines to listen to first, and the course marks them on its page for grown-ups. A parent can record any line there, and that recording is used instead. Ìjàpá's Yoruba uses the same voice.
+
+Check everything with `node site/tests/yoruba.cjs http://localhost:8000 all`.
 
 ## Children and the timetable
 

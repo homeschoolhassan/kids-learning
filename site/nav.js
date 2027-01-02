@@ -74,12 +74,13 @@ const SUBJECTS = [
     ],
     later: ['Memorization (Hifz)'] },
   { id: 'yoruba', name: 'Yoruba', color: '#a8560a',
-    about: 'Speak Yoruba with Ìjàpá the tortoise.',
+    about: 'Learn to speak Yoruba, and the culture it comes from.',
     courses: [
+      { id: 'yoruba-speak', name: 'Speak Yoruba', icon: 'Ẹ', path: 'Yoruba/speak/index.html', about: 'From first greetings to real conversation, with culture, stories and games' },
       { id: 'ijapa', name: 'Ìjàpá’s Yoruba', icon: 'ẹ', app: true, path: 'Yoruba/Ijapa-Yoruba.html', about: 'Words, tones and phrases through games' },
       { id: 'ijapa-studio', name: 'Recording Studio', icon: 'mic', app: true, path: 'Yoruba/Ijapa-Recording-Studio_1.html', about: 'For grown-ups: record the words in your own voice' },
     ],
-    later: ['Ìjàpá stories', 'Proverbs (Òwe)'] },
+  },
   { id: 'computers', name: 'Computers', color: '#5a4fc4',
     about: 'How computers and AI work.',
     courses: [
@@ -295,6 +296,6 @@ for (const type of ['pagereveal', 'pageswap']) addEventListener(type, e => { if 
 /* Day or night, as chosen on the home page, for pages that support it. */
 try {
   const t = localStorage.getItem('portal-theme');
-  if (t && course && ['iqra', 'little-laws', 'spelling', 'compare-bars', 'multiplication', 'place-value', 'grammar', 'islamic-studies'].includes(course.id)) document.documentElement.dataset.theme = t;
+  if (t && course && ['iqra', 'little-laws', 'spelling', 'compare-bars', 'multiplication', 'place-value', 'grammar', 'islamic-studies', 'yoruba-speak'].includes(course.id)) document.documentElement.dataset.theme = t;
 } catch (e) {}
 })();
