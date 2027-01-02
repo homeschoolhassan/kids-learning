@@ -57,7 +57,7 @@ function subject(s) {
 
 /* ---------- for parents: back up and bring back progress, for the whole family ---------- */
 /* Recordings live in these databases, laid out exactly as each app creates them. */
-const DBS = { noorpath: ['rec', { keyPath: 'id', autoIncrement: true }], 'ijapa-app-voices': ['clips'], 'ijapa-studio': ['clips'] };
+const DBS = { noorpath: ['rec', { keyPath: 'id', autoIncrement: true }], 'ijapa-app-voices': ['clips'], 'ijapa-studio': ['clips'], 'yoruba-voices': ['clips'] };
 /* Children after the first have their own copy, named noorpath~<child id>. */
 const kindOf = name => DBS[String(name).split('~')[0]];
 const dbNames = () => [...Object.keys(DBS), ...(KL.family()?.children || []).filter(c => !c.main).map(c => `noorpath~${c.id}`)];

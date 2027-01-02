@@ -1,0 +1,4 @@
+The recordings in this folder were made with facebook/mms-tts-yor, a Yoruba voice by Meta AI from the Massively
+Multilingual Speech project (Pratap et al., 2023): https://huggingface.co/facebook/mms-tts-yor
+Licence: CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/ . Not for commercial use.
+Changes: the best of several tries was chosen for each line, pauses were added, and some lines were raised in pitch.
