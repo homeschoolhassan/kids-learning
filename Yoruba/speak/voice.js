@@ -10,8 +10,8 @@ window.YoVoice = (() => {
   /* Capitals and stops don't change how a line sounds. */
   const key = s => String(s).normalize('NFC').toLowerCase().replace(/[.,!?“”"’‘'…:;()]/g, '').replace(/\s+/g, ' ').trim();
   function name(text) {
-    let h = 5381; text = key(text);
-    for (let i = 0; i < text.length; i++) h = (Math.imul(h, 33) ^ text.charCodeAt(i)) >>> 0;
+    let h = 2166136261; text = key(text);
+    for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619) >>> 0;
     return (h % 36 ** 6).toString(36).padStart(6, '0');
   }
   const where = new Map(), files = new Map(), own = new Map(), doubts = new Set();
@@ -42,7 +42,7 @@ window.YoVoice = (() => {
   const ready = Promise.all([loadOwn().catch(() => {}), loadIndex().catch(() => {}), loadDoubts().catch(() => {})]);
   function file(id) {
     if (!files.has(id)) {
-      const got = fetch(`${BASE}${id}.bin`).then(r => { if (!r.ok) throw Error('No ' + id); return r.arrayBuffer(); });
+      const got = fetch(`${BASE}${id}.bin`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error('No ' + id); return r.arrayBuffer(); });
       got.catch(() => files.delete(id));
       files.set(id, got);
     }

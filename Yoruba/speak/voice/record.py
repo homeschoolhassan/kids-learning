@@ -35,9 +35,9 @@ def key(text):
 
 
 def name(text):
-    h = 5381
+    h = 2166136261
     for c in key(text):
-        h = (h * 33 ^ ord(c)) & 0xFFFFFFFF
+        h = ((h ^ ord(c)) * 16777619) & 0xFFFFFFFF
     h %= 36**6
     out = ""
     for _ in range(6):
