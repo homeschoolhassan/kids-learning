@@ -607,7 +607,7 @@ ${!l ? go(9, "Choose a grade", main1) : finishedNow ? nextTopic(1) : button(goin
   ]
     .map(([k, a, b]) => `<li>${icon(k)}<div><strong>${a}</strong><small>${b}</small></div></li>`)
     .join("")}</ol>
-<ul class="kl-cards three"><li>${button(`<span><strong>${names[10]}</strong><small>Pick what to write about</small></span>`, () => { forReading = false; show(10); }, "kl-card")}</li><li>${button(`<span><strong>${names[14]}</strong><small>${n ? `${n} so far` : "They are listed here when finished"}</small></span>`, () => show(14), "kl-card")}</li><li>${button(`<span><strong>${names[15]}</strong><small>${about[15]}</small></span>`, () => show(15), "kl-card")}</li></ul></div>`;
+<ul class="kl-cards three"><li>${button(`<span><strong>${names[10]}</strong><small>Pick what to write about</small></span>`, () => { listFor(false); show(10); }, "kl-card")}</li><li>${button(`<span><strong>${names[14]}</strong><small>${n ? `${n} so far` : "They are listed here when finished"}</small></span>`, () => show(14), "kl-card")}</li><li>${button(`<span><strong>${names[15]}</strong><small>${about[15]}</small></span>`, () => show(15), "kl-card")}</li></ul></div>`;
 }
 function morePage() {
   const item = (i, sign, note = about[i]) => card(i, sign, names[i], note);
@@ -616,7 +616,7 @@ function morePage() {
     `<h1>${names[15]}</h1>` +
     part(
       names[0],
-      `<ul class="kl-cards">${l ? card(0, "1", "Read a passage", `${esc(toRead().title)}. Then a few questions.`) : ""}<li>${button(`<span class="kl-num" aria-hidden="true">2</span><span><strong>Choose what to read</strong><small>All the passages, by subject</small></span>`, () => { forReading = true; show(10); }, "kl-card")}</li></ul>`,
+      `<ul class="kl-cards">${l ? card(0, "1", "Read a passage", `${esc(toRead().title)}. Then a few questions.`) : ""}<li>${button(`<span class="kl-num" aria-hidden="true">2</span><span><strong>Choose what to read</strong><small>All the passages, by subject</small></span>`, () => { listFor(true); show(10); }, "kl-card")}</li></ul>`,
       "For days when you want to read. There is no timer.",
     ) +
     part(
@@ -1709,7 +1709,12 @@ function log() {
 }
 /* Every passage the child can read, one subject at a time. `only` is the subject that is open ("" shows the list of
    subjects), and `finished` says whether it shows what is done or what is still to do. */
-let forReading = false; // the same list is used to pick a dictation or something to read
+// The same list is used to pick a dictation or something to read. Kept for this tab, so a refresh shows the same one.
+let forReading = sessionStorage.getItem("academy-list") === "read";
+function listFor(reading) {
+  forReading = reading;
+  sessionStorage.setItem("academy-list", reading ? "read" : "write");
+}
 const isDone = (x) => (forReading ? !isNew(x) : wrote(x));
 let only = "",
   finished = false;
@@ -2086,7 +2091,7 @@ function stats() {
     .join("");
   return (
     `<h1>${esc(p.name)}’s progress</h1><div class="facts">${tiles.map(([a, b]) => `<div><b>${a}</b>${b}</div>`).join("")}</div>` +
-    (((forReading = false), writtenTopics().length)
+    ((listFor(false), writtenTopics().length)
       ? part("Topics written", subjectCards(true), "Tap a subject to see what is finished, with the day and the score.")
       : "") +
     part(
