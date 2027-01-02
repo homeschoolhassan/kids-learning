@@ -173,3 +173,43 @@ export const pace = (p) =>
   p.wpm
     ? Math.min(220, Math.max(30, p.wpm))
     : [60, 60, 90, 110, 125, 140, 150, 150, 150][p.grade];
+
+/* Every sentence of the passage gets a place in the list, after the ones that are there, so places saved
+   earlier still mean the same sentence. */
+export const withPassage = (dictation, passage) => [...new Set([...dictation, ...passage.flatMap(sentences)])];
+const small = /^(?:a|an|and|are|as|at|be|but|by|can|do|for|from|has|have|he|her|his|how|i|if|in|is|it|its|not|of|on|or|she|so|that|the|then|there|they|this|to|was|we|were|what|when|who|why|will|with|you|your)$/;
+/* The words that carry the meaning, cut short so that "plant" and "plants" count as one. */
+export const ideas = (text) =>
+  new Set(steps(text).map((x) => x.word.toLowerCase()).filter((w) => !small.test(w)).map((w) => w.replace(/(?:ies|es|s|ed|ing)$/, "").slice(0, 7)));
+/* The writing teaches the topic, so it is one paragraph: sentences that follow each other in the passage, as
+   places in lesson.dictation. Together with `before` words written already they come to 90 to 100 words.
+   The best one starts where a paragraph starts, holds the topic's own words and answers its questions. A child
+   who writes the topic again gets a part that was not written yet, or the one written longest ago. */
+export function pickParagraph(lesson, t = {}, before = 0) {
+  const place = new Map(lesson.dictation.map((s, i) => [s, i])),
+    done = new Map((t.wrote || []).map((i, n) => [i, n + 1])),
+    all = lesson.text.flatMap((part) => sentences(part).map((s, i, list) => ({ s, i: place.get(s), n: steps(s).length, first: !i, last: i === list.length - 1 }))),
+    own = lesson.words.map((w) => ideas(w[0])),
+    asked = lesson.questions.slice(0, 5).map((q) => ideas(q[1]));
+  let best = null;
+  for (let a = 0; a < all.length; a++) {
+    let size = before;
+    for (let b = a; b < all.length && all[b].i !== undefined; b++) {
+      size += all[b].n;
+      if (size > writing.most) break;
+      if (size < writing.least) continue;
+      const run = all.slice(a, b + 1),
+        inside = ideas(run.map((x) => x.s).join(" ")),
+        holds = (sets) => sets.filter((set) => set.size && [...set].every((w) => inside.has(w))).length;
+      const odd = run.filter((x) => !/[.!?…]["”’)]*$/.test(x.s) || /^\p{Ll}/u.test(x.s)).length,
+        talk = run.filter((x) => /["“”]/.test(x.s)).length,
+        old = run.reduce((sum, x) => sum + (done.get(x.i) || 0), 0) / run.length;
+      const score =
+        2 * holds(own) + 2 * holds(asked) + (run[0].first ? 4 : 0) + (run.at(-1).last ? 2 : 0) + (a ? 0 : 1) -
+        (/^["“]?(?:It|Its|They|Their|He|She|His|Her|That|This|These|Those|But|And|So|Then|Him|Them|Il|Elle|Ils|Elles)\b/.test(run[0].s) ? 5 : 0) -
+        3 * odd - talk - (new Set(run.map((x) => x.i)).size < run.length ? 100 : 0) - 8 * old;
+      if (!best || score > best.score) best = { score, pick: run.map((x) => x.i) };
+    }
+  }
+  return best?.pick || pickSentences(lesson, t, before);
+}

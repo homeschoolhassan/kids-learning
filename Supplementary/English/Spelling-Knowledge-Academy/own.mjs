@@ -1,5 +1,5 @@
 // Turns a passage a parent typed into a lesson with the same shape as data/lessons.mjs.
-import { sentences, splitWords, steps, plainWord } from "./logic.mjs";
+import { sentences, splitWords, steps, plainWord, withPassage } from "./logic.mjs";
 
 const common = new Set(
   "about after again also always around away back because been before being came come could does done down each every from gave give goes going good have having here into just know like little look made make many more most much must never next once only other over said same says some such sure take than that their them then there these they thing things this those through time today told took upon very want wanted well went were what when where which while will with would your yours".split(
@@ -136,7 +136,8 @@ export function makeLesson({ id, title, text, words }) {
       0,
       "",
     ]),
-    dictation: all.flatMap(pieces).filter((s) => size(s) > 1),
+    // Long enough for a paragraph of 90 words: its whole sentences can be written in order.
+    dictation: withPassage(all.flatMap(pieces).filter((s) => size(s) > 1), size(text) < 90 ? [] : [text]),
     questions: questions(
       all,
       words.map((w) => w[0]),

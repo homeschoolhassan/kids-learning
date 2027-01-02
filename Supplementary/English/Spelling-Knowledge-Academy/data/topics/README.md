@@ -15,6 +15,8 @@ Another paragraph.
 - Subjects: Language, Mathematics, Science, Social Studies, Health, Arts, French.
 - Every spelling word must be in the passage. The app makes example sentences, sentences to write, and
   missing-word questions from the passage.
+- The writing lesson is one stretch of 90 to 100 words from the passage, chosen by `pickParagraph` in `logic.mjs`.
+  Paragraphs that explain the idea in order, and use its spelling words, give the best lessons.
 - Never change an `id` once it is on the site, because children's progress is saved under it.
 - French passages are in French. Meanings and questions are in English.
 - `plan.txt` is the full list of topics to write. A title that is ready has the same title in a `.txt` file.

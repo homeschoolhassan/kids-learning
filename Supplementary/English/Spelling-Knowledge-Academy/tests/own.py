@@ -42,21 +42,17 @@ with sync_playwright() as pw:
     def read():
         while page.get_by_role("button",name="Next part",exact=True).count(): click("Next part")
         click("Finish reading")
-    # First passage, and then a new one because reading time is left.
-    go(); shot("home")
+    # Reading is behind More. One passage, then another if the child wants.
+    go(); shot("home"); assert "Read" not in page.inner_text(".start")
     go("read"); assert "New" in page.locator(".tag").inner_text(); shot("read")
     read(); first=answer(); assert len(first)==5
-    assert "The next passage is new" in page.inner_text("main"); shot("passed")
-    assert 0 not in state()["days"][list(state()["days"])[0]]["done"]
-    click("Read the next one"); assert "How long is our bridge?" in page.inner_text("h1")
+    shot("passed"); click("Read another"); assert "How long is our bridge?" in page.inner_text("h1")
     page.reload(); assert "How long is our bridge?" in page.inner_text("h1")
-    # Reading fills the day's minutes: Read is ticked and the topic to write about stays the first one.
-    page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']);Object.values(d.profiles[0].days)[0].time[0]=900;localStorage['academy-v1']=JSON.stringify(d)}")
-    go(); assert "1 passage read today" in page.inner_text("main"); assert "A garden in a cup" in page.inner_text(".kl-hero")
+    # The dictation stays the one that was not written yet.
+    go(); assert "A garden in a cup" in page.inner_text(".kl-hero")
     # The same passage on a later day is marked, and asks other questions.
     page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']),p=d.profiles[0];p.topics.seed.completedOn='2020-01-01';p.results.forEach(r=>r.day='2020-01-01');p.days={};localStorage['academy-v1']=JSON.stringify(d)}")
-    go(); assert "How long is our bridge?" in page.inner_text(".kl-hero")
-    go("library"); shot("library"); main=page.inner_text("main"); assert " done" in main
+    go("more"); shot("more"); page.locator(".kl-card",has_text="Choose what to read").click(); shot("library"); main=page.inner_text("main"); assert " done" in main
     done=page.locator(".kl-card",has_not_text="0 of").first; done.click(); page.get_by_role("button",name=re.compile("^Done")).click()
     assert "read once" in page.inner_text("main") and "right" in page.inner_text("main"); shot("library-done")
     page.get_by_role("button",name=re.compile("A garden in a cup")).click()
@@ -74,7 +70,7 @@ with sync_playwright() as pw:
     page.locator(".pick").get_by_text("with",exact=True).first.click(); assert page.locator(".mean input").count()==n+1
     page.locator(".pick").get_by_text("with",exact=True).first.click(); assert page.locator(".mean input").count()==n
     page.get_by_label("lighthouse").fill("A tower with a light")
-    click("Save and read it today")
+    click("Save and use it today")
     own=db()["own"][0]; assert own["title"]=="Zara & the <b>kite</b>",own["title"]
     assert own["title"] in page.inner_text(".kl-hero"); shot("own-home")
     go("read"); click("Read to me"); page.wait_for_function("device.length>=3")
@@ -86,29 +82,21 @@ with sync_playwright() as pw:
     # Writing: marks are shown, never said.
     go("write"); shot("own-write")
     def write(until):
-        click("Play the sentence"); click("Start writing"); seen=[]
-        for _ in range(40):
-            seen.append(page.inner_text(".mark-row") if page.locator(".mark-row").count() else "")
-            if until in seen[-1]: return seen
-            click("Next word")
+        for _ in range(60):
+            if page.locator(".mark-row").count() and until in page.inner_text(".mark-row"): return
+            for b in ["Next sentence","Check my sentence","Next word","Start writing"]:
+                if page.get_by_role("button",name=b,exact=True).count(): click(b); break
     write("Full stop after it"); shot("own-mark")
-    assert not [x for x in page.evaluate("device") if "stop" in x.lower() or "capital" in x.lower()]
-    go("parents"); page.get_by_label("Capitals and marks").select_option("say"); shot("parents")
-    go("write"); click("Hear the word"); page.wait_for_function("device.includes('Full stop')")
+    # Said as well as shown, unless a parent chooses otherwise.
+    page.wait_for_function("device.concat(spoken).length>4")
+    page.wait_for_timeout(1500)
     go("parents"); page.get_by_label("Capitals and marks").select_option("hide")
-    go("write"); assert page.locator(".mark-row").count()==0 and "Does it need" in page.inner_text("main")
-    # The spelling words, then sentences.
-    page.evaluate("()=>{const d=JSON.parse(localStorage['academy-v1']);Object.values(d.profiles[0].topics).forEach(t=>delete t.dict);localStorage['academy-v1']=JSON.stringify(d)}")
-    go("write"); click("Spelling words first"); shot("own-just-words")
-    while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
-    click("Now the sentences")
-    while True:
-        page.get_by_role("button",name="Start writing",exact=True).and_(page.locator(":enabled")).wait_for(); click("Start writing")
-        while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
-        page.wait_for_function("[...document.querySelectorAll('button')].some(b=>/^(Next sentence|Finish and check my work)$/.test(b.textContent.trim()))")
-        if not page.get_by_role("button",name="Next sentence",exact=True).count(): break
-        click("Next sentence")
-    click("Finish and check my work"); click("All of it is right"); assert "100% right" in page.inner_text("main"); shot("own-check"); click("Save")
+    go("write"); assert page.locator(".mark-row").count()==0
+    go("parents"); page.get_by_label("Capitals and marks").select_option("say"); go("write")
+    while not page.get_by_role("button",name="Finish",exact=True).count():
+        for b in ["Next sentence","Check my sentence","Next word","Start writing"]:
+            if page.get_by_role("button",name=b,exact=True).count(): click(b); break
+    click("Finish"); assert "Well done" in page.inner_text("main"); shot("own-check")
     # The backup carries it to another browser, and a bad one is refused.
     go("parents")
     with page.expect_download() as out: click("Download a backup")
@@ -119,7 +107,7 @@ with sync_playwright() as pw:
     page.set_input_files("#file",{"name":"x.json","mimeType":"application/json","buffer":open(out.value.path(),"rb").read().replace(b'["lighthouse"',b'["<img src=x>"')})
     page.wait_for_function("document.querySelector('aside').textContent.includes('Could not load')")
     # Change it, then delete it.
-    go("add"); shot("your-passages"); click("Change"); page.fill("#own-text","A crab ran home."); click("Next: choose the spelling words"); click("Save and read it today")
+    go("add"); shot("your-passages"); click("Change"); page.fill("#own-text","A crab ran home."); click("Next: choose the spelling words"); click("Save and use it today")
     assert db()["own"][0]["text"]=="A crab ran home." and db()["own"][0]["id"]==own["id"]
     go("read"); assert "You have read this once" in page.inner_text("main"); read()
     assert "You finished it" in page.inner_text("main") or page.locator(".ask").count()

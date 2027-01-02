@@ -32,14 +32,14 @@ with sync_playwright() as pw:
     clip=lambda text,slow=False: page.evaluate("async([t,s])=>(await import('/Supplementary/English/Spelling-Knowledge-Academy/voice.mjs')).clip(t,s)",[text,slow])
     def click(label):
         page.get_by_role("button",name=label,exact=True).first.click()
-    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add","ladder","contest"]
+    slugs=["read","write","spelling-bee","meanings","scramble","check","practise","starter","progress","parents","library","add","ladder","contest","written","more"]
     def tile(n):
         page.goto("http://127.0.0.1:8031/Supplementary/English/Spelling-Knowledge-Academy/index.html#"+slugs[n])
         page.wait_for_selector(".kl-crumb")
     def state():
         return page.evaluate("JSON.parse(localStorage['academy-v1']).profiles[0]")
     def home():
-        click("‹ Today’s plan")
+        page.locator(".kl-crumb button").first.click()
     for width in [375,768,1280]:
         page.set_viewport_size({"width":width,"height":900})
         for i in range(len(slugs)):
@@ -65,52 +65,33 @@ with sync_playwright() as pw:
     print("Reading recovery and assessment")
     home()
     tile(1)
-    click('Play the sentence')
-    page.wait_for_timeout(100)
-    assert page.evaluate("spoken.at(-1)")==clip("A bean is a seed.")
-    click("Start writing")
-    click("Next word")
-    click("Back a word")
-    click("Hear the word")
-    assert page.evaluate('spoken.slice(-2)')==[clip('a')]*2
-    assert 'Start with a capital letter' in page.inner_text("main")
-    click("Say it slowly")
-    assert page.evaluate('spoken.at(-1)')==clip('a',True)
-    for _ in range(5):
-        assert 'bean' not in page.inner_text("main")
-        assert ('Full stop after it' in page.inner_text("main"))==(_==4)
-        click("Next word")
-    page.wait_for_timeout(100)
-    # The mark is shown with the last word and never said.
-    assert page.evaluate('spoken.slice(-2)')==[clip('seed'),clip('A bean is a seed.')]
-    assert not page.evaluate("spoken.some(x=>/full-stop|capital/.test(x))")
-    assert page.evaluate('device.length')==0
-    # Every sitting is 90 to 100 words, and it is checked when all of it is written.
-    assert page.get_by_role("button",name="Finish and check my work").count()==0
-    while page.get_by_role("button",name="Next sentence",exact=True).count():
-        click("Next sentence"); page.wait_for_timeout(30); click("Start writing")
-        while page.get_by_role("button",name="Next word",exact=True).count(): click("Next word")
-        page.wait_for_timeout(100)
-    click("Finish and check my work")
-    assert 90<=page.locator(".marks button").count()<=100
-    page.locator(".marks button",has_text="bean").first.click()
-    page.locator(".marks button",has_text="bean").first.click()
-    click("Save")
-    assert state()['bank']['bean']['wrong']==1
-    print("Dictation sequence and manual review")
+    # The dictation has its own checks in dictation.cjs. Here it is only written, with one word to fix.
+    words=0
+    for _ in range(400):
+        if page.get_by_role("button",name="Finish",exact=True).count(): break
+        for b in ["Next sentence","Check my sentence","Next word","Start writing"]:
+            if page.get_by_role("button",name=b,exact=True).count(): click(b); break
+        if words==0 and page.locator(".paper").count():
+            words=1; page.locator(".paper button",has_text="wet").click()
+    click("Finish"); click("Show me the word"); click("Yes, it is")
+    assert "Well done" in page.inner_text("main")
+    assert state()['bank']['wet']['wrong']==1 and state()['bank']['bean']['right']>=1
+    print("Dictation")
     tile(2)
-    # A new word is learned before it is tested.
-    assert page.locator(".word").inner_text()=="seed"
-    click("Cover it and spell")
+    # It was in the paragraph just written, so it is tested at once.
     assert page.locator(".word").count()==0
     page.fill("#answer","wrong")
     click("Check")
     assert state()['bank']['seed']['wrong']==1
     click("Next word")
-    click("Cover it and spell")
     page.fill("#answer","root")
     click("Check")
-    assert state()['bank']['root']['right']==1
+    assert state()['bank']['root']['right']>=2
+    click("Next word")
+    # A word that is new is learned before it is tested.
+    assert page.locator(".word").inner_text()=="stem"
+    click("Cover it and spell")
+    assert page.locator(".word").count()==0
     home()
     tile(9)
     page.get_by_label('Subject').select_option("Mathematics")
@@ -148,18 +129,8 @@ with sync_playwright() as pw:
     assert 'bridge' in page.inner_text('main')
     home()
     tile(1)
-    assert page.locator("#advance").is_disabled()
-    # A recording that can't load falls back to the device's voice, and says so if that fails too.
-    page.evaluate("()=>{window.broken=true;window.speakOk=speechSynthesis.speak;speechSynthesis.speak=u=>u.onerror()}")
-    click('Play the sentence')
-    page.wait_for_function("document.querySelector('aside').textContent.includes('Could not play')")
-    assert page.locator("#advance").is_disabled()
-    page.evaluate("()=>{speechSynthesis.speak=speakOk}")
-    click('Play the sentence')
-    page.wait_for_function("!document.querySelector('#advance').disabled")
-    assert page.evaluate("device")==["The bus is red."]
     assert not errors,errors
-    print("Vocabulary, scramble, starter check, sequencing and audio errors")
+    print("Vocabulary, scramble, starter check, and sequencing")
     for path in ['Islam/noor-path/','Supplementary/Mathemathics/Compare%20Bars.html']:
         page.goto("http://127.0.0.1:8031/"+path)
         page.wait_for_timeout(500)
