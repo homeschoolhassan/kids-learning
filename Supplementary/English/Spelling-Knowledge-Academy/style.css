@@ -42,6 +42,7 @@ aside:not(:empty) { position: sticky; bottom: 0; padding: 16px; text-align: cent
 .speak button:active svg { transform: translateY(4px); box-shadow: none; } .speak .on svg { animation: hear 1s ease-in-out infinite; } .speak .wait svg { opacity: .55; } .speak .tap svg { background: #ffd24a; color: #16243f; }
 @keyframes hear { 50% { box-shadow: 0 0 0 14px color-mix(in srgb, var(--c) 35%, transparent); } }
 .paper + .speak { margin: 18px 0 6px; } .paper + .speak svg { width: 72px; height: 72px; padding: 17px; } .paper + .speak button { grid-auto-flow: column; align-items: center; }
+.before { margin-top: 12px; text-align: left; }
 .next { position: sticky; bottom: 0; display: flex; justify-content: center; gap: 14px; margin-top: 26px; padding: 14px 0 max(18px, env(safe-area-inset-bottom)); background: linear-gradient(transparent, var(--bg) 14px); }
 .next button { min-height: 72px; font-size: 24px; border-radius: 22px; } .won ~ .next { flex-wrap: wrap-reverse; } .won ~ .next button { flex: 1 1 300px; }
 .next .kl-btn { flex: 1; max-width: 420px; background: #ffd24a; color: #16243f; box-shadow: 0 5px 0 #d9a51e; }

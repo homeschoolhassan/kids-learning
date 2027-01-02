@@ -67,6 +67,28 @@ const profile = (id, extra = {}) => ({ profiles: [{ name: 'Sam', grade: 1, subje
         assert(await contrast(p, '.paper .wrong') > 4.5);
         for (const sel of ['.dictating h1', '.dictating .where', '.dictating .note', '.next .kl-btn', '.kl-crumb button']) assert(await contrast(p, sel) > 4.5, `${theme} ${sel}`);
       }
+      if (!n) assert(!(await p.innerText('main')).includes('Previous sentence'), 'nothing comes before the first sentence');
+      if (n === 1) { // back to the first sentence: its mark is kept, it can be written again, and the way forward is the same
+        const before = lines[0];
+        await tap(p, '‹ Previous sentence'); await settle(p, 1);
+        assert.deepEqual((await p.evaluate('said.splice(0)')).map((x) => x[0]), [before.s]);
+        assert((await p.innerText('.where')).startsWith('Sentence 1 of')); assert.equal(await p.locator('.paper .wrong').count(), 1);
+        await tap(p, 'Write it again'); await settle(p, 1); await p.evaluate('said.splice(0)');
+        await tap(p, 'Start writing');
+        for (let k = 0; k < before.a.length; k++) await tap(p, k === before.a.length - 1 ? 'Check my sentence' : 'Next word');
+        assert.equal(await p.locator('.paper .wrong').count(), 1);
+        await settle(p, 1); await tap(p, 'Next sentence'); await settle(p, 1);
+        assert((await p.innerText('.where')).startsWith('Sentence 2 of'));
+        await tap(p, '‹ Previous sentence'); assert(await contrast(p, '.next .kl-btn-2') > 4.5);
+        assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+        await tap(p, 'Next sentence'); await tap(p, 'Start writing');
+        assert(await contrast(p, '.before button') > 4.5);
+        if (process.env.SHOT) await p.screenshot({ path: `${process.env.SHOT}/${theme}-${id}-word.png` });
+        for (let k = 0; k < a.length; k++) await tap(p, k === a.length - 1 ? 'Check my sentence' : 'Next word');
+        assert(!(await p.innerText('main')).includes('Write it again'));
+        if (process.env.SHOT) { await tap(p, '‹ Previous sentence'); await p.screenshot({ path: `${process.env.SHOT}/${theme}-${id}-back.png` }); await tap(p, 'Next sentence'); await tap(p, 'Start writing'); for (let k = 0; k < a.length; k++) await tap(p, k === a.length - 1 ? 'Check my sentence' : 'Next word'); }
+        await p.waitForTimeout(50); await settle(p, 1); await p.evaluate('said.splice(0)');
+      }
       if (n === 2) { // stop, close the page, and carry on
         await tap(p, 'Next sentence'); await settle(p, 1); await tap(p, '‹ Stop for now');
         assert((await p.innerText('.start')).includes('You are on sentence 4'));

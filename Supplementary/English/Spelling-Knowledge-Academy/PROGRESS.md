@@ -61,6 +61,8 @@ The page opens on Today's plan, with the word games and a "For grown-ups" sectio
 
 ### Capitals and punctuation
 
+From sentence 2 on, "Previous sentence" opens the one before as it was checked, with its marks kept; "Write it again" dictates it once more.
+
 Dictation steps are words. The marks around a word are shown with it and never spoken, unless a parent picks "Show them and say them". "Hide them" shows neither. Set per child in `p.marks`.
 
 ### A parent's own passages
