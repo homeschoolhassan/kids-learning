@@ -245,7 +245,7 @@ YoCourse.level(6, 'Ọ̀rọ̀ sísọ', 'Real conversation', 'Age 10', 'Holds a
 @ opinion | Èrò mi | What I think | 💡 | I can give my opinion and a reason for it.
 w èrò | thought, opinion | 💭
 w òtítọ́ | truth | ✅
-w ọ̀pọ̀lọ́ | brain | 🧠
+w ọpọlọ | brain | 🧠
 w tẹlifíṣàn | television | 📺
 s Mo rò pé ó dára. | I think it is good.
 s Mi ò rò bẹ́ẹ̀. | I don’t think so.
