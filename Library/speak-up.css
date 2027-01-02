@@ -1,0 +1,17 @@
+/* Speak Up! One big picture at a time, with the words under it. */
+.su-pic{border-radius:24px;overflow:hidden;border:3px solid var(--line);background:#fff}
+.su-text{font-size:clamp(21px,2.600vw,25px);line-height:1.6;padding:18px 4px 6px;min-height:150px}
+.su-text p+p{margin-top:12px}
+.su-line.on{background:#ffe9a8;color:#16243f;border-radius:6px;box-shadow:0 0 0 4px #ffe9a8}
+.su-steps{display:flex;gap:6px;margin:0 0 14px}.su-steps i{flex:1;height:8px;border-radius:4px;background:var(--line)}.su-steps i.on{background:var(--c)}
+.su-tag{display:inline-block;font-weight:800;color:var(--c-ink);background:var(--c-soft);border-radius:999px;padding:5px 14px;margin-bottom:10px}
+.su-foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;margin-top:18px}
+.su-power{font:600 clamp(28px,5vw,42px)/1.25 Fredoka,Nunito,sans-serif;text-align:center;padding:28px 18px;border-radius:24px;background:#ffe9a8;color:#16243f;margin:16px 0}
+.su-says{display:grid;gap:14px;margin:16px 0}
+.su-bub{border-radius:22px;padding:16px 20px;font-size:22px;border:3px solid var(--line)}
+.su-bub b{display:block;font-size:16px;color:var(--soft)}
+.su-bub.you{background:#e2f6e7;color:#14361f;border-color:#8ccb9d}.su-bub.you b{color:#1b5a2f}
+.su-who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:560px;margin:18px auto}
+.su-who button{border:4px solid var(--line);border-radius:26px;background:#fff8e8;color:#16243f;padding:8px;font-weight:800;font-size:22px;overflow:hidden}
+.su-who button:hover{border-color:var(--c)}
+.su-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}

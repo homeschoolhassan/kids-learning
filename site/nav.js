@@ -89,6 +89,7 @@ const SUBJECTS = [
   { id: 'stories', name: 'Stories', color: '#b03468',
     about: 'Books to read together.',
     courses: [
+      { id: 'speak-up', name: 'Speak Up!', icon: 'mic', path: 'Library/speak-up.html', about: 'You are the hero: stories about brave words and good manners' },
       { id: 'little-laws', name: 'Little Laws, Big Lessons', icon: 'bulb', path: 'Library/Murphy-laws.html', about: '19 short stories about how people think and grow' },
     ],
     later: ['Picture books', 'Reading log'] },

@@ -1,0 +1,14 @@
+.g1-walk{border:3px solid var(--line);border-radius:22px;overflow:hidden;margin:0 0 28px;background:var(--bg);scroll-margin-top:64px}
+.g1-walk-pic{background:#fff;color:#16243f}
+.g1-walk-pic .g1-pic{border:0;margin:0;border-radius:0;padding:22px 14px}
+.g1-walk-text{padding:18px clamp(16px,3vw,26px) 4px;font-size:21px;line-height:1.6}
+.g1-walk-text p{margin:0 0 10px}
+.g1-walk-line.g1-said{background:#ffe9a8;color:#16243f;border-radius:6px;box-shadow:0 0 0 4px #ffe9a8}
+.g1-walk-ask{padding:0 clamp(16px,3vw,26px)}
+.g1-walk-q{font-weight:800;margin:10px 0}
+.g1-walk-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px clamp(16px,3vw,26px) 20px}
+.g1-walk-dots{display:flex;gap:7px;margin-right:auto}
+.g1-walk-dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}
+.g1-walk-dots i.seen{background:#8d9bb3}.g1-walk-dots i.now{background:var(--kl-accent,#1c67c4);transform:scale(1.35)}
+h2.g1-walk-end{margin:0 0 6px;font-size:26px}
+.g1-walk-pic .g1-pic svg{zoom:1.7}.g1-walk-pic .g1-pic table{font-size:24px}

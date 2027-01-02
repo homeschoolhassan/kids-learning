@@ -445,6 +445,7 @@
     var checkHead = card.querySelector('.g1-q').previousElementSibling, kids = [].slice.call(card.children), at = kids.indexOf(checkHead);
     STEPS.forEach(function (s) { parts[s[0]] = el('div', 'g1-part-' + s[0], null, card); });
     kids.forEach(function (k, i) { parts[i < at ? 'learn' : 'check'].appendChild(k); });
+    if (G1.walk) G1.walk(parts.learn, id);
     G1.play(parts.play, d, function () { write('g1play_' + key, '1'); mark(card); });
     G1.practice(el('div', '', null, parts.practise), id, 'g1prac_' + key, function () { mark(card); });
     var bar = el('nav', 'g1-steps');
