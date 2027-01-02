@@ -1001,18 +1001,24 @@ function dictation() {
   if (r.finished) r.pos = a.length;
   else if (r.pos === a.length) r.finished = true;
   const from = markStart(r);
+  // Back to the sentence before, as it was checked. Its marks are kept, and it can be written again.
+  const previous = () => {
+    r.index--;
+    r.back = r.heard = true;
+    to(steps(list[r.index]).length);
+  };
   // This sentence first, then the next one while this one is written.
   prepare(soundsFor(s))
     .then(() => list[r.index + 1] && prepare(soundsFor(list[r.index + 1])))
     .catch(() => {});
-  const where = `<p class="where" id="goal">Sentence ${r.index + 1} of ${list.length}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}`;
+  const where = `<p class="where" id="goal">Sentence ${r.index + 1} of ${list.length}</p>${progress(r.index + (r.finished ? 1 : 0), list.length)}${r.index ? `<div class="before">${button("‹ Previous sentence", previous, plain)}</div>` : ""}`;
   if (trouble) {
     trouble = false;
     return where + `<h1>The sound did not load</h1><p>Check the internet, then try again. Your place is saved.</p><div class="next">${button("Try again", () => { show(1); sayStep(); }, main1)}</div>`;
   }
   const to = (pos) => {
     r.pos = pos;
-    r.finished = pos === a.length;
+    r.finished = pos === steps(list[r.index]).length;
     show(1);
     window.scrollTo(0, 0);
     sayStep();
@@ -1022,9 +1028,10 @@ function dictation() {
     return (
       where +
       `<h1>Check your sentence</h1><p>Look at your paper. Tap any word that you need to fix.</p>${checkSentence(r, s)}${speaker("Hear it")}<p class="note" role="status">${wrong ? `${wrong} ${wrong === 1 ? "word" : "words"} to practise at the end` : ""}</p>` +
-      `<div class="next">${button(
+      `<div class="next">${r.back ? button("Write it again", () => to(-1), plain) : ""}${button(
         last ? "Finish" : "Next sentence",
         () => {
+          delete r.back;
           a.forEach((_, i) => (r.marks[from + i] ||= 1));
           if (!last) {
             r.index++;
