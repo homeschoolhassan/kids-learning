@@ -197,9 +197,9 @@ i “Òun ló …” means he or she is the one who …
 m Next time there is a quarrel at home, each side must explain in Yoruba. It is hard to stay angry!
 
 @ match | Ìròyìn eré | Telling it live | 🎙️ | I can describe what is happening, fast and with feeling. | jobs
-w asọ̀ròyìn | reporter, commentator | 🎙️
+w oníròyìn | reporter, commentator | 🎙️
 w agbábọ́ọ̀lù | footballer | ⚽
-w amúlé | goalkeeper | 🧤
+w aṣọ́lé | goalkeeper | 🧤
 w pápá | field | 🏟️
 w ìdajì | half | 🌓
 w ayò | goal, a game score | 🥅
@@ -209,12 +209,12 @@ w ìṣẹ́gun | victory | 🏆
 s Ó gba bọ́ọ̀lù, ó ń sáré! | She has the ball, she is running!
 s Ó ti kọjá ẹni kan, ó ti kọjá ẹni méjì! | She has passed one, she has passed two!
 s Ó gbá a… ó wọlé! | She shoots… it’s in!
-s Amúlé náà mú un! | The goalkeeper catches it!
+s Aṣọ́lé náà mú un! | The goalkeeper catches it!
 s Ìdajì àkọ́kọ́ ti parí. | The first half is over.
 s Àwọn òǹwòran ń pariwo. | The crowd is roaring.
 p Ó ti _! | He or she has _! | gba bọ́ọ̀lù = got the ball ; ṣubú = fallen ; borí = won ; gbá a wọlé = scored it
 p Wò ó, ó ń _! | Look, he or she is _! | sáré = running ; fò = jumping ; bọ̀ = coming ; pariwo = shouting
-r Asọ̀ròyìn kékeré | The little commentator
+r Oníròyìn kékeré | The little commentator
 - Tẹlifíṣàn kò ní ohùn ní ọjọ́ ìdíje ńlá. | The television had no sound on the day of the big final.
 - “Má ṣèyọnu,” ni Ayọ̀ wí. Ó gbé ṣíbí bí gbohùngbohùn. | “Don’t worry,” said Ayọ̀. She held a spoon like a microphone.
 - “Ó gba bọ́ọ̀lù! Ó sáré! Ó gbá a! Wọlééé!” | “He’s got the ball! He runs! He shoots! It’s iiiin!”
@@ -229,7 +229,7 @@ O Ta ló gba bọ́ọ̀lù báyìí? | Who has the ball now?
 > Tèmi ni! Ó ti kọjá ẹni méjì! Ó gbá a! | It’s Tèmi! She has passed two! She shoots! | Ibùsùn ni! Ó ti kọjá ọbẹ̀! Ó jó! | It’s the bed! It has passed the soup! It dances!
 O Ṣé ó wọlé? | Is it in?
 > Ó wọlé o! Ayò méjì sí kan! A ti borí! | It’s in! Two goals to one! We have won! | Ó tutù o! Aṣọ méjì sí kan! A ti wẹ̀! | It is cold! Two clothes to one! We have bathed!
-q Sọ ohun tí o ń rí lójú fèrèsé báyìí, bí asọ̀ròyìn. | Say what you see through the window now, like a reporter. | Ẹ káàsán! Mò ń rí … | Good afternoon! I see …
+q Sọ ohun tí o ń rí lójú fèrèsé báyìí, bí oníròyìn. | Say what you see through the window now, like a reporter. | Ẹ káàsán! Mò ń rí … | Good afternoon! I see …
 v gbá bọ́ọ̀lù náà | kick/kicks/kicking/kicked/kicked | the ball ; ròyìn | report/reports/reporting/reported/reported ; pariwo | shout/shouts/shouting/shouted/shouted ; pàtẹ́wọ́ | clap/claps/clapping/clapped/clapped
 i Use “ti” for what has just happened and “ń” for what is happening now.
 m Be the commentator while someone cooks supper. Make it as exciting as a cup final!
@@ -492,7 +492,7 @@ p Ó ṣe pàtàkì pé ká _. | It is important that we _. | gbin igi = plant t
 p Tí a kò bá _, ó máa bàjẹ́. | If we do not _, it will spoil. | tọ́jú rẹ̀ = look after it ; tún un ṣe = repair it ; fọ̀ ọ́ = wash it
 r Igi kan fún ọjọ́ ìbí kọ̀ọ̀kan | A tree for each birthday
 - Ní abúlé Bàbá Àgbà, igbó ti fẹ́rẹ̀ẹ́ tán. | In Grandpa’s village, the forest was almost gone.
-- Kò sí òjiji, kànga sì ń gbẹ. | There was no shade, and the well was drying up.
+- Kò sí òjìji, kànga sì ń gbẹ. | There was no shade, and the well was drying up.
 - Ọmọbìnrin kan ní, “Jẹ́ ká gbin igi kan fún ọjọ́ ìbí kọ̀ọ̀kan.” | A girl said, “Let’s plant a tree for each birthday.”
 - Àwọn àgbà rẹ́rìn-ín, ṣùgbọ́n wọ́n gbà. | The elders laughed, but they agreed.
 - Lẹ́yìn ogún ọdún, igbó kékeré kan wà níbẹ̀. | After twenty years, there was a small forest there.
@@ -690,7 +690,7 @@ r Ṣọ́ọ̀bù omi èso | The juice stall
 - “Ẹ jẹ́ ká polówó bí àwọn ìyá ọlọ́jà,” ni Ayọ̀ wí. | “Let’s call out our wares like the market women,” said Ayọ̀.
 - “Omi èso tútù o! Ó dùn bí oyin o!” | “Cold juice! Sweet as honey!”
 - Àwọn aládùúgbò jáde, wọ́n ń rẹ́rìn-ín, wọ́n sì ń rà. | The neighbours came out laughing and buying.
-- Wọ́n jèrè ogún dọ́là. Wọ́n fi ìdajì ṣe sàárà. | They made twenty dollars. They gave half to charity.
+- Wọ́n jèrè ogún dọ́là. Wọ́n fi ìdajì ṣe sàráà. | They made twenty dollars. They gave half to charity.
 ? What brought the customers? | Calling out like market women | Rain | A phone
 ? What did they do with half the money? | Gave it to charity | Lost it | Ate it
 t Selling at your stall | 🏪

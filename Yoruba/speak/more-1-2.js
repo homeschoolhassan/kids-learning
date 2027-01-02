@@ -43,7 +43,7 @@ w bàtà | shoes | 👟
 w ìbọ̀sẹ̀ | socks | 🧦
 w fìlà | cap, hat | 🧢
 w kóòtù | coat | 🧥
-w ìbọ̀wọ́ | gloves, mittens | 🧤
+w ìbọ̀wọ̀ | gloves, mittens | 🧤
 w yẹ̀rì | skirt | 👗
 w àpò | pocket, bag | 👜
 w bọ́tìnnì | button | 🔘
@@ -52,7 +52,7 @@ s Mo ti wọ ẹ̀wù mi. | I have put on my shirt.
 s Níbo ni ìbọ̀sẹ̀ mi wà? | Where are my socks?
 s Ó tóbi jù. | It is too big.
 s Ó bá mi mu. | It fits me.
-p Wọ _ rẹ. | Put on your _. | kóòtù = coat ; fìlà = hat ; ìbọ̀wọ́ = mittens ; ṣòkòtò = trousers
+p Wọ _ rẹ. | Put on your _. | kóòtù = coat ; fìlà = hat ; ìbọ̀wọ̀ = mittens ; ṣòkòtò = trousers
 p Bọ́ _ rẹ. | Take off your _. | bàtà = shoes ; kóòtù = coat ; ìbọ̀sẹ̀ = socks
 r Bàtà Bàbá | Daddy’s shoes
 - Àbúrò mi wọ bàtà Bàbá. | My little brother put on Daddy’s shoes.
@@ -64,8 +64,8 @@ r Bàtà Bàbá | Daddy’s shoes
 t Getting dressed | 🧥
 M Òtútù wà. Wọ kóòtù rẹ. | It is cold. Put on your coat.
 > Mo ti wọ kóòtù mi. | I have put on my coat. | Mo fẹ́ ẹyin. | I want egg.
-M Ìbọ̀wọ́ rẹ ńkọ́? | And your mittens?
-> Níbo ni ìbọ̀wọ́ mi wà? | Where are my mittens? | Kí ni orúkọ rẹ? | What is your name?
+M Ìbọ̀wọ̀ rẹ ńkọ́? | And your mittens?
+> Níbo ni ìbọ̀wọ̀ mi wà? | Where are my mittens? | Kí ni orúkọ rẹ? | What is your name?
 M Wọ́n wà nínú àpò rẹ. | They are in your pocket.
 > Mo ti rí wọn. Ẹ ṣé! | I have found them. Thank you! | Rárá, ó ta. | No, it is peppery.
 q Kí lo wọ̀ lónìí? | What are you wearing today? | Mo wọ … | I am wearing …
@@ -472,7 +472,7 @@ w fọ́ọ̀kì | fork | 🍴
 w ọ̀bẹ | knife | 🔪
 w ife | cup | 🥛
 w àdìrò | stove | 🔥
-w fíríìjì | fridge | 🧊
+w fìríìjì | fridge | 🧊
 w iyọ̀ | salt | 🧂
 w ṣúgà | sugar | 🍚
 w epo | oil | 🫒
@@ -511,7 +511,7 @@ w oyin | bee, honey | 🐝
 w aláǹtakùn | spider | 🕷️
 w eṣinṣin | fly | 🪰
 w ìgbín | snail | 🐌
-w alángbá | lizard | 🦎
+w aláǹgbá | lizard | 🦎
 w ọ̀pọ̀lọ́ | frog | 🐸
 w eku | mouse, rat | 🐭
 w ejò | snake | 🐍
@@ -521,7 +521,7 @@ s Ẹ̀fọn kan jẹ mí. | A mosquito bit me.
 s Má pa á. | Don’t kill it.
 s Jẹ́ kó máa lọ. | Let it go.
 p Ẹ̀rù _ ń bà mí. | I am afraid of _. | ejò = snakes ; aláǹtakùn = spiders ; eku = mice
-p Wo _ yẹn! | Look at that _! | labalábá = butterfly ; ìgbín = snail ; alángbá = lizard
+p Wo _ yẹn! | Look at that _! | labalábá = butterfly ; ìgbín = snail ; aláǹgbá = lizard
 r Labalábá lórí imú | A butterfly on the nose
 - Tèmi jókòó sábẹ́ igi. | Tèmi sat under a tree.
 - Labalábá kan wá, ó sì bà lé imú rẹ̀. | A butterfly came and landed on her nose.
@@ -616,7 +616,7 @@ m Count to twenty on the stairs or while you brush your teeth. Then count back f
 @ snow | Yìnyín | Playing in the snow | ⛄ | I can talk about a Canadian winter in Yoruba. | feel
 w yìnyín | snow, ice | ❄️
 w òtútù | cold | 🥶
-w ìbọ̀wọ́ | mittens | 🧤
+w ìbọ̀wọ̀ | mittens | 🧤
 w bàtà òjò | boots | 🥾
 w ọkùnrin yìnyín | snowman | ⛄
 w ṣókólẹ́ẹ̀tì gbígbóná | hot chocolate | ☕
@@ -645,7 +645,7 @@ M Ṣé òtútù ń mú yín? | Are you all cold?
 M Ẹ wọlé. Ṣé ẹ fẹ́ ṣókólẹ́ẹ̀tì gbígbóná? | Come in. Do you want hot chocolate?
 > Bẹ́ẹ̀ni! Ẹ ṣé, Màámi! | Yes! Thank you, Mummy! | Ta ni èyí, Màámi? | Who is this, Mummy?
 q Kí lo fẹ́ràn láti ṣe ní ìgbà òtútù? | What do you like to do in winter? | Mo fẹ́ràn láti … | I like to …
-v ju yìnyín | throw/throws/throwing/threw/thrown | snow ; mọ ilé kékeré | build/builds/building/built/built | a little house ; wọ ìbọ̀wọ́ | wear/wears/wearing/wore/worn | mittens ; ṣubú | fall/falls/falling/fell/fallen
+v ju yìnyín | throw/throws/throwing/threw/thrown | snow ; mọ ilé kékeré | build/builds/building/built/built | a little house ; wọ ìbọ̀wọ̀ | wear/wears/wearing/wore/worn | mittens ; ṣubú | fall/falls/falling/fell/fallen
 i “Òtútù ń mú mi” says the cold is catching me.
 m Teach a cousin in Nigeria about snow on a call. Use five words from this unit.
 
@@ -723,7 +723,7 @@ m Draw your family, then tell someone who each person is and what they are doing
 @ friend | Ọ̀rẹ́ mi | My friend | 🧑🏾‍🤝‍🧑🏽 | I can talk about a friend and make up after a quarrel. | draw
 w ọ̀rẹ́ | friend | 🤝🏾
 w ìjà | quarrel, fight | 💢
-w ìnúure | kindness | 💛
+w inúure | kindness | 💛
 w àṣírí | secret | 🤫
 w ẹ̀bẹ̀ | apology, plea | 🙏🏾
 w ìfẹ́ | love | ❤️

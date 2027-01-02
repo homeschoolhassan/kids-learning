@@ -8,16 +8,16 @@ wear: kaba | dress | 👗 ; ìbọ̀sẹ̀ | socks | 🧦 ; bẹ́líìtì | bel
 want: omi tútù | cold water | 🧊 ; ìpápánu | snack | 🍪 ; ẹyin díndín | fried egg | 🍳 ; ṣúgà | sugar | 🍬 ; iyọ̀ | salt | 🧂
 fruit: ọ̀pẹ̀ òyìnbó | pineapple | 🍍 ; ìbẹ́pẹ | papaya | 🍈 ; bàrà | watermelon | 🍉 ; àgbọn | coconut | 🥥 ; gúrọ́fà | guava | 🍐 ; ẹ̀pà | peanut | 🥜
 docome: rìn | walk | 🚶🏾 ; fò | jump, fly | 🦘 ; padà | go back | ↩️ ; tẹ̀lé mi | follow me | 👣 ; gòkè | go up | ⬆️ ; sọ̀ kalẹ̀ | come down | ⬇️
-rooms: òrùlé | roof | 🏠 ; ògiri | wall | 🧱 ; fèrèsé | window | 🪟 ; àjà | attic, ceiling | 🔝 ; àtẹ́lẹ̀ | floor | 🟫 ; ẹnu ọ̀nà | doorway | 🚪
+rooms: òrùlé | roof | 🏠 ; ògiri | wall | 🧱 ; fèrèsé | window | 🪟 ; àjà | attic, ceiling | 🔝 ; ẹnu ọ̀nà | doorway | 🚪
 outside: koríko | grass | 🌿 ; afárá | bridge | 🌉 ; òjìji | shadow | 👤 ; ẹrẹ̀ | mud | 🟤 ; erùpẹ̀ | soil, dust | 🪴
 ride: ọkọ̀ ojú irin | train | 🚂 ; ọkọ̀ ojú omi | boat, ship | 🚢 ; alùpùpù | motorcycle | 🏍️ ; táyà | tyre | 🛞 ; awakọ̀ | driver | 🧑🏾‍✈️
 body: èjìká | shoulder | 🤷🏾 ; orúnkún | knee | 🦵🏾 ; ọrùn | neck | 🧣 ; ẹ̀yìn | back | 🔙 ; àyà | chest | 👕 ; ìka | finger | ☝🏾 ; èékánná | fingernail | 💅🏾 ; ètè | lips | 👄 ; ahọ́n | tongue | 👅
-bath: kànrìnkàn | sponge | 🧽 ; ìdọ̀tí | dirt | 💩 ; fọ́ọ̀mù | foam | 🫧 ; bálùwẹ̀ | bathroom | 🛁 ; ilé ìgbọ̀nsẹ̀ | toilet | 🚽
+bath: kànrìnkàn | sponge | 🧽 ; ìdọ̀tí | dirt | 💩 ; fọ́ọ̀mù | foam | 🫧 ; balùwẹ̀ | bathroom | 🛁 ; ilé ìgbọ̀nsẹ̀ | toilet | 🚽
 bedtime: òkùnkùn | darkness | 🌑 ; aṣọ ìbora | blanket | 🛌🏾 ; àtùpà | lamp | 🪔 ; àlá dídùn | sweet dreams | 💤
 count: méjìlá | twelve | #12 ; mẹ́tàlá | thirteen | #13 ; mẹ́rìnlá | fourteen | #14 ; mẹ́ẹ̀ẹ́dógún | fifteen | #15 ; òdo | zero | #0
 act: lúwẹ̀ẹ́ | swim | 🏊🏾 ; gùn | climb | 🧗🏾 ; dọ̀bálẹ̀ | lie flat to greet | 🙇🏾‍♂️ ; kúnlẹ̀ | kneel | 🧎🏾 ; na ọwọ́ | stretch a hand | 🖐🏾 ; súfèé | whistle | 😗
 opposite: gígùn | long | 📏 ; kúkúrú | short | 🤏🏾 ; wúwo | heavy | 🏋🏾 ; fúyẹ́ | light | 🪶 ; líle | hard | 🪨 ; rírọ̀ | soft | 🧸 ; tuntun | new | ✨ ; àtijọ́ | old, ancient | 🏚️
-baby: ìdí | bottom, reason | 🍑 ; ìlédìí | nappy | 🧷 ; ìgò wàrà | milk bottle | 🍼
+baby: ìdí | bottom, reason | 🍑 ; ìtẹ́dìí | nappy | 🧷 ; ìgò wàrà | milk bottle | 🍼
 farm: màlúù | cow | 🐄 ; ẹlẹ́dẹ̀ | pig | 🐖 ; pẹ́pẹ́yẹ | duck | 🦆 ; tòlótòló | turkey | 🦃 ; kẹ́tẹ́kẹ́tẹ́ | donkey | 🫏 ; ẹyẹlé | pigeon | 🕊️
 what: òjò | rain | 🌧️ ; àpótí ìwé | bookcase | 📚 ; ẹ̀rọ amóhùnmáwòrán | television | 📺 ; ìṣáná | matches | 🔥 ; okùn | rope | 🪢
 where: apá ọ̀tún | right side | ➡️ ; apá òsì | left side | ⬅️ ; láàárín | in the middle | 🎯 ; níwájú | in front | 🚩 ; lẹ́yìn | behind | 🔙 ; lẹ́gbẹ̀ẹ́ | beside | 👫🏾
@@ -29,18 +29,18 @@ teens: mẹ́rìndínlógún | sixteen | #16 ; mẹ́tàdínlógún | seventeen 
 feel: òùngbẹ | thirst | 🥤 ; ebi | hunger | 🍽️ ; oorun | sleepiness | 😴 ; ìbínú | anger | 😠 ; ayọ̀ | joy | 😄 ; ìrora | pain | 🤕
 snow: ọ̀rinrin | dampness | 💦 ; ẹ̀ẹ̀rùn | dry season | 🏜️ ; yíyọ̀ | slippery | ⛸️ ; ìgbà òtútù | cold season | ❄️
 animal: ọ̀bọ | monkey | 🐒 ; ẹkùn | leopard, tiger | 🐆 ; àgbọ̀nrín | deer | 🦌 ; ọ̀nì | crocodile | 🐊 ; erinmi | hippo | 🦛 ; àgùnfọn | giraffe | 🦒 ; ìkookò | wolf | 🐺 ; ràkúnmí | camel | 🐪 ; akátá | fox | 🦊
-bugs: kòkòrò | insect | 🪲 ; labalábá | butterfly | 🦋 ; èèrà | ant | 🐜 ; ẹ̀fọn | mosquito | 🦟 ; aláǹgbá | lizard | 🦎 ; ìgbín | snail | 🐌 ; àkekèé | scorpion | 🦂 ; tata | grasshopper | 🦗 ; kòǹkò | big frog | 🐸 ; òkété | giant rat | 🐀
+bugs: kòkòrò | insect | 🪲 ; labalábá | butterfly | 🦋 ; èèrà | ant | 🐜 ; ẹ̀fọn | mosquito | 🦟 ; aláǹgbá | lizard | 🦎 ; ìgbín | snail | 🐌 ; àkekèé | scorpion | 🦂 ; tata | grasshopper | 🦗 ; kọ̀ǹkọ̀ | big frog | 🐸 ; òkété | giant rat | 🐀
 shop: ṣọ́ọ̀bù | shop | 🏪 ; òṣùwọ̀n | scale | ⚖️ ; páálí | carton | 📦 ; agolo | tin | 🥫 ; ìwọ̀n | measure | 📐 ; àpò | bag | 🛍️
 doing: rán aṣọ | sew clothes | 🪡 ; lọ aṣọ | iron clothes | 👔 ; gbálẹ̀ | sweep | 🧹 ; tún un ṣe | repair it | 🔧
 music: agogo | bell | 🔔 ; fèrè ìbílẹ̀ | traditional flute | 🪈 ; àgídìgbo | thumb piano | 🎹 ; ègbè | chorus | 🎶 ; ohùn orin | melody | 🎵
 draw: òṣùmàrè | rainbow | 🌈 ; ìlà | line | 📏 ; igun mẹ́ta | triangle | 🔺 ; igun mẹ́rin | square | 🟦 ; ọ̀dà | paint | 🎨 ; búrọ́ọ̀ṣì | brush | 🖌️
 friend: alábàárìn | companion | 👭🏾 ; ìbádọ́rẹ̀ẹ́ | friendship | 🤝🏾 ; àṣírí | secret | 🤫 ; ìrẹ́pọ̀ | getting on well | 💞
 play: bojúbojú | hide and seek | 🙈 ; ayò ọlọ́pọ́n | board game with seeds | 🫘 ; eré ìje | race | 🏁 ; olúborí | winner | 🏆 ; àlọ́ | riddle | ❓
-parkday: jangirọ́fà | swing | 🛝 ; ijókòó | bench | 🪑 ; adágún omi | pond, lake | 🏞️ ; ìṣeré | playing | 🤾🏾
+parkday: jangirọ́fà | swing | 🛝 ; ìjókòó | bench | 🪑 ; adágún omi | pond, lake | 🏞️ ; ìṣeré | playing | 🤾🏾
 sickfriend: ibà | fever | 🤒 ; ọ̀fìnkìn | a cold | 🤧 ; orí fífọ́ | headache | 🤕 ; ikọ́ | cough | 😷 ; oògùn | medicine | 💊
 tale0: ojúkòkòrò | greed | 🤑 ; ìtìjú | shame | 😳 ; òjìji | shadow | 👤
 morning: ọṣẹ ìfọyín | toothpaste | 🪥 ; ìró aago | alarm | ⏰ ; ìdájí | dawn | 🌅
-breakfast: ọ̀gẹ̀dẹ̀ díndín | fried plantain | 🍌 ; dòdò | fried ripe plantain | 🍽️ ; kókò | cocoa, cocoyam | 🍫 ; ẹ̀kọ | solid corn pudding | 🌽 ; wàrà | milk | 🥛 ; jáàmù | jam | 🍓
+breakfast: ọ̀gẹ̀dẹ̀ díndín | fried plantain | 🍌 ; dòdò | fried ripe plantain | 🍽️ ; kòkó | cocoa | 🍫 ; ẹ̀kọ | solid corn pudding | 🌽 ; wàrà | milk | 🥛 ; jáàmù | jam | 🍓
 clock: ìṣẹ́jú àáyá | second | ⏲️ ; ọ̀gànjọ́ | midnight | 🌃 ; ìrọ̀lẹ́ | early evening | 🌇 ; ìdajì | half | 🌗 ; ọ̀sán gangan | noon | 🕛
 school: ọ̀gá ilé ìwé | head teacher | 🧑🏾‍💼 ; akẹ́kọ̀ọ́ | student | 🧑🏾‍🎓 ; ìwé ìtumọ̀ | dictionary | 📖 ; lẹ́tà ńlá | capital letter | 🔠 ; ààmì ohùn | tone mark | 🎼 ; ìsinmi ráńpẹ́ | short break | ⏸️
 homework: ìyọkúrò | subtraction | ➖ ; àròpọ̀ | addition | ➕ ; ìsọdipúpọ̀ | multiplication | ✖️ ; pípín | division | ➗ ; gbólóhùn | sentence | 📝 ; ìpínrọ̀ | paragraph | 📃
@@ -48,7 +48,7 @@ library: ewì | poem | 📜 ; ìtàn àròsọ | made-up story | 🧚🏾 ; ìw�
 chores: garawa | bucket | 🪣 ; ìgbálẹ̀ | broom | 🧹 ; ìnulẹ̀ | mop | 🧽 ; ìdọ̀tí ilé | household rubbish | 🗑️ ; okùn aṣọ | washing line | 👕
 garden: èèpo | peel, bark | 🍌 ; ẹ̀gẹ́ | cassava | 🍠 ; kùkùté | tree stump | 🪵 ; iṣu | yam | 🍠 ; ọ̀dùnkún | sweet potato | 🥔 ; ẹ̀wà | beans | 🫘
 sports: ìjàkadì | wrestling | 🤼🏾 ; ẹ̀ṣẹ́ kíkàn | boxing | 🥊 ; fífò sókè | high jump | 🤸🏾 ; àmì wúrà | gold medal | 🥇 ; bọ́ọ̀lù alápẹ̀rẹ̀ | basketball | 🏀
-weather: ààrá | thunder | ⛈️ ; mànàmáná | lightning | ⚡ ; ìjì | storm | 🌪️ ; ìkún omi | flood | 🌊 ; kùrukùru | fog | 🌫️ ; ìrì | dew | 💧 ; ọ̀yẹ́ | harmattan wind | 🌬️
+weather: ààrá | thunder | ⛈️ ; mànàmáná | lightning | ⚡ ; ìjì | storm | 🌪️ ; ìkún omi | flood | 🌊 ; kùrukùru | fog | 🌫️ ; ìrì | dew | 💧 ; ọyẹ́ | harmattan wind | 🌬️
 lost: dúkìá | belongings, property | 💼 ; ẹ̀san | reward, payback | 🎁 ; àwárí | finding | 🔎
 likes: ìfẹ́ | love | ❤️ ; adùn | sweetness, flavour | 😋
 tomorrow: ìrètí | hope | 🌅 ; ìpinnu | decision | ✅ ; ọ̀túnla | the day after tomorrow | ⏭️ ; ọjọ́ iwájú | the future | 🔮
@@ -59,7 +59,7 @@ neighbour: ọgbà ilé | fence, yard | 🏡 ; olùṣọ́ | guard | 💂🏾 ;
 worship: ìmáàmù | imam | 👳🏾 ; àfáà | Muslim scholar | 📿 ; Kùránì | the Koran | 📖 ; wòlíì | prophet | 🕊️ ; áńgẹ́lì | angel | 👼🏾 ; ọ̀run | heaven, sky | ☁️ ; ìgbàgbọ́ | faith | 🤲🏾
 yesterday: ọjọ́ kan | one day | 📅 ; láìpẹ́ | soon, recently | ⏱️ ; lójijì | suddenly | ❗ ; nígbà náà | then | ➡️
 tale3: eré tete | sprint | 💨 ; ìfaradà | endurance | 💪🏾
-market: ìrẹsì | rice | 🍚 ; gàrí | cassava grains | 🥣 ; èlùbọ́ | yam flour | 🍞 ; ẹja gbígbẹ | dried fish | 🐟 ; ọ̀jà | baby sash | 🤱🏾 ; àtẹ | display tray | 🧺 ; alápatà | butcher | 🔪
+market: ìrẹsì | rice | 🍚 ; gàrí | cassava grains | 🥣 ; èlùbọ́ | yam flour | 🍞 ; ẹja gbígbẹ | dried fish | 🐟 ; ọ̀já | baby sash | 🤱🏾 ; àtẹ | display tray | 🧺 ; alápatà | butcher | 🔪
 money: irinwó | four hundred | #400 ; ẹgbẹ̀ta | six hundred | #600 ; ẹgbẹ̀rin | eight hundred | #800 ; ẹgbẹ̀wá | two thousand | #2000 ; mílíọ̀nù | million | 💰
 restaurant: iyán | pounded yam | 🍚 ; ọbẹ̀ ẹ̀gúsí | melon seed soup | 🍲 ; gbẹ̀gìrì | bean soup | 🥣 ; ẹja díndín | fried fish | 🐟 ; pọ̀nmọ́ | cow skin | 🥩 ; fùfú | fermented cassava meal | ⚪
 way: oríta | crossroads | ✖️ ; ìkóríta | junction | 🚏 ; kọ́nà | corner, bend | ↪️ ; máàpù | map | 🗺️ ; àríwá | north | ⬆️ ; gúúsù | south | ⬇️ ; ìlà oòrùn | east | 🌅 ; ìwọ̀ oòrùn | west | 🌇
@@ -73,7 +73,7 @@ letter: ìròyìn ayọ̀ | good news | 🎉 ; àpò ìwé | envelope | ✉️ ;
 visit: ìgbàlejò | hospitality | 🫖 ; yàrá àlejò | guest room | 🛏️ ; ẹ̀bùn ìbẹ̀wò | visiting gift | 🎁 ; ìdágbére | farewell | 👋🏾
 cousins: ẹ̀gbọ́n ọkùnrin | older brother | 👨🏾 ; ẹ̀gbọ́n obìnrin | older sister | 👩🏾 ; àbúrò ọkùnrin | younger brother | 👦🏾 ; àbúrò obìnrin | younger sister | 👧🏾 ; àna | in-law | 💍 ; ìran | generation | 👨‍👩‍👧
 compare: sanra | fat | 🐘 ; tín-ín-rín | thin | 🪡 ; gùn jù | the longest | 📏 ; àgbà jù | the oldest | 👴🏾 ; rírẹwà | beautiful | 🌺 ; burẹ́wà | ugly | 👹
-hair: ṣùkú | basket braids style | 👩🏾‍🦱 ; ìyarun | comb | 🪮 ; kójúsọ́tùn-ún | sideways braids | 💇🏾 ; àgbádá | big robe | 🥋 ; ṣòkòtò | trousers | 👖 ; ìborùn | shawl | 🧣
+hair: ṣùkú | basket braids style | 👩🏾‍🦱 ; ìyarun | comb | 🪮 ; agbádá | big robe | 🥋 ; ṣòkòtò | trousers | 👖 ; ìborùn | shawl | 🧣
 travel: ìrìn àjò afẹ́ | holiday trip | 🏖️ ; ẹrù àpótí | suitcase | 🧳 ; àgọ́ | tent | ⛺ ; ilé ìtura | hotel | 🏨 ; erékùṣù | island | 🏝️ ; aṣálẹ̀ | desert | 🏜️
 village: àgbẹ̀ | farmer | 👨🏾‍🌾 ; ọdẹ | hunter | 🏹 ; alágbẹ̀dẹ | blacksmith | ⚒️ ; baálẹ̀ | village head | 🤴🏾 ; ahéré | hut | 🛖 ; ọ̀nà tóóró | narrow path | 🛤️
 cinema: òǹkọ̀tàn | story writer | ✍🏾 ; ipa | role, part | 🎭 ; tíátà | theatre | 🏛️ ; ìran eré | scene | 🎬 ; ìbòjú | mask, screen | 😷
@@ -86,11 +86,11 @@ if: bóyá | maybe | 🤔 ; àfi | except, unless | 🚫 ; bí bẹ́ẹ̀ kọ�
 may: ìgbàláàyè | permission | ✅ ; èèwọ̀ | taboo, forbidden | ⛔ ; òfin ilé | house rule | 📜 ; ìyà | punishment | 😣
 manners: ìfarabalẹ̀ | calmness | 🧘🏾 ; àánú | mercy, pity | 💗 ; ìmoore | gratitude | 🙏🏾 ; ìṣòótọ́ | faithfulness | 🤝🏾 ; ìgbéraga | pride | 😤 ; ọ̀làwọ́ | generous person | 🎁
 feelings2: ìdánìkanwà | loneliness | 🧍🏾 ; ìtẹ́lọ́rùn | contentment | 😌 ; ìrẹ̀wẹ̀sì | discouragement | 😞 ; àárẹ̀ | tiredness | 😴
-quarrel: ẹ̀gàn | scorn | 😒 ; àṣìyé | misunderstanding | ❔ ; olùlàjà | peacemaker | 🕊️ ; gáfárà | pardon | 🙏🏾
-jobs: agbẹjọ́rò | lawyer | ⚖️ ; kápẹ́ńtà | carpenter | 🔨 ; télọ̀ | tailor | 🧵 ; ayàwòrán ilé | architect | 📐 ; apẹja | fisherman | 🎣 ; birikìlà | bricklayer | 🧱 ; ṣọ́jà | soldier | 🪖 ; onímọ̀ ìjìnlẹ̀ | scientist | 🔬
-match: olùdíje | competitor | 🏃🏾 ; àsìá | flag | 🚩 ; ìpele ìkẹyìn | final round | 🏁 ; olórí agbábọ́ọ̀lù | team captain | 🧢 ; ìtakìtì | somersault | 🤸🏾
-cook: ìyẹ̀fun àlíkámà | wheat flour | 🌾 ; òróró | vegetable oil | 🛢️ ; ata gígùn | long pepper | 🌶️ ; irú | locust beans | 🫘 ; gbígbóná | hot | ♨️
-recipe: ìgbá | garden egg | 🍆 ; tẹ̀tẹ̀ | spinach | 🥬 ; ṣọkọ | leafy vegetable | 🌿 ; ẹran gbígbẹ | dried meat | 🥓 ; àtalẹ̀ | ginger | 🫚 ; aáyù | garlic | 🧄 ; akàn | crab | 🦀
+quarrel: ẹ̀gàn | scorn | 😒 ; olùlàjà | peacemaker | 🕊️ ; gáfárà | pardon | 🙏🏾
+jobs: agbẹjọ́rò | lawyer | ⚖️ ; káfíńtà | carpenter | 🔨 ; télọ̀ | tailor | 🧵 ; ayàwòrán ilé | architect | 📐 ; apẹja | fisherman | 🎣 ; bíríkìlà | bricklayer | 🧱 ; ṣọ́jà | soldier | 🪖 ; onímọ̀ ìjìnlẹ̀ | scientist | 🔬
+match: olùdíje | competitor | 🏃🏾 ; àsíá | flag | 🚩 ; ìpele ìkẹyìn | final round | 🏁 ; olórí agbábọ́ọ̀lù | team captain | 🧢 ; ìtàkìtì | somersault | 🤸🏾
+cook: ìyẹ̀fun àlìkámà | wheat flour | 🌾 ; òróró | vegetable oil | 🛢️ ; ata gígùn | long pepper | 🌶️ ; irú | locust beans | 🫘 ; gbígbóná | hot | ♨️
+recipe: ìgbá | garden egg | 🍆 ; tẹ̀tẹ̀ | spinach | 🥬 ; ṣọkọ | leafy vegetable | 🌿 ; ẹran gbígbẹ | dried meat | 🥓 ; atalẹ̀ | ginger | 🫚 ; aáyù | garlic | 🧄 ; akàn | crab | 🦀
 party: aṣọ ẹbí | family party clothes | 👗 ; ìyàwó ọ̀ṣìngín | new bride | 👰🏾 ; ìkómọjáde | naming ceremony | 👶🏾 ; ọlọ́jọ́ ìbí | birthday person | 🎂 ; onílù | drummer | 🥁 ; alásè | caterer, cook | 👩🏾‍🍳
 history: adé | crown | 👑 ; ìtẹ́ | throne | 🪑 ; ọ̀kọ̀ | spear | 🔱 ; idà | sword | 🗡️ ; ọfà | arrow | 🏹 ; àpáta | shield, rock | 🛡️ ; ìjòyè | chief | 🎖️ ; ẹrú | enslaved person | ⛓️ ; ìṣẹ́gun | victory | 🏆
 arts: àrán | velvet | 🟥 ; aró | indigo dye | 🔵 ; ìhunṣọ | weaving | 🧶 ; agbẹ́gilére | wood carver | 🪚 ; ewì alohùn | spoken poetry | 🎙️ ; eégún | masquerade | 👺 ; ijó | dance | 💃🏾

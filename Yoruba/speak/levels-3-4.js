@@ -130,7 +130,7 @@ w afẹ́fẹ́ | wind | 💨
 w kóòtù | coat | 🧥
 w fìlà | cap, hat | 🧢
 w ìbọ̀sẹ̀ | socks | 🧦
-w agbòòrùn | umbrella | ☂️
+w agboòrùn | umbrella | ☂️
 s Òjò ń rọ̀. | It is raining.
 s Oòrùn ń ràn. | The sun is shining.
 s Òtútù ń mú mi. | I am cold.
@@ -139,7 +139,7 @@ s Wọ kóòtù rẹ. | Put on your coat.
 s Bọ́ bàtà rẹ. | Take off your shoes.
 s Kí ni kí n wọ̀? | What should I wear?
 p Wọ _ rẹ. | Put on your _. | kóòtù = coat ; fìlà = hat ; bàtà = shoes ; ìbọ̀sẹ̀ = socks
-p Òjò ń rọ̀, má gbàgbé _. | It is raining, don’t forget _. | agbòòrùn = the umbrella ; kóòtù rẹ = your coat ; bàtà rẹ = your shoes
+p Òjò ń rọ̀, má gbàgbé _. | It is raining, don’t forget _. | agboòrùn = the umbrella ; kóòtù rẹ = your coat ; bàtà rẹ = your shoes
 t Looking out of the window | 🪟
 M Wo ìta. Báwo ni ojú ọjọ́ ṣe rí? | Look outside. What is the weather like?
 > Òjò ń rọ̀, Màámi. | It is raining, Mummy. | Inú mi dùn, Màámi. | I am happy, Mummy.
@@ -249,7 +249,7 @@ YoCourse.level(4, 'Ní ìta', 'Out and about', 'Age 8', 'Manages by themselves: 
 @ market | Ní ọjà | At the market | 🧺 | I can buy something and ask for a better price.
 w ọjà | market | 🧺
 w iṣu | yam | 🍠
-w tòmátò | tomato | 🍅
+w tòmátì | tomato | 🍅
 w àlùbọ́sà | onion | 🧅
 w ọsàn | orange | 🍊
 w ogún | twenty | #20
@@ -263,8 +263,8 @@ s Mo fẹ́ ra iṣu méjì. | I want to buy two yams.
 s Owó yín nìyí. | Here is your money.
 s Ẹ fún mi ní ṣéńjì. | Give me change.
 s Ṣé ẹ ní ọsàn? | Do you have oranges?
-p Èló ni _? | How much is _? | iṣu yìí = this yam ; ọsàn mẹ́ta = three oranges ; tòmátò = the tomatoes ; àlùbọ́sà = the onions
-p Mo fẹ́ ra _. | I want to buy _. | tòmátò = tomatoes ; iṣu kan = one yam ; ọsàn márùn-ún = five oranges
+p Èló ni _? | How much is _? | iṣu yìí = this yam ; ọsàn mẹ́ta = three oranges ; tòmátì = the tomatoes ; àlùbọ́sà = the onions
+p Mo fẹ́ ra _. | I want to buy _. | tòmátì = tomatoes ; iṣu kan = one yam ; ọsàn márùn-ún = five oranges
 t Buying yams | 🍠
 > Ẹ káàárọ̀. Èló ni iṣu yìí? | Good morning. How much is this yam? | Ẹ káàárọ̀. Aago mélòó ló lù? | Good morning. What time is it?
 I Ọgọ́rùn-ún náírà ni. | It is one hundred naira.
@@ -455,7 +455,7 @@ w ìtàn | story | 📖
 w ọ̀run | sky | ☁️
 w ìyẹ́ | feather, wing | 🪶
 w àpèjẹ | feast | 🍽️
-w ikarahun | shell | 🐚
+w ìkarahun | shell | 🐚
 s Ní ọjọ́ kan, … | One day, …
 s Ìjàpá jẹ́ ọlọ́gbọ́n ẹ̀wẹ́. | Tortoise was cunning.
 s Ó parọ́. | He told a lie.
@@ -472,8 +472,8 @@ r Ìjàpá àti àwọn ẹyẹ | Tortoise and the birds
 - Nígbà tí oúnjẹ dé, wọ́n sọ pé, “Ti gbogbo yín ni.” | When the food came, they said, “It is for all of you.”
 - Ìjàpá jẹ gbogbo oúnjẹ náà. | Tortoise ate all the food.
 - Inú bí àwọn ẹyẹ, wọ́n sì gba ìyẹ́ wọn. | The birds were angry, and they took back their feathers.
-- Ìjàpá já bọ́ láti òkè, ikarahun rẹ̀ sì fọ́. | Tortoise fell down from above, and his shell broke.
-- Ìdí nìyẹn tí ikarahun rẹ̀ fi rí bẹ́ẹ̀. | That is why his shell looks like that.
+- Ìjàpá já bọ́ láti òkè, ìkarahun rẹ̀ sì fọ́. | Tortoise fell down from above, and his shell broke.
+- Ìdí nìyẹn tí ìkarahun rẹ̀ fi rí bẹ́ẹ̀. | That is why his shell looks like that.
 ? What did the birds give Tortoise? | Feathers | Food | Money
 ? Why did Tortoise get all the food? | He said his name was “All Of You” | He was the strongest | He paid for it
 ? What happened to his shell? | It broke when he fell | The birds painted it | He sold it
@@ -481,7 +481,7 @@ t Talking about the story | 🗣️
 G Kí ló dé tí inú fi bí àwọn ẹyẹ? | Why were the birds angry?
 > Nítorí pé Ìjàpá jẹ gbogbo oúnjẹ náà. | Because Tortoise ate all the food. | Nítorí pé òjò ń rọ̀. | Because it was raining.
 G Kí ló ṣẹlẹ̀ sí Ìjàpá? | What happened to Tortoise?
-> Ó já bọ́, ikarahun rẹ̀ sì fọ́. | He fell, and his shell broke. | Ó lọ sílé, ó sì sùn. | He went home and slept.
+> Ó já bọ́, ìkarahun rẹ̀ sì fọ́. | He fell, and his shell broke. | Ó lọ sílé, ó sì sùn. | He went home and slept.
 G Kí la kọ́ nínú ìtàn yìí? | What did we learn from this story?
 > A kò gbọdọ̀ parọ́. | We must not lie. | A gbọ́dọ̀ jẹ gbogbo oúnjẹ. | We must eat all the food.
 q Sọ ìtàn yìí fún mi. | Tell me this story. | Ní ọjọ́ kan, … | One day, …

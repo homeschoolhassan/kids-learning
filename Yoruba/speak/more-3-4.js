@@ -4,7 +4,7 @@ YoCourse.more(3, `
 w ògì | corn porridge, pap | 🥣
 w àkàrà | bean cake | 🧆
 w mọ́ínmọ́ín | steamed bean pudding | 🍮
-w òtì | oatmeal | 🌾
+w àsáró | yam porridge | 🍠
 w tíì | tea | 🍵
 w oyin | honey | 🍯
 w bọ́tà | butter | 🧈
@@ -125,7 +125,7 @@ w ẹ̀ka | branch | 🌿
 w ọkọ́ | hoe | ⛏️
 w èpò | weeds | 🌾
 w ilá | okra | 🫛
-w tòmátò | tomato | 🍅
+w tòmátì | tomato | 🍅
 w ìkórè | harvest | 🧺
 w ajílẹ̀ | fertiliser, manure | 💩
 s Gbin irúgbìn náà sínú ilẹ̀. | Plant the seed in the soil.
@@ -134,7 +134,7 @@ s Ó ti hù! | It has sprouted!
 s Ó ń dàgbà díẹ̀díẹ̀. | It is growing little by little.
 s Fa èpò tu. | Pull out the weeds.
 s A máa kórè lẹ́yìn oṣù mẹ́ta. | We will harvest after three months.
-p Mo gbin _. | I planted _. | ilá = okra ; tòmátò = tomatoes ; àgbàdo = corn ; òdòdó = flowers
+p Mo gbin _. | I planted _. | ilá = okra ; tòmátì = tomatoes ; àgbàdo = corn ; òdòdó = flowers
 p Irúgbìn nílò _. | A seed needs _. | omi = water ; oòrùn = the sun ; ilẹ̀ dáadáa = good soil
 r Irúgbìn Ayọ̀ | Ayọ̀’s seed
 - Ayọ̀ gbin irúgbìn kan, ó sì bu omi rin ín. | Ayọ̀ planted a seed and watered it.
@@ -147,7 +147,7 @@ r Irúgbìn Ayọ̀ | Ayọ̀’s seed
 ? How long did it take? | A week | One day | A year
 t Planting with Grandpa | 🌱
 A Kí lo fẹ́ gbìn? | What do you want to plant?
-> Mo fẹ́ gbin tòmátò. | I want to plant tomatoes. | Mo fẹ́ gun bọ́ọ̀sì. | I want to get on a bus.
+> Mo fẹ́ gbin tòmátì. | I want to plant tomatoes. | Mo fẹ́ gun bọ́ọ̀sì. | I want to get on a bus.
 A Ó dáa. Kí ni irúgbìn nílò? | Good. What does a seed need?
 > Ó nílò omi àti oòrùn. | It needs water and sun. | Ó nílò bàtà àti fìlà. | It needs shoes and a hat.
 A Ìgbà wo ló máa hù? | When will it sprout?
@@ -401,7 +401,7 @@ w ẹní | mat | 🧎🏾
 w ààwẹ̀ | fasting | 🌙
 w ọpẹ́ | thanks, gratitude | 🙏🏾
 w ìbùkún | blessing | 🌟
-w sàárà | gift to the poor, charity | 🎁
+w sàráà | gift to the poor, charity | 🎁
 s Àkókò àdúrà ti tó. | It is time for prayer.
 s Mo máa ń gbàdúrà lójoojúmọ́. | I pray every day.
 s Ọlọ́run ṣeun. | Thank God.
@@ -425,7 +425,7 @@ B Àkókò àdúrà ti tó. | It is time for prayer.
 B Ó dára. Kí lo fẹ́ dúpẹ́ fún lónìí? | Good. What do you want to give thanks for today?
 > Mo dúpẹ́ fún ìlera Ìyá Àgbà. | I am thankful for Grandma’s health. | Mo bínú sí ògiri. | I am angry with the wall.
 q Kí lo dúpẹ́ fún lónìí? | What are you thankful for today? | Mo dúpẹ́ fún … | I am thankful for …
-v gbàdúrà | pray/prays/praying/prayed/prayed ; gbààwẹ̀ | fast/fasts/fasting/fasted/fasted ; dúpẹ́ | give/gives/giving/gave/given | thanks ; ṣe sàárà | give/gives/giving/gave/given | charity
+v gbàdúrà | pray/prays/praying/prayed/prayed ; gbààwẹ̀ | fast/fasts/fasting/fasted/fasted ; dúpẹ́ | give/gives/giving/gave/given | thanks ; ṣe sàráà | give/gives/giving/gave/given | charity
 i Yoruba families may be Muslim or Christian, often in the same family. All say “Ọlọ́run” for God.
 m Tonight, each person in the family names three things they are thankful for, in Yoruba.
 
@@ -551,7 +551,7 @@ m Play restaurant at supper. One person is the waiter, and everyone orders in Yo
 w ibùdókọ̀ | bus stop | 🚏
 w èrò | passenger | 🧍🏾
 w owó ọkọ̀ | fare | 🎟️
-w kọ̀ǹdọ́ | conductor | 🧑🏾‍✈️
+w awakọ̀ | driver | 🧑🏾‍✈️
 w sún kẹẹrẹ | traffic jam | 🚦
 w ojú pópó | main road | 🛣️
 w ẹrù | load, luggage | 🧳
@@ -629,7 +629,7 @@ m With your parents, practise saying your full name, your address and a parent�
 @ hair | Irun àti aṣọ | Getting ready for a big day | 💇🏾 | I can talk about hair, clothes and how someone looks. | compare
 w irun dídì | braided hair | 👩🏾‍🦱
 w onídìrí | hairdresser | 💇🏾
-w agérun | barber | 💈
+w agẹ́run | barber | 💈
 w dígí | mirror | 🪞
 w aṣọ òkè | woven cloth | 🧣
 w bùbá | loose blouse | 👚
@@ -644,7 +644,7 @@ s Báwo ni mo ṣe rí? | How do I look?
 s O rẹwà bí òdòdó. | You are beautiful like a flower.
 s Mo fẹ́ kí ó kúrú díẹ̀. | I want it to be a little short.
 p _ yìí bá ọ mu. | This _ suits you. | Fìlà = cap ; Gèlè = head-tie ; Àwọ̀ = colour ; Aṣọ = outfit
-p Mo fẹ́ wọ _. | I want to wear _. | bùbá àti ìró = a blouse and wrapper ; àgbádá = a big robe ; ìlẹ̀kẹ̀ = beads
+p Mo fẹ́ wọ _. | I want to wear _. | bùbá àti ìró = a blouse and wrapper ; agbádá = a big robe ; ìlẹ̀kẹ̀ = beads
 r Gèlè tó ga jù | The tallest head-tie
 - Màámi ń we gèlè fún ìgbéyàwó. | Mummy was tying her head-tie for a wedding.
 - Gèlè náà ga bí òkè. | The head-tie was tall like a mountain.
@@ -673,7 +673,7 @@ w ìfiránṣẹ́ | message | 💬
 w ímeèlì | email | 📧
 w ọ̀wọ́n | dear | 💗
 w gbólóhùn | sentence | 📝
-w ìbúwọ́lù | signature | ✍🏾
+w ìbuwọ́lù | signature | ✍🏾
 w ìdáhùn | reply | ↩️
 s Ìyá Àgbà mi ọ̀wọ́n, … | My dear Grandma, …
 s Mo nírètí pé dáadáa ni ẹ wà. | I hope that you are well.

@@ -144,7 +144,7 @@ w ọjọ́ ìbí | birthday | 🎂
 w ìgbéyàwó | wedding | 💍
 w ìsọmọlórúkọ | naming ceremony | 👶🏾
 w Iléyá | Eid al-Adha | 🐏
-w àgbádá | big flowing robe | 👘
+w agbádá | big flowing robe | 👘
 w gèlè | head-tie | 🧕🏾
 s Ẹ kú ọdún! | Happy festival!
 s Ẹ kú oríire! | Congratulations!
@@ -337,7 +337,7 @@ p Mo gbọ́ pé _. | I heard that _. | Ìyá Àgbà ń bọ̀ = Grandma is comi
 t Passing a message | 📩
 > Bàbá, Ìyá Àgbà pè. | Daddy, Grandma called. | Bàbá, Ìjàpá já bọ́. | Daddy, Tortoise fell.
 B Kí ló sọ? | What did she say?
-> Ó sọ pé òun ń bọ̀ ní ọjọ́ Ẹtì. | She said that she is coming on Friday. | Ó sọ pé ikarahun rẹ̀ fọ́. | She said that her shell is broken.
+> Ó sọ pé òun ń bọ̀ ní ọjọ́ Ẹtì. | She said that she is coming on Friday. | Ó sọ pé ìkarahun rẹ̀ fọ́. | She said that her shell is broken.
 B Ó dára! Ṣé ó sọ aago? | Good! Did she say the time?
 > Bẹ́ẹ̀ni, aago mẹ́rin. Ó ní kí ẹ wá pàdé òun. | Yes, four o’clock. She said you should come and meet her. | Rárá, ó pupa. Ó ní kí ẹ sùn. | No, it is red. She said you should sleep.
 B O ṣé tí o sọ fún mi. | Thank you for telling me.
